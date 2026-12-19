@@ -1,0 +1,11 @@
+PASS: 75 explicit Lake roots exist with unique module names
+PASS: local import graph is resolved and acyclic
+PASS: no forbidden proof constructs in integrated Lean roots
+PASS: source SHA-256 manifests written
+PASS: 537 exact #print axioms declarations registered
+NOTICE: 5 explicitly quarantined/non-API Lean sources
+  QUARANTINED e10/PalomarEinstein/E10/Audit.lean (see checks/UNINTEGRATED_SOURCES.tsv)
+  QUARANTINED e10/PalomarEinstein/E10/Conservation.lean (see checks/UNINTEGRATED_SOURCES.tsv)
+  QUARANTINED e10/PalomarEinstein/E10/Controls.lean (see checks/UNINTEGRATED_SOURCES.tsv)
+  QUARANTINED e10/PalomarEinstein/E10/Historical/Conservation.lean (see checks/UNINTEGRATED_SOURCES.tsv)
+  QUARANTINED e10/PalomarEinstein/E10.lean (see checks/UNINTEGRATED_SOURCES.tsv)

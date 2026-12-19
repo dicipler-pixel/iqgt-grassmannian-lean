@@ -1,0 +1,13 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256=869db24c4ff8f0d062662aee63cd30fd32a79ba0462a8b6eb516077212c0d964
+command=/usr/bin/time -f resource_wrapper -- lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m3/.scratch/e2-final/lib/lean/E2/Historical/MassEnergy.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/E2/Historical/MassEnergy.lean
+'PalomarEinstein.E2.lorentzFactor_sub_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.opposite_pulse_transformedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.emission_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.kineticEnergy_drop_of_same_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.mass_loss_of_truncated_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=94.76
+maxrss_kb=1206588
+exit_status=0

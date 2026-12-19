@@ -1,0 +1,4 @@
+PalomarEinstein/E3/Historical/Dynamics.lean:40:10: error: Invalid field notation: Function `Function.const_sub` does not have a usable parameter of type `Function` for which to substitute `HasDerivAt`
+
+Note: Such a parameter must be explicit, or implicit with a unique name, to be used by field notation
+PalomarEinstein/E3/Historical/Dynamics.lean:57:32: error(lean.unknownIdentifier): Unknown constant `HasDerivAt.sub`

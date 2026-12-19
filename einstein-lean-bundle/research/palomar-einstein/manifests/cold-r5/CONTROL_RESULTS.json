@@ -1,0 +1,133 @@
+{
+  "schema": "palomar-einstein-controls-v1",
+  "results": [
+    {
+      "id": "E1-legacy",
+      "log": "logs/controls/E1-legacy.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.562,
+      "marker": "ALL INDEPENDENT SYMBOLIC CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E1-extended",
+      "log": "logs/controls/E1-extended.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.511,
+      "marker": "ALL EXTENDED SYMBOLIC CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E2-baseline-numeric",
+      "log": "logs/controls/E2-baseline-numeric.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.01,
+      "marker": "Brownian \u00a75: radius",
+      "status": "PASS"
+    },
+    {
+      "id": "E2-integrated-numeric",
+      "log": "logs/controls/E2-integrated-numeric.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.009,
+      "marker": "ALL E2 INTEGRATED NUMERICAL CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E3-symbolic",
+      "log": "logs/controls/E3-symbolic.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.31,
+      "marker": "ALL SYMBOLIC CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E4-foundation",
+      "log": "logs/controls/E4-foundation.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.306,
+      "marker": "Modern rounded constants",
+      "status": "PASS"
+    },
+    {
+      "id": "E4-perihelion",
+      "log": "logs/controls/E4-perihelion.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.08,
+      "marker": "Eq. (13)/(14) relative difference",
+      "status": "PASS"
+    },
+    {
+      "id": "E4E5-source-glyphs",
+      "log": "logs/controls/E4E5-source-glyphs.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.101,
+      "marker": "AUDIT_RESULT=PASS",
+      "status": "PASS"
+    },
+    {
+      "id": "E6-metric-jet",
+      "log": "logs/controls/E6-metric-jet.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.432,
+      "marker": "PASS: all 81 Christoffel-derivative component identities",
+      "status": "PASS"
+    },
+    {
+      "id": "E6-de-sitter",
+      "log": "logs/controls/E6-de-sitter.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 1.422,
+      "marker": "PASS Einstein static cylinder",
+      "status": "PASS"
+    },
+    {
+      "id": "E8-polar",
+      "log": "logs/controls/E8-polar.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.264,
+      "marker": "ALL EXACT POLAR CROSS-CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E10-linearized-symbolic",
+      "log": "logs/controls/E10-linearized-symbolic.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.39,
+      "marker": "PASS exact symbolic linearized convention check",
+      "status": "PASS"
+    },
+    {
+      "id": "E11-geodesics",
+      "log": "logs/controls/E11-geodesics.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.243,
+      "marker": "ALL EXACT COMPONENT CHECKS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E12-normalization",
+      "log": "logs/controls/E12-normalization.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.25,
+      "marker": "ALL ASSERTIONS PASSED",
+      "status": "PASS"
+    },
+    {
+      "id": "E13-historical",
+      "log": "logs/controls/E13-historical.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.406,
+      "marker": "Direct R_1212 / det(g) = alpha",
+      "status": "PASS"
+    },
+    {
+      "id": "E13-controls",
+      "log": "logs/controls/E13-controls.log",
+      "exitStatus": 0,
+      "elapsedSeconds": 0.187,
+      "marker": "E13 symbolic controls: PASS",
+      "status": "PASS"
+    }
+  ]
+}

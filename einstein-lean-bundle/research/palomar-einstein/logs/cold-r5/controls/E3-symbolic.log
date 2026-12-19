@@ -1,0 +1,21 @@
+id=E3-symbolic
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5
+command=python3 .ultramath/smxs5s3ep/m3/verification/derive.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=e48a0d629aa4a127b3daaa32fa5de1b4724d56ce6df9df08fb4ee3e3e51d1a1a  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/.ultramath/smxs5s3ep/m3/verification/derive.py
+1907 (30): sigma = tau + gamma*tau*xi/c**2
+1907 (30a): Phi*tau/c**2 + tau using Phi=gamma*xi
+exp(u)-(1+u) = u**2/2 + u**3/6 + O(u**4)
+Entwurf H = -m*sqrt(c**2 - q**2) ; dH/dc(q=0) = -m
+force factor dH/dc = -c*m/sqrt(c**2 - q**2)
+Legendre E = c**2*m/sqrt(c**2 - q**2)
+slow motion E = 3*m*q**4/(8*c**3) + m*q**2/(2*c) + c*m + O(q**6) ; J_x = m*xdot/c + O(xdot^3/c^3)
+Entwurf det(g) = -c**2
+Entwurf g^(-1) = Matrix([[-1, 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, c**(-2)]])
+Entwurf ds^2 = c**2*dt**2 - dx**2 - dy**2 - dz**2
+1907 effective c = c*(Phi/c**2 + 1) = c+Phi/c; dc_eff/dPhi = 1/c
+ALL SYMBOLIC CHECKS PASSED
+
+elapsed_seconds=0.310
+exit_status=0
+control_result=PASS

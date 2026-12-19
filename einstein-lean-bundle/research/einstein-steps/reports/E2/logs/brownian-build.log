@@ -1,0 +1,10 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'EinsteinSteps.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.701s
+user	0m1.141s
+sys	0m0.512s
+exit_status=0

@@ -1,0 +1,17 @@
+id	cwd	argv_json	timeout_seconds	marker	scope
+E1-legacy	palomar:e1	["python3","scripts/verify_legacy_algebra.py"]	90	ALL INDEPENDENT SYMBOLIC CHECKS PASSED	boost/gamma/facsimile cosine versus transcription-only sine
+E1-extended	palomar:e1	["python3","scripts/verify_extended_algebra.py"]	90	ALL EXTENDED SYMBOLIC CHECKS PASSED	boost composition/velocity/signed-domain symbolic residual checks
+E2-baseline-numeric	palomar:e2	["python3","scripts/numeric_checks.py"]	60	Brownian §5: radius	printed cgs numerical counterchecks
+E2-integrated-numeric	palomar:e2	["python3","scripts/integrated_checks.py"]	60	ALL E2 INTEGRATED NUMERICAL CHECKS PASSED	nondegenerate domain and zero-speed counterexample arithmetic
+E3-symbolic	repo:.	["python3",".ultramath/smxs5s3ep/m3/verification/derive.py"]	90	ALL SYMBOLIC CHECKS PASSED	1907 clock/energy and explicit Entwurf diagonal metric
+E4-foundation	repo:.	["python3",".ultramath/smxs5s3ep/m4/checks/foundation.py"]	120	Modern rounded constants	deflection integral/sign normalization and magnitude only
+E4-perihelion	repo:.	["python3",".ultramath/smxs5s3ep/m4/checks/perihelion.py"]	120	Eq. (13)/(14) relative difference	3/4 restored versus 5/4 literal coefficient checks
+E4E5-source-glyphs	palomar:e4-e5-historical	["python3","checks/audit_sources.py"]	120	AUDIT_RESULT=PASS	raw SVG glyph data and edition-differentiated anchors
+E6-metric-jet	palomar:e6	["python3","scripts/verify.py"]	180	PASS: all 81 Christoffel-derivative component identities	second metric/connection components and Ricci signs
+E6-de-sitter	palomar:e6	["python3","scripts/verify_desitter.py"]	240	PASS Einstein static cylinder	de Sitter/static residual components; not a Lean manifold proof
+E8-polar	palomar:PalomarEinstein/E8	["python3","checks/polar_metric.py"]	90	ALL EXACT POLAR CROSS-CHECKS PASSED	inverse/Christoffel/metricity and wrong factor/sign guards
+E10-linearized-symbolic	repo:.	["python3",".ultramath/smxs5s3ep/m10/check_linearized.py"]	240	PASS exact symbolic linearized convention check	4^5 Bianchi equations and nonzero nonflat derivative data
+E11-geodesics	palomar:PalomarEinstein/E11	["python3","checks/geodesic_examples.py"]	120	ALL EXACT COMPONENT CHECKS PASSED	polar speed and truncated static-time connection signs
+E12-normalization	repo:.	["python3",".ultramath/smxs5s3ep/m12/normalization_checks.py"]	120	ALL ASSERTIONS PASSED	independence of torsion/metricity and factor-two exact integer/rational models
+E13-historical	palomar:e13	["python3","scripts/historical_derivations.py"]	180	Direct R_1212 / det(g) = alpha	prior-art finite curvature/Lorentz calculations, no priority claim
+E13-controls	palomar:e13	["python3","scripts/verify_controls.py"]	90	E13 symbolic controls: PASS	wrong curve index and nonconstant 2D transport fixture

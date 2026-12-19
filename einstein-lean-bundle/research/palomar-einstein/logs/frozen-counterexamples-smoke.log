@@ -1,0 +1,12 @@
+command: lean -j 1 provenance/smxs5s3ep/m15/SeedCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+4aeb586dea2c9f1f6802abf56bc37b37e9ac32bb530f2e3b16a0e747b2ef44e8  provenance/smxs5s3ep/m15/SeedCounterexample.lean
+provenance/smxs5s3ep/m15/SeedCounterexample.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+'EinsteinSteps.E15.sqrt_mul_seedGamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.seed_gamma_sq_mul_sub_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=1.12 maxrss_kb=2160748 exit=0
+exit_status=0
+unexpected warning/error/forbidden axiom in logs/counterexample-false-gamma.log

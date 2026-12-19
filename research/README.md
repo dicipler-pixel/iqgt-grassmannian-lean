@@ -14,3 +14,6 @@ Lean modules, independent checks, and explicitly open extensions.
 The selected [IQGT ladder documents](iqgt-ladder/README.md) are the local
 manuscript/claim sources cited by the atlas. They are not a replacement for
 the original paper or the existing 94-theorem package.
+
+* **[Einstein and Palomar research](PALOMAR-EINSTEIN.md)** — preserved
+  source/evidence workstreams, scoped Lean builds, primary inputs and controls.

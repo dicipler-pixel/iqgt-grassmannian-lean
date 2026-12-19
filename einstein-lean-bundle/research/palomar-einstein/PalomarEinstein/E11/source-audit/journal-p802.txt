@@ -1,0 +1,41 @@
+Relativitatstheorie fur einen Teil des vierdiinensionalen Raumes,
+in welchem das Koordinatensystem KO so wiihlbar und so
+gewahlt ist, da% die g, die in (4) gegebenen speziellen kon-
+stanten Werte haben.
+     Betrachten wir eben diese Bewegung von einem beliebig
+gewiihlten Koordinatensystem K , aus, so bewegt er sich von
+Kr, &us, beurteilt nach den Uberlegungen des 0 2 in eineiii
+Gravitationsfelde. Das Bewegungsgesetz mit Bezug auf h',
+ergibt sich leicht aus folgender Uberlegung. Mit Bezug auf
+KO ist das Bewegungsgesetz eine vierdimensionale Geradc.
+also eine geodiitische Linie. Da nun die geodiitische Link
+unabhiingig vom Bezugssystem defiriiert ist, wird ihre Glei-
+chung auch die Bewegungsgleichung des materiellen Punktes
+in bezug auf K , sein. Setzen wir
+
+(45)                      r;, = -   r;]
+so lautet also die Gleichuig der Punktbewegung inbezug auf K ,
+
+
+Wir machen nun die sehr naheliegende Annahme, daB dieses
+allgemein kovariante Gleichungssystem die Bewegung des
+Punktes im Gravitationsfeld auch in dern Falle bestimmt:
+da% kein Bezugssystem KOexistiert, bezuglich dessen in end -
+lichen Riiumen die spezielle Relativitiitstheorie gilt. Zu diesel
+Annahme sind wir urn so berechtigter, als (46) nur erste Ab-
+leitungen der g, enthiilt, zwischen denen auch im Spezial-
+falle der Existenz von KO keine Beziehungen bestehen.l)
+     Verschwinden die   r,zy,so bewegt sich der Punkt gerad-
+linig und gleichformig; diese GroBen bedingen also die Ab-
+weichung der Bewegung von der Gleichformigkeit. Sie sind
+die Komponenten des Gravitationsfelcies.
+
+  S 14. Die Feldgleichungen der Qravitation bei Abwesenheit
+                           von Materie.
+     Wir unterscheiden im folgenden zwischen ,,Gravitations-
+feld" und ,,Materie", in dem Sinne, da% alles auBer d e n
+Gravitationsfeld als ,,Materie" bezeichnet wird, also nicht nur
+
+     1) Erst zwischen den zweiten (und ersten) Ableitungen bestelicn
+gemiiB f 12 die Beziehungen Bier = 0.
+

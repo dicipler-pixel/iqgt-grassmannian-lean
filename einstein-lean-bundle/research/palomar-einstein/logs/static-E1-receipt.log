@@ -1,0 +1,10 @@
+PASS: all baseline/source input hashes
+PASS: 36 corrected-E1 declaration names covered
+PASS: public-result ledger uses actual declarations; removed false statement absent
+PASS: acyclic local import DAG is the reviewed order
+PASS: no placeholders, custom axioms, or superseded p906 identifiers
+PASS: focused build exit/version/pin/current-source hashes; zero warnings
+PASS: all 28 #print axioms reports use only the permitted set
+PASS: integrated Lake and independent clean-copy builds, hashes, pins and axioms
+PASS: legacy and extended symbolic receipts
+ALL E1 RECEIPT CHECKS PASSED

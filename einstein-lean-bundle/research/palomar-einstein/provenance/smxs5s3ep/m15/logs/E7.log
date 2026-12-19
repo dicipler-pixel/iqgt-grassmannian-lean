@@ -1,0 +1,47 @@
+independent E15 command: lean -j 1 retained/E7/LaterUnified.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+d76dd560d20dc5203697e1bf896001f18754842db5277ed9bc0d8d4235db61db  retained/E7/LaterUnified.lean
+retained/E7/LaterUnified.lean:206:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.LaterUnified.frameMetric_rotateFrame`:
+  [Fintype μ]
+  [DecidableEq μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype μ] [DecidableEq μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+retained/E7/LaterUnified.lean:217:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.LaterUnified.dual_identity_left_rotateFrame`:
+  [Fintype μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+retained/E7/LaterUnified.lean:229:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.LaterUnified.dual_identity_right_rotateFrame`:
+  [DecidableEq μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+retained/E7/LaterUnified.lean:269:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.LaterUnified.weitzenboeck_rotateFrame`:
+  [Fintype μ]
+  [DecidableEq μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype μ] [DecidableEq μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EinsteinSteps.LaterUnified.eq_zero_of_symmFirstTwo_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.connection_symm_last_of_nil_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.LaterUnified.eq_symmetricPart_add_antisymmetricPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.LaterUnified.decomposition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.connection_of_linearized_metric_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.LaterUnified.frameMetric_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.dual_identity_left_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.dual_identity_right_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.frameMetric_mul_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.LaterUnified.weitzenboeck_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=1.98 maxrss_kb=1856076 exit=0
+exit_status=0

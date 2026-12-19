@@ -1,0 +1,16 @@
+id=E13-historical
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e13
+command=python3 scripts/historical_derivations.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=15049590af667225aa1d6ea04e6cad2aff06ccfd2063797722142158f9a8dcef  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e13/scripts/historical_derivations.py
+Lorentz (3)-(5) interval residual = 0
+Minkowski boost residual = (-u + x)*(u + x)*(beta**2*gamma**2 - gamma**2 + 1)
+... after gamma^2(1-beta^2)=1 = 0
+Riemann conformal-metric Gaussian curvature = alpha
+Direct R_1212 / det(g) = alpha
+Direct R_1212 = 256*alpha/(alpha*xx**2 + alpha*yy**2 + 4)**4
+Independent Riemann components at n=1,2,3,4 = [0, 1, 6, 20]
+
+elapsed_seconds=0.441
+exit_status=0
+control_result=PASS

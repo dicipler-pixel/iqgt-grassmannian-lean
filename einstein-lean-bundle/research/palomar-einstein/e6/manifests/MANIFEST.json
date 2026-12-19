@@ -1,0 +1,64 @@
+{
+  "schema": "palomar-einstein-e6-lane-v1",
+  "externalPalomarCertification": false,
+  "lane": "e6",
+  "module": "PalomarEinstein.E6.Cosmology",
+  "source": "PalomarEinstein/E6/Cosmology.lean",
+  "sourceSha256": "b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e",
+  "lean": {
+    "version": "4.35.0",
+    "commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "toolchain": "leanprover/lean4:v4.35.0"
+  },
+  "mathlibHead": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "baseline": {
+    "source": ".ultramath/smxs5s3ep/m6/Lean/Cosmology.lean",
+    "sha256": "b97c25119e8e33eec9b7ed1f7cc2ed112ba386ff2baa46b8e8dd09b4d77d9e72"
+  },
+  "imports": [
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Analysis.Calculus.Deriv.Basic",
+    "Mathlib.Analysis.Calculus.Deriv.Inv",
+    "Mathlib.Analysis.Calculus.FDeriv.Prod",
+    "Mathlib.Analysis.Calculus.FDeriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Mul",
+    "Mathlib.Analysis.Calculus.Deriv.Shift",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Sqrt",
+    "Mathlib.Basic.Complex.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp"
+  ],
+  "crossLaneImports": [],
+  "axiomReceipt": "logs/cosmology-final.log",
+  "axiomAudit": "logs/receipt-audit.log",
+  "symbolicReceipts": [
+    "logs/symbolic-verification.log",
+    "logs/de-sitter-verification.log"
+  ],
+  "gateCommand": "scripts/verify.sh",
+  "networkMutationRequired": false,
+  "acceptedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "dimensions": {
+    "sphericalSpace": 3,
+    "waveAmplitudeSpacetime": 4
+  },
+  "actualFirstFderivExtracted": true,
+  "secondMetricJetExtractedInLean": false,
+  "deSitterLeanManifoldProof": false,
+  "wholeCorpusClaim": false,
+  "quadrupoleEnergyClaim": false,
+  "declarationLedger": "manifests/DECLARATIONS.tsv",
+  "sourceLedger": "manifests/SOURCES.tsv"
+}

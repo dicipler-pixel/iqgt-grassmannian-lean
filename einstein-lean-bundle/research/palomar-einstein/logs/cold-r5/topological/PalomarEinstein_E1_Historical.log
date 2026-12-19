@@ -1,0 +1,16 @@
+module=PalomarEinstein.E1.Historical
+source=e1/PalomarEinstein/E1/Historical.lean
+source_sha256=dbd0b40de7760da117190f11b234f6c4a766d68794d0911d7caed023351b79a1
+command=lake build +PalomarEinstein.E1.Historical
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E1.Historical
+✔ [5/5] Built PalomarEinstein.E1.Historical (2.4s)
+Build completed successfully (5 jobs).
+elapsed=2.43 maxrss_kb=2367560 exit=0
+
+elapsed_seconds=2.438
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E1/Historical.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

@@ -1,0 +1,29 @@
+command: lean -j 1 provenance/smxs5s3ep/m15/SeedCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+4aeb586dea2c9f1f6802abf56bc37b37e9ac32bb530f2e3b16a0e747b2ef44e8  provenance/smxs5s3ep/m15/SeedCounterexample.lean
+provenance/smxs5s3ep/m15/SeedCounterexample.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+'EinsteinSteps.E15.sqrt_mul_seedGamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.seed_gamma_sq_mul_sub_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=1.10 maxrss_kb=2149084 exit=0
+exit_status=0
+PASS: false-gamma exit/axioms/warning triage accepted; warnings=1
+command: lean -j 1 provenance/smxs5s3ep/m15/FrameCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2f47ce0473ddb9ee1ed97ac058746499a4db177b8ce416f74718fc00152f62a2  provenance/smxs5s3ep/m15/FrameCounterexample.lean
+provenance/smxs5s3ep/m15/FrameCounterexample.lean:29:14: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+provenance/smxs5s3ep/m15/FrameCounterexample.lean:29:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EinsteinSteps.E15.overcompleteFrame_dual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.overcompleteFrame_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.E15.rectangular_frame_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=1.00 maxrss_kb=1831856 exit=0
+exit_status=0
+FAIL: 2 untriaged warning marker(s)

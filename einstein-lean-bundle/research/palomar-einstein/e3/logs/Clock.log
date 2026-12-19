@@ -1,0 +1,39 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PalomarEinstein/E3/Historical/Clock.lean:132:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E3/Historical/Clock.lean:132:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PalomarEinstein/E3/Historical/Clock.lean:146:76: error(lean.invalidField): Invalid field `const_mul`: The environment does not contain `HasFDerivAtFilter.const_mul`, so it is not possible to project the field `const_mul` from an expression
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (HasDerivAt.const_mul γ (hasDerivAt_id ξ)) (c ^ 2))
+of type
+  HasFDerivAtFilter (fun x => 1 + γ * id x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (γ * 1 / c ^ 2))
+    (nhds ξ ×ˢ pure ξ)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PalomarEinstein/E3/Historical/Clock.lean:151:73: error: unsolved goals
+γ ξ c : ℝ
+⊢ HasDerivAt (fun x => 1 + γ * x * c⁻¹ ^ 2) (γ * c⁻¹ ^ 2) ξ ↔
+    HasFDerivAtFilter (fun x => 1 + γ * c⁻¹ ^ 2 * id x) (ContinuousLinearMap.toSpanSingleton ℝ (γ * c⁻¹ ^ 2))
+      (nhds ξ ×ˢ pure ξ)
+PalomarEinstein/E3/Historical/Clock.lean:176:63: error(lean.invalidField): Invalid field `const_mul`: The environment does not contain `HasFDerivAtFilter.const_mul`, so it is not possible to project the field `const_mul` from an expression
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (hasDerivAt_id Φ) (c ^ 2))
+of type
+  HasFDerivAtFilter (fun x => 1 + id x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (1 / c ^ 2)) (nhds Φ ×ˢ pure Φ)
+PalomarEinstein/E3/Historical/Clock.lean:177:2: error: No goals to be solved
+PalomarEinstein/E3/Historical/Clock.lean:183:77: error(lean.invalidField): Invalid field `const_mul`: The environment does not contain `HasFDerivAtFilter.const_mul`, so it is not possible to project the field `const_mul` from an expression
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (HasDerivAt.const_mul γ (hasDerivAt_id ξ)) (c ^ 2))
+of type
+  HasFDerivAtFilter (fun x => 1 + γ * id x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (γ * 1 / c ^ 2))
+    (nhds ξ ×ˢ pure ξ)
+PalomarEinstein/E3/Historical/Clock.lean:184:2: error: No goals to be solved

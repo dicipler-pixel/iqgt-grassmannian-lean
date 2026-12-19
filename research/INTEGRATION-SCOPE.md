@@ -20,3 +20,12 @@ The original `results/einstein-lean-bundle.zip` is intentionally not added to
 this IQGT/Grassmannian repository. The complete IQGT-ladder folder is included to keep the visual atlas's
 original local manuscript, proof and verification links working. Other
 unrelated research folders are not folded in.
+
+
+## Larger Einstein/Palomar integration
+
+The requested larger workstream was added under the independently tested
+`einstein-lean-bundle/` prefix. Its source/evidence payloads, gate scripts and
+restored raw inputs are included, without duplicating the original ZIP. That
+prefix has its own integration report, input manifest and scoped gate status.
+Neither workstream is an addition to the 94-theorem root library.

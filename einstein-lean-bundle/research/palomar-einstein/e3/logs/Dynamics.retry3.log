@@ -1,0 +1,18 @@
+PalomarEinstein/E3/Historical/Dynamics.lean:47:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E3/Historical/Dynamics.lean:47:6: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E3/Historical/Dynamics.lean:47:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PalomarEinstein/E3/Historical/Dynamics.lean:58:4: error: Type mismatch: After simplification, term
+  HasDerivAt.sub hpow (hasDerivAt_const c (q ^ 2))
+ has type
+  @HasDerivAt ℝ DenselyNormedField.toNontriviallyNormedField ℝ Real.normedAddCommGroup.toAddCommGroup
+    NormedField.toNormedSpace.toModule PseudoMetricSpace.toUniformSpace.toTopologicalSpace ⋯
+    ((fun x => x ^ 2) - fun x => q ^ 2) (2 * c) c
+but is expected to have type
+  @HasDerivAt ℝ DenselyNormedField.toNontriviallyNormedField ℝ Real.instAddCommGroup Semiring.toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace ⋯ (fun x => x ^ 2 - q ^ 2) (2 * c) c

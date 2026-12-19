@@ -1,0 +1,6 @@
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10.olean PalomarEinstein/E10.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+843d5d297a8b8a9b3ed9f38a458db6d1bf561a8832ee8894436efc2e23f5f886  PalomarEinstein/E10.lean
+elapsed_s=0.73 maxrss_kb=1873388 exit=0
+exit_status=0

@@ -1,0 +1,26 @@
+module=E2.Historical.LightQuanta
+source=e2/E2/Historical/LightQuanta.lean
+source_sha256=b57206cb3cc2878c97438dcadf65332fb00e0bb70f0c5b6895c09886a7da6637
+command=lake build +E2.Historical.LightQuanta
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +E2.Historical.LightQuanta
+ℹ [3/3] Replayed E2.Historical.LightQuanta
+info: e2/E2/Historical/LightQuanta.lean:76:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:77:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:78:0: 'PalomarEinstein.E2.stokes_frequency_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:79:0: 'PalomarEinstein.E2.stoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:80:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:81:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:82:0: 'PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:83:0: 'PalomarEinstein.E2.stoppingEnergy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.13 maxrss_kb=113852 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/E2/Historical/LightQuanta.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

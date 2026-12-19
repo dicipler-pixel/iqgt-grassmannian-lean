@@ -1,0 +1,16 @@
+command: lean -j 1 provenance/smxs5s3ep/m15/BrownianCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+d5562930d0eef336bfa2a7056964c915e4fafc50209ae9b4e91300331cb40c52  provenance/smxs5s3ep/m15/BrownianCounterexample.lean
+provenance/smxs5s3ep/m15/BrownianCounterexample.lean:34:21: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+provenance/smxs5s3ep/m15/BrownianCounterexample.lean:34:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EinsteinSteps.E15.badRmsD_matches_diffusion_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.rms_displacement_elimination_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed=1.13 maxrss_kb=2140316 exit=0
+exit_status=0

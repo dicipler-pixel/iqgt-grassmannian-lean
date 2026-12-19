@@ -1,0 +1,16 @@
+module=PalomarEinstein.E9.Historical.CurvatureExamples
+source=e9/PalomarEinstein/E9/Historical/CurvatureExamples.lean
+source_sha256=34ed029e209b48ec6952890b69cc33a48850310352e8cf4bc8a7fc93b64ddc60
+command=lake build +PalomarEinstein.E9.Historical.CurvatureExamples
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E9.Historical.CurvatureExamples
+✔ [3/3] Built PalomarEinstein.E9.Historical.CurvatureExamples (1.4s)
+Build completed successfully (3 jobs).
+elapsed=1.43 maxrss_kb=1881576 exit=0
+
+elapsed_seconds=1.438
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E9/Historical/CurvatureExamples.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

@@ -1,0 +1,25 @@
+--- original
++++ artifact-free-copy
+@@ -42,9 +42,22 @@
+ 
+ manifest = BASE / "DELIVERABLES.sha256"
+ count = 0
++# Only these generated mirror products are removed by the source-only transfer.
++# Their declared frozen hashes still have to match whenever the files are supplied.
++regenerable_olean = {
++    "retained/E9/build/Curvature.olean",
++    "retained/E9/build/CurvatureExamples.olean",
++}
+ for line in manifest.read_text().splitlines():
+     expected, rel = line.split("  ", 1)
+     p = BASE / rel
++    if rel in regenerable_olean:
++        if p.is_file():
++            check(sha(p) == expected,
++                  f"retained generated mirror artifact has its original hash: {rel}")
++        else:
++            print(f"SOURCE-ONLY TRANSFER: omitting regenerable mirror artifact {rel}")
++        continue
+     if not p.is_file() or sha(p) != expected:
+         errors.append(f"baseline DELIVERABLES mismatch or missing: {rel}")
+     count += 1

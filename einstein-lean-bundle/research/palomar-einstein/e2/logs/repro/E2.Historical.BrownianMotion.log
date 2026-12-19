@@ -1,0 +1,16 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256=487dfcfbd4183a62d4f99c179a4f5961e0dbef925001085fe91b850734610270
+command=/usr/bin/time -f resource_wrapper -- lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m3/.scratch/e2-final/lib/lean/E2/Historical/BrownianMotion.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/E2/Historical/BrownianMotion.lean
+'PalomarEinstein.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.mean_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.integrable_displacement_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.meanSquare_radius3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.stokesDenominator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.diffusionCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=21.39
+maxrss_kb=2436204
+exit_status=0

@@ -1,0 +1,7 @@
+COMMAND=lean -j 1 -o build-focused/PalomarEinstein/E3/Historical/Dynamics.olean PalomarEinstein/E3/Historical/Dynamics.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+EXIT_STATUS=1
+Command exited with non-zero status 1
+ELAPSED=2.11
+MAXRSS_KB=2288612
+

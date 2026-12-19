@@ -1,0 +1,12 @@
+id=E6-de-sitter
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e6
+command=python3 scripts/verify_desitter.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=cb4223a65075ca3a098376af3f35c1b0040be7c6ad038cb201255140adab7838  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e6/scripts/verify_desitter.py
+PASS de Sitter: source G=-R = 3 H^2 g for all 16 components; lambda=3 H^2, T=0
+PASS Einstein static cylinder: G_44=0 and G_ij=2 R^(-2) g_ij
+Thus (13a) gives lambda=kappa*rho/2=R^(-2) in both independent components
+
+elapsed_seconds=1.371
+exit_status=0
+control_result=PASS

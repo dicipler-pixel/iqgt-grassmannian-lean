@@ -1,0 +1,54 @@
+command: bash research/palomar-einstein/e13/scripts/check_evidence.sh
+97a173e9751a7f9b173bc011c75788b36ba3a927b1cb3dd14daaa2541a781357  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/scripts/check_evidence.sh
+0ff898c55e2d2327ffc19150c7e6df6283eb51a795908c3afb1bc709e40f045d  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/scripts/verify_controls.py
+.ultramath/smxs5s3ep/m13/sources/lorentz-1904-knaw.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/lorentz-1904-wikisource.html: OK
+.ultramath/smxs5s3ep/m13/sources/minkowski-wikisource.html: OK
+.ultramath/smxs5s3ep/m13/sources/riemann-1868.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/riemann-commentatio-paris.tex: OK
+.ultramath/smxs5s3ep/m13/sources/riemann-commentatio-paris.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/riemann-werke-1876-archive.txt: OK
+.ultramath/smxs5s3ep/m13/sources/christoffel-1869.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/ricci-levi-civita-1900.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/levi-civita-1917.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/einstein-grossmann-1913.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/hilbert-1915.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/hilbert-1915-volume.pdf: OK
+.ultramath/smxs5s3ep/m13/sources/lorentz-1904-wikisource.clean.txt: OK
+.ultramath/smxs5s3ep/m13/sources/minkowski-wikisource.clean.txt: OK
+.ultramath/smxs5s3ep/m13/sources/riemann-1868.txt: OK
+.ultramath/smxs5s3ep/m13/sources/christoffel-1869-ocr.txt: OK
+.ultramath/smxs5s3ep/m13/sources/ricci-levi-civita-1900.txt: OK
+.ultramath/smxs5s3ep/m13/sources/levi-civita-1917.txt: OK
+.ultramath/smxs5s3ep/m13/sources/einstein-grossmann-1913-ocr.txt: OK
+.ultramath/smxs5s3ep/m13/sources/hilbert-1915-ocr.txt: OK
+.ultramath/smxs5s3ep/m13/.scratch/ocr/entwurf/page-40.txt: OK
+evidence/README.md: OK
+evidence/ricci-p142-n1-line-psm13.txt: OK
+evidence/ricci-p142-n1-line-psm6.txt: OK
+evidence/ricci-p142-n1-line-psm7.txt: OK
+evidence/ricci-p142-n1-line.png: OK
+evidence/ricci-p142-psm3.txt: OK
+evidence/ricci-p142-psm6.txt: OK
+evidence/ricci-p142-surface-paragraph.png: OK
+evidence/ricci-p142.png: OK
+Lorentz (3)-(5) interval residual = 0
+Minkowski boost residual = (-u + x)*(u + x)*(beta**2*gamma**2 - gamma**2 + 1)
+... after gamma^2(1-beta^2)=1 = 0
+Riemann conformal-metric Gaussian curvature = alpha
+Direct R_1212 / det(g) = alpha
+Direct R_1212 = 256*alpha/(alpha*xx**2 + alpha*yy**2 + 4)**4
+Independent Riemann components at n=1,2,3,4 = [0, 1, 6, 20]
+wrong-curve-index compatibility residual: [0, 0, 0, 0]
+correct-order required dg values (not all zero): [0, 1, 1, 0]
+wrong-curve-index inner derivative: -1
+exponential fixture inner product: c*d + 1
+exponential fixture inner derivative: 0
+curvature component count n=1: 0
+curvature component count n=2: 1
+curvature component count n=3: 6
+curvature component count n=4: 20
+E13 symbolic controls: PASS
+E13 evidence and symbolic gate: PASS
+elapsed=0.89 maxrss_kb=57856 exit=0
+exit_status=0

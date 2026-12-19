@@ -1,0 +1,16 @@
+id=E10-linearized-symbolic
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle
+command=python3 .ultramath/smxs5s3ep/m10/check_linearized.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=27bbe77e347108aa39d880435726f860bfba772f245ed523b57d22394c58c369  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/.ultramath/smxs5s3ep/m10/check_linearized.py
+PASS exact symbolic linearized convention check
+1916 diagonal signature: [-1, -1, -1, 1]
+Bianchi cyclic equations checked: 1024 (= 4^5)
+Ricci divergence = (1/2) scalar derivative: 4/4 components
+Einstein + constant-Lambda divergence: 4/4 components = 0
+Nonzero D components at normal point: 72; first = ((0, 0, 1, 0, 2), 1)
+Coordinate-dependent D components: 216
+
+elapsed_seconds=0.383
+exit_status=0
+control_result=PASS

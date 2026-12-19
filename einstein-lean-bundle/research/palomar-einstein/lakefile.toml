@@ -1,0 +1,122 @@
+name = "palomar-einstein"
+version = "0.1.0"
+defaultTargets = ["PalomarEinstein"]
+
+# No Lake `require`: Lake 5 otherwise replays upstream artifacts into the
+# read-only checkout. `scripts/prepare_oleans.py` verifies the exact dependencies,
+# then exposes their prebuilt .olean trees in this package's own build directory.
+# ENVIRONMENT.json is the authoritative full-pin dependency manifest.
+
+# Every imported project module is explicitly listed. Nested lane libraries use
+# their own srcDir; P1 owns all entries and the cross-library import aggregate.
+[[lean_lib]]
+name = "PalomarEinstein"
+# This project intentionally elaborates byte-preserved pre-module-system sources.
+allowNonModules = true
+roots = ["PalomarEinstein", "PalomarEinstein.HistoricalSeed",
+         "Historical.Seed.Electrodynamics", "Audit.Axioms"]
+
+[[lean_lib]]
+name = "E4E5Historical"
+srcDir = "e4-e5-historical"
+allowNonModules = true
+roots = ["PalomarEinstein.E4", "PalomarEinstein.E4.Contraction",
+         "PalomarEinstein.E4.TraceReversal", "PalomarEinstein.E4.DimensionControls",
+         "PalomarEinstein.E4.Perihelion", "PalomarEinstein.E4.FoundationCorrections",
+         "PalomarEinstein.E5", "PalomarEinstein.E5.Lorentz",
+         "PalomarEinstein.E5.Measurements", "PalomarEinstein.E5.Fizeau",
+         "PalomarEinstein.E5.Conventions", "PalomarEinstein.E5.AppendixControls"]
+
+[[lean_lib]]
+name = "E7UnifiedField"
+srcDir = "e7-unified-field"
+allowNonModules = true
+roots = ["PalomarEinstein.E7", "PalomarEinstein.E7.LaterUnified",
+         "PalomarEinstein.E7.Controls"]
+
+[[lean_lib]]
+name = "E1Boosts"
+srcDir = "e1"
+allowNonModules = true
+roots = ["PalomarEinstein.E1", "PalomarEinstein.E1.Minkowski",
+         "PalomarEinstein.E1.Kinematics", "PalomarEinstein.E1.Velocity",
+         "PalomarEinstein.E1.Historical", "PalomarEinstein.E1.Controls",
+         "PalomarEinstein.E1.Audit"]
+
+[[lean_lib]]
+name = "E11Geodesics"
+srcDir = "."
+allowNonModules = true
+roots = ["PalomarEinstein.E11", "PalomarEinstein.E11.Historical.Geodesics",
+         "PalomarEinstein.E11.ConservedSpeed", "PalomarEinstein.E11.Controls"]
+
+[[lean_lib]]
+name = "E13PriorArt"
+srcDir = "e13"
+allowNonModules = true
+roots = ["PalomarEinstein.E13", "PalomarEinstein.E13.PriorArt",
+         "PalomarEinstein.E13.Transport", "PalomarEinstein.E13.Controls",
+         "Historical.E13.PriorArt", "Historical.E13.ParallelTransport"]
+
+[[lean_lib]]
+name = "E14Corpus"
+srcDir = "e14-corpus"
+allowNonModules = true
+roots = ["PalomarEinstein.E14", "PalomarEinstein.E14.CorpusInventory"]
+
+[[lean_lib]]
+name = "E2EarlyPapers"
+srcDir = "e2"
+allowNonModules = true
+roots = ["E2", "E2.Foundations", "E2.Historical.LightQuanta",
+         "E2.Historical.BrownianMotion", "E2.Historical.MassEnergy",
+         "E2.Integrated", "E2.Controls"]
+
+[[lean_lib]]
+name = "E6Cosmology"
+srcDir = "e6"
+allowNonModules = true
+roots = ["PalomarEinstein.E6.Cosmology"]
+
+[[lean_lib]]
+name = "E8TensorCore"
+srcDir = "."
+allowNonModules = true
+roots = ["PalomarEinstein.E8", "PalomarEinstein.E8.Historical.TensorCore",
+         "PalomarEinstein.E8.TensorCore", "PalomarEinstein.E8.InverseMetric",
+         "PalomarEinstein.E8.Polar", "PalomarEinstein.E8.Controls",
+         "PalomarEinstein.E8.Audit"]
+
+[[lean_lib]]
+name = "E10Conservation"
+srcDir = "e10"
+allowNonModules = true
+roots = ["PalomarEinstein.E10", "PalomarEinstein.E10.Historical.Conservation",
+         "PalomarEinstein.E10.Conservation", "PalomarEinstein.E10.Controls",
+         "PalomarEinstein.E10.Audit"]
+
+[[lean_lib]]
+name = "E3EquivalenceEntwurf"
+srcDir = "e3"
+allowNonModules = true
+roots = ["PalomarEinstein.E3", "PalomarEinstein.E3.Historical.Clock",
+         "PalomarEinstein.E3.Historical.Metric", "PalomarEinstein.E3.Historical.Dynamics",
+         "PalomarEinstein.E3.Integrated", "PalomarEinstein.E3.Controls",
+         "checks.Axioms"]
+
+[[lean_lib]]
+name = "E9Curvature"
+srcDir = "e9"
+allowNonModules = true
+roots = ["PalomarEinstein.E9", "PalomarEinstein.E9.Historical.Curvature",
+         "PalomarEinstein.E9.Historical.CurvatureExamples", "PalomarEinstein.E9.Geometry",
+         "PalomarEinstein.E9.MetricJet", "PalomarEinstein.E9.DeterminantJet",
+         "PalomarEinstein.E9.Controls", "PalomarEinstein.E9.Axioms"]
+
+[[lean_lib]]
+name = "E12Normalization"
+srcDir = "e12-normalization"
+allowNonModules = true
+roots = ["PalomarEinstein.E12", "PalomarEinstein.E12.NormalizationCore",
+         "PalomarEinstein.E12.OffDiagonal", "PalomarEinstein.E12.RegressionControls",
+         "PalomarEinstein.E12.ConventionControls"]

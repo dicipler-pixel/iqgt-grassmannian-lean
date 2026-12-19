@@ -1,0 +1,16 @@
+module=E2.Foundations
+source=e2/E2/Foundations.lean
+source_sha256=8ca1c3cd33dc10837a78f212456f3d2ac4523db60021cccd2ab0d6b2801f7579
+command=lake build +E2.Foundations
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +E2.Foundations
+✔ [2/2] Built E2.Foundations (1.4s)
+Build completed successfully (2 jobs).
+elapsed=1.43 maxrss_kb=1764040 exit=0
+
+elapsed_seconds=1.435
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/E2/Foundations.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

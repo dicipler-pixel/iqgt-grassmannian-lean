@@ -1,0 +1,7 @@
+import PalomarEinstein
+
+#print axioms PalomarEinstein.HistoricalSeed.gamma_normalization
+#print axioms PalomarEinstein.HistoricalSeed.boost_bilinear_invariant
+#print axioms EinsteinSteps.gamma_sq_mul_sub
+#print axioms EinsteinSteps.boostX_minkowski
+#print axioms EinsteinSteps.boostX_minkowski_self

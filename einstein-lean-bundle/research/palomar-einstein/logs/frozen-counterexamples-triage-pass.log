@@ -1,0 +1,3 @@
+PASS: false-gamma exit/axioms/warning triage accepted; warnings=1
+PASS: one-sided-frame exit/axioms/warning triage accepted; warnings=2
+PASS: unrestricted-rms exit/axioms/warning triage accepted; warnings=2

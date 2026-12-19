@@ -1,0 +1,26 @@
+module=PalomarEinstein.E5.Measurements
+source=e4-e5-historical/PalomarEinstein/E5/Measurements.lean
+source_sha256=84b8531c579ad6e975e5864fb959b81ff0fa151f2e8f79f60178ae0e186937e1
+command=lake build +PalomarEinstein.E5.Measurements
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E5.Measurements
+ℹ [2/3] Replayed PalomarEinstein.E5.Lorentz
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:199:0: 'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:200:0: 'PalomarEinstein.E5Lawson.sourceBoost_eq_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:201:0: 'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:202:0: 'PalomarEinstein.E5Lawson.positive_light_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Built PalomarEinstein.E5.Measurements (3.1s)
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:94:0: 'PalomarEinstein.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:95:0: 'PalomarEinstein.E5Lawson.moving_rod_rest_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:96:0: 'PalomarEinstein.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:97:0: 'PalomarEinstein.E5Lawson.proper_time_at_boosted_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:98:0: 'PalomarEinstein.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=3.13 maxrss_kb=2387056 exit=0
+
+elapsed_seconds=3.141
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E5/Measurements.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

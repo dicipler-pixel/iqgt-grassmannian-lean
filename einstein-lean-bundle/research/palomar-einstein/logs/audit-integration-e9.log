@@ -1,0 +1,5 @@
+PASS: 70 explicit Lake roots exist with unique module names
+PASS: local import graph is resolved and acyclic
+PASS: no forbidden proof constructs in integrated Lean roots
+PASS: source SHA-256 manifests written
+PASS: 480 exact #print axioms declarations registered

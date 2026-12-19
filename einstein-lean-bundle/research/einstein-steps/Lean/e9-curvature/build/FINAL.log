@@ -1,0 +1,121 @@
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ lean -o build/Curvature.olean Curvature.lean
+Curvature.lean:83:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.eq43_antisymm_last`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:91:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.eq43_first_bianchi`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:102:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.normalRiemann_eq_secondChristoffel`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:120:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.eq44_contraction`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:155:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.einsteinS_eq_zero_of_unimodular`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:218:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.normalRiemann_antisymm_first`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:225:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.normalRiemann_antisymm_last`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:232:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.normalRiemann_first_bianchi`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:242:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.normalRiemann_pair_symm`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Curvature.lean:288:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Curvature.curvature_rotate`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+real	0m2.787s
+user	0m1.134s
+sys	0m0.753s
+$ LEAN_PATH=$PWD/build:$LEAN_PATH lean -o build/CurvatureExamples.olean CurvatureExamples.lean
+
+real	0m3.287s
+user	0m2.604s
+sys	0m0.631s
+$ LEAN_PATH=$PWD/build:$LEAN_PATH lean Axioms.lean
+'EinsteinSteps.Curvature.eq43_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.eq43_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.normalRiemann_eq_secondChristoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.eq44_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.lower_dGamma_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.lower_eq43_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.ricci_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.ricci_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.normalRiemann_antisymm_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.normalRiemann_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.normalRiemann_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.normalRiemann_pair_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.ricci_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.ricci_normalRiemann_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_eq43_B0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_contract43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_ricci_lower_eq43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_contract43_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_contract43_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_ricci_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_ricci_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_eq44_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_eq44_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.einsteinS_eq_zero_of_unimodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.curvature_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toyH_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toyH_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.delta_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_Qcomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_Gamma_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Curvature.toy_normalRiemann_0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.571s
+user	0m0.678s
+sys	0m0.467s
+$ forbidden-token scan
+No forbidden tokens found.
+ALL_LEAN_AND_AUDIT_COMMANDS_PASSED

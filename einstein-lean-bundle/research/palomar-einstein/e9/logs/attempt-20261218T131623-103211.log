@@ -1,0 +1,40 @@
+lane=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9
+project_root=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo
+working_standard=local provisional Palomar-style; no external certification
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_path=/opt/mathlib.4.35.0-56a005855ea1
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+configured LEAN_PATH preserved after project entries
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused:/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9:/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+active_lean_compilers_before_lane=0
+$ sha256sum accepted E9 inputs
+e545acf95634b0828c26cab7004be65810f4bd26385ec0c4e4150d50133a1ac1  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/Curvature.lean
+feaba612ab5f5a6c47d5a24e18ad4b5f08779b38fb8a1661d71756c180b42f74  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/CurvatureExamples.lean
+af8bbdabbc26cd716ff84d5919f067be199b1898e3dd987750bb496bad068a65  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/Axioms.lean
+$ sha256sum controlling primary facsimile
+a5e4c818602cfb73414abf33b1d6ce8dc77147202854f6be2c3ce587e65fe58d  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/sources/einstein-1916-original.pdf
+$ python3 scripts/check_sources.py
+source/declaration/import audit: PASS (96 theorems, 8 modules)
+source_sha256: 5ce3c05773e417ac08bb5c4ea08fe84815b4597773aeac23f85c9b22b67032e4  PalomarEinstein/E9/Historical/Curvature.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9/Historical/Curvature.olean PalomarEinstein/E9/Historical/Curvature.lean
+elapsed_s=8.42 maxrss_kb=1785296 exit=0
+command_exit=0
+source_sha256: 34ed029e209b48ec6952890b69cc33a48850310352e8cf4bc8a7fc93b64ddc60  PalomarEinstein/E9/Historical/CurvatureExamples.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9/Historical/CurvatureExamples.olean PalomarEinstein/E9/Historical/CurvatureExamples.lean
+elapsed_s=30.58 maxrss_kb=1170584 exit=0
+command_exit=0
+source_sha256: c2abdd3882350741877072dd6236ba61708b24d38c74cf3c47ba1e2cb1255309  PalomarEinstein/E9/Geometry.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9/Geometry.olean PalomarEinstein/E9/Geometry.lean
+elapsed_s=15.24 maxrss_kb=1255820 exit=0
+command_exit=0
+source_sha256: 70add506f4714a69d6d46e7fa066c2c353360ea5d8c2489f07ff399f3c154baa  PalomarEinstein/E9/MetricJet.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9/MetricJet.olean PalomarEinstein/E9/MetricJet.lean
+elapsed_s=65.88 maxrss_kb=1461980 exit=0
+command_exit=0
+source_sha256: 269fdf65af9d7ef77a978391dce9ab0fb38ad260717c475461ca2b72414c1af3  PalomarEinstein/E9/DeterminantJet.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9/DeterminantJet.olean PalomarEinstein/E9/DeterminantJet.lean
+elapsed_s=42.01 maxrss_kb=1575716 exit=0
+command_exit=0
+source_sha256: f9037b6306eda2c89e02f807f72cc8660a348ee6baa83e37524d1384f7d075b6  PalomarEinstein/E9.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/build-focused/PalomarEinstein/E9.olean PalomarEinstein/E9.lean

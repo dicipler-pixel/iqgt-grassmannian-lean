@@ -1,0 +1,31 @@
+UTC: 2026-12-18T13:15:18Z
+command: cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein && LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/Historical/Seed/Electrodynamics.olean Historical/Seed/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  Historical/Seed/Electrodynamics.lean
+'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/Historical/Seed/Electrodynamics.olean Historical/Seed/Electrodynamics.lean"
+	User time (seconds): 1.00
+	System time (seconds): 1.01
+	Percent of CPU this job got: 32%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2016336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8991
+	Minor (reclaiming a frame) page faults: 90156
+	Voluntary context switches: 14235
+	Involuntary context switches: 2338
+	Swaps: 0
+	File system inputs: 5435136
+	File system outputs: 456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0

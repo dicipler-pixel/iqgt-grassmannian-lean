@@ -1,0 +1,12 @@
+boost residual = (g^2*(1-v^2)-1)*(t*T-x*X): OK
+seed identity at v=1/2: left=1, right=3/4, discrepancy=1/4
+correct gamma identity at v=1/2: gamma^2*(1-v^2)=1
+clock derivation: gamma*(1-v^2)*t = sqrt(1-v^2)*t
+D^2*(Ux^2+Uy^2) = N with D=1+v*w*cos(alpha): OK
+p906 facsimile/correct formula: U^2=7/16, U=sqrt(7)/4
+p906 transcription-only counterexample: U=sqrt(7)/5, U^2=7/25
+velocity closure factors and addVelocity(1,w)=1: OK
+ALL INDEPENDENT SYMBOLIC CHECKS PASSED
+elapsed=0:00.81 max_rss_kb=56840
+
+exit_status: 0

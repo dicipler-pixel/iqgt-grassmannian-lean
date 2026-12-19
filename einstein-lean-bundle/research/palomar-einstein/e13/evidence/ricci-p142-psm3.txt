@@ -1,0 +1,58 @@
+1492 G. Racer et T. Levr-Crvrra.
+
+f é&tant une fonction quelconque de %,,%,---,Z,. On aura encore
+
+9 . v{)
+Of GE DEP fe
+1
+
+§ 6.
+
+Systéme de Riemann. — Relations entre les éléments du deuxiéme
+systeéme dérivé d’un systéme covariant quelconque.
+
+Soit
+
+Q = Yrs OrshXL, aX,
+1
+la quadrique fondamentale et posons
+
+2a __. 04, Oa,, 04,.
+lr in “ay OTCU A
+, Cx, OL, Ox,
+
+n
+Ca oa
+_. rt,s PU, Ss
+u
+
+1
+Les symboles a,;:, sont les éléments d’un systéme quadruple covariant,
+qui a une grande importance dans la théorie des quadriques de différen-
+tielles. On les trouve dans la Commentatio mathematica de Riemann*)
+(& un facteur numérique prés) et c’est 4 cause de cela que nous désignerons
+ce systeme par le nom de systéme covariant de Riemann. — Les expressions
+Gy s,tu furent rencontrées avant la publication du Mémoire cité du grand
+géométre par M. Christoffel **), qui en mit en évidence les propriétés fonda-
+mentales. I] suffira ici de rappeler que le nombre de ces expressions,
+qui ne sont liées entre elles par aucune relation linéaire, est N=? (n?—1):12.
+
+Kin particulier, pour = 1, il suffit de considérer l’expression dy,12,
+ou le rapport dj2,12:@, que nous désignerons par G, et qui est linvariant
+de Gauss bien connu dans la théorie des surfaces.
+
+Pour n= 3, on a N=6. Dans ce cas les formules gagnent en
+symétrie si lon convient que l'on peut remplacer deux indices lun par
+Vautre lorsque leur différence est divisible par 3. — Nous introduirons dés a
+présent cette convention une fois pour toutes. — Les éléments du systéme
+covariant de Riemann linéairement indépendants entre eux peuvent alors
+tous étre ramenés au type G+ 1742 stis+2, et en posant
+
+as) = Opty r42, sf1st2: 4,
+
+*) Gesammelte Werke, pag. 270.
+
+**) «Ueber die Transformation der homogenen Differentialausdriicke zweiten
+Grades», Crelle’s Journal, B. LXX, 1869. Voir aussi, dans le méme volume, les
+«Untersuchungen in Betreff der ganzen homogenen Functionen von » Differentialen»
+par M. Lipschitz.

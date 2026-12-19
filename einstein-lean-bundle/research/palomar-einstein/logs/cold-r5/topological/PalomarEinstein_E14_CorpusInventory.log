@@ -1,0 +1,36 @@
+module=PalomarEinstein.E14.CorpusInventory
+source=e14-corpus/PalomarEinstein/E14/CorpusInventory.lean
+source_sha256=8e1f3ba8b321b7681d6545fd91585e92767778ce7fa02d6187e8e93d09d318c3
+command=lake build +PalomarEinstein.E14.CorpusInventory
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E14.CorpusInventory
+ℹ [2/2] Built PalomarEinstein.E14.CorpusInventory (518ms)
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:173:0: 'PalomarEinstein.E14.CorpusCoverage.document_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:174:0: 'PalomarEinstein.E14.CorpusCoverage.complete_facsimile_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:175:0: 'PalomarEinstein.E14.CorpusCoverage.pagination_conflict_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:176:0: 'PalomarEinstein.E14.CorpusCoverage.translation_revision_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:177:0: 'PalomarEinstein.E14.CorpusCoverage.access_partition' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:178:0: 'PalomarEinstein.E14.CorpusCoverage.cpae_ids_nodup' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:179:0: 'PalomarEinstein.E14.CorpusCoverage.cpae_identified_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:180:0: 'PalomarEinstein.E14.CorpusCoverage.distinct_schilpp_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:181:0: 'PalomarEinstein.E14.CorpusCoverage.november_document_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:182:0: 'PalomarEinstein.E14.CorpusCoverage.november_schilpp_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:183:0: 'PalomarEinstein.E14.CorpusCoverage.schilpp_83_document_keys' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:184:0: 'PalomarEinstein.E14.CorpusCoverage.waves_bibliographic_identity' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:185:0: 'PalomarEinstein.E14.CorpusCoverage.foundations_bibliographic_identity' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:186:0: 'PalomarEinstein.E14.CorpusCoverage.canonical_1918_not_adjacent_swaps' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:187:0: 'PalomarEinstein.E14.CorpusCoverage.november4_expected_page_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:188:0: 'PalomarEinstein.E14.CorpusCoverage.november4_retrieved_page_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:189:0: 'PalomarEinstein.E14.CorpusCoverage.november4_exact_missing_terminal_page' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:190:0: 'PalomarEinstein.E14.CorpusCoverage.lawson_core_row_is_revised_translation' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:191:0: 'PalomarEinstein.E14.CorpusCoverage.lawson_first_1920_access_partition' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:192:0: 'PalomarEinstein.E14.CorpusCoverage.core_access_is_not_full_corpus_coverage' does not depend on any axioms
+Build completed successfully (2 jobs).
+elapsed=0.63 maxrss_kb=436688 exit=0
+
+elapsed_seconds=0.637
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E14/CorpusInventory.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

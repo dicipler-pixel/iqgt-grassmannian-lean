@@ -1,0 +1,33 @@
+<noinclude><pagequality level="4" user="Ath" />{{Seitenstatus2|[[Albert Einstein]]|[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921|Einstein-Elektrodynamik.djvu|}}</noinclude>gebliebenen um <math>\frac{1}{2}t(v/V)^{2}</math> Sek. nach. Man schließt daraus, daß eine am Erdäquator befindliche Unruhuhr um einen sehr kleinen Betrag langsamer laufen muß als eine genau gleich beschaffene, sonst gleichen Bedingungen unterworfene, an einem Erdpole befindliche Uhr.
+
+{{Center|'''§ 5. Additionstheorem der Geschwindigkeiten.'''}}
+
+In dem längs der <math>X</math>-Achse des Systems <math>K</math> mit der Geschwindigkeit <math>v</math> bewegten System <math>k</math> bewege sich ein Punkt gemäß den Gleichungen:
+
+{{Center|<math>\begin{align}\xi= & w_{\xi}\tau,\\
+\eta= & w_{\eta}\tau,\\
+\zeta= & 0,
+\end{align}
+</math>}}
+
+wobei <math>w_{\xi}</math> und <math>w_{\eta}</math> Konstanten bedeuten.
+
+Gesucht ist die Bewegung des Punktes relativ zum System <math>K</math>. Führt man in die Bewegungsgleichungen des Punktes mit Hilfe der in § 3 entwickelten Transformationsgleichungen die Größen <math>x,y,z,t</math>  ein, so erhält man:
+
+{{center|<math>\begin{align}x & =\frac{w_{\xi}+v}{1+\frac{vw_{\xi}}{V^{2}}}t,\\
+y & =\frac{\sqrt{1-\left(\frac{v}{V}\right)^{2}}}{1+\frac{vw_{\xi}}{V^{2}}}w_{\eta}t,\\
+z & =0.
+\end{align}
+</math>}}
+
+Das Gesetz vom Parallelogramm der Geschwindigkeiten gilt also nach unserer Theorie nur in erster Annäherung. Wir setzen:
+
+{{center|<math>\begin{align}U^{2} & =\left(\frac{dx}{dt}\right)^{2}+\left(\frac{dy}{dt}\right)^{2},\\
+w^{2} & =w_{\xi}^{2}+w_{\eta}^{2}
+\end{align}
+</math>}}
+
+und
+
+<div style="text-align: center;"><math>\alpha={\rm arctg}\frac{w_{\eta}}{w_{\xi}};</math></div><noinclude>
+{{Zitierempfehlung|Projekt=[[Albert Einstein]]: ''[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921''. Johann Ambrosius Barth, Leipzig 1905|Seite=905}}</noinclude>

@@ -1,0 +1,340 @@
+Quelle
+Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?
+von
+A. Einstein
+Bern, September 1905.
+Annalen der Physik
+(
+4
+)
+18
+,
+639
+–
+641
+(
+1905
+).
+Explanation
+Results
+German source
+English translation
+Interlinear gloss
+Parallel bilingual
+Facsimile
+Split view
+[p. 639]
+Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?
+[p. 639]
+von A. Einstein.
+[p. 639]
+Align sentences
+Die Resultate einer jüngst in diesen Annalen von mir publizierten elektrodynamischen Untersuchung
+[
+1)
+]
+führen zu einer sehr interessanten Folgerung, die hier abgeleitet werden soll.
+Show English translation
+Explained in
+One result is borrowed, not rediscovered
+[p. 639]
+Align sentences
+Ich legte dort die
+Maxwell-Hertz
+schen Gleichungen für den leeren Raum nebst dem
+Maxwell
+schen Ausdruck für die elektromagnetische Energie des Raumes zugrunde und außerdem das Prinzip:
+Show English translation
+Explained in
+One result is borrowed, not rediscovered
+[p. 639]
+Align sentences
+Die Gesetze, nach denen sich die Zustände der physikalischen Systeme ändern, sind unabhängig davon, auf welches von zwei relativ zueinander in gleichförmiger
+Parallel-Translationsbewegung
+befindlichen Koordinatensystemen diese Zustandsänderungen bezogen werden (
+Relativitätsprinzip
+).
+Show English translation
+Explained in
+One result is borrowed, not rediscovered
+[p. 639]
+Align sentences
+Gestützt auf diese Grundlagen
+[
+2)
+]
+leitete ich unter anderem das nachfolgende Resultat ab (
+l. c. § 8
+):
+Show English translation
+Explained in
+One result is borrowed, not rediscovered
+[p. 639]
+Align sentences
+Ein System von ebenen Lichtwellen besitze, auf das Koordinatensystem
+$(x, y, z)$
+bezogen, die Energie
+$l$
+; die Strahlrichtung (Wellennormale) bilde den Winkel
+$\varphi$
+mit der
+$x$
+-Achse des Systems.
+Show English translation
+Führt man ein neues, gegen das System
+$(x, y, z)$
+in gleichförmiger Paralleltranslation begriffenes Koordinatensystem
+$(\xi, \eta, \zeta)$
+ein, dessen Ursprung sich mit der Geschwindigkeit
+$v$
+längs der
+$x$
+-Achse bewegt, so besitzt die genannte
+Lichtmenge
+— im System
+$(\xi, \eta, \zeta)$
+gemessen — die Energie:
+$l^* = l \frac{1 - \frac{v}{V} \cos \varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}$
+Energy of one light pulse, moving frame
+Energy of one light pulse, rest frame
+Signed observer speed
+Speed of light
+Propagation angle (stationary system)
+Explain this equation
+wobei
+$V$
+die Lichtgeschwindigkeit bedeutet.
+Show English translation
+Von diesem Resultat machen wir im folgenden Gebrauch.
+Show English translation
+Explained in
+One result is borrowed, not rediscovered
+[p. 640]
+Align sentences
+Es befinde sich nun im System
+$(x, y, z)$
+ein ruhender Körper, dessen Energie — auf das System
+$(x, y, z)$
+bezogen —
+$E_0$
+sei.
+Show English translation
+Relativ zu dem wie oben mit der Geschwindigkeit
+$v$
+bewegten System
+$(\xi, \eta, \zeta)$
+sei die Energie des Körpers
+$H_0$
+.
+Show English translation
+Explained in
+Choose the emission that removes recoil
+and
+Two accounts of the same loss
+[pp.
+640
+–
+641
+]
+Align sentences
+Dieser Körper sende in einer mit der
+$x$
+-Achse den Winkel
+$\varphi$
+bildenden Richtung ebene Lichtwellen von der Energie
+$L/2$
+(relativ zu
+$(x, y, z)$
+gemessen) und gleichzeitig eine gleich große Lichtmenge nach der entgegengesetzten Richtung.
+Show English translation
+Hierbei bleibt der Körper in Ruhe in bezug auf das System
+$(x, y, z)$
+.
+Show English translation
+Für diesen Vorgang muß das
+Energieprinzip
+gelten und zwar (nach dem Prinzip der Relativität) in bezug auf beide Koordinatensysteme.
+Show English translation
+Nennen wir
+$E_1$
+bez.
+$H_1$
+die Energie des Körpers nach der Lichtaussendung relativ zum System
+$(x, y, z)$
+bez.
+$(\xi, \eta, \zeta)$
+gemessen, so erhalten wir mit Benutzung der oben angegebenen Relation:
+$E_0 = E_1 + \left[ \frac{L}{2} + \frac{L}{2} \right],$
+Body energy before emission, rest description
+Body energy after emission, rest description
+Emitted energy in the body's rest frame
+Explain this equation
+$\begin{aligned} H_0 &= H_1 + \left[ \frac{L}{2} \frac{1 - \frac{v}{V} \cos \varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} + \frac{L}{2} \frac{1 + \frac{v}{V} \cos \varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} \right] \\ &= H_1 + \frac{L}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}. \end{aligned}$
+Body energy before emission, moving description
+Body energy after emission, moving description
+Emitted energy in the body's rest frame
+Signed observer speed
+Speed of light
+Emission angle
+Explain this equation
+Show English translation
+Durch Subtraktion erhält man aus diesen Gleichungen:
+$(H_0 - E_0) - (H_1 - E_1) = L \left\{ \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1 \right\}.$
+Body energy before emission, moving description
+Body energy before emission, rest description
+Body energy after emission, moving description
+Body energy after emission, rest description
+Emitted energy in the body's rest frame
+Signed observer speed
+Speed of light
+Explain this equation
+Show English translation
+Die beiden in diesem Ausdruck auftretenden Differenzen von der Form
+$H - E$
+haben einfache physikalische Bedeutungen.
+Show English translation
+$H$
+und
+$E$
+sind Energiewerte desselben Körpers, bezogen auf zwei relativ zueinander bewegte Koordinatensysteme, wobei der Körper in dem einen System (System
+$(x, y, z)$
+) ruht.
+Show English translation
+Es ist also klar, daß die Differenz
+$H - E$
+sich von der kinetischen Energie
+$K$
+des Körpers in bezug auf das andere System (System
+$(\xi, \eta, \zeta)$
+) nur durch eine additive Konstante
+$C$
+unterscheiden kann, welche von der Wahl der willkürlichen additiven
+Konstanten der Energien
+$H$
+und
+$E$
+abhängt.
+Show English translation
+Wir können also setzen:
+$\begin{aligned} H_0 - E_0 &= K_0 + C, \\ H_1 - E_1 &= K_1 + C, \end{aligned}$
+Body energy before emission, moving description
+Body energy before emission, rest description
+Energy of motion before emission
+Unchanged additive energy offset
+Body energy after emission, moving description
+Body energy after emission, rest description
+Energy of motion after emission
+Explain this equation
+da
+$C$
+sich während der Lichtaussendung nicht ändert.
+Show English translation
+Wir erhalten also:
+$K_0 - K_1 = L \left\{ \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1 \right\}.$
+Energy of motion before emission
+Energy of motion after emission
+Emitted energy in the body's rest frame
+Signed observer speed
+Speed of light
+Explain this equation
+Show English translation
+Die kinetische Energie des Körpers in bezug auf
+$(\xi, \eta, \zeta)$
+nimmt infolge der Lichtaussendung ab, und zwar um einen von den
+Qualitäten
+des Körpers unabhängigen Betrag.
+Show English translation
+Die Differenz
+$K_0 - K_1$
+hängt ferner von der Geschwindigkeit ebenso ab wie die kinetische Energie des Elektrons (
+l. c. § 10
+).
+Show English translation
+Explained in
+Choose the emission that removes recoil
+,
+Two accounts of the same loss
+,
+Subtract what you cannot measure
+and
+The premise that the subtraction needs
+[p. 641]
+Align sentences
+Unter Vernachlässigung von Größen vierter und höherer Ordnung können wir setzen:
+$K_0 - K_1 = \frac{L}{V^2} \frac{v^2}{2}.$
+Energy of motion before emission
+Energy of motion after emission
+Emitted energy in the body's rest frame
+Speed of light
+Signed observer speed
+Explain this equation
+Show English translation
+Aus dieser Gleichung folgt unmittelbar:
+Show English translation
+Explained in
+Read the slow-speed coefficient
+[p. 641]
+Align sentences
+Gibt ein Körper die Energie
+$L$
+in Form von Strahlung ab, so verkleinert sich seine Masse um
+$L/V^2$
+.
+Show English translation
+Hierbei ist es offenbar unwesentlich, daß die dem Körper entzogene Energie gerade in Energie der Strahlung übergeht, so daß wir zu der allgemeineren Folgerung geführt werden:
+Show English translation
+Explained in
+A decrease, a signed change, and a conversion
+[p. 641]
+Align sentences
+Die Masse eines Körpers ist ein Maß für dessen
+Energieinhalt
+; ändert sich die Energie um
+$L$
+, so ändert sich die Masse in demselben Sinne um
+$L/9 \cdot 10^{20}$
+, wenn die Energie in Erg und die Masse in Grammen gemessen wird.
+Show English translation
+Explained in
+A decrease, a signed change, and a conversion
+[p. 641]
+Align sentences
+Es ist nicht ausgeschlossen, daß bei Körpern, deren Energieinhalt in hohem Maße veränderlich ist (z. B. bei den Radiumsalzen), eine Prüfung der Theorie gelingen wird.
+Show English translation
+Explained in
+The light has left the body, not vanished
+[p. 641]
+Align sentences
+Wenn die Theorie den Tatsachen entspricht, so überträgt die Strahlung
+Trägheit
+zwischen den emittierenden und absorbierenden Körpern.
+Show English translation
+Explained in
+The light has left the body, not vanished
+[p. 641]
+Bern
+, September 1905.
+[p. 641]
+(Eingegangen 27. September 1905.)
+Fußnoten
+1)
+A. Einstein
+,
+Ann. d. Phys. 17. p. 891. 1905
+.
+↩
+Explained in
+One result is borrowed, not rediscovered
+2)
+Das dort benutzte Prinzip der Konstanz der Lichtgeschwindigkeit ist natürlich in den
+Maxwell
+schen Gleichungen enthalten.
+↩
+Explained in
+One result is borrowed, not rediscovered
+Page
+639
+as printed, Annalen der Physik, volume
+18
+.
+Open the whole scan (PDF)

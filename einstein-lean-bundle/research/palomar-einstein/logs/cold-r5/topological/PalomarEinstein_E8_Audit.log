@@ -1,0 +1,62 @@
+module=PalomarEinstein.E8.Audit
+source=PalomarEinstein/E8/Audit.lean
+source_sha256=02964a6eb87087843ab996f14da0ff92f6f4a089274256079c1e7a99e3c39c32
+command=lake build +PalomarEinstein.E8.Audit
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E8.Audit
+ℹ [2/8] Replayed PalomarEinstein.E8.Historical.TensorCore
+info: PalomarEinstein/E8/Historical/TensorCore.lean:366:0: 'EinsteinSteps.E8.christoffel_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:367:0: 'EinsteinSteps.E8.christoffelFirst_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:368:0: 'EinsteinSteps.E8.christoffel_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:369:0: 'EinsteinSteps.E8.christoffel_mul_metric_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:370:0: 'EinsteinSteps.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:371:0: 'EinsteinSteps.E8.covariant_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:372:0: 'EinsteinSteps.E8.christoffel_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:373:0: 'EinsteinSteps.E8.christoffelFirst_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:374:0: 'EinsteinSteps.E8.metric_compatible_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:375:0: 'EinsteinSteps.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:376:0: 'EinsteinSteps.E8.raise_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:377:0: 'EinsteinSteps.E8.eq_christoffel_of_torsionFree_metricCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:378:0: 'EinsteinSteps.E8.einsteinMinkowski_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:379:0: 'EinsteinSteps.E8.christoffelFirst_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:380:0: 'EinsteinSteps.E8.christoffel_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:381:0: 'EinsteinSteps.E8.einsteinMinkowski_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/8] Built PalomarEinstein.E8.Audit (1.2s)
+info: PalomarEinstein/E8/Audit.lean:4:0: 'PalomarEinstein.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:5:0: 'PalomarEinstein.E8.covariant_covector_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:6:0: 'PalomarEinstein.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:7:0: 'PalomarEinstein.E8.leviCivita_component_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:8:0: 'PalomarEinstein.E8.minkowski_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:9:0: 'PalomarEinstein.E8.christoffelFirst_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:10:0: 'PalomarEinstein.E8.christoffel_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:11:0: 'PalomarEinstein.E8.minkowski_christoffel_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:13:0: 'PalomarEinstein.E8.christoffel_mul_metric_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:14:0: 'PalomarEinstein.E8.christoffel_mul_metric_right_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:15:0: 'PalomarEinstein.E8.covariant_metric_eq_zero_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:16:0: 'PalomarEinstein.E8.coordDeriv_inverse_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:17:0: 'PalomarEinstein.E8.covariant_inverse_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:18:0: 'PalomarEinstein.E8.christoffel_covariant_inverse_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:20:0: 'PalomarEinstein.E8.polar_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:21:0: 'PalomarEinstein.E8.polar_first_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:22:0: 'PalomarEinstein.E8.polar_first_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:23:0: 'PalomarEinstein.E8.polar_second_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:24:0: 'PalomarEinstein.E8.polar_second_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:25:0: 'PalomarEinstein.E8.polar_first_010' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:26:0: 'PalomarEinstein.E8.polar_covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:27:0: 'PalomarEinstein.E8.polar_wrong_raising' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:29:0: 'PalomarEinstein.E8.Controls.polar_zero_admits_no_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:30:0: 'PalomarEinstein.E8.Controls.polar_first_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:31:0: 'PalomarEinstein.E8.Controls.dropping_half_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:32:0: 'PalomarEinstein.E8.Controls.wrong_raising_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:33:0: 'PalomarEinstein.E8.Controls.wrong_sign_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).
+elapsed=1.23 maxrss_kb=2623012 exit=0
+
+elapsed_seconds=1.235
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E8/Audit.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

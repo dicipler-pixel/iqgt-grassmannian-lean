@@ -1,0 +1,13 @@
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m8/cold
+COMMAND: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m8/cold/PalomarEinstein/E8/build/lib/lean/PalomarEinstein/E8/InverseMetric.olean PalomarEinstein/E8/InverseMetric.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+6368bd0b590ff955a7b53281e3eeb8505806f7d5b919f4453e17e4456f0c18f2  PalomarEinstein/E8.lean
+212999f3d8a1c3b606943cc279679b75d58c546f61dcdc06996e37f28914924a  PalomarEinstein/E8/Historical/TensorCore.lean
+88c04d01778066490b8a1dd2662a3e658fcaf02655a0bcd839aa7eb7811bfb94  PalomarEinstein/E8/TensorCore.lean
+62c9a3f95b33d4ec0c18cda0fca0c82f5235abdae1b0694d03bd0b42d043beed  PalomarEinstein/E8/InverseMetric.lean
+65706268a531d5647451f3096d1fe184c7d9a26c13943bedeb1b7499eb9e2f19  PalomarEinstein/E8/Polar.lean
+8971d83b153c67b9f6c8d03f39dbec634e23c8e75b27a6c6023d38c3a1fd1d91  PalomarEinstein/E8/Controls.lean
+02964a6eb87087843ab996f14da0ff92f6f4a089274256079c1e7a99e3c39c32  PalomarEinstein/E8/Audit.lean
+ELAPSED=2.24 MAX_RSS_KB=2500200
+EXIT_STATUS=0

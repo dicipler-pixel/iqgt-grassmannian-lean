@@ -1,0 +1,4 @@
+E6-metric-jet: PASS status=0 elapsed=0.455s log=logs/controls/E6-metric-jet.log
+E6-de-sitter: PASS status=0 elapsed=1.535s log=logs/controls/E6-de-sitter.log
+E10-linearized-symbolic: PASS status=0 elapsed=0.442s log=logs/controls/E10-linearized-symbolic.log
+CONTROL TOTAL: 3; failures=0

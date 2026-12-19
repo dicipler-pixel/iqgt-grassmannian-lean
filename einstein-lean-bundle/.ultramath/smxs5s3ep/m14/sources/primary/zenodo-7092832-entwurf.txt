@@ -1,0 +1,2291 @@
+1 Physikalischer Teil
+
+Von Albert Einstein.
+
+
+
+
+1.1 Einleitung
+Die im Folgenden dargelegte Theorie ist aus der Überzeugung hervorgegangen, dass
+die Proportionalität zwischen der trägen und der schweren Masse der Körper ein ex-
+akt gültiges Naturgesetz sei, das bereits in dem Fundament der theoretischen Physik
+einen Ausdruck finden müsse. Schon in einigen früheren Arbeiten 1 suchte ich dieser
+Überzeugung dadurch Ausdruck zu verleihen, dass ich die schwere auf die träge Mas-
+se zurückzuführen suchte; dieses Bestreben führte mich zu der Hypothese, dass ein
+(unendlich wenig ausgedehntes homogenes) Schwerefeld sich durch einen Beschleuni-
+gungszustand des Bezugssystems physikalisch vollkommen ersetzen lasse. Anschaulich
+lässt sich diese Hypothese so aussprechen: Ein in einem Kasten eingeschlossener Beob-
+achter kann auf keine Weise entscheiden, ob der Kasten sich ruhend in einem statischen
+Gravitationsfeld befindet, oder ob sich der Kasten in einem von Gravitationsfeldern
+freien Raum in beschleunigter Bewegung befindet, die durch an dem Kasten angreifende
+Kräfte aufrechterhalten wird (Äquivalenz-Hypothese).
+Dass das Gesetz der Proportionalität der trägen und der schweren Masse jedenfalls mit
+außerordentlicher Genauigkeit erfüllt ist, wissen wir aus einer fundamental wichtigen
+Untersuchung von Eötvös 2 , die auf folgender Überlegung beruht. Auf einen an der
+Erdoberfläche ruhenden Körper wirkt sowohl die Schwere als auch die von der Dre-
+hung der Erde herrührende Zentrifugalkraft. Die erste dieser Kräfte ist proportional
+der schweren, die zweite der trägen Masse. Die Richtung der Resultierenden dieser
+beiden Kräfte, d. h. die Richtung der scheinbaren Schwerkraft (Lotrichtung) müsste
+also von der physikalischen Natur des ins Auge gefassten Körpers abhängen, falls
+die Proportionalität der trägen und schweren Masse nicht erfüllt wäre. Es ließen sich
+dann die scheinbaren Schwerkräfte, welche auf Teile eines heterogenen starren Systems
+wirken, im Allgemeinen nicht zu einer Resultierenden vereinigen; es bliebe vielmehr
+
+1   A. Einstein, Ann. d. Physik 4. 35. S. 898; 4. 38. S. 355; 4. 38. S. 443.
+2   B. Eötvös, Mathematische und naturwissenschaftliche Berichte aus Ungarn VIII 1890. Wiedemann,
+    Beiblätter XV. S. 688 (1891).
+
+
+
+                                                                                               3
+1 Physikalischer Teil
+
+
+im Allgemeinen ein Drehmoment der scheinbaren Schwerkräfte übrig, dass sich beim
+Aufhängen des Systems an einem torsionsfreien Faden hätte bemerkbar machen müssen.
+Indem Eötvös die Abwesenheit solcher Drehmomente mit großer Sorgfalt feststellte,
+bewies er, dass das Verhältnis beider Massen für die von ihm untersuchten Körper mit
+solcher Genauigkeit von der Natur des Körpers unabhängig war, dass die relativen
+Unterschiede die dies Verhältnis von Stoff zu Stoff noch besitzen könnte, kleiner als ein
+Zwanzigmillionstel sein müsste.
+Beim Zerfall radioaktiver Stoffe werden so bedeutende Energiemengen abgeben, dass
+die Änderung der trägen Masse des Systems, welche nach der Relativitätstheorie jener
+Energieabnahme entspricht, gegenüber der Gesamtmasse nicht sehr klein ist 3 . Beim
+Zerfall von Radium beträgt z. B. jene Abnahme 10 1000 der Gesamtmasse. Würden jenen
+Änderungen der trägen Masse nicht Änderungen der schweren Masse entsprechen, so
+müssten Abweichungen der trägen von der schweren Masse bestehen, die weit größer
+sind, als es die Eötvös’schen Versuche zulassen. Es muss also als sehr wahrscheinlich
+betrachtet werden, dass die Identität der trägen und der schweren Masse exakt erfüllt
+ist. Aus diesen Gründen scheint mir auch die Äquivalenzhypothese, welche die physi-
+kalische Wesensgleichheit der schweren mit der trägen Masse ausspricht, einen hohen
+Grad von Wahrscheinlichkeit zu besitzen 4 .
+
+
+
+1.2 Bewegungsgleichungen des materiellen Punktes im
+    statischen Schwerefeld
+Gemäß der gewöhnlichen Relativitätstheorie 5 bewegt sich ein kräftefrei bewegter Punkt
+nach der Gleichung
+                 ⇢Z        ⇢Z q
+               d    ds = d           dx 2 dy 2 dz 2 + c 2 dt 2 = 0 .              (1.1)
+
+Denn es besagt diese Gleichung nichts anderes, als dass sich der materielle Punkt ge-
+radlinig und gleichförmig bewegt. Es ist dies die Bewegungsgleichung in Form des
+Hamilton’schen Prinzips; denn wir können auch setzen
+                                   ⇢Z
+                                 d     Hdt = 0 ,                               (1.1a)
+
+
+
+
+3   Die Abnahme der trägen Masse, die der abgegebenen Energie E entspricht, ist bekanntlich cE2 , wenn
+    mit c die Lichtgeschwindigkeit bezeichnet wird.
+4   Vgl. auch Abschnitt 1.8 dieser Arbeit.
+5   Vgl. M. Planck, Verh. d. deutsch. phys. Ges. 1906. Seite 136.
+
+
+
+                                                                                                    4
+1 Physikalischer Teil
+
+
+wobei
+                                                ds
+                                           H=      m
+                                                dt
+gesetzt ist, falls m die Ruhemasse des materiellen Punktes bedeutet. Hieraus ergeben
+sich in bekannter Weise Impuls Jx , Jy , Jz und Energie E des bewegten Punktes:
+
+
+                              ∂H          ẋ
+                     Jx = m        = mp       ; etc.
+                              ∂ ẋ      c2 q2
+                                                                                       (1.2)
+                           ∂H        ∂H        ∂H                  c2
+                      E=        ẋ +      ẏ +      ż   H = mp              .
+                           ∂ ẋ      ∂ ẏ      ∂ ż               c2    q2
+
+Diese Darstellungsweise unterscheidet sich von der üblichen nur dadurch, dass in letz-
+terer Jx , Jy , Jz und E noch einen Faktor c aufweisen. Da aber c in der gewöhnlichen
+Relativitätstheorie konstant ist, so ist das hier gegebene System dem gewöhnlich gege-
+benen äquivalent. Der einzige Unterschied ist der, dass J und E andere Dimensionen
+besitzen als in der üblichen Darstellungsweise.
+In früheren Arbeiten habe ich gezeigt, dass die Äquivalenzhypothese zu der Folge-
+rung führt, dass in einem statischen Gravitationsfeld die Lichtgeschwindigkeit c vom
+Gravitationspotential abhängt. Ich gelangte so zu der Meinung, dass die gewöhnliche
+Relativitätstheorie nur eine Annäherung an die Wirklichkeit gebe; sie sollte in dem
+Grenzfall gelten, dass in dem betrachteten Raum-Zeitgebiet keine zu große Verschie-
+denheiten des Gravitationspotentials auftreten. Außerdem fand ich als Gleichungen
+der Bewegung eines Massenpunktes in einem statischen Gravitationsfeld wieder die
+Gleichungen (1.1) bzw. (1.1a); es ist aber dabei c nicht als eine Konstante, sondern als eine
+Funktion der Raumkoordinaten aufzufassen, die ein Maß für das Gravitationspotential
+darstellt. Aus (1.1a) folgen in bekannter Weise die Bewegungsgleichungen
+                                 (           )
+                              d        m ẋ            mc ∂ c
+                                   p            = p ∂x .                                (1.3)
+                              dt      c2 q2             c2 q2
+Man sieht, dass die Bewegungsgröße durch den nämlichen Ausdruck dargestellt wird
+wie oben. Überhaupt gelten für den im statischen Schwerefeld bewegten materiellen
+Punkt die Gleichungen (1.2). Die rechte Seite von (1.3) stellt die vom Gravitationsfeld
+auf den Massenpunkt ausgeübte Kraft Rx dar. Für den Spezialfall der Ruhe (q = 0) ist
+
+                                             ∂c
+                                         Rx =    .  m
+                                             ∂x
+Hieraus erkennt man, dass c die Rolle des Gravitationspotentials spielt. Aus (1.2) folgt
+für einen langsam bewegten Punkt
+
+
+
+
+                                                                                           5
+1 Physikalischer Teil
+
+
+                                               m ẋ
+                                              Jx =  ,
+                                                c
+                                               1      2                           (1.4)
+                                               2 mq
+                                    E mc =              .
+                                                  c
+Bei gegebener Geschwindigkeit sind also Impuls und kinetische Energie der Größe c
+umgekehrt proportional; anders ausgedrückt: Die träge Masse, so wie sie in Impuls
+und Energie eingeht, ist mc , wobei m eine für den Massenpunkt charakteristische, vom
+Gravitationspotential unabhängige Konstante bedeutet. Es passt dies zu Mach’s kühnem
+Gedanken, dass die Trägheit in einer Wechselwirkung des betrachteten Massenpunk-
+tes mit allen übrigen ihren Ursprung habe; denn häufen wir Massen in der Nähe des
+betrachteten Massenpunktes an, so verkleinern wir damit das Gravitationspotential c,
+erhöhen also die für die Trägheit maßgebende Größe mc .
+
+
+
+1.3 Gleichungen für die Bewegung des materiellen Punktes
+    im beliebigen Schwerefeld. Charakterisierung des
+    Letzteren
+Mit der Einführung einer räumlichen Veränderlichkeit der Größe c haben wir den Rah-
+men der gegenwärtig als „Relativitätstheorie“ bezeichneten Theorie durchbrochen; denn
+es verhält sich nun der mit ds bezeichnete Ausdruck orthogonalen linearen Transfor-
+mationen der Koordinaten gegenüber nicht mehr als Invariante. Soll also -woran nicht
+zu zweifeln ist- das Relativitätsprinzip aufrechterhalten werden, so müssen wir die
+Relativitätstheorie derart verallgemeinern, dass sie die im vorigen in ihren Elementen
+angedeutete Theorie des statischen Schwerefeldes als Spezialfall enthält.
+Führen wir ein neues Raum-Zeitsystem K 0 ( x 0 , y0 , z0 , t0 ) ein durch irgendeine Substitution
+
+                                       x 0 = x 0 ( x, y, z, t)
+                                       y0 = y0 ( x, y, z, t)
+                                       z0 = z0 ( x, y, z, t)
+                                       t0 = t0 ( x, y, z, t) ,
+
+
+und war das Schwerefeld im ursprünglichen System K ein statisches, so geht bei dieser
+Substitution die Gleichung (1.1) in eine Gleichung von der Form
+                                       ⇢Z
+                                     d     ds0 = 0
+
+
+
+
+                                                                                               6
+1 Physikalischer Teil
+
+
+über, wobei
+
+                     ds0 2 = g11 dx 0 2 + g22 dy0 2 + · · · + 2 g12 dx 0 dy0 + . . .
+gesetzt ist, und die Größen gµ n Funktionen von x 0 , y0 , z0 , t0 sind. Setzen wir x1 , x2 , x3 , x4
+statt x 0 , y0 , z0 , t0 und schreiben wir wieder ds statt ds0 , so erhalten die Bewegungsglei-
+chungen des materiellen Punktes in Bezug auf K 0 die Gestalt
+
+                                         ⇢Z
+                                     d         ds       =0
+                                                                                               (1.100 )
+                                               ds = Â gµ n dxµ dxn .
+                                                    2
+                                                             µn
+
+Wir gelangen so zu der Auffassung, dass im allgemeinen Fall das Gravitationsfeld durch
+zehn Raum-Zeit-Funktionen
+
+                      g11   g12      g13      g14
+                      g21   g22      g23      g24
+                                                                       ( gµ n = gn µ )
+                      g31   g32      g33      g34
+                      g41   g42      g43      g44
+charakterisiert ist, welche sich im Fall der gewöhnlichen Relativitätstheorie auf
+
+                                               1        0     0  0
+                                              0          1    0  0
+                                              0         0      1 0
+                                              0         0     0 +c 2
+reduzieren, wobei c eine Konstante bedeutet. Dieselbe Art der Degeneration zeigt sich
+bei dem statischen Schwerefeld der vorhin betrachteten Art, nur dass bei diesem g44 = c 2
+eine Funktion von x1 , x2 , x3 ist. Die Hamilton’sche Funktion H hat daher im allgemeinen
+Fall den Wert
+
+
+                                ds
+                   H=       m
+                                dt
+                                q
+                     =      m     g11 ẋ12 + · · · + · · · + 2 g12 ẋ1 ẋ2 + · · · + · · · +    (1.5)
+                                           R
+                                  2 g14 ẋ1 + · · · + · · · + g41 .
+
+
+
+
+                                                                                                     7
+1 Physikalischer Teil
+
+
+Die zugehörigen Lagrange’schen Gleichungen
+                                 ✓    ◆
+                              d ∂H        ∂H
+                                              =0                                        (1.6)
+                              dt ∂ ẋ      ∂x
+ergeben sofort den Ausdruck für den Impuls J des Punktes und für die vom Schwerefeld
+auf ihn ausgeübte Kraft R:
+                                        g11 ẋ1 + g12 ẋ2 + g13 ẋ3 + g14
+                        Jx =        m                  ds
+                                                       dt                               (1.7)
+                                      g11 dx1 + g12 dx2 + g13 dx3 + g14 dx4
+                           =        m                                       ,
+                                                        ds
+                                        ∂g
+                           1 Âµ n ∂ x1 dxµ dxn
+                                    µn
+                                                            1       ∂ gµ n dxµ dxn
+                Rx =         m                 =              m·Â         ·    ·    .   (1.8)
+                           2      ds · dt                   2   µ n ∂ x1    ds   dt
+
+Ferner ergibt sich für die Energie E des Punktes
+                            ✓                    ◆
+                                 ∂H
+                    E =       ẋ      +···+... + H
+                                 ∂ ẋ
+                              ✓                                         ◆               (1.9)
+                                      dx1       dx2       dx3       dx4
+                       = m g41            + g42     + g43     + g44       .
+                                      ds        ds        ds        ds
+Im Fall der gewöhnlichen Relativitätstheorie sind nur lineare orthogonale Substitutionen
+zulässig. Es wird sich zeigen, dass wir für die Einwirkung des Schwerefeldes auf die
+materiellen Vorgänge Gleichungen aufzustellen vermögen, die beliebigen Substitutionen
+gegenüber sich kovariant verhalten.
+Zunächst können wir aus der Bedeutung, welche ds im Bewegungsgesetz des materiellen
+Punktes spielt, den Schluss ziehen, dass ds eine absolute Invariante (Skalar) sein muss;
+hieraus ergibt sich, dass die Größen gµ n einen kovarianten Tensor zweiten Ranges
+bilden 6 , den wir als den kovarianten Fundamentaltensor bezeichnen. Dieser bestimmt
+das Schwerefeld. Es ergibt sich ferner aus (1.7) und (1.9), dass Impuls und Energie des
+materiellen Punktes zusammen einen kovarianten Tensor ersten Ranges, d. h. einen
+kovarianten Vektor bilden 7 .
+
+
+
+
+6   Vgl. Kapitel 2, Abschnitt 2.2
+7   Vgl. Kapitel 2, Abschnitt 2.2
+
+
+
+                                                                                           8
+1 Physikalischer Teil
+
+
+1.4 Bedeutung des Fundamentaltensors der gµ n für die
+    Messung von Raum und Zeit
+Aus dem Früheren kann man schon entnehmen, dass zwischen den Raum-Zeit-Koordi-
+naten x1 , x2 , x3 , x4 und den mittelst Maßstäben und Uhren zu erhaltenden Messergebnis-
+sen keine so einfachen Beziehungen bestehen können, wie in der alten Relativitätstheorie.
+Es ergab sich dies bezüglich der Zeit schon beim statischen Schwerefeld 8 . Es erhebt sich
+deshalb die Frage nach der physikalischen Bedeutung (prinzipiellen Messbarkeit) der
+Koordinaten x1 , x2 , x3 , x4 .
+Hierzu bemerken wir, dass ds als invariantes Maß für den Abstand zweier unendlich be-
+nachbarter Raumzeitpunkte aufzufassen ist. Es muss daher ds auch eine vom gewählten
+Bezugssystem unabhängige physikalische Bedeutung zukommen. Wir nehmen an, ds
+sei der „natürlich gemessene“ Abstand beider Raumzeitpunkte und wollen darunter
+folgendes verstehen.
+Die unmittelbare Nachbarschaft des Punktes (x1 , x2 , x3 , x4 ) wird bezüglich des Koor-
+dinatensystems durch die infinitesimalen Variablen dx1 , dx2 , dx3 , dx4 bestimmt. Wir
+denken uns statt dieser durch eine lineare Transformation neue Variable dx 1 , dx 2 , dx 3 ,
+dx 4 eingeführt, derart, dass
+
+                                    ds 2 = dx 12 + dx 22 + dx 32   dx 42
+wird. Bei dieser Transformation sind die gµ n als Konstanten zu betrachten; der reelle
+Kegel ds 2 = 0 erscheint auf seine Hauptachsen bezogen. In diesem elementaren dx-
+System gilt dann die gewöhnliche Relativitätstheorie, und es sei in diesem System die
+physikalische Bedeutung von Längen und Zeiten dieselbe wie in der gewöhnlichen
+Relativitätstheorie, d. h. ds 2 ist das Quadrat des vierdimensionalen Abstandes beider
+unendlich benachbarter Raumzeitpunkte, gemessen mittels eines im dx-System nicht
+beschleunigten starren Körpers und mittelst relativ zu diesem ruhend angeordneter
+Einheitsmaßstäbe und Uhren.
+Man sieht hieraus, dass bei gegebenen dx1 , dx2 , dx3 , dx4 der zu diesen Differentialen
+gehörige natürliche Abstand nur dann ermittelt werden kann, wenn die das Gravitati-
+onsfeld bestimmenden Größen gµ n bekannt sind. Man kann dies auch so ausdrücken:
+Das Gravitationsfeld beeinflusst die Messkörper und Uhren in bestimmter Weise.
+Aus der Fundamentalgleichung
+
+                                           ds 2 = Â gµ n dxµ dxn
+                                                    µn
+
+sieht man, dass es zur Festlegung der physikalischen Dimension der Größen gµ n und
+xn noch einer Festsetzung bedarf. Der Größe ds kommt die Dimension einer Länge zu.
+
+8   Vgl. z. B. A. Einstein, Ann. d. Phys. 4. 35. S. 903 ff.
+
+
+
+                                                                                          9
+1 Physikalischer Teil
+
+
+Wir wollen die xn ebenfalls als Längen ansehen (auch x4 ), den Größen gµ n also keine
+physikalische Dimension zuschreiben.
+
+
+
+1.5 Bewegung kontinuierlich verteilter inkohärenter Massen
+    im beliebigen Schwerefeld
+Zur Ableitung des Bewegungsgesetzes kontinuierlich verteilter inkohärenter Massen
+berechnen wir Impuls und ponderomotorische Kraft pro Volumeneinheit und wenden
+hierauf den Impulssatz an.
+Dazu haben wir zunächst das dreidimensionale Volumen V unseres Massenpunktes zu
+berechnen. Wir betrachten ein unendlich kleines (vierdimensionales) Stück des Raum-
+zeitfadens unseres materiellen Punktes. Sein Volumen ist
+                            Z Z Z Z
+                                        dx1 dx2 dx3 dx4 = V dt .
+
+Führen wir statt der dx die natürlichen Differentiale dx ein, wobei der Messkörper als
+gegen den materiellen Punkt ruhend angenommen wird, so haben wir
+                                Z Z Z
+                                            dx 1 dx 2 dx 3 = V0
+
+zu setzen, d. h. gleich dem „Ruhvolumen“ des materiellen Punktes. Ferner haben wir
+                                        Z
+                                            dx 4 = ds ,
+
+wo ds dieselbe Bedeutung hat wie oben.
+Sind die dx mit den dx verbunden durch die Substitution
+
+                                     dxµ = Â aµ s dx s ,
+                                               s
+
+so hat man
+       Z Z Z Z                       Z Z Z Z
+                                                   ∂ (dx1 , dx2 , dx3 , dx4 )
+                 dx1 dx2 dx3 dx4 =                                                · dx 1 dx 2 dx 3 dx 4
+                                                   ∂ (dx 1 , dx 2 , dx 3 , dx 4 )
+oder
+
+                                     Vdt = V0 ds · a$ s .
+
+
+
+
+                                                                                                          10
+1 Physikalischer Teil
+
+
+Da aber
+
+       ds 2 = Â gµ n dxµ dxn = Â gµ n aµ $ an s dx $ dx s = dx 12 + dx 22 + dx 32 + dx 42
+              µn                    µn$s
+
+ist, so besteht zwischen der Determinante
+
+                                              g = gµ n ,
+d. h. der Diskriminante der quadratischen Differentialform ds 2 und der Substitutionsde-
+terminante a$ s die Beziehung
+
+                                                       2
+                                      g·      a$ s         =  1,
+                                                              1
+                                                a$ s       =p     .
+                                                                g
+
+Man erhält also für V die Beziehung
+
+                                                               1
+                                      Vdt = V0 ds · p                  .
+                                                                   g
+Hieraus ergibt sich mit Hilfe von (1.7), (1.8) und (1.9), wenn man Vm0 durch $0 ersetzt,
+
+
+                           Jx             p           dxn dx4
+                              =      $0        g · Â g1 n  ·    ,
+                           V                  n        ds ds
+                           E            p             dxn dx4
+                              =      $0   g · Â g4 n       ·    ,
+                           V                  n        ds ds
+                          Rx         1 p            ∂ gµ n dxµ dxn
+                             =         $0   g·Â           ·     ·    .
+                          V          2          µ n ∂ x1     ds   ds
+
+Wir bemerken, dass
+
+                                          dxµ dxn
+                                      Q µ n = $0
+                                              ·
+                                           ds   ds
+ein kontravarianter Tensor zweiten Ranges bezüglich beliebiger Substitutionen ist. Man
+vermutet aus dem Vorhergehenden, dass der Impuls-Energiesatz die Form haben wird:
+
+          ∂    p                      1    p    ∂ gµ n
+     Â ∂ xn        g · gs µ Q µ n       Â
+                                      2 µn
+                                             g·
+                                                ∂ xs
+                                                       Qµ n = 0 .          (s = 1, 2, 3, 4)   (1.10)
+     µn
+
+
+
+
+                                                                                                 11
+1 Physikalischer Teil
+
+
+Die ersten drei dieser Gleichungen (s = 1, 2, 3) drücken den Impulssatz, die letz-
+te (s = 4) den Energiesatz aus. Es erweist sich in der Tat, dass diese Gleichungen
+beliebigen Substitutionen gegenüber kovariant sind 9 . Ferner lassen sich die Bewegungs-
+gleichungen des materiellen Punktes, von denen wir ausgegangen sind, aus diesen
+Gleichungen durch Integration über den Stromfaden wieder ableiten.
+Den Tensor Qµ n nennen wir den (kontravarianten) Spannungs-Energietensor der materi-
+ellen Strömung. Der Gleichung (1.10) schreiben wir einen Gültigkeitsbereich zu, der über
+den speziellen Fall der Strömung inkohärenter Massen weit hinausgeht. Die Gleichung
+stellt allgemein die Energiebilanz zwischen dem Gravitationsfeld und einem beliebigen
+materiellen Vorgang dar; nur ist für Qµ n der dem jeweiligen betrachteten materiellen
+System entsprechende Spannungs-Energietensor einzusetzen. Die erste Summe in der
+Gleichung enthält die örtlichen Ableitungen der Spannungen bzw. Energiestromdichte
+und die zeitlichen Ableitungen der Impuls- bzw. Energiedichte; die zweite Summe ist
+ein Ausdruck für die Wirkungen, welche vom Schwerefeld auf den materiellen Vorgang
+übertragen werden.
+
+
+
+1.6 Die Diﬀerentialgleichungen des Gravitationsfeldes
+Nachdem wir die Impuls-Energiegleichung für die materiellen Vorgänge (mechanische,
+elektrische und andere Vorgänge) mit Bezug auf das Gravitationsfeld aufgestellt haben,
+bleibt uns noch folgende Aufgabe. Es sei der Tensor Qµ n für den materiellen Vorgang
+gegeben. Welches sind die Differentialgleichungen, welche die Größen gik , d. h. das
+Schwerefeld zu bestimmen gestatten? Wir suchen mit anderen Worten die Verallgemei-
+nerung der Poisson’schen Gleichung
+
+                                            Dj = 4 p k $ .
+Zur Lösung dieser Aufgabe haben wir keine so vollkommen zwangsläufige Methode
+gefunden, wie für die Lösung des vorhin behandelten Problems. Es war nötig, einige
+Annahmen einzuführen, deren Richtigkeit zwar plausibel erscheint, aber doch nicht
+evident ist.
+Die gesuchte Verallgemeinerung wird wohl von der Form sein
+
+                                            k · Qµ n = Gµ n ,                     (1.11)
+wo k eine Konstante, Gµ n ein kontravarianter Tensor zweiten Ranges ist, der durch
+Differentialoperationen aus dem Fundamentaltensor gµ n hervorgeht. Dem Newton-
+Poisson’schen Gesetz entsprechend wird man geneigt sein zu fordern, dass diese Glei-
+chungen (1.11) zweiter Ordnung sein sollen. Es muss aber hervorgehoben werden, dass
+9   Vgl. Kapitel 2, Abschnitt 2.5, Unterabschnitt 2.5.1
+
+
+
+                                                                                     12
+1 Physikalischer Teil
+
+
+es sich als unmöglich erweist, unter dieser Voraussetzung einen Differentialausdruck Gµ n
+zu finden, der eine Verallgemeinerung von Dj ist, und sich beliebigen Transformationen
+gegenüber als Tensor erweist 10 . A priori kann allerdings nicht in Abrede gestellt werden,
+dass die endgültigen, genauen Gleichungen der Gravitation von höherer als zweiter Ord-
+nung sein könnten. Es besteht daher immer noch die Möglichkeit, dass die vollkommen
+exakten Differentialgleichungen der Gravitation beliebigen Substitutionen gegenüber
+kovariant sein könnten. Der Versuch einer Diskussion derartiger Möglichkeiten wäre
+aber beim gegenwärtigen Stand unserer Kenntnis der physikalischen Eigenschaften
+des Gravitationsfeldes verfrüht. Deshalb ist für uns die Beschränkung auf die zweite
+Ordnung geboten und wir müssen daher darauf verzichten, Gravitationsgleichungen
+aufzustellen, die sich beliebigen Transformationen gegenüber als kovariant erweisen.
+Es ist übrigens hervorzuheben, dass wir keinerlei Anhaltspunkte für eine allgemeine
+Kovarianz der Gravitationsgleichungen haben 11 .
+Der Laplace’sche Skalar Dj ergibt sich aus dem Skalar j, indem man von diesem die
+Erweiterung (den Gradienten), und dann von diesem den inneren Operator (die Diver-
+genz) bildet. Beide Operationen kann man derart verallgemeinern, dass sie an jedem
+Tensor von beliebig hohem Rang ausgeführt werden können, und zwar unter Zulassung
+beliebiger Substitutionen der Grundvariablen 12 . Aber es degenerieren diese Operatio-
+nen, wenn sie an dem Fundamentaltensor gµ n ausgeführt werden 13 . Es scheint daraus
+hervorzugehen, dass die gesuchten Gleichungen nur bezüglich einer gewissen Grup-
+pe von Transformationen kovariant sein werden, welche Gruppe uns aber vorläufig
+unbekannt ist. Bei dieser Sachlage erscheint es mit Rücksicht auf die alte Relativitätstheo-
+rie natürlich, anzunehmen, dass in der gesuchten Transformationsgruppe die linearen
+Transformationen enthalten seien. Wir fordern also, dass Gµ n ein Tensor bezüglich belie-
+biger linearer Transformationen sein soll.
+Man beweist nun leicht (durch Ausführung der Transformation) die folgenden Sätze:
+
+
+     1. Ist Qa b ... l ein kontravarianter Tensor vom Rang n bezüglich linearer Transforma-
+        tionen, so ist
+
+                                                           ∂ Qa b ... l
+                                                Â gµ n ·     ∂ xµ
+                                                 µ
+
+       ein kontravarianter Tensor vom Rang n + 1 bezüglich linearer Transformationen
+       (Erweiterung) 14 .
+
+10    Vgl. Kapitel 2, Abschnitt 2.5, Unterabschnitt 2.5.2
+11    Vgl. hierzu noch die am Anfang des Abschnitt 1.7 gegebenen Überlegungen.
+12    Kapitel 2, Abschnitt 2.3
+13    Vgl. die Anm. auf Seite 32 im Kapitel 2, Abschnitt 2.3
+14    gµ n ist der zu gµ n reziproke kontravariante Tensor (Kapitel 2, Abschnitt 2.2).
+
+
+
+                                                                                         13
+1 Physikalischer Teil
+
+
+  2. Ist Qa b ... l ein kontravarianter Tensor vom Rang n bezüglich linearer Transforma-
+     tionen, so ist
+
+                                             ∂ Qa b ... l
+                                          Â    ∂ xl
+                                           l
+
+       ein kontravarianter Tensor vom Rang n        1 bezüglich linearer Transformationen
+       (Divergenz).
+
+Führt man an einem Tensor der Reihe nach diese beiden Operationen aus, so erhält man
+einen Tensor, der wiederum vom gleichen Rang ist, wie der ursprüngliche (Operation D,
+an einem Tensor vorgenommen). Für den Fundamental-Tensor gµ n erhält man
+                                       ✓            ◆
+                                  ∂          ∂ gµ n
+                              Â ∂ x a · ga b ∂ x b .                              (a)
+                              ab
+
+Dass dieser Operator mit dem Laplace’schen Operator verwandt ist, erkennt man ferner
+durch folgende Betrachtung. In der Relativitätstheorie (Fehlen des Gravitationsfeldes),
+wäre zu setzen
+
+               g11 = g22 = g33 =     1,   g44 = c 2 ,   gµ n = 0,   fü µ 6= n ;
+also
+
+                                                    1
+               g11 = g22 = g33 =     1,   g44 =        , gµ n = 0, fü µ 6= n .
+                                                    c2
+Ist ein Gravitationsfeld vorhanden, welches genügend schwach ist, d. h. unterscheiden
+sich die gµ n und gµ n von den soeben angegebenen Werten nur unendlich wenig, so
+erhält man an Stelle des Ausdrucks (a) unter Vernachlässigung der Glieder vom zweiten
+Grad
+                                                                     !
+                          ∂ 2 gµ n   ∂ 2 gµ n   ∂ 2 gµ n  1 ∂ 2 gµ n
+                                   +          +               ·        .
+                           ∂ x12      ∂ x22      ∂ x32    c 2 ∂ x42
+Ist das Feld ein statisches und nur g44 variabel, so kommen wir also auf den Fall der
+Newton’schen Gravitationstheorie, falls wir den gebildeten Ausdruck bis auf eine Kon-
+stante für die Größe Gµ n setzen.
+Man könnte demnach denken, es müsse der Ausdruck (a) bis auf einen konstanten
+Faktor bereits die gesuchte Verallgemeinerung von Dj sein. Dies wäre aber ein Irrtum;
+denn es könnten neben jenem Ausdruck noch solche Terme in einer derartigen Ver-
+allgemeinerung auftreten, die selbst Tensoren sind und bei Durchführung der eben
+angeführten Vernachlässigungen verschwinden. Es tritt dies immer dann ein, wenn
+zwei erste Ableitungen der gµ n bzw. gµ n miteinander multipliziert erscheinen. So ist z. B.
+
+
+
+                                                                                         14
+1 Physikalischer Teil
+
+
+
+                                            ∂ g a b ∂ ga b
+                                       Â ∂ xµ · ∂ xn
+                                       ab
+
+ein kovarianter Tensor zweiten Ranges (gegenüber linearen Transformationen); derselbe
+wird unendlich klein zweiter Ordnung, wenn die Größen ga b und ga b von Konstanten
+nur um Unendlich-Kleine erster Ordnung abweichen. Wir müssen daher zulassen, dass
+in Gµ n neben (a) noch andere Terme auftreten, die vorläufig nur die Bedingung erfüllen
+müssen, dass sie zusammen linearen Transformationen gegenüber Tensorcharakter be-
+sitzen müssen.
+Zur Auffindung dieser Terme dient uns der Impulsenergiesatz. Damit die benutzte
+Methode klar hervortritt, will ich sie zunächst an einem allgemein bekannten Beispiel
+anwenden.
+In der Elektrostatik ist ∂ xn $ die n te Komponente des pro Volumeneinheit auf die Mate-
+                            ∂j
+
+rie übertragenen Impulses, falls j das elektrostatische Potential, $ die elektrische Dichte
+bedeutet. Es ist eine Differentialgleichung für j gesucht, derart, dass der Impulssatz
+stets erfüllt ist. Es ist wohlbekannt, dass die Gleichung
+
+                                           ∂2 j
+                                         Â ∂ x2 = $
+                                         n    n
+
+die Aufgabe löst. Dass der Impulssatz erfüllt ist, geht hervor aus der Identität
+           ✓          ◆                ✓       ◆ !                   ✓             ◆
+       ∂      ∂j ∂j         ∂     1       ∂j 2          ∂j      ∂2 j        ∂j
+   Â ∂ xµ · ∂ xn ∂ xµ      ∂ xn
+                                ·
+                                  2 Â    ∂ xµ
+                                                     =
+                                                        ∂ xn Â
+                                                            ·      2
+                                                                       =         ·$ .
+    µ                                µ                        µ ∂ xµ       ∂ xn
+
+Wenn also der Impulssatz erfüllt ist, muss für jedes n eine identische Gleichung von
+                                                           ∂j
+folgendem Bau existieren: Auf der rechten Seite steht ∂ xn multipliziert mit der linken
+Seite der Differentialgleichung ,auf der linken Seite der Identität steht eine Summe von
+Differentialquotienten.
+Wäre die Differentialgleichung für j noch nicht bekannt, so ließe sich das Problem von
+deren Auffindung auf dasjenige der Auffindung jener identischen Gleichung zurückfüh-
+ren. Es ist nun für uns die Erkenntnis wesentlich, dass jene Identität sich ableiten lässt,
+wenn einer der in ihr auftretenden Terme bekannt ist. Man hat nichts weiteres zu tun,
+als die Regel von der Differentiation eines Produktes in den Formen
+
+                                 ∂          ∂u      ∂v
+                                     (uv) =      v+      u
+                                ∂ xn        ∂ xn    ∂ xn
+und
+                                    ∂v      ∂                ∂u
+                                u        =      (uv)              v
+                                    ∂ xn   ∂ xn              ∂ xn
+
+
+
+
+                                                                                        15
+1 Physikalischer Teil
+
+
+wiederholt anzuwenden und schließlich die Glieder, welche Differentialquotienten sind,
+auf die linke Seite, die übrigen auf die rechte Seite zu stellen. Geht man z. B. von dem
+ersten Glied der obigen Identität aus, so erhält man der Reihe nach
+
+                       ✓               ◆
+                 ∂         ∂j ∂j                 ∂ j ∂2 j         ∂j       ∂2 j
+             Â ∂ xµ        ∂ xn ∂ xµ
+                                           = Â       ·    2
+                                                            + Â ∂ xµ ∂ xn ∂ xµ
+                                                                       ·
+             µ                               µ ∂ xn ∂ xµ      µ
+                                                                     (        ✓      ◆ )
+                                             ∂j         2
+                                                       ∂ j     ∂       1        ∂j 2
+                                             ∂ xn Â                    2 Â
+                                           =      ·       2
+                                                            +      ·     ·               ,
+                                                    µ ∂ xµ    ∂ xn          µ   ∂ xµ
+
+woraus durch Anordnen die obige Identität hervorgeht.
+Wir wenden uns nun unserem Problem wieder zu. Aus Gleichung (1.10) geht hervor,
+dass
+                   1     p       ∂ gµ n
+                     ·Â      g·         Qµ n ,  (s = 1, 2, 3, 4)
+                   2 µn          ∂ xs
+
+der pro Volumeneinheit auf die Materie vom Gravitationsfeld übertragene Impuls (bzw.
+Energie) ist. Damit der Energie-Impulssatz erfüllt sei, müssen die Differentialausdrücke
+Gµ n der Fundamentalgrößen gµ n , welche in die Gravitationsgleichungen
+
+                                                k · Qµ n = Gµ n
+eingehen, so gewählt werden, dass
+
+                                            1    p    ∂ gµ n
+                                              ·Â   g·        Gµ n
+                                           2k µn      ∂ xs
+
+sich derart umformen lässt, dass er als Summe von Differentialquotienten erscheint.
+Es ist andererseits bekannt, dass in dem für Gµ n zu suchenden Ausdruck der Term (a)
+erscheint. Die gesuchte identische Gleichung ist also von folgender Gestalt:
+
+
+          Summe von Differentialquotienten
+                           (        ✓            ◆
+          1    p    ∂ gµ n      ∂         ∂ gµ n
+         = Â     g·          Â ∂ x a ga b ∂ x b
+          2 µn      ∂ xs     ab
+
+         + weitere Glieder, die bei Bildung der ersten Annäherung wegfallen.}
+
+Hierdurch ist die gesuchte Identität eindeutig bestimmt; bildet man sie nach dem ange-
+deuteten Verfahren 15 , so erhält man:
+
+15   Vgl. Kapitel 2, Abschnitt 2.5, Unterabschnitt 2.5.3
+
+
+
+                                                                                             16
+1 Physikalischer Teil
+
+
+
+                 ✓                           ◆                      ✓                               ◆
+            ∂        p        ∂ gt $ ∂ g t $       1            ∂     p              ∂ gt $ ∂ g t $
+        Â ∂ xa      g · ga b         ·
+                               ∂ x b ∂ xs          2 aÂ
+                                                     ·
+                                                              ∂ xs
+                                                                            g · ga b
+                                                                                      ∂ xa ∂ x b
+       abt$                                             bt$
+                      (                     ✓                        ◆
+      p      ∂ gµ n              1      ∂          p         ∂ gµ n                         ∂ gµ t ∂ gn $
+  =Â     g·         · Âp              ·       ga b       g·                Â     ga b g t $
+   µn        ∂ xs        ab
+                                    g ∂ xa                    ∂ xb        abt$
+                                                                                             ∂ xa ∂ x b
+                                                                             )
+      1                 ∂ g t $ ∂ gt $ 1                      ∂ g t $ ∂ gt $
+   + · Â ga µ g b n
+                                          4 aÂ
+                                            ·       gµ n ga b                   .
+      2 abt$            ∂ xa ∂ x b             bt$
+                                                               ∂ xa ∂ x b
+                                                                                                      (1.12)
+
+Der in der geschweiften Klammer der rechten Seite stehende Ausdruck Gµ n ist demnach
+der von uns gesuchte Tensor, der in die Gravitationsgleichungen
+
+                                                k Qµ n = Gµ n
+eintritt. Um diese Gleichungen besser überblicken zu können, führen wir folgende Ab-
+kürzungen ein:
+                               ✓                                                  ◆
+                                        ∂ g t $ ∂ gt $ 1           ∂ g t $ ∂ gt $
+              2 k · Jµ n = Â ga µ g b n                  gµ n ga b                  . (1.13)
+                          abt$
+                                        ∂ xa ∂ x b     2           ∂ xa ∂ x b
+
+Jµ n sei als „kontravarianter Spannungs-Energietensor des Gravitationsfeldes“ bezeich-
+net. Den zu ihm reziproken kovarianten Tensor bezeichnen wir mit tµ n ; es ist also
+                                    ✓                                            ◆
+                                      ∂ g t $ ∂ gt $ 1            ∂ g t $ ∂ gt $
+                   2 k · tµ n = Â                      g µ n ga b                  . (1.14)
+                               abt$
+                                      ∂ xµ ∂ xn      2            ∂ xa ∂ x b
+
+Ebenfalls zur Abkürzung führen wir folgende Bezeichnungen ein für Differentialope-
+rationen, ausgeführt an den Fundamentaltensoren g bzw. g:
+                             ✓                  ◆
+                    1     ∂         p    ∂ gµ n                   ∂ gµ t ∂ gn $
+     Dµ n (g) = Â p     ·      ga b   g·           Â   ga b g t $               , (1.15)
+                ab
+                      g ∂ xa              ∂ xb    abt$
+                                                                   ∂ xa ∂ x b
+
+bzw.
+                                     ✓                          ◆
+                         1    ∂                 p      ∂ gµ n                   ∂ gµ t ∂ gn $
+       Dµ n ( g ) = Â p   ·              ga b       g·              Â ga b gt $ ∂ x a ∂ x b .         (1.16)
+                    ab
+                        g   ∂ xa                       ∂ xb         abt$
+
+Jeder dieser Operatoren liefert wieder einen Tensor der gleichen Art (bezüglich linearer
+Transformationen).
+Bei Verwendung dieser Abkürzungen nimmt die Identität (1.12) die Form an:
+
+
+
+
+                                                                                                            17
+1 Physikalischer Teil
+
+
+
+          ∂   p                             1    p    ∂ gµ n
+     Â ∂ xn          g · g s µ · k Jµ n =     Â
+                                            2 µn
+                                                   g·
+                                                      ∂ xs
+                                                             ·           D µ n ( g ) + k Jµ n ,   (1.12a)
+     µn
+
+oder auch
+
+          ∂   p                             1    p    ∂ gµ n
+     Â ∂ xn          g · gµ n · k t µ s =     Â
+                                            2 µn
+                                                   g·
+                                                       ∂ xs
+                                                             ·           Dµ n ( g )   k tµ n .    (1.12b)
+     µn
+
+Schreiben wir die Erhaltungsgleichung (1.10) der Materie und die Erhaltungsgleichung
+(1.12a) für das Gravitationsfeld in der Form
+
+                      ∂      p                           1    p    ∂ gµ n
+               Â ∂ xn            g · gs µ · Q µ n          Â
+                                                         2 µn
+                                                                g·
+                                                                   ∂ xs
+                                                                          · Qµ n = 0               (1.10)
+                µn
+
+
+                            ∂    p                          1    p    ∂ gµ n
+                      Â ∂ xn          g · g s µ · Jµ n        Â
+                                                            2 µn
+                                                                   g·
+                                                                      ∂ xµ
+                                                                             · Jµ n
+                      µn
+                                                                                                  (1.12c)
+                            1    p    ∂ gµ n
+                  =           Â
+                           2k µn
+                                   g·
+                                      ∂ xs
+                                             · Dµ n (g) ,
+
+so erkennt man, dass der Spannungs-Energie-Tensor Jµ n des Gravitationsfeldes in den
+Erhaltungssatz für das Gravitationsfeld genau ebenso eintritt, wie der Tensor Qµ n des
+materiellen Vorganges in den Erhaltungssatz für diesen Vorgang, ein bemerkenswerter
+Umstand bei der Verschiedenheit der Ableitungen beider Sätze.
+Aus der Gleichung (1.12a) folgt als Ausdruck für den Differentialtensor, der in die Gravi-
+tationsgleichungen eingeht
+
+                                     Gµ n = Dµ n (g)        k · Jµ n .                             (1.17)
+Die Gravitationsgleichungen (1.11) lauten also
+
+                                   D µ n ( g ) = k · Q µ n + Jµ n .                                (1.18)
+Diese Gleichungen erfüllen eine Forderung, die unseres Erachtens an eine Relativi-
+tätstheorie der Gravitation notwendig gestellt werden muss; sie zeigen nämlich, dass
+der Tensor Jµ n des Gravitationsfeldes in gleicher Weise felderregend auftritt, wie der
+Tensor Qµ n der materiellen Vorgänge. Eine Ausnahmestellung der Gravitationsenergie
+gegenüber allen anderen Energiearten würde ja zu unhaltbaren Konsequenzen führen.
+Durch Addition der Gleichungen (1.10) und (1.12a) findet man mit Rücksicht auf die
+Gleichung (1.18)
+                            ∂    p
+                       Â ∂ xn ·      g · g s µ Q µ n + Jµ n = 0 .                (1.19)
+                       µn
+
+
+
+
+                                                                                                      18
+1 Physikalischer Teil
+
+
+Hieraus ersieht man, dass für Materie und Gravitationsfeld zusammen die Erhaltungs-
+sätze gelten.
+Bei der bisher gegebenen Darstellung haben wir die kontravarianten Tensoren bevorzugt,
+weil sich der kontravariante Spannungs-Energietensor der Strömung inkohärenter Mas-
+sen in besonders einfacher Weise ausdrücken lässt. Indessen können wir die gewonnenen
+Fundamentalbeziehungen ebenso einfach unter Benutzung kovarianter Tensoren aus-
+drücken. Statt Qµ n haben wir dann Tµ n = Âa b gµ a gn b Qa b als Spannungs-Energietensor
+des materiellen Vorganges zugrunde zu legen. Statt Gleichung (1.10) erhalten wir durch
+gliedweise Umformung
+
+                      ∂    p                         1    p    ∂ gµ n
+               Â ∂ xn ·            g · gµ n Tµ s +     Â
+                                                     2 µn
+                                                            g·
+                                                                ∂ xs
+                                                                      · Tµ n = 0 .   (1.20)
+               µn
+
+Aus dieser Gleichung und (1.16) folgt, dass die Gleichungen des Gravitationsfeldes auch
+in der Form
+
+                                     Dµ n ( g) = k · tµ n + Tµ n                     (1.21)
+geschrieben werden können, welche Gleichungen auch direkt aus (1.18) abgeleitet wer-
+den können. Analog (1.19) besteht die Beziehung
+
+                               ∂       p
+                          Â ∂ xn ·          g · gµ n ( Ts n + ts n ) = 0 .           (1.22)
+                          n
+
+
+1.7 Einfluss des Gravitationsfeldes auf physikalische
+    Vorgänge, speziell auf die elektromagnetischen Vorgänge
+Weil bei jeglichem physikalischen Vorgang Impuls und Energie eine Rolle spielen, diese
+Letzteren aber ihrerseits das Gravitationsfeld bestimmen und von ihm beeinflusst wer-
+den, müssen die das Schwerefeld bestimmenden Größen gµ n in allen physikalischen
+Gleichungssystemen auftreten. So haben wir gesehen, dass die Bewegung des materiel-
+len Punktes durch die Gleichung
+                                       ⇢Z
+                                     d     ds = 0
+
+bestimmt ist, wobei
+                                      ds 2 = Â gµ n dxµ dxn .
+                                             µn
+
+ds ist eine Invariante beliebigen Substitutionen gegenüber. Die gesuchten Gleichungen,
+welche den Ablauf irgend eines physikalischen Vorganges bestimmen, müssen nun
+so gebaut sein, dass die Invarianz von ds die Kovarianz des betreffenden Gleichungs-
+
+
+
+                                                                                        19
+1 Physikalischer Teil
+
+
+systems zur Folge hat. Bei der Verfolgung dieser allgemeinen Aufgaben stoßen wir
+aber zunächst auf eine prinzipielle Schwierigkeit. Wir wissen nicht, bezüglich welcher
+Gruppe von Transformationen die gesuchten Gleichungen kovariant sein müssen. Am
+natürlichsten erscheint es zunächst, zu verlangen, dass die Gleichungssysteme beliebi-
+gen Transformationen gegenüber kovariant sein sollen. Dem steht aber entgegen, dass
+die von uns aufgestellten Gleichungen des Gravitationsfeldes diese Eigenschaft nicht
+besitzen. Wir haben für die Gravitationsgleichungen nur beweisen können, dass sie belie-
+bigen linearen Transformationen gegenüber kovariant sind; wir wissen aber nicht, ob es
+eine allgemeine Transformationsgruppe gibt, der gegenüber die Gleichungen kovariant
+sind. Die Frage nach der Existenz einer derartigen Gruppe für das Gleichungssystem
+(1.18) bzw. (1.21) ist die wichtigste, welche sich an die hier gegebenen Ausführungen
+anknüpft. Jedenfalls sind wir bei dem gegenwärtigen Stand der Theorie nicht berechtigt,
+die Kovarianz physikalischer Gleichungen beliebigen Substitutionen gegenüber zu for-
+dern.
+Anderseits aber haben wir gesehen, dass sich eine Energie-Impuls-Bilanzgleichung
+für materielle Vorgänge hat aufstellen lassen (Abschnitt 1.5, Gleichung (1.10)), wel-
+che beliebige Transformationen gestattet. Es scheint deshalb doch natürlich, wenn wir
+voraussetzen, dass alle physikalischen Gleichungssysteme mit Ausschluss der Gravitati-
+onsgleichungen so zu formulieren sind, dass sie beliebigen Substitutionen gegenüber
+kovariant sind. Die diesbezügliche Ausnahmestellung der Gravitationsgleichungen
+gegenüber allen anderen Systemen hängt nach meiner Meinung damit zusammen, dass
+nur erstere zweite Ableitungen der Komponenten des Fundamentaltensors enthalten
+dürften.
+Die Aufstellung derartiger Gleichungssysteme erfordert die Hilfsmittel der verallgemei-
+nerten Vektoranalysis, wie sie im Kapitel 2 dargestellt ist.
+Wir beschränken uns hier darauf, anzugeben, wie man auf diesem Weg die elektroma-
+gnetischen Feldgleichungen für das Vakuum gewinnt 16 . Wir gehen davon aus, dass die
+elektrische Ladung als etwas Unveränderliches anzusehen ist. Ein unendlich kleiner,
+beliebig bewegter Körper habe die Ladung e und für einen mitbewegten Körper das Vo-
+                                              e
+lumen dV0 (Ruhvolumen). Wir definieren dV       0
+                                                  = $0 als die wahre Dichte der Elektrizität;
+diese ist ihrer Definition nach ein Skalar. Es ist daher
+
+                                   dxn
+                                      $0   (n = 1, 2, 3, 4)
+                                   ds
+ein kontravarianter Vierervektor, den wir umformen, indem wir die Dichte $ der Elektri-
+zität, auf das Koordinatensystem bezogen, durch die Gleichung
+
+                                            $0 dV0 = $ dV
+
+
+16   Vgl. hierzu auch die auf Seite 26 zitierte Abhandlung von Kottler, Abschnitt 1.4.
+
+
+
+                                                                                          20
+1 Physikalischer Teil
+
+
+definieren. Unter Benutzung der Gleichung
+                                                        p
+                                    dV0 ds =                g · dV · dt
+des Abschnitts 1.5 erhält man
+
+                                            dxn    1    dxn
+                                       $0       =p    $     ,
+                                            ds       g dt
+d. h. den kontravarianten Vektor der elektrischen Strömung.
+Das elektromagnetische Feld führen wir zurück auf einen speziellen, kontravarianten
+Tensor zweiten Ranges jµ n (einen Sechservektor) und bilden den „dualen“ kontrava-
+rianten Tensor zweiten Ranges j?µ n nach der Methode, die im Kapitel 2, Abschnitt 2.4,
+auseinandergesetzt ist (Formel (2.42)). Die Divergenz eines speziellen kontravarianten
+Tensors zweiten Ranges ist nach Formel (2.40) des Kapitels 2, Abschnitt 2.4
+
+                                   1                ∂       p
+                                       g Â ∂ xn
+                              p                 ·               g · jµ n .
+                                            n
+
+Als Verallgemeinerung der Maxwell-Lorentz’schen Feldgleichungen setzen wir die Glei-
+chungen an
+
+                                    ∂           p                      dxµ
+                             Â ∂ xn ·                   g · jµ n = $
+                                                                        dt
+                                                                           ,                   (1.23)
+                             n
+
+                                     ∂ ⇣p          ⌘
+                                  Â ∂ xn · g · j ?
+                                                 µn = 0 ,                                      (1.24)
+                                  n
+
+deren Kovarianz demnach evident ist. Setzen wir
+
+            p                       p                              p
+                 g · j23 = Hx ,              g · j31 = Hy ,               g · j12 = Hz ;
+            p                           p                                 p
+                 g · j14 =   Ex ,               g · j24 =       Ey ,          g · j34 = Ez ,
+
+und
+
+                                                    dxµ
+                                                $       = uµ ,
+                                                     dt
+
+
+
+
+                                                                                                  21
+1 Physikalischer Teil
+
+
+so nimmt das Gleichungssystem (1.23) in ausführlicher Schreibweise die Form an
+
+
+                                ∂ Hz      ∂ Hy       ∂ Hx
+                                                          = ux
+                                 ∂y        ∂z         ∂t
+                                ... ... ... ... ... ...
+                                ... ... ... ... ... ...
+                                ∂ Ex   ∂ Ey   ∂ Ez
+                                     +      +      = $,
+                                 ∂x     ∂y     ∂z
+
+
+welche Gleichungen bis auf die Wahl der Einheiten mit dem ersten Maxwell’schen
+System übereinstimmen. Für die Bildung des zweiten Systems ist zunächst zu beachten,
+dass zu den Komponenten
+
+                               H x , Hy , Hz ,   Ex ,    Ey ,   Ez
+von                                      p
+                                                 g · jµ n
+die Komponenten
+                                 Ex ,    Ey ,     Ez , H x , Hy , Hz
+der Ergänzung f µ n gehören (Kapitel 2, Abschnitt 1.4, Formeln (2.41a)). Für den Fall des
+Fehlens des Gravitationsfeldes ergibt sich hieraus das zweite System, d. h. Gleichung
+(1.24) in der Form
+
+
+                             ∂ Ez   ∂ Ey   1 ∂ Hx
+                                  +               =0
+                              ∂x     ∂z   c2 ∂ t
+                          ... ... ... ... ... ... ...
+                          ... ... ... ... ... ... ...
+                             1 ∂ Hx    1 ∂ Hy    1 ∂ Hz
+                              2         2
+                                                        = 0.
+                             c ∂x     c ∂t      c2 ∂ z
+Damit ist erwiesen, dass die aufgestellten Gleichungen wirklich eine Verallgemeinerung
+derjenigen der gewöhnlichen Relativitätstheorie bilden.
+
+
+
+
+                                                                                      22
+1 Physikalischer Teil
+
+
+1.8 Kann das Gravitationsfeld auf einen Skalar
+    zurückgeführt werden?
+Bei der unleugbaren Kompliziertheit der hier vertretenen Theorie der Gravitation müs-
+sen wir uns ernstlich fragen, ob nicht die bisher ausschließlich vertretene Auffassung,
+nach welcher das Gravitationsfeld auf einen Skalar F zurückgeführt wird, die einzig
+nahe liegende und berechtigte sei. Ich will kurz darlegen, warum wir diese Frage vernei-
+nen zu müssen glauben.
+Es bietet sich bei Charakterisierung des Gravitationsfeldes durch einen Skalar ein Weg
+dar, welcher dem im Vorhergehenden eingeschlagenen ganz analog ist. Man setzt als
+Bewegungsgleichung des materiellen Punktes in Hamilton’scher Form an
+                                      ⇢Z
+                                    d     F ds = 0 ,
+
+wobei ds das vierdimensionale Linienelement der gewöhnlichen Relativitätstheorie und
+F ein Skalar ist, und geht dann ganz analog vor wie im Vorhergehenden, ohne die
+gewöhnliche Relativitätstheorie verlassen zu müssen.
+Auch hier ist der materielle Vorgang beliebiger Art durch einen Spannungs-Energie-
+Tensor Tµ n charakterisiert. Aber es ist bei dieser Auffassung ein Skalar maßgebend für
+die Wechselwirkung zwischen Gravitationsfeld und materiellem Vorgang. Dieser Skalar
+kann, worauf mich Herr Laue aufmerksam machte, nur
+
+                                                Â Tµ µ = P
+                                                 µ
+
+sein, den ich als den „Laue’schen Skalar“ bezeichnen will 17 . Dann kann man dem Satz
+von der Äquivalenz der trägen und der schweren Masse auch hier bis zu einem ge-
+wissen Grad gerecht werden. Herr Laue wies mich nämlich darauf hin, dass für ein
+abgeschlossenes System
+                                           Z            Z
+                                               P dV =       T44 dt
+
+ist. Hieraus ersieht man, dass für die Schwere eines abgeschlossenen Systems auch
+nach dieser Auffassung seine Gesamtenergie maßgebend ist. Die Schwere nicht abge-
+schlossener Systeme würde aber von den orthogonalen Spannungen T11 usw. abhängen,
+denen das System unterworfen ist. Daraus entstehen Konsequenzen, die mir unannehm-
+bar erscheinen, wie an dem Beispiel der Hohlraumstrahlung gezeigt werden soll.
+Für die Strahlung im Vakuum verschwindet bekanntlich der Skalar P. Ist die Strahlung
+in einem masselosen spiegelnden Kasten eingeschlossen, so erfahren deren Wände
+Zugspannungen, die bewirken, dass dem System, -als Ganzes genommen- eine schwere
+17   Vgl. Kapitel 2, Abschnitt 1.2, letzte Formel.
+
+
+
+                                                                                     23
+1 Physikalischer Teil
+
+        R
+Masse       P dt zukommt, die der Energie E der Strahlung entspricht.
+
+
+
+
+                                                                        24
+1 Physikalischer Teil
+
+
+Statt nun aber die Strahlung in einen Hohlkasten einzuschließen, denke ich mir dieselbe
+begrenzt
+
+
+                             1. durch die spiegelnden Wände eines fest angeordneten
+                                Schachtes S,
+
+                              2. durch zwei vertikal verschiebbare spiegelnde Wände
+                                 W1 und W2 , welche durch einen Stab fest miteinander
+                                 verbunden sind.
+                                                                     R
+                           In diesem Fall beträgt die schwere Masse P dt des bewegli-
+                           chen Systems nur den dritten Teil des Wertes, der bei einem als
+                           Ganzes beweglichen Kasten auftritt. Man würde also zum Em-
+                           porheben der Strahlung entgegen einem Schwerefeld nur den
+                           dritten Teil der Arbeit aufwenden müssen als in dem vorhin
+                           betrachteten Fall, dass die Strahlung in einem Kasten einge-
+schlossen ist. Dies erscheint mir unannehmbar. Ich muss freilich zugeben, dass für mich
+das wirksamste Argument dafür, dass eine derartige Theorie zu verwerfen sei, auf der
+Überzeugung beruht, dass die Relativität nicht nur orthogonalen linearen Substitutionen
+gegenüber besteht, sondern einer viel weiteren Substitutionsgruppe gegenüber. Aber
+wir sind schon deshalb nicht berechtigt, dieses Argument geltend zu machen, weil wir
+nicht imstande waren, die (allgemeinste) Substitutionsgruppe ausfindig zu machen,
+welche zu unseren Gravitationsgleichungen gehört.
+
+
+
+
+                                                                                       25
+2 Mathematischer Teil
+
+Von Marcel Grossmann.
+
+
+2.1 Einleitung
+Die mathematischen Hilfsmittel für die Entwicklung der Vektoranalysis eines Gravitati-
+onsfeldes, das durch die Invarianz des Linienelementes
+
+                                        ds 2 = Â gµ n dxµ dxn
+                                                 µn
+
+
+charakterisiert ist, gehen zurück auf die fundamentale Abhandlung von Christoffel 1
+über die Transformation der quadratischen Differentialformen. Ricci und Levi-Cività 2
+haben, ausgehend von den Christoffel’schen Resultaten, ihre Methoden der absoluten, d.
+h. vom Koordinatensystem unabhängigen Differentialrechnung entwickelt, die gestatten,
+den Differentialgleichungen der mathematischen Physik eine invariante Form zu geben.
+Da aber die Vektoranalysis des auf beliebige krummlinige Koordinaten bezogenen eu-
+klidischen Raumes formal identisch ist mit der Vektoranalysis einer beliebigen, durch
+ihr Linienelement gegebenen Mannigfaltigkeit, so bietet es keine Schwierigkeiten, die
+vektoranalytischen Begriffsbildungen, wie sie in den letzten Jahren von Minkowski,
+Sommerfeld, Laue u. a. für die Relativitätstheorie entwickelt worden sind, auszudehnen
+auf die vorstehende allgemeine Theorie von Einstein.
+Die allgemeine Vektoranalysis, die man so erhält, erweist sich bei einiger Übung als
+ebenso einfach zu handhaben, wie die spezielle des drei- oder vierdimensionalen eukli-
+dischen Raumes; ja die größere Allgemeinheit ihrer Begriffsbildungen verleiht ihr eine
+Übersichtlichkeit, die dem Spezialfall häufig genug abgeht.
+Die Theorie der speziellen Tensoren (Abschnitt 1.4) ist in einer während des Entstehens
+dieser Arbeit erschienenen Abhandlung von Kottler 3 vollständig behandelt worden
+und zwar, was im allgemeinen Fall nicht möglich ist, auf Grund der Theorie der Inte-
+
+1   Christoffel, Über die Transformation der homogenen Differentialausdrücke zweiten Grades, J. f. Math.
+    70 (1869), S. 46.
+2   Ricci et Levi-Cività, Méthodes de calcul difféerentiel absolu et leurs applications, Math. Ann. 54 (1901),
+    S. 125.
+3   Kottler, Über die Raumzeitlinien der Minkowskischen Welt, Wien. Ber. 121 (1912).
+
+
+
+                                                                                                          26
+2 Mathematischer Teil
+
+
+gralformen.
+Da sich an die Gravitationstheorie von Einstein, insbesondere aber an das Problem der
+Differentialgleichungen des Gravitationsfeldes, eingehendere mathematische Untersu-
+chungen werden knüpfen müssen, mag eine systematische Darstellung der allgemeinen
+Vektoranalysis am Platze sein. Dabei habe ich mit Absicht geometrische Hilfsmittel
+beiseite gelassen, da sie meines Erachtens wenig zur Veranschaulichung der Begriffsbil-
+dungen der Vektoranalysis beitragen.
+
+
+
+2.2 Allgemeine Tensoren
+Es sei
+
+                                      ds 2 = Â gµ n dxµ dxn                        (2.1)
+                                                  µn
+
+das Quadrat des Linienelementes, welches als invariantes Maß des Abstandes zweier
+unendlich-benachbarter Raum-Zeitpunkte betrachtet wird. Die folgenden Entwicklun-
+gen sind, soweit keine andere Bemerkung gemacht wird, von der Anzahl der Variablen
+unabhängig; diese möge mit n bezeichnet sein.
+Bei einer Transformation
+
+                        xi = xi ( x10 , x20 , . . . xn0 )   (i = 1, 2, . . . n)    (2.2)
+der Variablen, oder einer Transformation
+
+
+                                             ∂ xi
+                               dxi = Â           0 dxk = Â pik dxk
+                                                     0           0
+                                           k
+                                             ∂ x k       k
+                                                                                   (2.3)
+                                           ∂ x0
+                               dxi0 =    Â ∂ xki dxk = Â pki dxk
+                                         k             k
+
+ihrer Differentiale, transformieren sich die Koeffizienten des Linienelementes gemäß der
+Formeln
+
+                                       gr0 s = Â pµ r pn s gµ n .                  (2.4)
+                                                 µn
+
+Es sei g die Diskriminante der Differentialform (2.1), d. h. die Determinante
+
+                                               g = gµ n .
+
+
+
+
+                                                                                     27
+2 Mathematischer Teil
+
+
+Ist gµ n die durch die Diskriminante dividierte („normierte“), dem Element gµ n adjun-
+gierte Unterdeterminante von g, so transformieren sich diese Größen gµ n nach den
+Formeln
+
+                                                            gr0 s = Â pµ r pn s gµ n .                                                      (2.5)
+                                                                         µn
+
+Wir definieren nun:
+
+
+     I Der Inbegriff eines Systems von Funktionen Ti1 i2 ... il der Variablen x heiße ein
+       kovarianter Tensor vom Rang l, wenn diese Größen sich transformieren gemäß
+       den Formeln
+
+                                           Tr01 r2 ... rl =         Â pi r pi r . . . pi r · Ti i ... i .
+                                                                               1 1   2 2        l l       1 2    l
+                                                                                                                                            (2.6)
+                                                                i1 i2 ... il
+
+    II Der Inbegriff eines Systems von Funktionen Qi1 i2 ... il der Variablen x heiße ein kon-
+       travarianter Tensor vom Rang l, wenn diese Größen sich transformieren gemäß
+       den Formeln
+
+                                      Qr0 1 r2 ... rl =           Â pi r pi r . . . pi r · Qi i ... i .4
+                                                                               1 1   2 2        l l        1 2    l
+                                                                                                                                            (2.7)
+                                                               i1 i2 ... il
+
+    III Der Inbegriff eines Systems von Funktionen Ti1 i2 ... iµ /k1 k2 ... kn der Variablen x heiße
+        ein gemischter Tensor, kovariant vom Rang µ, kontravariant vom Rang n, wenn
+        diese Größen sich transformieren nach den Formeln
+
+         Tr0 1 r2 ... rµ /s1 s2 ... sn =       Â           pi1 r1 pi2 r2 . . . piµ rµ · pk1 s1 pk2 s2 . . . pkn sn · Ti1 i2 ... iµ /k1 k2 ... kn .
+                                            i1 i2 ... iµ
+                                           k1 k2 ... k n
+                                                                                                                                            (2.8)
+Aus diesen Definitionen und den Gleichungen (2.4) und (2.5) folgt: Die Größen gµ n
+bilden einen kovarianten, die Größen gµ n einen kontravarianten Tensor zweiten Ranges,
+die Fundamentaltensoren des Gravitationsfeldes im Fall n = 4.
+Die Größen dxi bilden nach Gleichung (2.3) einen kontravarianten Tensor ersten Ranges.
+Tensoren ersten Ranges nennt man auch Vektoren erster Art oder Vierervektoren bei
+4    Unsere kovarianten (kontravarianten) Tensoren vom Rang l sind also identisch mit den „kovarianten
+     (kontravarianten) Systemen l ter Ordnung“ von Ricci und Levi-Cività und werden von diesen Auto-
+     ren bezeichnet mit Xr1 r2 ... rl bzw. X r1 r2 ... rl . So viele Vorteile diese letztere Bezeichnung auch bietet,
+     so haben uns doch Komplikationen in zusammengesetzteren Gleichungen gezwungen, die obigen
+     Bezeichnungen zu wählen, also kovariante Tensoren mit lateinischen, kontravariante mit griechischen,
+     gemischte mit deutschen Buchstaben zu bezeichnen. Kovariante und kontravariante Tensoren sind
+     besondere Fälle der gemischten Tensoren.
+
+
+
+                                                                                                                                                28
+2 Mathematischer Teil
+
+
+n = 4.
+Unmittelbar aus der Definition der Tensoren ergeben sich die folgenden algebraischen
+Tensoroperationen:
+  1. Die Summe zweier gleichartiger Tensoren vom Rang l ist wieder ein gleichartiger
+     Tensor vom Rang l, dessen Komponenten durch Addition der entsprechenden
+     Komponenten beider Tensoren entstehen.
+  2. Das äußere Produkt zweier kovarianter (kontravarianter) Tensoren vom Rang
+     l bzw. µ ist ein kovarianter (kontravarianter) Tensor vom Rang l + µ mit den
+     Komponenten
+
+
+                                          Ti1 i2 ... il k1 k2 ... kµ = Ai1 i2 ... il · Bk1 k2 ... kµ ,                         (2.9)
+                               bzw.
+                                          Qi1 i2 ... il k1 k2 ... kµ = Fi1 i2 ... il · Yk1 k2 ... kµ .                        (2.90 )
+
+  3. Als inneres Produkt zweier Tensoren bezeichnen wir
+
+       a) den kovarianten Tensor
+
+                                    Ti1 i2 ... il =       Â            Fk1 k2 ... kµ · Ai1 i2 ... il k1 k2 ... kµ ,           (2.10)
+                                                      k1 k2 ... k µ
+
+       b) den kontravarianten Tensor
+
+                                    Qi1 i2 ... il =        Â           Ak1 k2 ... kµ · Fi1 i2 ... il k1 k2 ... kµ ,           (2.11)
+                                                       k1 k2 ... k µ
+
+       c) den gemischten Tensor
+
+                Tr1 r2 ... rµ /s1 s2 ... sn =         Â           Ak1 k2 ... kl r1 r2 ... rµ · Fk1 k2 ... kl s1 s2 ... sn ,   (2.12)
+                                                  k1 k2 ... k l
+
+     oder ganz allgemein, die drei Fälle a) bis c) mit enthaltend
+
+
+                    Tr1 r2 ... rµ u1 u2 ... ua /s1 s2 ... sn v1 v2 ... vb
+                =       Â           Ar1 r2 ... rµ /k1 k2 ... kl v1 v2 ... vb · Bk1 k2 ... kl u1 u2 ... ua /s1 s2 ... sn .
+                    k1 k2 ... k l
+
+     Die der gewöhnlichen Vektoranalysis entnommenen Bezeichnungen „äußeres und
+     inneres Produkt“ rechtfertigen sich, weil jene Operationen sich letzten Endes als
+
+
+
+                                                                                                                                 29
+2 Mathematischer Teil
+
+
+     besondere Fälle der hier betrachteten ergeben.
+     Ist in den Fällen a) oder b) der Rang l gleich Null, so ist das innere Produkt ein
+     Skalar.
+
+  4. Reziprozität eines kovarianten und eines kontravarianten Tensors. Aus einem
+     kovarianten Tensor vom Rang l bildet man den reziproken kontravarianten Ten-
+     sor vom Rang l durch l-fache innere Multiplikation mit dem kontravarianten
+     Fundamentaltensor:
+
+                        Qi1 i2 ... il =        Â           gi1 k1 gi2 k2 . . . gil kl · Tk1 k2 ... kl ,   (2.13)
+                                           k1 k2 ... k l
+
+     woraus durch Auflösung
+
+                         Ti1 i2 ... il =       Â           gi1 k1 gi2 k2 . . . gil kl · Qk1 k2 ... kl     (2.14)
+                                           k1 k2 ... k l
+
+     wird. Man findet daher aus einem Tensor einen Skalar, in dem man ihn mit seinem
+     reziproken Tensor multipliziert nach der Formel
+
+                                              Â Ti i ... i · Qi i ... i .
+                                                               1 2   l     1 2    l
+                                                                                                          (2.15)
+                                           i1 i2 ... il
+
+     Ein kovarianter (kontravarianter) Tensor ersten Ranges (Vierervektor bei n = 4)
+     hat die Invariante
+
+                                                           Â gi k Ti Tk
+                                                           ik
+
+     beziehungsweise
+
+                                                          Â gi k Q i Q k .
+                                                          ik
+
+     In der gewöhnlichen Relativitätstheorie ist die Kontravarianz identisch der Kova-
+     rianz und obige Invariante wird zum Quadrat des Betrages des Vierervektors
+
+                                               Tx2 + Ty2 + Tz2 + Tl2 .
+     Ein kovarianter (kontravarianter) Tensor zweiten Ranges hat die Invariante
+
+                                                            Â gi k Ti k
+                                                               ik
+
+     beziehungsweise
+
+
+
+
+                                                                                                             30
+2 Mathematischer Teil
+
+
+
+                                                        Â gi k Q i k ,
+                                                        ik
+
+        die im Fall der bisherigen Relativitätstheorie zu
+
+                                                 Txx + Tyy + Tzz + Tll
+       wird. 5
+
+
+2.3 Diﬀerentialoperationen an Tensoren
+Wir führen folgende allgemeine Definitionen ein:
+
+    I. Als Erweiterung eines kovarianten (kontravarianten) Tensors vom Rang l bezeich-
+       nen wir den kovarianten (kontravarianten) Tensor vom Rang l + 1, der durch
+       „kovariante (kontravariante) Differentiation“ aus jenem hervorgeht.
+       Nach Christoffel (l.c.) ist
+
+
+                                  ∂ Tr1 r2 ... rl
+               Tr1 r2 ... rl s =
+                                     ∂ xs
+                          ✓⇢                        ⇢                             ⇢                   ◆   (2.16)
+                               r1 s                   r2 s                          rl s
+                   Â            k
+                                     Tk r2 ... rl +
+                                                       k
+                                                           Tr1 k ... rl + · · · +
+                                                                                     k
+                                                                                         Tr1 r2 ... k
+                     k
+
+       ein kovarianter Tensor vom Rang l + 1, der aus dem kovarianten Tensor vom
+       Rang l hervorgeht. Ricci und Levi-Cività nennen die Differentialoperation der
+       rechten Seite dieser Gleichung die „kovariante Differentiation“ des Tensors Tr1 r2 ... rl .
+       Hierbei bedeutet
+                                      ⇢               
+                                        rs              rs
+                                             = Â gu t      ,                          (2.17)
+                                        u       t        t
+5     Wir verzichten im Folgenden darauf, jeweils die besondere Form anzugeben, welche unsere Formeln
+      im Fall der gewöhnlichen Relativitätstheorie annehmen, begnügen uns vielmehr damit, hinzuweisen
+      auf die nachstehenden Darstellungen:
+
+
+    a) Minkowski, Die Grundgleichungen für die elektromagnetischen Vorgänge in bewegten Körpern,
+       Göttinger Nachrichten 1908.
+    b) Sommerfeld, Zur Relativitätstheorie I und II, Ann. d. Physik, vierte Folge, 32 (1910) und 33
+       (1910).
+    c) Laue, Das Relativitätsprinzip. Die Wissenschaft, Heft 38, 2. A. (1913).
+
+
+
+
+                                                                                                             31
+2 Mathematischer Teil
+
+                                                ✓                              ◆
+                                        rs  1        ∂ gr t   ∂ gs t   ∂ gr s
+                                           = ·              +                       .               (2.18)
+                                         t  2        ∂ xs     ∂ xr     ∂ xt
+    [rts] und {rus} sind die Christoffel’schen Drei-Indizes-Symbole erster bzw. zweiter
+    Art; durch Auflösung der Gleichungen (2.17) findet man
+                                                   ⇢
+                                       rs             rs 6
+                                           = Â gu t      .                       (2.19)
+                                       u      t        t
+     Führt man in die Gleichung (2.16) an Stelle der kovarianten Tensoren die zu ihnen
+     reziproken kontravarianten Tensoren ein, so erhält man als „kontravariante Erwei-
+     terung“
+
+                                    ✓              ⇢                    ⇢
+                                 ∂ Qr1 r2 ... rl     ik                   ik
+         Qr1 r2 ... rl s = Â gs i                +       Qk r2 ... rl +      Qr1 k ... rl + . . .
+                         ik
+                                    ∂  x  i          r 1                  r2
+                            ⇢                ◆                                                      (2.20)
+                              ik
+                         +       Qr1 r2 ... k .
+                              rl
+
+
+
+
+6   Aufgrund dieser Formeln beweist man leicht, dass die Erweiterung des Fundamentaltensors identisch
+    verschwindet.
+
+
+
+                                                                                                       32
+2 Mathematischer Teil
+
+
+ II. Als Divergenz eines kovarianten (kontravarianten) Tensors vom Rang l bezeichnen
+     wir den kovarianten (kontravarianten) Tensor vom Rang l 1, der durch innere
+     Multiplikation der Erweiterung mit dem kontravarianten (kovarianten) Fundamen-
+     taltensor entsteht.
+     Somit ist die Divergenz des kovarianten Tensors Tr1 r2 ... rl der Tensor
+
+                                 Tr2 r3 ... rl = Â gs r1 Tr1 ... rl s ,             (2.21)
+                                                  s r1
+
+    und die Divergenz des kontravarianten Tensors Qr1 r2 ... rl ist der Tensor
+
+                                Qr2 r3 ... rl = Â gs r1 Qr1 ... rl s .              (2.22)
+                                                  s r1
+
+    Die Divergenz eines Tensors geht nicht eindeutig aus diesem hervor; das Resultat
+    ändert sich im Allgemeinen, wenn man in den Gleichungen (2.21) und (2.22) r1
+    durch einen der Indizes r2 , r3 . . . rl ersetzt.
+
+
+III. Als verallgemeinerte Laplace’sche Operation an einem Tensor bezeichnen wir
+     die Aufeinanderfolge der Erweiterung und der Divergenz. Die verallgemeinerte
+     Laplace’sche Operation lässt daher aus einem Tensor einen gleichartigen gleichen
+     Ranges hervorgehen.
+     Von besonderem Interesse sind die Fälle l = 0, 1, 2.
+      a) l = 0.
+         Der Ausgangstensor ist ein Skalar T, den wir als ko- oder kontravarianten
+         Tensor vom Rang 0 betrachten können.
+
+                                                         ∂T
+                                                  Tr =                              (2.23)
+                                                         ∂ xr
+         ist die kovariante Erweiterung des Skalars T, d. i. ein kovarianter Tensor ersten
+         Ranges (kovarianter Vierervektor für n = 4), den man den Gradienten des
+         Skalars nennt. Die Invariante
+
+                                                         ∂T ∂T
+                                            Â gr s ∂ xr ∂ xs                        (2.24)
+                                             rs
+
+         ist der erste Beltramische Differentialparameter des Skalars T.
+         Um die Divergenz des Gradienten zu bilden, hat man aus seiner Erweiterung
+                                                      ⇢
+                                           ∂ 2T         r s ∂T
+                                  Tr s =
+                                         ∂ xr ∂ x s Â    k ∂ xk
+                                                    k
+
+         den Skalar
+
+
+
+                                                                                       33
+2 Mathematischer Teil
+
+
+
+                                                    Â gr s Tr s
+                                                        rs
+
+           zu bilden, dem man die Form
+                                                             ✓                       ◆
+                                           1       ∂             p            ∂T
+                                          p Â                        g gr s                        (2.25)
+                                            g r s ∂ xs                        ∂ xr
+           geben kann 7 . Die Divergenz des Gradienten ist das Resultat der verallgemei-
+           nerten Laplace’schen Operation ausgeführt am Skalar T und ist identisch mit
+           dem zweiten Beltramischen Differentialparameter des Skalars T.
+       b) l = 1.
+          Der Ausgangstensor sei ein kovarianter Vierervektor, könnte aber ebenso gut
+          ein kontravarianter Vierervektor sein.
+          Die kovariante Erweiterung ist nach (2.16)
+                                                   ⇢
+                                           ∂ Tr      rs
+                                           ∂ xs Â
+                                    Tr s =              Tk .                    (2.26)
+                                                 k
+                                                     k
+           Die Divergenz ist
+                                                             ✓                ⇢           ◆
+                                                                 ∂ Tr             rs
+                                  Â gr s Tr s = Â gr s           ∂ xs             k
+                                                                                     Tk       ,    (2.27)
+                                   rs             rsk
+
+           der wir nach (2.17) die Form geben:
+
+                                              ✓
+                                                  ∂                ∂ gr s
+                          Â gr s Tr s = Â      ∂  x s
+                                                      (gr s Tr )
+                                                                   ∂ xs
+                                                                          Tr
+                          rs             rskl
+                                                        ✓                           ◆ ◆            (2.28)
+                                            1             ∂ gr l   ∂ gs l    ∂ gr s
+                                              gr s gk l          +                   Tk .
+                                            2             ∂ xs     ∂ xr      ∂ xl
+
+
+
+
+7   Siehe z. B. Bianchi-Lukat, Vorlesungen über Differentialgeometrie, erste Auflage, S. 47; oder auch die
+    Umrechnung der Divergenz eines Vierervektors im nachstehenden Fall b).
+
+
+
+                                                                                                       34
+2 Mathematischer Teil
+
+
+           Eliminiert man ∂∂gxrss vermöge der Formel 8
+
+                                              ∂ gr s                           ∂ g$ s
+                                               ∂ xt
+                                                     =       Â gr $ gs s ∂ xt ,                  (2.29)
+                                                             $s
+
+           so heben sich in Gleichung (2.28) die drei mittleren Glieder unter dem Sum-
+           menzeichen auf und es bleibt neben dem ersten Glied
+                                                                   p
+                                  1   ∂ gr s                  ∂ log g
+                             Â 2 gr s ∂ xl gk l Tk = Â gk l Tk ∂ xl ,
+                             rskl                    kl
+
+           so dass man für die Divergenz des kovarianten Vierervektors 9 findet
+
+                                                         1            ∂        p
+                                   Â gr s Tr s = p g Â ∂ xs ( g gr s Tr ) .                      (2.30)
+                                    rs                         rs
+
+       c) l = 2.
+          Der Ausgangstensor sei ein kontravarianter Tensor zweiten Ranges Qr s dessen
+          Erweiterung nach Formel (2.20) lautet
+                                        ✓          ⇢           ⇢        ◆
+                                          ∂ Qr s     ik          ik
+                       Q r s t = Â gt i          +      Qk s +      Qr k .       (2.31)
+                                 ik
+                                           ∂ xi       r           s
+           Hieraus ergibt sich als Divergenz des kontravarianten Tensors Qr s entweder
+           die Zeilendivergenz
+                                          ✓          ⇢           ⇢        ◆
+                                            ∂ Qr s     sk          sk
+                  Qr = Â gs t Qr s t = Â           +      Qk s +      Qr k ,     (2.32)
+                        st             sk
+                                             ∂ xs       r           s
+           oder die Kolonnendivergenz
+
+8   Diese Formel, die wir auch in Abschnitt 1.5 bei der Aufstellung der Differentialgleichungen des
+    Gravitationsfeldes verwenden, beweisen wir folgendermaßen:
+    Es ist
+
+                                         Â gi l gk l = di k       (0 oder 1) ,
+                                          l
+    also
+
+                                                 ∂g                       ∂g
+                                         Â gi l ∂ xktl = Â gk l ∂ xitl ,
+                                          l                       l
+    wo t irgendeine der Zahlen 1, 2, . . . n ist.
+    Für ein bestimmtes k erhält man so n Gleichungen (i = 1, 2, . . . n) mit den n Unbekannten ∂∂gxklt ,
+    (l = 1, 2, . . . n), deren Auflösung die Formel des Textes liefert.
+9   Zu dem nämlichen Ergebnis gelangt Kottler (l.c.) ausgehend von einem speziellen Tensor dritten
+    Ranges (vgl. Abschnitt 1.4 dieser Abhandlung) mit Hilfe der Theorie der Integralformen.
+
+
+
+                                                                                                    35
+2 Mathematischer Teil
+
+
+                                                   ✓            ⇢           ⇢        ◆
+                                                       ∂ Qr s     rk          rk
+                     Q s = Â gr t Q r s t = Â                 +      Qk s +      Qr k ,                  (2.33)
+                             rt               rk
+                                                        ∂ xr       r           s
+            zwei Differentialoperationen, die für symmetrische Tensoren zusammenfallen.
+            Weil
+                            ⇢                                          p
+                              rk             rk        1   ∂ gr s  ∂ log g
+                         Â r = Â gr s s = Â 2 gr s ∂ xk = ∂ xk                  (2.34)
+                          r          rs             rs
+
+            ist, so lässt sich die Formel (2.33) auch zusammenfassen in
+                                                                   ⇢
+                                      1       ∂ p                    rk
+                               Qs = p Â          ( g · Qr s ) + Â       Qr k .                           (2.35)
+                                       g r ∂ xr                 rk
+                                                                      s
+
+
+2.4 Spezielle Tensoren (Vektoren)
+Ein kovarianter (kontravarianter) Tensor heiße speziell, wenn seine Komponenten ein
+System von alternierenden Funktionen der Grundvariablen bilden.
+Die Komponenten eines speziellen Tensors sind demnach den folgenden Bedingungen
+unterworfen:
+
+
+   1. Es ist Tr1 r2 ... rl = 0, wenn zwei der Indizes r1 , r2 , . . . rl einander gleich sind.
+   2. unterscheiden sich r1 , r2 , . . . rl und s1 , s2 , . . . sl nur durch die Reihenfolge der Indi-
+      zes, so ist Tr1 r2 ... rl = ± Ts1 s2 ... sl , je nachdem r1 , r2 , . . . rl und s1 , s2 , . . . sl Permuta-
+      tionen derselben Klasse sind oder nicht. Zwei Permutationen gehören bekanntlich
+      zu der gleichen Klasse, wenn beide durch eine gerade bezw. ungerade Anzahl
+      von bloßen Vertauschungen zweier Indizes aus der Grundpermutation 1, 2, . . . n
+      hervorgehen.
+      Die Anzahl der linear unabhängigen Komponenten eines speziellen Tensors vom
+      Rang l ist demnach (ln ).
+Die Theorie der speziellen Tensoren gestaltet sich vermöge dieser Eigenschaften einfa-
+cher, aber auch reichhaltiger als die der allgemeinen Tensoren; sie ist von besonderer
+Bedeutung für die mathematische Physik, weil die Theorie der Vektoren l ter Art (Vierer-,
+Sechservektoren bei n = 4) sich zurückführen lässt auf die speziellen Tensoren vom
+Rang l. Vom Standpunkt der allgemeinen Theorie aus ist es zweckmäßiger von den
+Tensoren auszugehen und die Vektoren lediglich als spezielle Tensoren zu behandeln.
+Wichtig für die Vektoranalysis der n-dimensionalen Mannigfaltigkeit
+
+                                          ds 2 = Â gµ n dxµ dxn
+                                                   µn
+
+
+
+
+                                                                                                             36
+2 Mathematischer Teil
+
+
+ist ein spezieller Tensor n ten Ranges, der mit der Diskriminante g des Linienelementes
+verknüpft ist 10 . Diese Diskriminante transformiert sich ja gemäß der Gleichung
+
+                                                                    g0 = p 2 · g ,                                                   (2.36)
+wo
+
+                                                                                   ∂ xi
+                                                             p = | pik | =
+                                                                                   ∂ xk0
+                                                          p
+die Funktionaldeterminante der Substitution ist. Gibt man g für das ursprüngliche Be-
+zugssystem ein bestimmtes Vorzeichen, und setzt man fest, dass sich dieses Vorzeichen
+bei einer Transformation ändern soll oder nicht, je nachdem die Substitutionsdetermi-
+nante p negativ oder positiv ist, so hat die Gleichung
+                                                                p                  p
+                                                                     g0 = p ·          g                                             (2.37)
+exakte Bedeutung mit Einschluss der Vorzeichen.
+Es sei nun dr1 r2 ... rn gleich Null, wenn zwei der Indizes einander gleich sind, dagegen ±1,
+wenn dies nicht der Fall ist und die Permutation r1 , r2 , . . . rn durch eine gerade bezw.
+ungerade Anzahl von Vertauschungen zweier Indizes aus der Grundpermutation 1, 2,
+. . . n hervorgeht.
+Dann sind
+                                                                                            p
+                                                        er1 r2 ... rn = dr1 r2 ... rn ·         g                                    (2.38)
+die Komponenten eines speziellen kovarianten Tensors n-ten Ranges, den wir den
+kovarianten Diskriminantentensor nennen wollen. Denn eine Transformation liefert
+zunächst                                             p                      p
+                    er0 1 r2 ... rn = dr1 r2 ... rn · g0 = dr1 r2 ... rn · p g ;
+da aber
+
+      p=        Â di i ... i · pi 1 pi 2 . . . pi n = dr r ... r · Â di i ... i · pi r pi r . . . pi r
+                          1 2     n       1         2           n            1 2       n                   1 2   n     1 1   2 2   n n
+           i1 i2 ... in                                                                    i1 i2 ... in
+
+ist, so folgt
+                                                    p
+                                er0 1 r2 ... rn =       g·      Â di i ... i · pi r pi r . . . pi r ,
+                                                                            1 2    n        1 1      2 2         n n
+                                                             i1 i2 ... in
+
+
+
+
+10   Das „System #“ von Ricci und Levi-Cività, l. c., pag. 135.
+
+
+
+                                                                                                                                         37
+2 Mathematischer Teil
+
+
+also wegen der Definition (2.38)
+
+                           er0 1 r2 ... rn =         Â ei i ... i · pi r pi r . . . pi r .
+                                                                   1 2      n        1 1      2 2       n n
+                                                  i1 i2 ... in
+
+Für den reziproken kontravarianten Tensor findet man nach (1.13)
+
+
+                # i1 i2 ... in =      Â           gi1 r1 gi2 r2 . . . gin rn · er1 r2 ... rn ,
+                                   r1 r2 ... rn
+                                   p
+                # i1 i2 ... in =       g·         Â        dr1 r2 ... rn · gi1 r1 gi2 r2 . . . gin rn ,
+                                            r1 r2 ... rn
+                                                     p
+                # i1 i2 ... in = di1 i2 ... in ·         g·         Â           dr1 r2 ... rn · g1 r1 g2 r2 . . . gn rn .
+                                                                 r1 r2 ... rn
+
+Da aber die Determinante der normierten Unterdeterminanten gi k
+
+                                                                                 1
+                                                                 | gi k | =
+                                                                                 g
+ist, so folgt
+
+                                                                            di1 i2 ... in
+                                                     # i1 i2 ... in =         p           .                                 (2.39)
+                                                                                   g
+Die Bedeutung des kovarianten (kontravarianten) Diskriminantentensors liegt darin,
+dass seine innere Multiplikation mit einem kontravarianten (kovarianten) Tensor vom
+Rang l einen gleichartigen Tensor vom Rang l n liefert, wobei der Tensor von entge-
+gengesetzter Art wird, wenn l n negativ ist. (Ergänzung des Tensors.)
+Wenn
+
+                                                                    n=4
+ist, so gibt es spezielle Tensoren bis zum vierten Rang, da alle speziellen Tensoren höhe-
+ren Ranges identisch verschwinden.
+Die nichtverschwindenden Komponenten eines speziellen kovarianten Tensors vierten
+Ranges sind alle einander gleich oder entgegengesetzt gleich. Die Ergänzung (innere
+Multiplikation mit dem kontravarianten Diskriminantentensor) ergibt einen Skalar, so
+dass die Differentialoperationen, die an einem speziellen Tensor vierten Ranges aus-
+geführt werden können, damit zurückgeführt sind auf die Differentialoperationen an
+einem Skalar.
+Die Ergänzung eines speziellen kovarianten Tensors dritten Ranges ist ein kontravarian-
+ter Vektor erster Art.
+Die Ergänzung eines speziellen kovarianten Tensors zweiten Ranges ist ein kontravari-
+
+
+
+
+                                                                                                                               38
+2 Mathematischer Teil
+
+
+anter, spezieller Tensor zweiten Ranges.
+Endlich führt die Ergänzung eines speziellen kovarianten Vektors erster Art auf einen
+kontravarianten Tensor dritten Ranges.
+Die Untersuchung des Einflusses des Gravitationsfeldes auf die physikalischen Vor-
+gänge (Kapitel 1, Abschnitt 1.7) erfordert die eingehendere Behandlung der speziellen
+Tensoren zweiten Ranges (Sechservektoren).
+Ist Qµ n ein spezieller Tensor zweiten Ranges, so reduziert sich seine Divergenz (Formel
+(2.35))
+                                                         ⇢
+                                 1 ∂ p                     nk
+                        Qµ = Â p           g · Qµ n + Â         Qn k
+                              n   g ∂ xn              nk    µ
+wegen
+
+                                       Qn k =     Qk n ,        Qn n = 0
+auf
+
+                                              1 ∂ p
+                                      Qµ = Â p        g : Qµ n .                                    (2.40)
+                                           n   g ∂ xn
+Wir leiten ferner aus einem kontravarianten Tensor zweiten Ranges Qµ n folgendermaßen
+den dualen kontravarianten Tensor zweiten Ranges Qr?s ab.
+Wir bilden zuerst die Ergänzung 11
+
+                                                  1
+                                                  2Â
+                                         Ti k =        ei k µ n · Q µ n ,                           (2.41)
+                                                    µn
+
+oder also
+
+                           p                     p                           p
+                      T12 =  g · Q34 ,      T13 =  g · Q42 ,            T14 =  g · Q23 ;
+                           p                     p                           p                    (2.41a)
+                      T23 = g · Q14 ,       T24 = g · Q31 ,             T34 = g · Q12 .
+
+Der gesuchte duale Tensor ist nun reziprok zu dieser Ergänzung, lautet daher
+
+                                                        1
+                         Qr?s = Â gi r gk s · Ti k =
+                                                        2 iÂ
+                                                               gi r g k s e i k µ n · Q µ n .       (2.42)
+                                 ik                        kµn
+
+Die Reihenfolge der beiden Operationen -Ergänzung und Bildung des reziproken
+Tensors- ist wegen der Reziprozität der beiden Diskriminantentensoren vertauschbar.
+
+
+
+11    Der Faktor 12 dient zur Vereinfachung des Resultates, ohne invariantentheoretisch von Belang zu sein.
+
+
+
+                                                                                                        39
+2 Mathematischer Teil
+
+
+2.5 Mathematische Ergänzungen zum physikalischen Teil
+2.5.1 Beweis der Kovarianz der Impuls-Energiegleichungen
+                                                                                                    p
+Es ist zu beweisen, dass sich die Gleichungen (1.10) des Kapitel 1, die vom Faktor                       1
+abgesehen lauten
+
+              ∂   p                      1p       ∂ gµ n
+        Â ∂ xn        g · gs µ · Q µ n
+                                         2
+                                            g·Â          · Qµ n = 0 ,            (s = 1, 2, 3, 4)
+        µn                                    µ n ∂ xs
+
+beliebigen Transformationen gegenüber kovariant verhalten.
+Nach Formel (2.35) ist die Divergenz des kontravarianten Tensors Qµ n
+                                                       ⇢
+                               1 ∂ p                     nk
+                    Qµ = Â p             g · Qµ n + Â       Qn k .
+                            n   g ∂ xn              nk
+                                                         µ
+Der zu diesem kontravarianten Vektor Qµ reziproke kovariante Vektor Ts ist also
+
+                                               ✓
+                                                    1 ∂ p
+                   Ts = Â gs µ Qµ = Â             p              g · gs µ · Q µ n
+                              µ            µnk
+                                                     g ∂ xn
+                                                                 ⇢               ◆
+                                           ∂ gs µ                  nk
+                                                  · Q µ n + gs µ          · Qn k .
+                                            ∂ xn                    µ
+
+Das letzte Glied dieser Summe ist aber gleich
+                                    ✓                                     ◆
+                       nk          1 ∂ gµ s   ∂ gn s              ∂ gµ n
+                  Â s Qn k = Â 2 ∂ xn + ∂ xµ                      ∂ xs
+                                                                               · Qµ n .
+                  nk            µn
+
+Also bleibt
+
+                          1 ∂ p                                1     ∂ gµ n
+                  Ts = Â p        g · gs µ · Q µ n               Â          · Qµ n ,
+                       µn  g ∂ xn                              2 µ n ∂ xs
+
+d. h. bis auf den Faktor p1g die linke Seite der untersuchten Gleichung.
+                                            p
+Dividiert man also jene Gleichung durch g, so stellt ihre linke Seite die s-Komponente
+eines kovarianten Vektors dar, ist also in der Tat kovariant. Man kann daher den Inhalt
+jener vier Gleichungen auch so aussprechen:
+Die Divergenz des (kontravarianten) Spannungs-Energie-Tensors der materiellen Strö-
+mung bzw. des physikalischen Vorganges verschwindet.
+
+
+
+
+                                                                                                        40
+2 Mathematischer Teil
+
+
+2.5.2 Diﬀerentialtensoren einer durch ihr Linienelement gegebenen
+      Mannigfaltigkeit
+Das Problem der Aufstellung der Differentialgleichungen eines Gravitationsfeldes (Ka-
+pitel 1, Abschnitt 1.6) lenkt die Aufmerksamkeit auf die Differentialinvarianten und
+Differentialkovarianten der quadratischen Differentialform
+
+                                          ds 2 = Â gµ n dxµ dxn .
+                                                 µn
+
+Die Theorie dieser Differentialkovarianten führt im Sinne unserer allgemeinen Vektor-
+analysis auf die Differentialtensoren, die mit einem Gravitationsfeld gegeben sind. Das
+vollständige System dieser Differentialtensoren (beliebigen Transformationen gegen-
+über) geht zurück auf eine von Riemann 12 und unabhängig von diesem von Christoffel 13
+gefundenen kovarianten Differentialtensor vierten Ranges, den wir den Riemann’schen
+Differentialtensor nennen wollen und der folgendermaßen lautet
+
+                                     ✓                                                     ◆
+                                 1  ∂ 2 gi m      ∂ 2 gk l      ∂ 2 gi l   ∂ 2 gm k
+         Ri k l m = (i k, l m) =               +
+                                 2 ∂ xk ∂ xl     ∂ x ∂ xm     ∂ x ∂ xm     ∂ x l ∂ xi
+                                       ✓         i        k ◆                                  (2.43)
+                                           im kl            il km
+                              + Â g$ s                                   .
+                                $s           $     s        $      s
+
+Durch kovariante algebraische und differentielle Operationen erhält man aus dem Rie-
+mann’schen Differentialtensor und dem Diskriminantentensor (Abschnitt 1.4, Formel
+(2.38)) das vollständige System der Differentialtensoren (also auch der Differentialinvari-
+anten) der Mannigfaltigkeit.
+(i k, l m) heißen auch die Christoffel’schen Vier-Indizes-Symbole erster Art. Von Bedeu-
+tung sind neben diesen die Vier-Indizes-Symbole zweiter Art
+                                                      ✓⇢        ⇢        ⇢        ⇢        ◆
+                          ∂ {ikl }   ∂ {i km}              il       $m       im       $l
+             {i k, l m} =                     +Â                                               ,   (2.44)
+                           ∂ xm        ∂ xl    $           $         k        $       k
+
+die mit jenen in der Beziehung stehen
+
+                          {i $, l m} Â g$ k (i k, l m) ,        oder aufgelöst
+                                      k
+                                                                                                   (2.45)
+                           (i k, l m) Â gk $ {i $, l m} .
+                                      $
+
+
+
+
+12   Riemann, Ges. Werke, S. 270.
+13   Christoffel, l. c., S. 26.
+
+
+
+                                                                                                      41
+2 Mathematischer Teil
+
+
+Den Vier-Indizes-Symbolen zweiter Art kommt in der allgemeinen Vektoranalysis die
+Bedeutung der Komponenten eines gemischten Tensors, kovariant vom dritten, kontra-
+variant vom ersten Rang zu 14 .
+Die hervorragende Bedeutung dieser Begriffsbildungen für die Differentialgeometrie 15
+einer durch ihr Linienelement gegebenen Mannigfaltigkeit macht es a priori wahrschein-
+lich, dass diese allgemeinen Differentialtensoren auch für das Problem der Differential-
+gleichungen eines Gravitationsfeldes von Bedeutung sein dürften. Es gelingt in der Tat
+zunächst, einen kovarianten Differentialtensor zweiten Ranges und zweiter Ordnung
+Gi m anzugeben, der in jene Gleichungen eintreten könnte, nämlich
+
+                             Gi m = Â gk l (i k, l m) = Â {i k, k m} .                         (2.46)
+                                      kl                  k
+
+Allein es zeigt sich, dass sich dieser Tensor im Spezialfall des unendlich schwachen stati-
+schen Schwerefeldes nicht auf den Ausdruck Dj reduziert. Wir müssen daher die Frage
+offen lassen, inwiefern die allgemeine Theorie der mit einem Gravitationsfeld verknüpf-
+ten Differentialtensoren mit dem Problem der Gravitationsgleichungen zusammenhängt.
+Ein solcher Zusammenhang müsste vorhanden sein, sofern die Gravitationsgleichungen
+beliebige Substitutionen zuzulassen hätten; allein in diesem Fall scheint es ausgeschlos-
+sen zu sein, Differentialgleichungen zweiter Ordnung aufzufinden. Würde dagegen
+feststehen, dass die Gravitationsgleichungen nur eine gewisse Gruppe von Transfor-
+mationen gestatten, so wäre es verständlich, wenn man mit den von der allgemeinen
+Theorie gelieferten Differentialtensoren nicht auskommt. Wie im physikalischen Teil
+ausgeführt ist, sind wir nicht imstande, zu diesen Fragen Stellung zu nehmen.
+
+
+
+2.5.3 Zur Ableitung der Gravitationsgleichungen
+Die von Einstein beschriebene Herleitung der Gravitationsgleichungen (Kapitel 1, Ab-
+schnitt 1.6), wird im Einzelnen folgendermaßen durchgeführt.
+Wir gehen aus von dem in der Energiebilanz mit Gewissheit zu erwartenden Glied
+                                               ✓                 ◆
+                                    ∂ gµ n ∂     p        ∂ gµ n
+                          U= Â                     g ga b                     (2.47)
+                               abµn
+                                     ∂ xs ∂ xa             ∂ xb
+
+
+
+
+14   Es folgt dies aus der Ersten der Gleichungen (2.45)
+15   Das identische Verschwinden des Tensors Ri k l m stellt die notwendige und hinreichende Bedingung
+     dafür dar, dass die Differentialform auf die Form Âi dxi2 transformiert werden kann.
+
+
+
+                                                                                                   42
+2 Mathematischer Teil
+
+
+und formen durch partielle Integration um 16 . Es wird so
+                             ✓                               ◆
+                     ∂           p          ∂ gµ n ∂ g µ n              p            ∂ gµ n ∂ 2 g µ n
+            U= Â                     g ga b                      Â          g ga b                    .
+              abµn
+                   ∂ xa                      ∂ x b ∂ xs          abµn
+                                                                                      ∂ x b ∂ xs ∂ xa
+
+Die erste der auf der rechten Seite stehenden Summen hat die gewünschte Form einer
+Summe von Differentialquotienten und sei bezeichnet mit A, so dass
+                                         ✓                         ◆
+                                     ∂     p        ∂ gµ n ∂ g µ n
+                         A= Â                g ga b                  .      (2.48)
+                              abµn
+                                    ∂ xa             ∂ x b ∂ xs
+
+In der zweiten der rechts stehenden Summen führen wir wieder partielle Integration
+aus. Dann lautet die Identität
+                      ✓                        ◆               ✓               ◆
+                  ∂     p       ∂ gµ n ∂ g µ n        ∂ gµ n ∂   p      ∂ gµ n
+   U=A       Â ∂ x s g · ga b ∂ x b · ∂ x a + Â ∂ x a · ∂ x s g · ga b ∂ x b .
+            abµn                                 abµn
+
+Die erste der rechts entstandenen Summen kann als eine Summe von Differentialen
+geschrieben werden und möge mit
+                                        ✓                         ◆
+                                     ∂    p        ∂ gµ n ∂ g µ n
+                          B= Â              g ga b                       (2.49)
+                              abµn
+                                   ∂ xs             ∂ x b ∂ xa
+
+bezeichnet sein. In der zweiten Summe differenzieren wir aus. Dann wird
+                                              p                                          !
+                    ∂ gµ n            ∂ gµ n ∂ g p ∂ gµ n ∂ ga b p             ∂ 2 gµ n
+ U=A         B+ Â                ga b             + g·      ·      + g · ga b              ,
+               abµn
+                     ∂ xa              ∂ x b ∂ xs      ∂ xb   ∂ xs            ∂ x b ∂ xs
+
+oder wenn man im zweiten Summanden die Formel (2.29) des Abschnitts 2.3 anwendet
+und im dritten Summanden partiell integriert
+
+                                             p
+                          ∂ g µ n ∂ gµ n        g       ∂g             p ∂ g µ n ∂ gµ n                 ∂g
+U=A        B + Â ga b                     ·       gi k i k       Â       g·        ·        · ga i g b k i k
+              abµnik
+                           ∂ xa ∂ x b         2         ∂ xs   abµnik
+                                                                              ∂ xa    ∂ xb              ∂ xs
+                         ✓                              ◆                      ✓                 ◆
+                     ∂     p         ∂ g µ n ∂ gµ n               ∂ gµ n ∂       p        ∂ gµ n
+             + Â              g ga b          ·               Â                    g ga b           .
+              abµn
+                   ∂ x b              ∂  x a      ∂ x s      abµn
+                                                                   ∂ x s ∂ x b             ∂ xa
+
+Die beiden ersten Summen haben die Form von Gliedern, wie wir sie auf die linke Seite
+unserer Identität setzen. Wir bezeichnen sie mit
+
+
+16                                                                                           p
+     Die Herleitung der gesuchten Identität vereinfacht sich, wenn wir den Faktor                g unter das Differen-
+     tiationszeichen setzen, ohne dass das Resultat hiervon abhängig wäre.
+
+
+
+                                                                                                                  43
+2 Mathematischer Teil
+
+
+
+                           1             ∂ gi k p               ∂ g µ n ∂ gµ n
+                     V=         Â
+                           2 a b µ n i k ∂ xs
+                                               · g · g a b gi k
+                                                                 ∂ xa
+                                                                       ·
+                                                                         ∂ xb
+                                                                                                          (2.50)
+
+                                  ∂ gi k p               ∂ g µ n ∂ gµ n
+                      W=        Â ∂ xs
+                                        · g · ga i g b k
+                                                          ∂ xa
+                                                                ·
+                                                                  ∂ xb
+                                                                        .                                 (2.51)
+                           abµnik
+
+Die dritte der rechts stehenden Summen hat die Form einer Summe von Differential-
+                                     ∂g
+quotienten; eliminiert man in ihr ∂ xµsn vermöge jener Formel (2.29), so erweist sie sich
+als die schon eingeführte Größe A. In der letzten Summe endlich ersetzen wir nach der
+                 ∂g
+gleichen Formel ∂ xµsn . Wir finden so
+                                                             ✓                   ◆
+                                                  ∂ gi k ∂     p          ∂ gµ n
+           U V + W = 2 A B + Â gµ i gn k                         g · ga b          ,
+                                      abµnik
+                                                  ∂ xs ∂ x b               ∂ xa
+
+oder
+                                                                  ✓                                   ◆
+                                          ∂ gi k   ∂                  p                      ∂ gµ n
+          U   V +W = 2A          B+ Â            ·                        g · ga b gµ i gn k
+                                   abµnik
+                                          ∂ xs ∂ x b                                          ∂ xa
+                                               ∂ gi k ∂ g µ n p            ∂
+                                          Â    ∂ xs ∂ xa
+                                                                g · ga b
+                                                                         ∂ xb
+                                                                              gµ i gn k .
+                                        abµnik
+
+Die erste dieser Summen wird wegen (2.29), d. h. wegen
+
+                                               ∂ gµ n           ∂ gi k
+                                 Â gi µ g n k ∂ x a =           ∂ xa
+                                  µn
+
+zu
+                                              ✓                       ◆
+                               ∂g ∂               p          ∂ gi k
+                           Â ∂ xisk ∂ xb              g ga b
+                                                             ∂ xa
+                                                                          =    U.
+                          abik
+
+Die zweite können wir, wegen der Vertauschbarkeit von i und k, µ und n, schreiben als
+
+
+                                       ∂ gi k p              ∂ g µ n ∂ gn k
+                    2X = 2 ·        Â  ∂ xs
+                                             · g · ga b gµ i        ·
+                                                              ∂ xa ∂ x b
+                                abµnik
+
+                                       ∂ gi k p               ∂ gi µ ∂ g k n
+                     =     2·     Â    ∂ xs
+                                             · g · ga b g µ n
+                                                              ∂ xa ∂ x b
+                                                                             .
+                                abµnik
+
+
+
+
+                                                                                                             44
+2 Mathematischer Teil
+
+
+Die gesuchte Identität lautet also
+
+                              2U     V + W + 2X = 2A        B,
+ist also identisch der im Kapitel 1, Abschnitt 1.6 gegebenen.
+
+
+2.6 Bemerkungen
+Zu Abschnitt 1.6 und 1.7. Beim Niederschreiben der Arbeit haben wir es als einen Mangel
+der Theorie empfunden, dass es nicht gelungen ist, Gleichungen für das Gravitationsfeld
+aufzustellen, welche allgemein, d.h. beliebigen Substitutionen gegenüber, kovariant sind.
+Nachträglich fand ich aber, dass Gleichungen, welche die gµ n eindeutig aus den Qµ n
+bestimmen, und welche allgemein kovariant sind, überhaupt nicht existieren können;
+der Beweis hierfür ergibt sich wie folgt.
+Es gebe in unserer vierdimensionalen Mannigfaltigkeit einen Teil L, in welchem ein
+„materieller Vorgang“ nicht stattfinde, in welchem also die Qµ n verschwinden. Durch die
+außerhalb L gegebenen Qµ n sind gemäß unserer Annahme überall, also auch im Innern
+von L die gµ n vollkommen bestimmt. Wir denken uns nun statt der ursprünglichen
+Koordinaten xn neue Koordinaten xn0 eingeführt von folgender Art. Außerhalb L sei
+überall xn = xn0 ; innerhalb L aber sei wenigstens für einen Teil von L und wenigstens
+für einen Index n xn 6= xn0 . Es ist klar, dass durch eine derartige Substitution erreicht
+werden kann, dass wenigstens für einen Teil von L gµ0 n 6= gµ n ist. Andererseits ist überall
+Q0µ n = Qµ n , nämlich außerhalb L, weil für dieses Gebiet xn0 = xn ist, innerhalb L aber,
+weil für dies Gebiet Qµ n = 0 = Q0µ n ist. Hieraus folgt, dass in dem betrachteten Fall,
+wenn alle Substitutionen als berechtigte zugelassen werden, zu dem nämlichen System
+der Qµ n mehr als ein System der gµ n gehört.
+Wenn also -wie dies in der Arbeit geschehen ist- an der Forderung festgehalten wird,
+dass durch die Qµ n die gµ n vollständig bestimmt sein sollen, so ist man genötigt, die
+Wahl des Bezugssystems einzuschränken. Diese Einschränkung wird in unserer Arbeit
+dadurch erzielt, dass für den materiellen Vorgang und das Gravitationsfeld zusammen
+die Gültigkeit der Erhaltungssätze, d. h. die Gültigkeit von vier Gleichungen von der
+Gestalt der Gleichungen (1.19) postuliert wird. Aus diesem Postulat sind ja in Abschnitt
+1.6 die Gleichungen (1.18) des Gravitationsfeldes abgeleitet.
+Die Gleichungen (1.19) sind nur linearen Transformationen gegenüber kovariant, so
+dass also in der entwickelten Theorie nur lineare Transformationen als berechtigte Trans-
+formationen anzusehen sind. Wir können also die Achsen solcher Systeme als „gerade
+Linien“, die Koordinatenflächen als „Ebenen“ bezeichnen. Es ist sehr bemerkenswert,
+dass die Erhaltungssätze uns in den Stand setzen, die gerade Linie physikalisch zu
+definieren, trotzdem es nach unserer Theorie keinen Gegenstand oder Vorgang gibt, der
+unmittelbar als Modell der geraden Linie dienen könnte, wie etwa der Lichtstrahl in der
+gewöhnlichen Relativitätstheorie.
+
+
+
+                                                                                          45
+2 Mathematischer Teil
+
+
+Zu Abschnitt 1.5 und 1.6. Die Grundgleichungen der Theorie nehmen eine besonders
+übersichtliche Gestalt an, wenn man gemischte Tensoren einführt. Setzt man
+                                p                                     p
+                   Ts n = Â         g gs µ Q µ n ,        ts n = Â        g g s µ Jµ n ,
+                            µ                                     µ
+
+so erhält man anstelle von (1.10)
+
+                                    ∂ Ts n     1         ∂ gµ n
+                                Â ∂ x n = 2 Â ∂ x s gµ t T t n .
+                                n                  µnt
+
+Anstelle von (1.19) hat man
+
+                                          ∂
+                                    Â ∂ x n ( Ts n + ts n ) = 0 ,
+                                     n
+
+anstelle der Gleichungen (1.18) für das Gravitationsfeld
+                           ✓                          ◆
+                        ∂    p                 ∂ gµ n
+                    Â ∂ xa        g ga b g s µ
+                                                ∂ xb
+                                                        = k ( Ts n + ts n ) .
+                   abµ
+
+Zu Abschnitt 1.8. Der in Abschnitt 1.8 gegen die Skalartheorie der Gravitation (Nord-
+strömsche Theorie) erhobene Einwand hat sich nicht als stichhaltig erwiesen. Man
+entgeht ihm, indem man die Ausdehnung der Körper in passender Weise vom Gravi-
+tationspotential abhängen lässt. Genaueres hierüber findet man in einem Vortrage des
+Verfassers über den Gegenstand (Naturforscherversammlung zu Wien), der in der Phys.
+Zeitschrift Ende 1913 erscheint.
+
+
+ALBERT EINSTEIN
+
+
+
+
+                                                                                           46
+

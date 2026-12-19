@@ -1,0 +1,67 @@
+command: bash research/palomar-einstein/e13/scripts/build_focused.sh
+9baee9a3a914caee5013b73a7a89b18e3e533736380a4c56edefc85a56601fee  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/scripts/build_focused.sh
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+build_dir=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build
+LEAN_PATH_PREPEND=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build (existing LEAN_PATH preserved)
+d2cc18f748a4126157c01d15d6e35698d7630c218abc3c0bf92f7cf649ee7dad  Historical/E13/PriorArt.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/Historical/E13/PriorArt.olean Historical/E13/PriorArt.lean
+'EinsteinSteps.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=131.86 maxrss_kb=1985088 exit=0
+exit_status=0
+b934bff3108088b3520a00544e09670f326d3becf65b11e3d6e0ae8daae488c1  Historical/E13/ParallelTransport.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/Historical/E13/ParallelTransport.olean Historical/E13/ParallelTransport.lean
+'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=9.08 maxrss_kb=1295440 exit=0
+exit_status=0
+532e387e87cb86cf53208f8e732a7ce6e8972b9e2618d79d97f9a84291c2fefb  PalomarEinstein/E13/PriorArt.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/PalomarEinstein/E13/PriorArt.olean PalomarEinstein/E13/PriorArt.lean
+'PalomarEinstein.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.ricci_component_count_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.ricci_component_count_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.ricci_component_count_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.ricci_component_count_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.ricci_surface_case_count_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=6.30 maxrss_kb=2122232 exit=0
+exit_status=0
+5533ae91be08b47dc9bf05f5d1b2514c7d77e82f78f15bf5722d17329f9c80c3  PalomarEinstein/E13/Transport.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/PalomarEinstein/E13/Transport.olean PalomarEinstein/E13/Transport.lean
+'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.hasDerivAt_inner2_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.inner2_constant_of_parallelTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.inner2_self_constant_of_parallelTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed=24.86 maxrss_kb=1881900 exit=0
+exit_status=0
+3b8c9967d46ed2d312757382cd427190e26a90a68cd94035fa6fd08c3f99907a  PalomarEinstein/E13/Controls.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/PalomarEinstein/E13/Controls.olean PalomarEinstein/E13/Controls.lean
+'PalomarEinstein.E13.wrongMetric_compatible_with_transposed_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E13.wrongMetric_not_compatible_with_correct_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E13.wrongXi_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.wrongEta_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.wrongMetric_innerDerivative_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.fixtureMetric_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.fixtureVector_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.fixture_inner_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E13.fixture_inner_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=4.02 maxrss_kb=2597116 exit=0
+exit_status=0
+957e05032fa49e7710e3fbbe6c60bbe1c2b1e88a99c56143bf10894ce0ac148b  PalomarEinstein/E13.lean
+command: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/.build/PalomarEinstein/E13.olean PalomarEinstein/E13.lean
+elapsed=8.85 maxrss_kb=2547840 exit=0
+exit_status=0
+batch_elapsed=185.19 batch_maxrss_kb=2597116 batch_exit=0
+batch_exit_status=0

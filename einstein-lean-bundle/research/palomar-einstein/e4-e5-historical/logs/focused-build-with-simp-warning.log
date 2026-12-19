@@ -1,0 +1,173 @@
+PREEXISTING_LEAN_PROCESSES=1
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+MODULE=PalomarEinstein/E4/Contraction
+SOURCE_SHA256=c01bb01b820befd88a7c754f7b44f15633ea81cdf5a0abaeae815d96b0359b18
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4/Contraction.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/Contraction.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/Contraction.lean:65:59: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [contract, componentContraction, Matrix.trace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PalomarEinstein.E4.contract_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.contract_of_inverse_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.26 MAXRSS=1936764
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E4/TraceReversal
+SOURCE_SHA256=aed3007b0b83ee8aaffa91a78189472aebeb2a0e289be3ee405c4cb46dd2b694
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4/TraceReversal.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean
+'PalomarEinstein.E4.contract_traceAdjustedSource_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.november25_to_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.modernTraceReversed_to_november25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.november25_iff_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.46 MAXRSS=1985888
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E4/DimensionControls
+SOURCE_SHA256=5901dae32b151de31ab51ae2063696cfb8d0358f30f28a785bdf30f4446370e2
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4/DimensionControls.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean
+'PalomarEinstein.E4.dimensionTwo_traceAdjustedSource_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=1.24 MAXRSS=1980416
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E4/Perihelion
+SOURCE_SHA256=225f7996cacf8d83032c5c5dd72627085e2116f47919b01c068218e61968dcd6
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4/Perihelion.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/Perihelion.lean
+'PalomarEinstein.E4.restored_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.literal_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.perihelion_first_order_coefficients_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.perihelion_turning_point_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.perihelion_eq13_of_rootSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.12 MAXRSS=1719076
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E4/FoundationCorrections
+SOURCE_SHA256=e6755c01b6d92be4ad3e7f058294a5d980946ed877ed22cc5251135f8d6378c9
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4/FoundationCorrections.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean
+'PalomarEinstein.E4.nonzeroSymmetricRankFive_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.nonzeroSymmetricRankFive_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.symmetric_and_alternating_rankFive_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=0.98 MAXRSS=1751160
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E4
+SOURCE_SHA256=ea86488163c50ee12ac60e6efd8e74e2d97d44fa9dfde95d1799af9efcf4fcc8
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E4.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4.lean
+'PalomarEinstein.E4.november25_iff_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E4.restored_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.literal_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.perihelion_eq13_of_rootSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=0.94 MAXRSS=1964828
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5/Lorentz
+SOURCE_SHA256=22066c0e708089ff8a8eb43adcb076c18766f9ebb48a9dd1bf36cb2f18b1d7ce
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5/Lorentz.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Lorentz.lean
+'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.sourceBoost_eq_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.positive_light_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=3.54 MAXRSS=2625860
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5/Measurements
+SOURCE_SHA256=84b8531c579ad6e975e5864fb959b81ff0fa151f2e8f79f60178ae0e186937e1
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5/Measurements.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Measurements.lean
+'PalomarEinstein.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.moving_rod_rest_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.proper_time_at_boosted_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.50 MAXRSS=2603404
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5/Fizeau
+SOURCE_SHA256=fb58a5cde254989ba5639b2680ea9d21960dccb85394976ce324261a3ff61132
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5/Fizeau.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Fizeau.lean
+'PalomarEinstein.E5Lawson.addVelocity_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.addVelocity_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.fizeau_refractive_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.fizeau_first_order_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.37 MAXRSS=2599612
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5/Conventions
+SOURCE_SHA256=19261456e90e78ae44cb2835e77fd92f6e2d5bf635842a5216e3d8bdc1a6d7ec
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5/Conventions.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Conventions.lean
+'PalomarEinstein.E5Lawson.gravitational_inertial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.real_minkowski_not_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.gaussian_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=1.34 MAXRSS=2601956
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5/AppendixControls
+SOURCE_SHA256=06b15366be79275d6781cacf8a68a8148ee24ea3229b77c8559871e5bedc7a95
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5/AppendixControls.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean
+'PalomarEinstein.E5Lawson.lightCoefficient_sq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.scaleEvent_nullCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E5Lawson.reverseTime_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.37 MAXRSS=2597344
+EXIT_STATUS=0
+
+MODULE=PalomarEinstein/E5
+SOURCE_SHA256=4c9938b38698c77e9164dbd9140c991bd7f4d025d9e2692e7300e640c8d9aefa
+COMMAND=lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/build-focused/PalomarEinstein/E5.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5.lean
+'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.fizeau_first_order_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.real_minkowski_not_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=1.32 MAXRSS=2577792
+EXIT_STATUS=0
+SCRIPT_EXIT_STATUS=0

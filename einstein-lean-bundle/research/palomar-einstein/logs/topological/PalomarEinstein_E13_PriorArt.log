@@ -1,0 +1,32 @@
+module=PalomarEinstein.E13.PriorArt
+source=e13/PalomarEinstein/E13/PriorArt.lean
+source_sha256=532e387e87cb86cf53208f8e732a7ce6e8972b9e2618d79d97f9a84291c2fefb
+command=lake build +PalomarEinstein.E13.PriorArt
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E13.PriorArt
+ℹ [2/3] Replayed Historical.E13.PriorArt
+info: e13/Historical/E13/PriorArt.lean:83:0: 'EinsteinSteps.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:84:0: 'EinsteinSteps.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:85:0: 'EinsteinSteps.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:86:0: 'EinsteinSteps.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:87:0: 'EinsteinSteps.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Replayed PalomarEinstein.E13.PriorArt
+info: e13/PalomarEinstein/E13/PriorArt.lean:41:0: 'PalomarEinstein.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:42:0: 'PalomarEinstein.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:43:0: 'PalomarEinstein.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:44:0: 'PalomarEinstein.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:45:0: 'PalomarEinstein.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:46:0: 'PalomarEinstein.E13.ricci_component_count_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:47:0: 'PalomarEinstein.E13.ricci_component_count_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:48:0: 'PalomarEinstein.E13.ricci_component_count_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:49:0: 'PalomarEinstein.E13.ricci_component_count_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:50:0: 'PalomarEinstein.E13.ricci_surface_case_count_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.14 maxrss_kb=114040 exit=0
+
+elapsed_seconds=0.141
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E13/PriorArt.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

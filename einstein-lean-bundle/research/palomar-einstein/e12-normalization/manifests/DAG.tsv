@@ -1,0 +1,11 @@
+consumer	producer	ownership_or_dependency
+PalomarEinstein.E12	PalomarEinstein.E12.NormalizationCore	member m12
+PalomarEinstein.E12	PalomarEinstein.E12.OffDiagonal	member m12
+PalomarEinstein.E12	PalomarEinstein.E12.RegressionControls	member m12
+PalomarEinstein.E12	PalomarEinstein.E12.ConventionControls	member m12
+PalomarEinstein.E12.RegressionControls	PalomarEinstein.HistoricalSeed	P1 shared seed wrapper; one-way edge
+PalomarEinstein.HistoricalSeed	Historical.Seed.Electrodynamics	P1 byte-preserved corrected seed f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946
+PalomarEinstein.E12.NormalizationCore	Init.Data.Int	Lean core
+PalomarEinstein.E12.OffDiagonal	Mathlib	fderiv, matrix and ring/field field arithmetic
+PalomarEinstein.E12.RegressionControls	Mathlib	real square root, matrix and tactics
+PalomarEinstein.E12.ConventionControls	Mathlib	finite sums and concrete Fin 2 arithmetic

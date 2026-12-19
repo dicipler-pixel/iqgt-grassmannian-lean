@@ -1,0 +1,52 @@
+command: lake build +PalomarEinstein.E1.Audit
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+beee6e869efca7b03277afb481e2b64437947c6c8b3c36792887c4bc8915871e  e1/PalomarEinstein/E1.lean
+96bf5b55869c4392514c1c57cabaae2556a0d9f54c85aa0504631516b9fe5136  e1/PalomarEinstein/E1/Audit.lean
+1184f176d46587df66f09d24e50e3db6108dec2d93b2db661faa625e40948037  e1/PalomarEinstein/E1/Controls.lean
+dbd0b40de7760da117190f11b234f6c4a766d68794d0911d7caed023351b79a1  e1/PalomarEinstein/E1/Historical.lean
+5a8c3175686956c18939398104812a026b641db41386461a413bf727fe106d40  e1/PalomarEinstein/E1/Kinematics.lean
+53f3ac7cc64fadbe5080f280e4116650c072e3e47d0a59404facc48095642c34  e1/PalomarEinstein/E1/Minkowski.lean
+5799617392d493ce656e75cac27633e0b88ae33cf6e6215a093afa1b228264e4  e1/PalomarEinstein/E1/Velocity.lean
+3f6798b43e832d3ee2e95aa98e179e1201527ab8bbca9db14677b3bb61795b6e  lakefile.toml
+0af7fb167c17396712751c1d2bee7c177e45e45f6137a298f9290f539fb220f9  lake-manifest.json
+788687b6bf326d39676d6109c0facff75b531174bcef6c81f281416f3ce08785  ENVIRONMENT.json
+ℹ [8/8] Replayed PalomarEinstein.E1.Audit
+info: e1/PalomarEinstein/E1/Audit.lean:3:0: 'PalomarEinstein.E1.Minkowski.boostWith_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:4:0: 'PalomarEinstein.E1.Minkowski.boostWith_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:5:0: 'PalomarEinstein.E1.Minkowski.form_transverseUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:6:0: 'PalomarEinstein.E1.gamma_sq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:7:0: 'PalomarEinstein.E1.seed_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:8:0: 'PalomarEinstein.E1.boostWith_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:9:0: 'PalomarEinstein.E1.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:10:0: 'PalomarEinstein.E1.boostX_lightCone_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:11:0: 'PalomarEinstein.E1.boost_changes_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:12:0: 'PalomarEinstein.E1.boostX_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:13:0: 'PalomarEinstein.E1.boost_moving_clock_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:14:0: 'PalomarEinstein.E1.addVelocity_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:15:0: 'PalomarEinstein.E1.sqrt_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:16:0: 'PalomarEinstein.E1.lorentzGamma_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:17:0: 'PalomarEinstein.E1.boostX_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:18:0: 'PalomarEinstein.E1.addVelocity_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:19:0: 'PalomarEinstein.E1.transformed_speed_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:20:0: 'PalomarEinstein.E1.transformed_speed_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:21:0: 'PalomarEinstein.E1.transformed_speed_sqrt_sublight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:22:0: 'PalomarEinstein.E1.transformed_speed_sqrt_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:23:0: 'PalomarEinstein.E1.scale_sign_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:24:0: 'PalomarEinstein.E1.transcription_p906_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:25:0: 'PalomarEinstein.E1.superluminal_gamma_normalization_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:26:0: 'PalomarEinstein.E1.unnormalized_null_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:27:0: 'PalomarEinstein.E1.unnormalized_boost_interval_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:28:0: 'PalomarEinstein.E1.addVelocity_zero_denominator_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:29:0: 'PalomarEinstein.E1.speed_sqrt_requires_positive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:30:0: 'PalomarEinstein.E1.signed_sublight_composition_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8 jobs).
+elapsed=0.15 maxrss_kb=104032 exit=0
+exit_status=0

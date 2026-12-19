@@ -1,0 +1,59 @@
+{
+  "schema": "palomar-einstein-local-environment-v1",
+  "externalPalomarCertification": false,
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "leanVersion": "4.35.0",
+  "leanCommit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlibRequirePath": "/opt/mathlib",
+  "mathlibResolvedPath": "/opt/mathlib.4.35.0-56a005855ea1",
+  "mathlibHead": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "networkMutationRequired": false,
+  "dependencyResolution": "checked project-local symlinks to prebuilt artifacts from configured LEAN_PATH; no Lake require and no upstream replay",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "directory": "/opt/mathlib",
+      "head": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "Cli",
+      "directory": "/opt/mathlib/.lake/packages/Cli",
+      "head": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    },
+    {
+      "name": "batteries",
+      "directory": "/opt/mathlib/.lake/packages/batteries",
+      "head": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Qq",
+      "directory": "/opt/mathlib/.lake/packages/Qq",
+      "head": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "aesop",
+      "directory": "/opt/mathlib/.lake/packages/aesop",
+      "head": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "proofwidgets",
+      "directory": "/opt/mathlib/.lake/packages/proofwidgets",
+      "head": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "importGraph",
+      "directory": "/opt/mathlib/.lake/packages/importGraph",
+      "head": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "LeanSearchClient",
+      "directory": "/opt/mathlib/.lake/packages/LeanSearchClient",
+      "head": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "plausible",
+      "directory": "/opt/mathlib/.lake/packages/plausible",
+      "head": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    }
+  ]
+}

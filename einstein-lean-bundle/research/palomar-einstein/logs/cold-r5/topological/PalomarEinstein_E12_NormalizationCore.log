@@ -1,0 +1,38 @@
+module=PalomarEinstein.E12.NormalizationCore
+source=e12-normalization/PalomarEinstein/E12/NormalizationCore.lean
+source_sha256=11f236c27febd5b40a17f60e285f713bec9b82123dc47cc03838e1dc1e9d2a64
+command=lake build +PalomarEinstein.E12.NormalizationCore
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E12.NormalizationCore
+ℹ [2/2] Built PalomarEinstein.E12.NormalizationCore (294ms)
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:233:0: 'PalomarEinstein.E12.upperFirst_reindex_leftInverse' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:234:0: 'PalomarEinstein.E12.lowerLowerUpper_reindex_leftInverse' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:235:0: 'PalomarEinstein.E12.torsionFree_reindex_iff' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:236:0: 'PalomarEinstein.E12.metricResidual_reindex' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:237:0: 'PalomarEinstein.E12.torsionFreeNonmetric_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:238:0: 'PalomarEinstein.E12.torsionFreeNonmetric_residual' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:239:0: 'PalomarEinstein.E12.torsionFreeNonmetric_residual_100' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:240:0: 'PalomarEinstein.E12.torsionFreeNonmetric_not_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:241:0: 'PalomarEinstein.E12.torsionedButMetric_torsion' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:242:0: 'PalomarEinstein.E12.torsionedButMetric_not_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:243:0: 'PalomarEinstein.E12.torsionedButMetric_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:244:0: 'PalomarEinstein.E12.torsionFree_does_not_imply_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:245:0: 'PalomarEinstein.E12.metricCompatible_does_not_imply_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:246:0: 'PalomarEinstein.E12.offDiagonal_twice_first_kind' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:247:0: 'PalomarEinstein.E12.offDiagonal_missing_half' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:248:0: 'PalomarEinstein.E12.offDiagonal_values_distinct' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:249:0: 'PalomarEinstein.E12.spatial_delta_trace' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:250:0: 'PalomarEinstein.E12.spacetime_delta_trace' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:251:0: 'PalomarEinstein.E12.interval1916_spatial' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:252:0: 'PalomarEinstein.E12.interval1916_time' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:253:0: 'PalomarEinstein.E12.intervalPlusMinus_spatial' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:254:0: 'PalomarEinstein.E12.intervalPlusMinus_time' does not depend on any axioms
+Build completed successfully (2 jobs).
+elapsed=0.33 maxrss_kb=485348 exit=0
+
+elapsed_seconds=0.336
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E12/NormalizationCore.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

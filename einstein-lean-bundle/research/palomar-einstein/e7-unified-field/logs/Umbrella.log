@@ -1,0 +1,8 @@
+command: LEAN_PATH="<configured>:/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e7-unified-field/.scratch/olean" /usr/bin/time -f "elapsed=%e maxrss_kb=%M exit=%x" lean -j1 -R . -o .scratch/olean/PalomarEinstein/E7.olean PalomarEinstein/E7.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+72239a9f82717b57e01c977fb10312cc0a14485a738ec5cfacc16aaf89f6ae5b  PalomarEinstein/E7.lean
+f179b55c0c50747ddd1a5273601c1fe77b82032369acb4166dee972bb41dd89b  PalomarEinstein/E7/LaterUnified.lean
+elapsed=0.91 maxrss_kb=1990132 exit=0
+exit_status=0
+045f1e3ab37baf4987a740d9f7524f20b9be22bc95cbb75e534d030d6fdc8f9e  .scratch/olean/PalomarEinstein/E7.olean

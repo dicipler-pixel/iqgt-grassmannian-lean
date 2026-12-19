@@ -1,0 +1,15 @@
+module=PalomarEinstein.E3.Historical.Dynamics
+source=e3/PalomarEinstein/E3/Historical/Dynamics.lean
+source_sha256=c71a5b573ef8e823542dbb098619e0f83753370a4526cae47b82e3a20d896e08
+command=lake build +PalomarEinstein.E3.Historical.Dynamics
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E3.Historical.Dynamics
+Build completed successfully (2 jobs).
+elapsed=0.12 maxrss_kb=111804 exit=0
+
+elapsed_seconds=0.129
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E3/Historical/Dynamics.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

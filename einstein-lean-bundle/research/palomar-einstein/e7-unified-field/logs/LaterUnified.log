@@ -1,0 +1,32 @@
+command: LEAN_PATH="<configured>:/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e7-unified-field/.scratch/olean" /usr/bin/time -f "elapsed=%e maxrss_kb=%M exit=%x" lean -j1 -R . -o .scratch/olean/PalomarEinstein/E7/LaterUnified.olean PalomarEinstein/E7/LaterUnified.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+f179b55c0c50747ddd1a5273601c1fe77b82032369acb4166dee972bb41dd89b  PalomarEinstein/E7/LaterUnified.lean
+'PalomarEinstein.E7.eq_zero_of_symmFirstTwo_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.lastSkewPart_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.connection_symm_last_of_nil_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.conjugate_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.symmetricPart_isSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.antisymmetricPart_isAntisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.eq_symmetricPart_add_antisymmetricPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.decomposition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.connection_of_linearized_metric_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.frameMetric_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.dual_identity_left_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.dual_identity_right_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.frameMetric_mul_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.frameMetric_mul_dualMetric_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.dual_identity_right_of_left_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.dual_identity_left_of_right_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_left_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_right_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.weitzenboeck_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=3.91 maxrss_kb=2029072 exit=0
+exit_status=0
+559ea79ea12f15dc0803d4ea4475c17a96fe5e5edc19bb53d12bd0f27c7ea99b  .scratch/olean/PalomarEinstein/E7/LaterUnified.olean

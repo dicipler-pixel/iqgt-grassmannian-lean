@@ -1,0 +1,122 @@
+PalomarEinstein/E10/Controls.lean:22:25: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PalomarEinstein/E10/Controls.lean:26:70: error: unsolved goals
+case «0».«0».«0».«0».«0»
+⊢ False
+
+case «0».«1».«1».«1».«1»
+⊢ False
+
+case «1».«0».«0».«0».«0»
+⊢ False
+
+case «1».«1».«1».«1».«1»
+⊢ False
+PalomarEinstein/E10/Controls.lean:31:70: error: unsolved goals
+case «0».«0».«0».«0».«0»
+⊢ False
+
+case «0».«1».«1».«1».«1»
+⊢ False
+
+case «1».«0».«0».«0».«0»
+⊢ False
+
+case «1».«1».«1».«1».«1»
+⊢ False
+PalomarEinstein/E10/Controls.lean:37:43: error: unsolved goals
+case «0».«0».«0».«0».«0»
+⊢ False
+
+case «0».«0».«0».«0».«1»
+⊢ False
+
+case «0».«0».«0».«1».«0»
+⊢ False
+
+case «0».«1».«1».«1».«1»
+⊢ False
+
+case «1».«0».«0».«0».«0»
+⊢ False
+
+case «1».«1».«1».«0».«1»
+⊢ False
+
+case «1».«1».«1».«1».«0»
+⊢ False
+
+case «1».«1».«1».«1».«1»
+⊢ False
+PalomarEinstein/E10/Controls.lean:53:4: error: Function expected at
+  einsteinLambdaDivergence twoIdentity identityMatrix curvatureDerivative 0
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  0
+PalomarEinstein/E10/Controls.lean:53:87: error: unsolved goals
+⊢ sorry () = 4
+PalomarEinstein/E10/Controls.lean:65:6: error: Function expected at
+  einsteinLambdaDivergence u g D 0
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  0
+PalomarEinstein/E10/Controls.lean:74:4: error: Function expected at
+  fullEinsteinLambdaDivergence (fun x x_1 => 1) (fun x x_1 => 1) (fun x x_1 x_2 => 0) (fun x x_1 x_2 => 1)
+    (fun x x_1 => 0) 0 (fun x x_1 x_2 x_3 => 0) (fun x x_1 x_2 x_3 x_4 => 0) 0 0
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  0
+PalomarEinstein/E10/Controls.lean:78:51: error: unsolved goals
+⊢ sorry () = -(1 / 2)
+PalomarEinstein/E10/Controls.lean:85:4: error: Function expected at
+  fullEinsteinLambdaDivergence (fun x x_1 => 1) (fun x x_1 => 1) (fun x x_1 x_2 => 1) (fun x x_1 x_2 => 0)
+    (fun x x_1 => 0) 0 (fun x x_1 x_2 x_3 => 1) (fun x x_1 x_2 x_3 x_4 => 0) 0 0
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  0
+PalomarEinstein/E10/Controls.lean:89:40: error: unsolved goals
+⊢ sorry () = 1
+PalomarEinstein/E10/Controls.lean:103:2: error: unsolved goals
+case refine_2
+⊢ ¬identityMatrix 0 0 = 0
+'PalomarEinstein.E10.Controls.curvatureDerivative_first' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_last' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_bianchi' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.wrongInverseMetric_reduced_divergence' depends on axioms: [sorryAx]
+'PalomarEinstein.E10.Controls.inverse_metric_is_necessary' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metricity' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metric_inverse_derivative' depends on axioms: [sorryAx]
+'PalomarEinstein.E10.Controls.source_trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.zero_coupling_matter_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

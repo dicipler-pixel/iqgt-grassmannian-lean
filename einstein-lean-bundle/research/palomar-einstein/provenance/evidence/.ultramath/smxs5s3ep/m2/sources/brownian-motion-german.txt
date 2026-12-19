@@ -1,0 +1,1013 @@
+Quelle
+Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen
+von
+A. Einstein
+Bern, Mai 1905.
+Annalen der Physik
+(
+4
+)
+17
+,
+549
+–
+560
+(
+1905
+).
+Explanation
+Results
+German source
+English translation
+Interlinear gloss
+Parallel bilingual
+Facsimile
+Split view
+[p. 549]
+Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen;
+[p. 549]
+von A. Einstein.
+[p. 549]
+Align sentences
+In dieser Arbeit soll gezeigt werden, daß nach der
+molekularkinetischen Theorie der Wärme
+in Flüssigkeiten suspendierte Körper von mikroskopisch sichtbarer Größe infolge der Molekularbewegung der Wärme Bewegungen von solcher Größe ausführen müssen, daß diese Bewegungen leicht mit dem Mikroskop nachgewiesen werden können.
+Show English translation
+Es ist möglich, daß die hier zu behandelnden Bewegungen mit der sogenannten „
+Brown
+schen
+Molekularbewegung
+“ identisch sind; die mir erreichbaren Angaben über letztere sind jedoch so ungenau, daß ich mir hierüber kein Urteil bilden konnte.
+Show English translation
+Explained in
+What the paper sets out to show, and what would decide it
+[p. 549]
+Align sentences
+Wenn sich die hier zu behandelnde Bewegung samt den für sie zu erwartenden Gesetzmäßigkeiten wirklich beobachten läßt, so ist die klassische Thermodynamik schon für mikroskopisch unterscheidbare Räume nicht mehr als genau gültig anzusehen und es ist dann eine exakte Bestimmung der wahren Atomgröße möglich.
+Show English translation
+Erwiese sich umgekehrt die Voraussage dieser Bewegung als unzutreffend, so wäre damit ein schwerwiegendes Argument gegen die molekularkinetische Auffassung der Wärme gegeben.
+Show English translation
+Explained in
+What the paper sets out to show, and what would decide it
+[p. 549]
+§ 1. Über den suspendierten Teilchen zuzuschreibenden osmotischen Druck.
+[pp.
+549
+–
+550
+]
+Align sentences
+Im Teilvolumen
+$V^*$
+einer Flüssigkeit vom Gesamtvolumen
+$V$
+seien
+$z$
+-
+Gramm-Moleküle
+eines Nichtelektrolyten gelöst.
+Show English translation
+Ist das Volumen
+$V^*$
+durch eine für das Lösungsmittel, nicht aber für die gelöste Substanz durchlässige Wand vom reinen Lösungsmittel
+getrennt, so wirkt auf diese Wand der sogenannte osmotische Druck, welcher bei genügend großen Werten von
+$V^*/z$
+der Gleichung genügt:
+$p V^* = R T z.$
+Osmotic pressure
+Volume
+Gas constant
+Absolute temperature
+Solute amount
+Explain this equation
+Show English translation
+Explained in
+Why a suspended grain should press like a dissolved molecule
+[p. 550]
+Align sentences
+Sind hingegen statt der gelösten Substanz in dem Teilvolumen
+$V^*$
+der Flüssigkeit kleine suspendierte Körper vorhanden, welche ebenfalls nicht durch die für das Lösungsmittel durchlässige Wand hindurchtreten können, so hat man nach der klassischen Theorie der Thermodynamik — wenigstens bei Vernachlässigung der uns hier nicht interessierenden Schwerkraft — nicht zu erwarten, daß auf die Wand eine Kraft wirke; denn die „
+freie Energie
+“ des Systems scheint nach der üblichen Auffassung nicht von der Lage der Wand und der suspendierten Körper abzuhängen, sondern nur von den Gesamtmassen und Qualitäten der suspendierten Substanz, der Flüssigkeit und der Wand, sowie von Druck und Temperatur.
+Show English translation
+Es kämen allerdings für die Berechnung der freien Energie noch Energie und Entropie der Grenzflächen in Betracht (Kapillarkräfte); hiervon können wir jedoch absehen, indem bei den ins Auge zu fassenden Lagenänderungen der Wand und der suspendierten Körper Änderungen der Größe und Beschaffenheit der Berührungsflächen nicht eintreten mögen.
+Show English translation
+Explained in
+Why a suspended grain should press like a dissolved molecule
+[pp.
+550
+–
+551
+]
+Align sentences
+Vom Standpunkte der molekularkinetischen Wärmetheorie aus kommt man aber zu einer anderen Auffassung.
+Show English translation
+Nach dieser Theorie unterscheidet sich ein gelöstes Molekül von einem suspendierten Körper
+lediglich
+durch die Größe, und man sieht nicht ein, warum einer Anzahl suspendierter Körper nicht derselbe osmotische Druck entsprechen sollte, wie der nämlichen Anzahl gelöster Moleküle.
+Show English translation
+Man wird anzunehmen haben, daß die suspendierten Körper infolge der Molekularbewegung der Flüssigkeit eine wenn auch sehr langsame ungeordnete Bewegung in der Flüssigkeit ausführen; werden sie durch die Wand verhindert, das Volumen
+$V^*$
+zu verlassen, so werden sie auf die Wand Kräfte ausüben, ebenso wie gelöste Moleküle.
+Show English translation
+Sind also
+$n$
+suspendierte Körper im Volumen
+$V^*$
+, also
+$n/V^* = \nu$
+in der Volumeneinheit vorhanden, und sind benachbarte unter ihnen genügend weit voneinander entfernt, so wird ihnen ein osmotischer Druck
+$p$
+entsprechen von der Größe:
+$p = \frac{R T}{V^*} \frac{n}{N} = \frac{R T}{N} \cdot \nu,$
+Osmotic pressure
+Gas constant
+Absolute temperature
+Volume
+Particle count
+Avogadro's number
+Number density
+Explain this equation
+wobei
+$N$
+die Anzahl der in einem Gramm-Molekül enthaltenen wirklichen Moleküle bedeutet.
+Show English translation
+Im nächsten Paragraph soll gezeigt werden, daß die molekularkinetische Theorie der Wärme wirklich zu dieser erweiterten Auffassung des osmotischen Druckes führt.
+Show English translation
+Explained in
+Why a suspended grain should press like a dissolved molecule
+[p. 551]
+§ 2. Der osmotische Druck vom Standpunkte der molekularkinetischen Theorie der Wärme.
+[
+1)
+]
+[p. 551]
+Align sentences
+Sind
+$p_1 p_2 \ldots p_l$
+Zustandsvariable eines physikalischen Systems, welche den momentanen Zustand desselben vollkommen bestimmen (z. B. die Koordinaten und Geschwindigkeitskomponenten aller Atome des Systems) und ist das vollständige System der Veränderungsgleichungen dieser Zustandsvariabeln von der Form
+$\frac{\partial p_\nu}{\partial t} = \varphi_\nu(p_1 \ldots p_l) \quad (\nu = 1, 2 \ldots l)$
+State variable
+Elapsed time
+State variable rate
+State variable
+State variable
+Explain this equation
+gegeben, wobei
+$\sum \frac{\partial \varphi_\nu}{\partial p_\nu} = 0$
+, so ist die Entropie des Systems durch den Ausdruck gegeben:
+$S = \frac{\bar{E}}{T} + 2 \varkappa \lg \int e^{-\frac{E}{2 \varkappa T}} d p_1 \ldots d p_l.$
+Entropy
+System energy
+Absolute temperature
+Boltzmann constant
+Microstate energy
+State variable
+State variable
+Explain this equation
+Show English translation
+Hierbei bedeutet
+$T$
+die absolute Temperatur,
+$\bar{E}$
+die Energie des Systems,
+$E$
+die Energie als Funktion der
+$p_\nu$
+.
+Show English translation
+Das Integral ist über alle mit den Bedingungen des Problems vereinbaren Wertekombinationen der
+$p_\nu$
+zu erstrecken.
+Show English translation
+$\varkappa$
+ist mit der oben erwähnten Konstanten
+$N$
+durch die Relation
+$2 \varkappa N = R$
+verbunden.
+Show English translation
+Für die freie Energie
+$F$
+erhalten wir daher:
+$F = -\frac{R}{N} T \lg \int e^{-\frac{E N}{R T}} d p_1 \ldots d p_l = -\frac{R T}{N} \lg B.$
+Free energy
+Gas constant
+Avogadro's number
+Absolute temperature
+Microstate energy
+State variable
+State variable
+Configuration integral
+Explain this equation
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 552]
+Align sentences
+Wir denken uns nun eine in dem Volumen
+$V$
+eingeschlossene Flüssigkeit; in dem Teilvolumen
+$V^*$
+von
+$V$
+mögen sich
+$n$
+gelöste Moleküle bez. suspendierte Körper befinden, welche im Volumen
+$V^*$
+durch eine
+semipermeabele Wand
+festgehalten seien; es werden hierdurch die Integrationsgrenzen des in den Ausdrücken für
+$S$
+und
+$F$
+auftretenden Integrales
+$B$
+beeinflußt.
+Show English translation
+Das Gesamtvolumen der gelösten Moleküle bez. suspendierten Körper sei klein gegen
+$V^*$
+.
+Show English translation
+Dies System werde im Sinne der erwähnten Theorie durch die Zustandsvariabeln
+$p_1 \ldots p_l$
+vollständig dargestellt.
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 552]
+Align sentences
+Wäre nun auch das molekulare Bild bis in alle Einzelheiten festgelegt, so böte doch die Ausrechnung des Integrales
+$B$
+solche Schwierigkeiten, daß an eine exakte Berechnung von
+$F$
+kaum gedacht werden könnte.
+Show English translation
+Wir brauchen jedoch hier nur zu wissen, wie
+$F$
+von der Größe des Volumens
+$V^*$
+abhängt, in welchem alle gelösten Moleküle bez. suspendierten Körper (im folgenden kurz „Teilchen“ genannt) enthalten sind.
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[pp.
+552
+–
+553
+]
+Align sentences
+Wir nennen
+$x_1, y_1, z_1$
+die rechtwinkligen Koordinaten des Schwerpunktes des ersten Teilchens,
+$x_2, y_2, z_2$
+die des zweiten etc.,
+$x_n, y_n, z_n$
+die des letzten Teilchens und geben für die Schwerpunkte der Teilchen die unendlich kleinen parallelepipedförmigen Gebiete
+$d x_1 d y_1 d z_1, d x_2 d y_2 d z_2 \ldots d x_n d y_n d z_n$
+, welche alle in
+$V^*$
+gelegen seien.
+Show English translation
+Gesucht sei der Wert des im Ausdruck für
+$F$
+auftretenden Integrales mit der Beschränkung, daß die Teilchenschwerpunkte in den ihnen soeben zugewiesenen Gebieten liegen.
+Show English translation
+Dies Integral läßt sich jedenfalls auf die Form
+$d B = d x_1 d y_1 \ldots d z_n \cdot J$
+Configuration integral
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Configuration integral factor
+Explain this equation
+bringen, wobei
+$J$
+von
+$d x_1 d y_1$
+etc., sowie von
+$V^*$
+, d. h. von der Lage der semipermeabeln Wand, unabhängig ist.
+Show English translation
+$J$
+ist aber auch unabhängig von der speziellen Wahl
+der Lagen
+der Schwerpunktsgebiete und von dem Werte von
+$V^*$
+, wie sogleich gezeigt werden soll.
+Show English translation
+Sei nämlich ein zweites System von unendlich kleinen Gebieten für die Teilchenschwerpunkte gegeben und bezeichnet durch
+$d x'_1 d y'_1 d z'_2, d x'_2 d y'_2 d z'_2 \ldots d x'_n d y'_n d z'_n$
+, welche Gebiete sich von den ursprünglich gegebenen nur durch ihre Lage, nicht aber durch ihre Größe unterscheiden mögen und ebenfalls alle in
+$V^*$
+enthalten seien, so gilt analog:
+$d B' = d x'_1 d y'_1 \ldots d z'_n \cdot J',$
+Configuration integral
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Configuration integral factor
+Explain this equation
+wobei
+$d x_1 d y_1 \ldots d z_n = d x'_1 d y'_1 \ldots d z'_n.$
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Latent position (one dimension)
+Explain this equation
+Show English translation
+Es ist also:
+$\frac{d B}{d B'} = \frac{J}{J'}.$
+Configuration integral
+Configuration integral
+Configuration integral factor
+Configuration integral factor
+Explain this equation
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 553]
+Align sentences
+Aus der in den zitierten Arbeiten gegebenen molekularen Theorie der Wärme läßt sich aber leicht folgern
+[
+1)
+]
+, daß
+$d B/B$
+bez.
+$d B'/B$
+gleich ist der Wahrscheinlichkeit dafür, daß sich in einem beliebig herausgegriffenen Zeitpunkte die Teilchenschwerpunkte in den Gebieten
+$(d x_1 \ldots d z_n)$
+bez. in den Gebieten
+$(d x'_1 \ldots d z'_n)$
+befinden.
+Show English translation
+Sind nun die Bewegungen der einzelnen Teilchen (mit genügender Annäherung) voneinander unabhängig, ist die Flüssigkeit homogen und wirken auf die Teilchen keine Kräfte, so müssen bei gleicher Größe der Gebiete die den beiden Gebietssystemen zukommenden Wahrscheinlichkeiten einander gleich sein, so daß gilt:
+$\frac{d B}{B} = \frac{d B'}{B}.$
+Configuration integral
+Configuration integral
+Explain this equation
+Show English translation
+Aus dieser und aus der zuletzt gefundenen Gleichung folgt aber
+$J = J'.$
+Configuration integral factor
+Configuration integral factor
+Explain this equation
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 553]
+Align sentences
+Es ist somit erwiesen, daß
+$J$
+weder von
+$V^*$
+noch von
+$x_1, y_1 \ldots z_n$
+abhängig ist.
+Show English translation
+Durch Integration erhält man
+$B = \int J d x_1 \ldots d z_n = J V^{*n}$
+Configuration integral
+Configuration integral factor
+Latent position (one dimension)
+Latent position (one dimension)
+Volume
+Particle count
+Explain this equation
+und daraus
+$F = -\frac{R T}{N} \{ \lg J + n \lg V^* \}$
+Free energy
+Gas constant
+Absolute temperature
+Avogadro's number
+Configuration integral factor
+Particle count
+Volume
+Explain this equation
+und
+$p = -\frac{\partial F}{\partial V^*} = \frac{R T}{V^*} \frac{n}{N} = \frac{R T}{N} \nu.$
+Osmotic pressure
+Free energy
+Volume
+Gas constant
+Absolute temperature
+Particle count
+Avogadro's number
+Number density
+Explain this equation
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 553]
+Align sentences
+Durch diese Betrachtung ist gezeigt, daß die Existenz des osmotischen Druckes eine Konsequenz der molekularkinetischen Theorie der Wärme ist, und daß nach dieser Theorie gelöste Moleküle und suspendierte Körper von gleicher Anzahl sich in bezug auf osmotischen Druck bei großer Verdünnung vollkommen gleich verhalten.
+Show English translation
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+[p. 554]
+§ 3. Theorie der Diffusion kleiner suspendierter Kugeln.
+[p. 554]
+Align sentences
+In einer Flüssigkeit seien suspendierte Teilchen regellos verteilt.
+Show English translation
+Wir wollen den dynamischen Gleichgewichtszustand derselben untersuchen unter der Voraussetzung, daß auf die einzelnen Teilchen eine Kraft
+$K$
+wirkt, welche vom Orte, nicht aber von der Zeit abhängt.
+Show English translation
+Der Einfachheit halber werde angenommen, daß die Kraft überall die Richtung der
+$X$
+-Achse habe.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[p. 554]
+Align sentences
+Es sei
+$\nu$
+die Anzahl der suspendierten Teilchen pro Volumeneinheit, so ist im Falle des thermodynamischen Gleichgewichtes
+$\nu$
+eine solche Funktion von
+$x$
+, daß für eine beliebige virtuelle Verrückung
+$\delta x$
+der suspendierten Substanz die Variation der freien Energie verschwindet.
+Show English translation
+Man hat also:
+$\delta F = \delta E - T \delta S = 0.$
+Free energy
+System energy
+Absolute temperature
+Entropy
+Explain this equation
+Show English translation
+Es werde angenommen, daß die Flüssigkeit senkrecht zur
+$X$
+-Achse den Querschnitt 1 habe und durch die Ebenen
+$x = 0$
+und
+$x = l$
+begrenzt sei.
+Show English translation
+Man hat dann:
+$\delta E = -\int_0^l K \nu \delta x d x$
+System energy
+Column length
+External force per particle
+Number density
+Explain this equation
+und
+$\delta S = \int_0^l R \frac{\nu}{N} \frac{\partial \delta x}{\partial x} d x = -\frac{R}{N} \int_0^l \frac{\partial \nu}{\partial x} \delta x d x.$
+Entropy
+Column length
+Gas constant
+Number density
+Avogadro's number
+Explain this equation
+Show English translation
+Die gesuchte Gleichgewichtsbedingung ist also:
+$-K \nu + \frac{R T}{N} \frac{\partial \nu}{\partial x} = 0$
+External force per particle
+Number density
+Gas constant
+Absolute temperature
+Avogadro's number
+Explain this equation
+oder
+$K \nu - \frac{\partial p}{\partial x} = 0.$
+External force per particle
+Number density
+Osmotic pressure
+Explain this equation
+Show English translation
+Die letzte Gleichung sagt aus, daß der Kraft
+$K$
+durch osmotische Druckkräfte das Gleichgewicht geleistet wird.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[pp.
+554
+–
+555
+]
+Align sentences
+Die Gleichung (1) benutzen wir, um den Diffusionskoeffizienten der suspendierten Substanz zu ermitteln.
+Show English translation
+Wir können den eben betrachteten dynamischen Gleichgewichtszustand als
+die Superposition zweier in umgekehrtem Sinne verlaufender Prozesse auffassen, nämlich
+1. einer Bewegung der suspendierten Substanz unter der Wirkung der auf jedes einzelne suspendierte Teilchen wirkenden Kraft
+$K$
+,
+2. eines Diffusionsvorganges, welcher als Folge der ungeordneten Bewegungen der Teilchen infolge der Molekularbewegung der Wärme aufzufassen ist.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[p. 555]
+Align sentences
+Haben die suspendierten Teilchen Kugelform (Kugelradius
+$P$
+) und besitzt die Flüssigkeit den
+Reibungskoeffizienten
+$k$
+, so erteilt die Kraft
+$K$
+dem einzelnen Teilchen die Geschwindigkeit
+[
+1)
+]
+$\frac{K}{6 \pi k P},$
+External force per particle
+Dynamic viscosity
+Particle radius
+Explain this equation
+und es treten durch die Querschnittseinheit pro Zeiteinheit
+$\frac{\nu K}{6 \pi k P}$
+Number density
+External force per particle
+Dynamic viscosity
+Particle radius
+Explain this equation
+Teilchen hindurch.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[p. 555]
+Align sentences
+Bezeichnet ferner
+$D$
+den Diffusionskoeffizienten der suspendierten Substanz und
+$\mu$
+die Masse eines Teilchens, so treten pro Zeiteinheit infolge der Diffusion
+$-D \frac{\partial (\mu \nu)}{\partial x} \quad \text{Gramm}$
+Diffusion coefficient
+Particle mass
+Number density
+Explain this equation
+oder
+$-D \frac{\partial \nu}{\partial x}$
+Diffusion coefficient
+Number density
+Explain this equation
+Teilchen durch die Querschnittseinheit.
+Show English translation
+Da dynamisches Gleichgewicht herrschen soll, so muß sein:
+$\frac{\nu K}{6 \pi k P} - D \frac{\partial \nu}{\partial x} = 0.$
+Number density
+External force per particle
+Dynamic viscosity
+Particle radius
+Diffusion coefficient
+Explain this equation
+Show English translation
+Explained in
+Why viscosity changes the spread
+[pp.
+555
+–
+556
+]
+Align sentences
+Aus den beiden für das dynamische Gleichgewicht gefundenen Bedingungen (1) und (2) kann man den Diffusionskoeffizienten berechnen.
+Show English translation
+Man erhält:
+$D = \frac{R T}{N} \frac{1}{6 \pi k P}.$
+Diffusion coefficient
+Gas constant
+Absolute temperature
+Avogadro's number
+Dynamic viscosity
+Particle radius
+Explain this equation
+Show English translation
+Der Diffusionskoeffizient der suspendierten Substanz hängt also
+außer von universellen Konstanten und der absoluten Temperatur nur vom Reibungskoeffizienten der Flüssigkeit und von der Größe der suspendierten Teilchen ab.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[p. 556]
+§ 4. Über die ungeordnete Bewegung von in einer Flüssigkeit suspendierten Teilchen und deren Beziehung zur Diffusion.
+[p. 556]
+Align sentences
+Wir gehen nun dazu über, die ungeordneten Bewegungen genauer zu untersuchen, welche, von der Molekularbewegung der Wärme hervorgerufen, Anlaß zu der im letzten Paragraphen untersuchten Diffusion geben.
+Show English translation
+Explained in
+From a step law to a density law
+[p. 556]
+Align sentences
+Es muß offenbar angenommen werden, daß jedes einzelne Teilchen eine Bewegung ausführe, welche unabhängig ist von der Bewegung aller anderen Teilchen; es werden auch die Bewegungen eines und desselben Teilchens in verschiedenen Zeitintervallen als voneinander unabhängige Vorgänge aufzufassen sein, solange wir diese Zeitintervalle nicht zu klein gewählt denken.
+Show English translation
+Explained in
+Why the square grows with time
+[p. 556]
+Align sentences
+Wir führen ein Zeitintervall
+$\tau$
+in die Betrachtung ein, welches sehr klein sei gegen die beobachtbaren Zeitintervalle, aber doch so groß, daß die in zwei aufeinanderfolgenden Zeitintervallen
+$\tau$
+von einem Teilchen ausgeführten Bewegungen als voneinander unabhängige Ereignisse aufzufassen sind.
+Show English translation
+Explained in
+Why the square grows with time
+and
+From a step law to a density law
+[p. 556]
+Align sentences
+Seien nun in einer Flüssigkeit im ganzen
+$n$
+suspendierte Teilchen vorhanden.
+Show English translation
+In einem Zeitintervall
+$\tau$
+werden sich die
+$X$
+-Koordinaten der einzelnen Teilchen um
+$\Delta$
+vergrößern, wobei
+$\Delta$
+für jedes Teilchen einen anderen (positiven oder negativen) Wert hat.
+Show English translation
+Es wird für
+$\Delta$
+ein gewisses
+Häufigkeitsgesetz
+gelten; die Anzahl
+$d n$
+der Teilchen, welche in dem Zeitintervall
+$\tau$
+eine Verschiebung erfahren, welche zwischen
+$\Delta$
+und
+$\Delta + d \Delta$
+liegt, wird durch eine Gleichung von der Form
+$d n = n \varphi(\Delta) d \Delta$
+Particle count
+Jump density
+Displacement in one interval
+Explain this equation
+ausdrückbar sein, wobei
+$\int_{-\infty}^{+\infty} \varphi(\Delta) d \Delta = 1$
+Jump density
+Displacement in one interval
+Explain this equation
+und
+$\varphi$
+nur für sehr kleine Werte von
+$\Delta$
+von Null verschieden ist und die Bedingung
+$\varphi(\Delta) = \varphi(-\Delta)$
+Jump density
+Displacement in one interval
+Explain this equation
+erfüllt.
+Show English translation
+Explained in
+From a step law to a density law
+[p. 557]
+Align sentences
+Wir untersuchen nun, wie der Diffusionskoeffizient von
+$\varphi$
+abhängt, wobei wir uns wieder auf den Fall beschränken, daß die Anzahl
+$\nu$
+der Teilchen pro Volumeneinheit nur von
+$x$
+und
+$t$
+abhängt.
+Show English translation
+Explained in
+From a step law to a density law
+[pp.
+557
+–
+558
+]
+Align sentences
+Es sei
+$\nu = f(x, t)$
+die Anzahl der Teilchen pro Volumeneinheit, wir berechnen die Verteilung der Teilchen zur Zeit
+$t + \tau$
+aus deren Verteilung zur Zeit
+$t$
+.
+Show English translation
+Aus der Definition der Funktion
+$\varphi(\Delta)$
+ergibt sich leicht die Anzahl der Teilchen, welche sich zur Zeit
+$t + \tau$
+zwischen zwei zur
+$X$
+-Achse senkrechten Ebenen mit den Abszissen
+$x$
+und
+$x + d x$
+befinden.
+Show English translation
+Man erhält:
+$f(x, t + \tau) d x = d x \cdot \int_{\Delta = -\infty}^{\Delta = +\infty} f(x + \Delta) \varphi(\Delta) d \Delta.$
+Number density
+Time
+Step interval
+Displacement in one interval
+Jump density
+Explain this equation
+Show English translation
+Nun können wir aber, da
+$\tau$
+sehr klein ist, setzen:
+$f(x, t + \tau) = f(x, t) + \tau \frac{\partial f}{\partial t}.$
+Number density
+Time
+Step interval
+Explain this equation
+Show English translation
+Ferner entwickeln wir
+$f(x + \Delta, t)$
+nach Potenzen von
+$\Delta$
+:
+$f(x + \Delta, t) = f(x, t) + \Delta \frac{\partial f(x, t)}{\partial x} + \frac{\Delta^2}{2!} \frac{\partial^2 f(x, t)}{\partial x^2} \ldots \text{ in inf.}$
+Number density
+Displacement in one interval
+Time
+Explain this equation
+Show English translation
+Diese Entwicklung können wir unter dem Integral vornehmen, da zu letzterem nur sehr kleine Werte von
+$\Delta$
+etwas beitragen.
+Show English translation
+Wir erhalten:
+$\begin{aligned} f + \frac{\partial f}{\partial t} \cdot \tau = f \cdot \int_{-\infty}^{+\infty} \varphi(\Delta) d \Delta &+ \frac{\partial f}{\partial x} \int_{-\infty}^{+\infty} \Delta \varphi(\Delta) d \Delta \\ &+ \frac{\partial^2 f}{\partial x^2} \int_{-\infty}^{+\infty} \frac{\Delta^2}{2} \varphi(\Delta) d \Delta \ldots \end{aligned}$
+Number density
+Time
+Step interval
+Jump density
+Displacement in one interval
+Explain this equation
+Show English translation
+Auf der rechten Seite verschwindet wegen
+$\varphi(x) = \varphi(-x)$
+das zweite, vierte etc. Glied, während von dem ersten, dritten, fünften etc. Gliede jedes folgende gegen das vorhergehende sehr klein ist.
+Show English translation
+Wir erhalten aus dieser Gleichung, indem wir berücksichtigen, daß
+$\int_{-\infty}^{+\infty} \varphi(\Delta) d \Delta = 1,$
+Jump density
+Displacement in one interval
+Explain this equation
+und indem wir
+$\frac{1}{\tau} \int_{-\infty}^{+\infty} \frac{\Delta^2}{2} \varphi(\Delta) d \Delta = D$
+Step interval
+Displacement in one interval
+Jump density
+Diffusion coefficient
+Explain this equation
+setzen und nur das erste und dritte Glied der rechten Seite berücksichtigen:
+$\frac{\partial f}{\partial t} = D \frac{\partial^2 f}{\partial x^2}.$
+Number density
+Time
+Diffusion coefficient
+Explain this equation
+Show English translation
+Explained in
+From a step law to a density law
+[p. 558]
+Align sentences
+Dies ist die bekannte Differentialgleichung der Diffusion, und man erkennt, daß
+$D$
+der Diffusionskoeffizient ist.
+Show English translation
+Explained in
+From a step law to a density law
+[p. 558]
+Align sentences
+An diese Entwicklung läßt sich noch eine wichtige Überlegung anknüpfen.
+Show English translation
+Wir haben angenommen, daß die einzelnen Teilchen alle auf dasselbe Koordinatensystem bezogen seien.
+Show English translation
+Dies ist jedoch nicht nötig, da die Bewegungen der einzelnen Teilchen voneinander unabhängig sind.
+Show English translation
+Wir wollen nun die Bewegung jedes Teilchens auf ein Koordinatensystem beziehen, dessen Ursprung mit der Lage des Schwerpunktes des betreffenden Teilchens zur Zeit
+$t = 0$
+zusammenfällt, mit dem Unterschiede, daß jetzt
+$f(x, t) d x$
+die Anzahl der Teilchen bedeutet, deren
+$X$
+-
+Koordinaten
+von der Zeit
+$t = 0$
+bis zur Zeit
+$t = t$
+um eine Größe
+gewachsen
+ist, welche zwischen
+$x$
+und
+$x + d x$
+liegt.
+Show English translation
+Auch in diesem Falle ändert sich also die Funktion
+$f$
+gemäß Gleichung (1).
+Show English translation
+Ferner muß offenbar für
+$x \gtrless 0$
+und
+$t = 0$
+$f(x, t) = 0 \quad \text{und} \quad \int_{-\infty}^{+\infty} f(x, t) d x = n$
+Number density
+Time
+Particle count
+Explain this equation
+sein.
+Show English translation
+Das Problem, welches mit dem Problem der Diffusion von einem Punkte aus (unter Vernachlässigung der Wechselwirkung der diffundierenden Teilchen) übereinstimmt, ist nun mathematisch vollkommen bestimmt; seine Lösung ist:
+$f(x, t) = \frac{n}{\sqrt{4 \pi D}} \frac{e^{-\frac{x^2}{4 D t}}}{\sqrt{t}}.$
+Number density
+Time
+Particle count
+Diffusion coefficient
+Explain this equation
+Show English translation
+Explained in
+What the spreading curve predicts
+[pp.
+558
+–
+559
+]
+Align sentences
+Die Häufigkeitsverteilung der in einer beliebigen Zeit
+$t$
+erfolgten Lagenänderungen ist also dieselbe wie die der zufälligen
+Fehler, was zu vermuten war.
+Show English translation
+Von Bedeutung aber ist, wie die Konstante im Exponenten mit dem Diffusionskoeffizienten zusammenhängt.
+Show English translation
+Wir berechnen nun mit Hilfe dieser Gleichung die Verrückung
+$\lambda_x$
+in Richtung der
+$X$
+-Achse, welche ein Teilchen im Mittel erfährt, oder — genauer ausgedrückt — die Wurzel aus dem arithmetischen Mittel der Quadrate der Verrückungen in Richtung der
+$X$
+-Achse; es ist:
+$\lambda_x = \sqrt{\overline{x^2}} = \sqrt{2 D t}.$
+Coordinate RMS displacement
+Mean-square displacement (one dimension)
+Diffusion coefficient
+Observation interval
+Explain this equation
+Show English translation
+Explained in
+What the spreading curve predicts
+and
+Zero average is not no movement
+[p. 559]
+Align sentences
+Die mittlere Verschiebung ist also proportional der Quadratwurzel aus der Zeit.
+Show English translation
+Man kann leicht zeigen, daß die Wurzel aus dem Mittelwert der Quadrate der
+Gesamtverschiebungen
+der Teilchen den Wert
+$\lambda_x \sqrt{3}$
+besitzt.
+Show English translation
+Explained in
+Why the square grows with time
+and
+Zero average is not no movement
+[p. 559]
+§ 5. Formel für die mittlere Verschiebung suspendierter Teilchen. Eine neue Methode zur Bestimmung der wahren Größe der Atome.
+[p. 559]
+Align sentences
+In § 3 haben wir für den Diffusionskoeffizienten
+$D$
+eines in einer Flüssigkeit in Form von kleinen Kugeln vom Radius
+$P$
+suspendierten Stoffes den Wert gefunden:
+$D = \frac{R T}{N} \frac{1}{6 \pi k P}.$
+Diffusion coefficient
+Gas constant
+Absolute temperature
+Avogadro's number
+Dynamic viscosity
+Particle radius
+Explain this equation
+Show English translation
+Ferner fanden wir in § 4 für den Mittelwert der Verschiebungen der Teilchen in Richtung der
+$X$
+-Achse in der Zeit
+$t$
+:
+$\lambda_x = \sqrt{2 D t}.$
+Coordinate RMS displacement
+Diffusion coefficient
+Observation interval
+Explain this equation
+Show English translation
+Durch Eliminieren von
+$D$
+erhalten wir:
+$\lambda_x = \sqrt{t} \cdot \sqrt{\frac{R T}{N} \frac{1}{3 \pi k P}}.$
+Coordinate RMS displacement
+Observation interval
+Gas constant
+Absolute temperature
+Avogadro's number
+Dynamic viscosity
+Particle radius
+Explain this equation
+Show English translation
+Diese Gleichung läßt erkennen, wie
+$\lambda_x$
+von
+$T$
+,
+$k$
+und
+$P$
+abhängen muß.
+Show English translation
+Explained in
+Why viscosity changes the spread
+[p. 559]
+Align sentences
+Wir wollen berechnen, wie groß
+$\lambda_x$
+für eine Sekunde ist, wenn
+$N$
+gemäß den Resultaten der kinetischen Gastheorie
+$6 \cdot 10^{23}$
+gesetzt wird; es sei als Flüssigkeit Wasser von 17° C. gewählt (
+$k = 1{,}35 \cdot 10^{-2}$
+) und der Teilchendurchmesser sei 0,001 mm.
+Show English translation
+Man erhält:
+$\lambda_x = 8 \cdot 10^{-5} \, \text{cm} = 0{,}8 \, \text{Mikron}.$
+Coordinate RMS displacement
+Explain this equation
+Show English translation
+Die mittlere Verschiebung in 1 Min. wäre also ca. 6 Mikron.
+Show English translation
+Explained in
+Why viscosity changes the spread
+and
+What would let us count molecules?
+[p. 560]
+Align sentences
+Umgekehrt läßt sich die gefundene Beziehung zur Bestimmung von
+$N$
+benutzen.
+Show English translation
+Man erhält:
+$N = \frac{t}{\lambda_x^2} \cdot \frac{R T}{3 \pi k P}.$
+Estimated Avogadro number
+Observation interval
+Coordinate RMS displacement
+Gas constant
+Absolute temperature
+Dynamic viscosity
+Particle radius
+Explain this equation
+Show English translation
+Explained in
+What would let us count molecules?
+[p. 560]
+Align sentences
+Möge es bald einem Forscher gelingen, die hier aufgeworfene, für die Theorie der Wärme wichtige Frage zu entscheiden!
+Show English translation
+Explained in
+What would let us count molecules?
+[p. 560]
+Bern
+, Mai 1905.
+[p. 560]
+(Eingegangen 11. Mai 1905.)
+Fußnoten
+1)
+In diesem Paragraph sind die Arbeiten des Verfassers über die Grundlagen der Thermodynamik als bekannt vorausgesetzt (vgl. Ann. d. Phys. 9. p. 417. 1902; 11. p. 170. 1903). Für das Verständnis der Resultate der vorliegenden Arbeit ist die Kenntnis jener Arbeiten sowie dieses Paragraphen der vorliegenden Arbeit entbehrlich.
+↩
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+1)
+A. Einstein
+, Ann. d. Phys. 11. p. 170. 1903.
+↩
+Explained in
+How molecular theory gives the osmotic law without solving the motion
+1)
+Vgl. z. B.
+G. Kirchhoff
+, Vorlesungen über Mechanik, 26. Vorlesung § 4.
+↩
+Explained in
+Why viscosity changes the spread
+Page
+549
+as printed, Annalen der Physik, volume
+17
+.
+Open the whole scan (PDF)

@@ -1,0 +1,24 @@
+module=PalomarEinstein.E4.Perihelion
+source=e4-e5-historical/PalomarEinstein/E4/Perihelion.lean
+source_sha256=225f7996cacf8d83032c5c5dd72627085e2116f47919b01c068218e61968dcd6
+command=lake build +PalomarEinstein.E4.Perihelion
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E4.Perihelion
+ℹ [2/2] Built PalomarEinstein.E4.Perihelion (1.0s)
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:84:0: 'PalomarEinstein.E4.restored_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:85:0: 'PalomarEinstein.E4.literal_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:86:0: 'PalomarEinstein.E4.perihelion_first_order_coefficients_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:87:0: 'PalomarEinstein.E4.perihelion_turning_point_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:88:0: 'PalomarEinstein.E4.perihelion_eq13_of_rootSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:89:0: 'PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=1.13 maxrss_kb=1777572 exit=0
+
+elapsed_seconds=1.135
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E4/Perihelion.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

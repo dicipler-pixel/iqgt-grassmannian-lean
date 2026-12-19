@@ -1,0 +1,2 @@
+command: python3 scripts/clean_copy.py <m1/.scratch/cold-python-repo>
+python3: can't open file '/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/scripts/clean_copy.py': [Errno 2] No such file or directory

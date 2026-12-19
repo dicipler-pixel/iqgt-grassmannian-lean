@@ -1,0 +1,732 @@
+module=PalomarEinstein
+source=PalomarEinstein.lean
+source_sha256=a428c7e34f321e08dac91f244e8fad5c23b9244b36fc07efae39e65ba72f8123
+command=lake build +PalomarEinstein
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein
+ℹ [2/75] Replayed Historical.Seed.Electrodynamics
+info: Historical/Seed/Electrodynamics.lean:65:0: 'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:66:0: 'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:67:0: 'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/75] Replayed PalomarEinstein.HistoricalSeed
+info: PalomarEinstein/HistoricalSeed.lean:32:0: 'PalomarEinstein.HistoricalSeed.gamma_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/HistoricalSeed.lean:33:0: 'PalomarEinstein.HistoricalSeed.boost_bilinear_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/75] Replayed PalomarEinstein.E4.Contraction
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:79:0: 'PalomarEinstein.E4.contract_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:80:0: 'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:81:0: 'PalomarEinstein.E4.contract_of_inverse_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/75] Replayed PalomarEinstein.E4.TraceReversal
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:96:0: 'PalomarEinstein.E4.contract_traceAdjustedSource_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:97:0: 'PalomarEinstein.E4.november25_to_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:98:0: 'PalomarEinstein.E4.modernTraceReversed_to_november25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:99:0: 'PalomarEinstein.E4.november25_iff_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/75] Replayed PalomarEinstein.E4.DimensionControls
+info: e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean:58:0: 'PalomarEinstein.E4.dimensionTwo_traceAdjustedSource_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean:59:0: 'PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean:60:0: 'PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7/75] Replayed PalomarEinstein.E4.Perihelion
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:84:0: 'PalomarEinstein.E4.restored_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:85:0: 'PalomarEinstein.E4.literal_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:86:0: 'PalomarEinstein.E4.perihelion_first_order_coefficients_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:87:0: 'PalomarEinstein.E4.perihelion_turning_point_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:88:0: 'PalomarEinstein.E4.perihelion_eq13_of_rootSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Perihelion.lean:89:0: 'PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/75] Replayed PalomarEinstein.E4.FoundationCorrections
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:88:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:89:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:90:0: 'PalomarEinstein.E4.symmetric_and_alternating_rankFive_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:91:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:92:0: 'PalomarEinstein.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/75] Replayed PalomarEinstein.E4
+info: e4-e5-historical/PalomarEinstein/E4.lean:15:0: 'PalomarEinstein.E4.november25_iff_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:16:0: 'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:17:0: 'PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:18:0: 'PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:19:0: 'PalomarEinstein.E4.restored_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:20:0: 'PalomarEinstein.E4.literal_prefactor_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:21:0: 'PalomarEinstein.E4.perihelion_eq13_of_rootSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:22:0: 'PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:23:0: 'PalomarEinstein.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4.lean:24:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/75] Replayed PalomarEinstein.E5.Lorentz
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:199:0: 'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:200:0: 'PalomarEinstein.E5Lawson.sourceBoost_eq_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:201:0: 'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:202:0: 'PalomarEinstein.E5Lawson.positive_light_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/75] Replayed PalomarEinstein.E5.Measurements
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:94:0: 'PalomarEinstein.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:95:0: 'PalomarEinstein.E5Lawson.moving_rod_rest_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:96:0: 'PalomarEinstein.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:97:0: 'PalomarEinstein.E5Lawson.proper_time_at_boosted_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Measurements.lean:98:0: 'PalomarEinstein.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/75] Replayed PalomarEinstein.E5.Fizeau
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:78:0: 'PalomarEinstein.E5Lawson.addVelocity_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:79:0: 'PalomarEinstein.E5Lawson.addVelocity_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:80:0: 'PalomarEinstein.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:81:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:82:0: 'PalomarEinstein.E5Lawson.fizeau_refractive_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:83:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/75] Replayed PalomarEinstein.E5.Conventions
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:80:0: 'PalomarEinstein.E5Lawson.gravitational_inertial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:81:0: 'PalomarEinstein.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:82:0: 'PalomarEinstein.E5Lawson.real_minkowski_not_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:83:0: 'PalomarEinstein.E5Lawson.gaussian_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:84:0: 'PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [14/75] Replayed PalomarEinstein.E5.AppendixControls
+info: e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean:85:0: 'PalomarEinstein.E5Lawson.lightCoefficient_sq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean:86:0: 'PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean:87:0: 'PalomarEinstein.E5Lawson.scaleEvent_nullCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean:88:0: 'PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean:89:0: 'PalomarEinstein.E5Lawson.reverseTime_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/75] Replayed PalomarEinstein.E5
+info: e4-e5-historical/PalomarEinstein/E5.lean:16:0: 'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:17:0: 'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:18:0: 'PalomarEinstein.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:19:0: 'PalomarEinstein.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:20:0: 'PalomarEinstein.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:21:0: 'PalomarEinstein.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:22:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:23:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:24:0: 'PalomarEinstein.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:25:0: 'PalomarEinstein.E5Lawson.real_minkowski_not_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:26:0: 'PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:27:0: 'PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5.lean:28:0: 'PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [16/75] Replayed PalomarEinstein.E7.LaterUnified
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:351:0: 'PalomarEinstein.E7.eq_zero_of_symmFirstTwo_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:352:0: 'PalomarEinstein.E7.lastSkewPart_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:353:0: 'PalomarEinstein.E7.connection_symm_last_of_nil_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:354:0: 'PalomarEinstein.E7.conjugate_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:355:0: 'PalomarEinstein.E7.symmetricPart_isSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:356:0: 'PalomarEinstein.E7.antisymmetricPart_isAntisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:357:0: 'PalomarEinstein.E7.eq_symmetricPart_add_antisymmetricPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:358:0: 'PalomarEinstein.E7.decomposition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:359:0: 'PalomarEinstein.E7.connection_of_linearized_metric_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:360:0: 'PalomarEinstein.E7.frameMetric_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:361:0: 'PalomarEinstein.E7.dual_identity_left_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:362:0: 'PalomarEinstein.E7.dual_identity_right_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:363:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:364:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:365:0: 'PalomarEinstein.E7.dual_identity_right_of_left_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:366:0: 'PalomarEinstein.E7.dual_identity_left_of_right_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:367:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_left_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:368:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_right_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:369:0: 'PalomarEinstein.E7.weitzenboeck_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/75] Replayed PalomarEinstein.E7.Controls
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:180:0: 'PalomarEinstein.E7.Controls.wideJ_wideH_left_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:181:0: 'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:182:0: 'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:183:0: 'PalomarEinstein.E7.Controls.left_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:184:0: 'PalomarEinstein.E7.Controls.tallFrame_right_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:185:0: 'PalomarEinstein.E7.Controls.tallFrame_metric_product_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:186:0: 'PalomarEinstein.E7.Controls.tallFrame_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:187:0: 'PalomarEinstein.E7.Controls.right_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:188:0: 'PalomarEinstein.E7.Controls.nonorthogonal_rotation_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:189:0: 'PalomarEinstein.E7.Controls.characteristic_two_obstructs_elimination' depends on axioms: [propext, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:190:0: 'PalomarEinstein.E7.Controls.fixture_linearized_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:191:0: 'PalomarEinstein.E7.Controls.fixture_linearized_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:192:0: 'PalomarEinstein.E7.Controls.fixture_linearized_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:193:0: 'PalomarEinstein.E7.Controls.fixture_linearized_missing_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:194:0: 'PalomarEinstein.E7.Controls.decomposition_half_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/75] Replayed PalomarEinstein.E1.Audit
+info: e1/PalomarEinstein/E1/Audit.lean:3:0: 'PalomarEinstein.E1.Minkowski.boostWith_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:4:0: 'PalomarEinstein.E1.Minkowski.boostWith_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:5:0: 'PalomarEinstein.E1.Minkowski.form_transverseUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:6:0: 'PalomarEinstein.E1.gamma_sq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:7:0: 'PalomarEinstein.E1.seed_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:8:0: 'PalomarEinstein.E1.boostWith_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:9:0: 'PalomarEinstein.E1.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:10:0: 'PalomarEinstein.E1.boostX_lightCone_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:11:0: 'PalomarEinstein.E1.boost_changes_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:12:0: 'PalomarEinstein.E1.boostX_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:13:0: 'PalomarEinstein.E1.boost_moving_clock_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:14:0: 'PalomarEinstein.E1.addVelocity_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:15:0: 'PalomarEinstein.E1.sqrt_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:16:0: 'PalomarEinstein.E1.lorentzGamma_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:17:0: 'PalomarEinstein.E1.boostX_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:18:0: 'PalomarEinstein.E1.addVelocity_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:19:0: 'PalomarEinstein.E1.transformed_speed_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:20:0: 'PalomarEinstein.E1.transformed_speed_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:21:0: 'PalomarEinstein.E1.transformed_speed_sqrt_sublight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:22:0: 'PalomarEinstein.E1.transformed_speed_sqrt_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:23:0: 'PalomarEinstein.E1.scale_sign_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:24:0: 'PalomarEinstein.E1.transcription_p906_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:25:0: 'PalomarEinstein.E1.superluminal_gamma_normalization_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:26:0: 'PalomarEinstein.E1.unnormalized_null_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:27:0: 'PalomarEinstein.E1.unnormalized_boost_interval_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:28:0: 'PalomarEinstein.E1.addVelocity_zero_denominator_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:29:0: 'PalomarEinstein.E1.speed_sqrt_requires_positive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e1/PalomarEinstein/E1/Audit.lean:30:0: 'PalomarEinstein.E1.signed_sublight_composition_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [26/75] Replayed PalomarEinstein.E11.Historical.Geodesics
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:180:0: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.sum_three_rotate`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:211:0: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.metric_compatibility`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:318:36: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cubic, Finset.sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:333:53: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:334:31: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:333:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:334:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:425:15: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:444:55: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PalomarEinstein/E11/Historical/Geodesics.lean:528:24: This simp argument is unused:
+  hα
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [weakInverse4, Ne.symm hα]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: PalomarEinstein/E11/Historical/Geodesics.lean:535:0: 'EinsteinSteps.Geodesics.covariantEL_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:536:0: 'EinsteinSteps.Geodesics.sourceResidual_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:537:0: 'EinsteinSteps.Geodesics.weakInverse4_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:538:0: 'EinsteinSteps.Geodesics.newtonian_four_dimensional_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:539:0: 'EinsteinSteps.Geodesics.affineResidual_zero_iff_einstein_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:540:0: 'EinsteinSteps.Geodesics.newtonian_truncated_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:541:0: 'EinsteinSteps.Geodesics.affineResidual_constant_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:542:0: 'EinsteinSteps.Geodesics.speedDerivative_eq_two_covariantEL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:543:0: 'EinsteinSteps.Geodesics.speedDerivative_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:544:0: 'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:545:0: 'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:546:0: 'EinsteinSteps.Geodesics.hasDerivAt_flatAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:547:0: 'EinsteinSteps.Geodesics.integral_actionCross_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Historical/Geodesics.lean:548:0: 'EinsteinSteps.Geodesics.hasDerivAt_flatAction_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [27/75] Replayed PalomarEinstein.E11.ConservedSpeed
+info: PalomarEinstein/E11/ConservedSpeed.lean:50:0: 'PalomarEinstein.E11.eq_of_hasDerivAt_zero_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/ConservedSpeed.lean:51:0: 'PalomarEinstein.E11.squaredSpeed_constant_of_affineResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/75] Replayed PalomarEinstein.E11.Controls
+info: PalomarEinstein/E11/Controls.lean:93:0: 'PalomarEinstein.E11.Controls.degenerate_covariant_residual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:94:0: 'PalomarEinstein.E11.Controls.degenerate_affine_residual_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:95:0: 'PalomarEinstein.E11.Controls.asymmetricMetric2_not_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:96:0: 'PalomarEinstein.E11.Controls.asymmetric_covariant_residual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:97:0: 'PalomarEinstein.E11.Controls.asymmetric_literal_residual_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:98:0: 'PalomarEinstein.E11.Controls.asymmetric_speedDerivative_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:99:0: 'PalomarEinstein.E11.Controls.wrong_sign_truncation_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:100:0: 'PalomarEinstein.E11.Controls.wrong_factor_truncation_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E11/Controls.lean:101:0: 'PalomarEinstein.E11.Controls.non_fixed_endpoint_actionCross_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [30/75] Replayed Historical.E13.PriorArt
+info: e13/Historical/E13/PriorArt.lean:83:0: 'EinsteinSteps.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:84:0: 'EinsteinSteps.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:85:0: 'EinsteinSteps.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:86:0: 'EinsteinSteps.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:87:0: 'EinsteinSteps.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/75] Replayed PalomarEinstein.E13.PriorArt
+info: e13/PalomarEinstein/E13/PriorArt.lean:41:0: 'PalomarEinstein.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:42:0: 'PalomarEinstein.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:43:0: 'PalomarEinstein.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:44:0: 'PalomarEinstein.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:45:0: 'PalomarEinstein.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:46:0: 'PalomarEinstein.E13.ricci_component_count_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:47:0: 'PalomarEinstein.E13.ricci_component_count_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:48:0: 'PalomarEinstein.E13.ricci_component_count_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:49:0: 'PalomarEinstein.E13.ricci_component_count_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:50:0: 'PalomarEinstein.E13.ricci_surface_case_count_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [32/75] Replayed Historical.E13.ParallelTransport
+info: e13/Historical/E13/ParallelTransport.lean:51:0: 'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/75] Replayed PalomarEinstein.E13.Transport
+info: e13/PalomarEinstein/E13/Transport.lean:99:0: 'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:100:0: 'PalomarEinstein.E13.hasDerivAt_inner2_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:101:0: 'PalomarEinstein.E13.inner2_constant_of_parallelTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:102:0: 'PalomarEinstein.E13.inner2_self_constant_of_parallelTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [34/75] Replayed PalomarEinstein.E13.Controls
+info: e13/PalomarEinstein/E13/Controls.lean:122:0: 'PalomarEinstein.E13.wrongMetric_compatible_with_transposed_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:123:0: 'PalomarEinstein.E13.wrongMetric_not_compatible_with_correct_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:124:0: 'PalomarEinstein.E13.wrongXi_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:125:0: 'PalomarEinstein.E13.wrongEta_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:126:0: 'PalomarEinstein.E13.wrongMetric_innerDerivative_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:127:0: 'PalomarEinstein.E13.fixtureMetric_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:128:0: 'PalomarEinstein.E13.fixtureVector_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:129:0: 'PalomarEinstein.E13.fixture_inner_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:130:0: 'PalomarEinstein.E13.fixture_inner_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [36/75] Replayed PalomarEinstein.E14.CorpusInventory
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:173:0: 'PalomarEinstein.E14.CorpusCoverage.document_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:174:0: 'PalomarEinstein.E14.CorpusCoverage.complete_facsimile_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:175:0: 'PalomarEinstein.E14.CorpusCoverage.pagination_conflict_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:176:0: 'PalomarEinstein.E14.CorpusCoverage.translation_revision_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:177:0: 'PalomarEinstein.E14.CorpusCoverage.access_partition' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:178:0: 'PalomarEinstein.E14.CorpusCoverage.cpae_ids_nodup' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:179:0: 'PalomarEinstein.E14.CorpusCoverage.cpae_identified_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:180:0: 'PalomarEinstein.E14.CorpusCoverage.distinct_schilpp_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:181:0: 'PalomarEinstein.E14.CorpusCoverage.november_document_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:182:0: 'PalomarEinstein.E14.CorpusCoverage.november_schilpp_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:183:0: 'PalomarEinstein.E14.CorpusCoverage.schilpp_83_document_keys' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:184:0: 'PalomarEinstein.E14.CorpusCoverage.waves_bibliographic_identity' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:185:0: 'PalomarEinstein.E14.CorpusCoverage.foundations_bibliographic_identity' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:186:0: 'PalomarEinstein.E14.CorpusCoverage.canonical_1918_not_adjacent_swaps' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:187:0: 'PalomarEinstein.E14.CorpusCoverage.november4_expected_page_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:188:0: 'PalomarEinstein.E14.CorpusCoverage.november4_retrieved_page_count' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:189:0: 'PalomarEinstein.E14.CorpusCoverage.november4_exact_missing_terminal_page' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:190:0: 'PalomarEinstein.E14.CorpusCoverage.lawson_core_row_is_revised_translation' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:191:0: 'PalomarEinstein.E14.CorpusCoverage.lawson_first_1920_access_partition' does not depend on any axioms
+info: e14-corpus/PalomarEinstein/E14/CorpusInventory.lean:192:0: 'PalomarEinstein.E14.CorpusCoverage.core_access_is_not_full_corpus_coverage' does not depend on any axioms
+ℹ [39/75] Replayed E2.Historical.LightQuanta
+info: e2/E2/Historical/LightQuanta.lean:76:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:77:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:78:0: 'PalomarEinstein.E2.stokes_frequency_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:79:0: 'PalomarEinstein.E2.stoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:80:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:81:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:82:0: 'PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:83:0: 'PalomarEinstein.E2.stoppingEnergy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/75] Replayed E2.Historical.BrownianMotion
+info: e2/E2/Historical/BrownianMotion.lean:116:0: 'PalomarEinstein.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:117:0: 'PalomarEinstein.E2.mean_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:118:0: 'PalomarEinstein.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:119:0: 'PalomarEinstein.E2.integrable_displacement_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:120:0: 'PalomarEinstein.E2.meanSquare_radius3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:121:0: 'PalomarEinstein.E2.stokesDenominator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:122:0: 'PalomarEinstein.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:123:0: 'PalomarEinstein.E2.diffusionCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:124:0: 'PalomarEinstein.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/75] Replayed E2.Historical.MassEnergy
+info: e2/E2/Historical/MassEnergy.lean:102:0: 'PalomarEinstein.E2.lorentzFactor_sub_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:103:0: 'PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:104:0: 'PalomarEinstein.E2.opposite_pulse_transformedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:105:0: 'PalomarEinstein.E2.emission_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:106:0: 'PalomarEinstein.E2.kineticEnergy_drop_of_same_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:107:0: 'PalomarEinstein.E2.mass_loss_of_truncated_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [42/75] Replayed E2.Integrated
+info: e2/E2/Integrated.lean:64:0: 'PalomarEinstein.E2.rms_displacement_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Integrated.lean:65:0: 'PalomarEinstein.E2.rms_preBrownian_displacement_of_equilibria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Integrated.lean:66:0: 'PalomarEinstein.E2.rms_preBrownian_displacement_of_positive_equilibria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [44/75] Replayed E2.Controls
+info: e2/E2/Controls.lean:83:0: 'PalomarEinstein.E2.Controls.stokes_zero_scale_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Controls.lean:84:0: 'PalomarEinstein.E2.Controls.wrong_work_sign_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Controls.lean:85:0: 'PalomarEinstein.E2.Controls.missing_perElectron_N_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Controls.lean:86:0: 'PalomarEinstein.E2.Controls.diffusionCoefficient_underdetermined_at_zero_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Controls.lean:87:0: 'PalomarEinstein.E2.Controls.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Controls.lean:88:0: 'PalomarEinstein.E2.Controls.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Controls.lean:89:0: 'PalomarEinstein.E2.Controls.rms_displacement_negative_time_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Controls.lean:90:0: 'PalomarEinstein.E2.Controls.mass_loss_zero_speed_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [45/75] Replayed PalomarEinstein.E6.Cosmology
+info: e6/PalomarEinstein/E6/Cosmology.lean:515:0: 'PalomarEinstein.E6.Cosmology1917.sphericalMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:516:0: 'PalomarEinstein.E6.Cosmology1917.sphericalMetricDerivative_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:517:0: 'PalomarEinstein.E6.Cosmology1917.sphericalSecondMetricJet_metric_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:518:0: 'PalomarEinstein.E6.Cosmology1917.dGammaOfSecondMetricJet_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:519:0: 'PalomarEinstein.E6.Cosmology1917.standardRicciZero_of_secondMetricJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:520:0: 'PalomarEinstein.E6.Cosmology1917.standardRicciZero_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:521:0: 'PalomarEinstein.E6.Cosmology1917.einsteinScalar_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:522:0: 'PalomarEinstein.E6.Cosmology1917.fieldResiduals_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:523:0: 'PalomarEinstein.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:524:0: 'PalomarEinstein.E6.Cosmology1917.mass_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:525:0: 'PalomarEinstein.E6.Waves1918.planeWave_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:526:0: 'PalomarEinstein.E6.Waves1918.ttAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:527:0: 'PalomarEinstein.E6.Waves1918.ttAmplitude_spatial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:529:0: 'PalomarEinstein.E6.Cosmology1917.ricci_factor_two_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:530:0: 'PalomarEinstein.E6.Cosmology1917.einstein_source_sign_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:531:0: 'PalomarEinstein.E6.Cosmology1917.positive_dust_zero_lambda_residual_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:532:0: 'PalomarEinstein.E6.Waves1918.planeWaveSpeed_vacuum_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:533:0: 'PalomarEinstein.E6.Waves1918.speed_two_residual_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:534:0: 'PalomarEinstein.E6.Waves1918.speed_two_residual_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:535:0: 'PalomarEinstein.E6.Waves1918.longitudinal_harmonic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:536:0: 'PalomarEinstein.E6.Waves1918.gaugeSignWitness_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:537:0: 'PalomarEinstein.E6.Waves1918.wrong_gauge_sign_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:538:0: 'PalomarEinstein.E6.Waves1918.untracedAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e6/PalomarEinstein/E6/Cosmology.lean:539:0: 'PalomarEinstein.E6.Waves1918.untracedAmplitude_spatial_trace_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [46/75] Replayed PalomarEinstein.E8.Historical.TensorCore
+info: PalomarEinstein/E8/Historical/TensorCore.lean:366:0: 'EinsteinSteps.E8.christoffel_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:367:0: 'EinsteinSteps.E8.christoffelFirst_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:368:0: 'EinsteinSteps.E8.christoffel_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:369:0: 'EinsteinSteps.E8.christoffel_mul_metric_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:370:0: 'EinsteinSteps.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:371:0: 'EinsteinSteps.E8.covariant_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:372:0: 'EinsteinSteps.E8.christoffel_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:373:0: 'EinsteinSteps.E8.christoffelFirst_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:374:0: 'EinsteinSteps.E8.metric_compatible_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:375:0: 'EinsteinSteps.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:376:0: 'EinsteinSteps.E8.raise_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:377:0: 'EinsteinSteps.E8.eq_christoffel_of_torsionFree_metricCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:378:0: 'EinsteinSteps.E8.einsteinMinkowski_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:379:0: 'EinsteinSteps.E8.christoffelFirst_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:380:0: 'EinsteinSteps.E8.christoffel_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:381:0: 'EinsteinSteps.E8.einsteinMinkowski_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [52/75] Replayed PalomarEinstein.E8.Audit
+info: PalomarEinstein/E8/Audit.lean:4:0: 'PalomarEinstein.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:5:0: 'PalomarEinstein.E8.covariant_covector_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:6:0: 'PalomarEinstein.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:7:0: 'PalomarEinstein.E8.leviCivita_component_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:8:0: 'PalomarEinstein.E8.minkowski_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:9:0: 'PalomarEinstein.E8.christoffelFirst_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:10:0: 'PalomarEinstein.E8.christoffel_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:11:0: 'PalomarEinstein.E8.minkowski_christoffel_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:13:0: 'PalomarEinstein.E8.christoffel_mul_metric_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:14:0: 'PalomarEinstein.E8.christoffel_mul_metric_right_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:15:0: 'PalomarEinstein.E8.covariant_metric_eq_zero_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:16:0: 'PalomarEinstein.E8.coordDeriv_inverse_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:17:0: 'PalomarEinstein.E8.covariant_inverse_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:18:0: 'PalomarEinstein.E8.christoffel_covariant_inverse_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:20:0: 'PalomarEinstein.E8.polar_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:21:0: 'PalomarEinstein.E8.polar_first_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:22:0: 'PalomarEinstein.E8.polar_first_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:23:0: 'PalomarEinstein.E8.polar_second_011' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:24:0: 'PalomarEinstein.E8.polar_second_110' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:25:0: 'PalomarEinstein.E8.polar_first_010' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:26:0: 'PalomarEinstein.E8.polar_covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:27:0: 'PalomarEinstein.E8.polar_wrong_raising' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:29:0: 'PalomarEinstein.E8.Controls.polar_zero_admits_no_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:30:0: 'PalomarEinstein.E8.Controls.polar_first_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:31:0: 'PalomarEinstein.E8.Controls.dropping_half_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:32:0: 'PalomarEinstein.E8.Controls.wrong_raising_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Audit.lean:33:0: 'PalomarEinstein.E8.Controls.wrong_sign_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/75] Replayed PalomarEinstein.E10.Historical.Conservation
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:502:0: 'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:503:0: 'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:504:0: 'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:505:0: 'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:506:0: 'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:507:0: 'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:508:0: 'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:509:0: 'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [69/75] Replayed PalomarEinstein.E9.Axioms
+info: e9/PalomarEinstein/E9/Axioms.lean:13:0: 'PalomarEinstein.E9.toy_einsteinR_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:14:0: 'PalomarEinstein.E9.toy_einsteinS_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:15:0: 'PalomarEinstein.E9.toy_contract_ne_einsteinR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:16:0: 'PalomarEinstein.E9.toy_eq43_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:17:0: 'PalomarEinstein.E9.toy_normalRiemann_wrong_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:18:0: 'PalomarEinstein.E9.toy_scalar_delta_two_dim_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:19:0: 'PalomarEinstein.E9.nonsymmetricH_not_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:20:0: 'PalomarEinstein.E9.toy_ricci_nonsymmetricH_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:21:0: 'PalomarEinstein.E9.toy_ricci_nonsymmetricH_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:22:0: 'PalomarEinstein.E9.ricci_symm_requires_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:23:0: 'PalomarEinstein.E9.nonsymGamma_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:24:0: 'PalomarEinstein.E9.nonsymGamma_not_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:25:0: 'PalomarEinstein.E9.nonsymGamma_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:26:0: 'PalomarEinstein.E9.zeroQ2_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:27:0: 'PalomarEinstein.E9.nonsymGamma_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:28:0: 'PalomarEinstein.E9.oneGamma_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:29:0: 'PalomarEinstein.E9.oneGamma_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:30:0: 'PalomarEinstein.E9.zeroQ1_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:31:0: 'PalomarEinstein.E9.oneGamma_trace_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:32:0: 'PalomarEinstein.E9.oneGamma_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:33:0: 'PalomarEinstein.E9.badDG_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:34:0: 'PalomarEinstein.E9.badQ_not_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:35:0: 'PalomarEinstein.E9.badQ_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:37:0: 'PalomarEinstein.E9.toyScalar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:38:0: 'PalomarEinstein.E9.hasFDerivAt_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:39:0: 'PalomarEinstein.E9.coordDeriv_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:40:0: 'PalomarEinstein.E9.hasFDerivAt_toyScalar_inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:41:0: 'PalomarEinstein.E9.hasFDerivAt_toyLogRatio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:42:0: 'PalomarEinstein.E9.secondCoordDeriv_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:43:0: 'PalomarEinstein.E9.toyL_eq_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:44:0: 'PalomarEinstein.E9.toyQ_eq_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:45:0: 'PalomarEinstein.E9.analytic_toy_eq44_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:46:0: 'PalomarEinstein.E9.analytic_toy_einsteinS_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:48:0: 'PalomarEinstein.E9.lower_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:49:0: 'PalomarEinstein.E9.lower_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:50:0: 'PalomarEinstein.E9.scalar_delta_two_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:52:0: 'PalomarEinstein.E9.Historical.delta_mul_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:53:0: 'PalomarEinstein.E9.Historical.eq43_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:54:0: 'PalomarEinstein.E9.Historical.eq43_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:55:0: 'PalomarEinstein.E9.Historical.normalRiemann_eq_secondChristoffel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:56:0: 'PalomarEinstein.E9.Historical.eq44_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:57:0: 'PalomarEinstein.E9.Historical.einsteinS_eq_zero_of_unimodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:58:0: 'PalomarEinstein.E9.Historical.lower_dGamma_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:59:0: 'PalomarEinstein.E9.Historical.lower_eq43_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:60:0: 'PalomarEinstein.E9.Historical.normalRiemann_antisymm_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:61:0: 'PalomarEinstein.E9.Historical.normalRiemann_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:62:0: 'PalomarEinstein.E9.Historical.normalRiemann_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:63:0: 'PalomarEinstein.E9.Historical.normalRiemann_pair_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:64:0: 'PalomarEinstein.E9.Historical.ricci_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:65:0: 'PalomarEinstein.E9.Historical.ricci_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:66:0: 'PalomarEinstein.E9.Historical.curvature_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:67:0: 'PalomarEinstein.E9.Historical.ricci_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:68:0: 'PalomarEinstein.E9.Historical.ricci_normalRiemann_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:70:0: 'PalomarEinstein.E9.Historical.toyH_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:71:0: 'PalomarEinstein.E9.Historical.toyH_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:72:0: 'PalomarEinstein.E9.Historical.delta_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:73:0: 'PalomarEinstein.E9.Historical.toy_eq43_B0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:74:0: 'PalomarEinstein.E9.Historical.toy_contract43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:75:0: 'PalomarEinstein.E9.Historical.toy_ricci_lower_eq43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:76:0: 'PalomarEinstein.E9.Historical.toy_contract43_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:77:0: 'PalomarEinstein.E9.Historical.toy_contract43_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:78:0: 'PalomarEinstein.E9.Historical.toy_normalRiemann_0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:79:0: 'PalomarEinstein.E9.Historical.toy_ricci_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:80:0: 'PalomarEinstein.E9.Historical.toy_ricci_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:81:0: 'PalomarEinstein.E9.Historical.toy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:82:0: 'PalomarEinstein.E9.Historical.toy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:83:0: 'PalomarEinstein.E9.Historical.toy_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:84:0: 'PalomarEinstein.E9.Historical.toy_Qcomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:85:0: 'PalomarEinstein.E9.Historical.toy_Gamma_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:86:0: 'PalomarEinstein.E9.Historical.toy_eq44_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:87:0: 'PalomarEinstein.E9.Historical.toy_eq44_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:88:0: 'PalomarEinstein.E9.Historical.toy_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:90:0: 'PalomarEinstein.E9.toyMetric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:91:0: 'PalomarEinstein.E9.toyMetric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:92:0: 'PalomarEinstein.E9.toyMetric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:93:0: 'PalomarEinstein.E9.toyMetric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:94:0: 'PalomarEinstein.E9.toyMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:95:0: 'PalomarEinstein.E9.toyMetric_zero_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:96:0: 'PalomarEinstein.E9.toyMetric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:97:0: 'PalomarEinstein.E9.toyMetric_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:98:0: 'PalomarEinstein.E9.hasFDerivAt_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:99:0: 'PalomarEinstein.E9.coordDeriv_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:100:0: 'PalomarEinstein.E9.coordDeriv_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:101:0: 'PalomarEinstein.E9.coordDeriv_toyMetric_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:102:0: 'PalomarEinstein.E9.secondCoordDeriv_toyMetric_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:103:0: 'PalomarEinstein.E9.secondCoordDeriv_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:104:0: 'PalomarEinstein.E9.secondCoordDeriv_toyMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:105:0: 'PalomarEinstein.E9.secondCoordDeriv_toyMetric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:106:0: 'PalomarEinstein.E9.secondCoordDeriv_toyMetric_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:107:0: 'PalomarEinstein.E9.secondCoordDeriv_toyMetric_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:108:0: 'PalomarEinstein.E9.toyMetric_christoffelFirst_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:109:0: 'PalomarEinstein.E9.toyGamma_eq_metric_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:110:0: 'PalomarEinstein.E9.toyDGamma_eq_analytic_secondJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:111:0: 'PalomarEinstein.E9.toy_lower_eq43_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:112:0: 'PalomarEinstein.E9.analytic_normalRiemann_0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e9/PalomarEinstein/E9/Axioms.lean:113:0: 'PalomarEinstein.E9.analytic_toy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/75] Replayed PalomarEinstein.E12.NormalizationCore
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:233:0: 'PalomarEinstein.E12.upperFirst_reindex_leftInverse' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:234:0: 'PalomarEinstein.E12.lowerLowerUpper_reindex_leftInverse' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:235:0: 'PalomarEinstein.E12.torsionFree_reindex_iff' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:236:0: 'PalomarEinstein.E12.metricResidual_reindex' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:237:0: 'PalomarEinstein.E12.torsionFreeNonmetric_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:238:0: 'PalomarEinstein.E12.torsionFreeNonmetric_residual' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:239:0: 'PalomarEinstein.E12.torsionFreeNonmetric_residual_100' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:240:0: 'PalomarEinstein.E12.torsionFreeNonmetric_not_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:241:0: 'PalomarEinstein.E12.torsionedButMetric_torsion' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:242:0: 'PalomarEinstein.E12.torsionedButMetric_not_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:243:0: 'PalomarEinstein.E12.torsionedButMetric_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:244:0: 'PalomarEinstein.E12.torsionFree_does_not_imply_metricCompatible' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:245:0: 'PalomarEinstein.E12.metricCompatible_does_not_imply_torsionFree' depends on axioms: [propext]
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:246:0: 'PalomarEinstein.E12.offDiagonal_twice_first_kind' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:247:0: 'PalomarEinstein.E12.offDiagonal_missing_half' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:248:0: 'PalomarEinstein.E12.offDiagonal_values_distinct' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:249:0: 'PalomarEinstein.E12.spatial_delta_trace' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:250:0: 'PalomarEinstein.E12.spacetime_delta_trace' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:251:0: 'PalomarEinstein.E12.interval1916_spatial' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:252:0: 'PalomarEinstein.E12.interval1916_time' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:253:0: 'PalomarEinstein.E12.intervalPlusMinus_spatial' does not depend on any axioms
+info: e12-normalization/PalomarEinstein/E12/NormalizationCore.lean:254:0: 'PalomarEinstein.E12.intervalPlusMinus_time' does not depend on any axioms
+ℹ [71/75] Replayed PalomarEinstein.E12.OffDiagonal
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:242:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:243:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:244:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:245:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:246:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:247:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:248:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:249:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:250:0: 'PalomarEinstein.E12.OffDiagonal.metricDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:251:0: 'PalomarEinstein.E12.OffDiagonal.firstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:252:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedFirstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:253:0: 'PalomarEinstein.E12.OffDiagonal.firstKind_001_eq_half_unhalved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:254:0: 'PalomarEinstein.E12.OffDiagonal.inverse_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:255:0: 'PalomarEinstein.E12.OffDiagonal.metric_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:256:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:257:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:258:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:259:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:260:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:261:0: 'PalomarEinstein.E12.OffDiagonal.origin_secondKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:262:0: 'PalomarEinstein.E12.OffDiagonal.metricResidual_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:263:0: 'PalomarEinstein.E12.OffDiagonal.positive_definite_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [72/75] Replayed PalomarEinstein.E12.RegressionControls
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:126:0: 'PalomarEinstein.E12.Controls.sqrt_mul_seedGamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:127:0: 'PalomarEinstein.E12.Controls.false_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:128:0: 'PalomarEinstein.E12.Controls.false_gamma_identity_at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:129:0: 'PalomarEinstein.E12.Controls.slender_oneSided_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:130:0: 'PalomarEinstein.E12.Controls.slender_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:131:0: 'PalomarEinstein.E12.Controls.rectangular_frame_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:132:0: 'PalomarEinstein.E12.Controls.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:133:0: 'PalomarEinstein.E12.Controls.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:134:0: 'PalomarEinstein.E12.Controls.unrestricted_rms_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [73/75] Replayed PalomarEinstein.E12.ConventionControls
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:104:0: 'PalomarEinstein.E12.Conventions.sourceRicci_eq_neg_contractedRicci' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:105:0: 'PalomarEinstein.E12.Conventions.contractedRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:106:0: 'PalomarEinstein.E12.Conventions.sourceRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:107:0: 'PalomarEinstein.E12.Conventions.ricci_conventions_not_unconditionally_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [75/75] Built PalomarEinstein (7.6s)
+Build completed successfully (75 jobs).
+elapsed=7.64 maxrss_kb=3380556 exit=0
+
+elapsed_seconds=7.642
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=10 compiler_blocks=10
+module_result=PASS

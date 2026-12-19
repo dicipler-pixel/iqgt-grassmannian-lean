@@ -1,0 +1,15 @@
+module=PalomarEinstein.E1.Velocity
+source=e1/PalomarEinstein/E1/Velocity.lean
+source_sha256=5799617392d493ce656e75cac27633e0b88ae33cf6e6215a093afa1b228264e4
+command=lake build +PalomarEinstein.E1.Velocity
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E1.Velocity
+Build completed successfully (4 jobs).
+elapsed=0.13 maxrss_kb=113904 exit=0
+
+elapsed_seconds=0.132
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E1/Velocity.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

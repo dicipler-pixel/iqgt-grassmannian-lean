@@ -1,0 +1,24 @@
+command: lean -j 1 BrownianCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+BrownianCounterexample.lean:14:43: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:17:45: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:23:2: error: failed to prove positivity/nonnegativity/nonzeroness
+BrownianCounterexample.lean:29:50: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:30:13: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:30:37: error(lean.unknownIdentifier): Unknown constant `Real.pi_pos`
+BrownianCounterexample.lean:31:49: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:34:47: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:35:17: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:37:60: error(lean.unknownIdentifier): Unknown constant `Real.pi`
+BrownianCounterexample.lean:37:36: error: not a positivity goal
+'EinsteinSteps.E15.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.E15.badRmsD_ne_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.rms_displacement_elimination_counterexample' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Command exited with non-zero status 1
+elapsed=10.11 maxrss_kb=1746920 exit=1

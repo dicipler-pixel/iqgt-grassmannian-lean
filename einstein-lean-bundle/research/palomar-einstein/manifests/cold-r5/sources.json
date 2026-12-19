@@ -1,0 +1,1991 @@
+{
+  "schema": "palomar-einstein-integrated-sources-v1",
+  "mathlibHead": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lakefileSha256": "af7b466266fae22f64c6a80f81bd62a7056dbb996e6270504cec736761c1f6ee",
+  "moduleCount": 78,
+  "unintegratedUnexpectedLeanSources": [],
+  "quarantinedLeanSources": [],
+  "modules": [
+    {
+      "module": "Audit.Axioms",
+      "library": "PalomarEinstein",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/Audit/Axioms.lean",
+      "source": "Audit/Axioms.lean",
+      "sha256": "7db6c629e138e3816cf42d57b7b5ec4a5d27a0aabd7d8124ff5c13a92e8969ea",
+      "imports": [
+        "PalomarEinstein"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.HistoricalSeed.gamma_normalization",
+        "PalomarEinstein.HistoricalSeed.boost_bilinear_invariant",
+        "EinsteinSteps.gamma_sq_mul_sub",
+        "EinsteinSteps.boostX_minkowski",
+        "EinsteinSteps.boostX_minkowski_self"
+      ],
+      "printAxioms": 5,
+      "localImports": [
+        "PalomarEinstein"
+      ]
+    },
+    {
+      "module": "E2",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2.lean",
+      "source": "e2/E2.lean",
+      "sha256": "3a42f870002f4d38d28891809128ef0d1b0d5fe5482102cc6417379f2a14ff4a",
+      "imports": [
+        "E2.Integrated"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "E2.Integrated"
+      ]
+    },
+    {
+      "module": "E2.Controls",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Controls.lean",
+      "source": "e2/E2/Controls.lean",
+      "sha256": "4249e62ba675090518769e3a9c0821859561d37d4165fdcf518cb0c740cdc051",
+      "imports": [
+        "E2.Integrated",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E2.Controls.stokes_zero_scale_counterexample",
+        "PalomarEinstein.E2.Controls.wrong_work_sign_counterexample",
+        "PalomarEinstein.E2.Controls.missing_perElectron_N_counterexample",
+        "PalomarEinstein.E2.Controls.diffusionCoefficient_underdetermined_at_zero_gradient",
+        "PalomarEinstein.E2.Controls.badRmsD_matches_diffusion_formula",
+        "PalomarEinstein.E2.Controls.badRmsD_ne_zero",
+        "PalomarEinstein.E2.Controls.rms_displacement_negative_time_counterexample",
+        "PalomarEinstein.E2.Controls.mass_loss_zero_speed_counterexample"
+      ],
+      "printAxioms": 8,
+      "localImports": [
+        "E2.Integrated"
+      ]
+    },
+    {
+      "module": "E2.Foundations",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Foundations.lean",
+      "source": "e2/E2/Foundations.lean",
+      "sha256": "8ca1c3cd33dc10837a78f212456f3d2ac4523db60021cccd2ab0d6b2801f7579",
+      "imports": [
+        "Mathlib.Analysis.Real.Sqrt"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "E2.Historical.BrownianMotion",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Historical/BrownianMotion.lean",
+      "source": "e2/E2/Historical/BrownianMotion.lean",
+      "sha256": "487dfcfbd4183a62d4f99c179a4f5961e0dbef925001085fe91b850734610270",
+      "imports": [
+        "Mathlib.Probability.BrownianMotion.Basic",
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E2.preBrownian_variance",
+        "PalomarEinstein.E2.mean_displacement",
+        "PalomarEinstein.E2.meanSquare_displacement",
+        "PalomarEinstein.E2.integrable_displacement_sq",
+        "PalomarEinstein.E2.meanSquare_radius3",
+        "PalomarEinstein.E2.stokesDenominator_ne_zero",
+        "PalomarEinstein.E2.diffusionCoefficient_of_equilibria",
+        "PalomarEinstein.E2.diffusionCoefficient_pos",
+        "PalomarEinstein.E2.rms_displacement_elimination"
+      ],
+      "printAxioms": 9,
+      "localImports": []
+    },
+    {
+      "module": "E2.Historical.LightQuanta",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Historical/LightQuanta.lean",
+      "source": "e2/E2/Historical/LightQuanta.lean",
+      "sha256": "b57206cb3cc2878c97438dcadf65332fb00e0bb70f0c5b6895c09886a7da6637",
+      "imports": [
+        "E2.Foundations",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E2.perElectronStoppingEnergy_eq",
+        "PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq",
+        "PalomarEinstein.E2.stokes_frequency_le",
+        "PalomarEinstein.E2.stoppingEnergy_sub",
+        "PalomarEinstein.E2.perElectronStoppingEnergy_sub",
+        "PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub",
+        "PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero",
+        "PalomarEinstein.E2.stoppingEnergy_pos_iff"
+      ],
+      "printAxioms": 8,
+      "localImports": [
+        "E2.Foundations"
+      ]
+    },
+    {
+      "module": "E2.Historical.MassEnergy",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Historical/MassEnergy.lean",
+      "source": "e2/E2/Historical/MassEnergy.lean",
+      "sha256": "869db24c4ff8f0d062662aee63cd30fd32a79ba0462a8b6eb516077212c0d964",
+      "imports": [
+        "E2.Foundations",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E2.lorentzFactor_sub_second_order",
+        "PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos",
+        "PalomarEinstein.E2.opposite_pulse_transformedEnergy",
+        "PalomarEinstein.E2.emission_energy_difference",
+        "PalomarEinstein.E2.kineticEnergy_drop_of_same_offset",
+        "PalomarEinstein.E2.mass_loss_of_truncated_drop"
+      ],
+      "printAxioms": 6,
+      "localImports": [
+        "E2.Foundations"
+      ]
+    },
+    {
+      "module": "E2.Integrated",
+      "library": "E2EarlyPapers",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e2/E2/Integrated.lean",
+      "source": "e2/E2/Integrated.lean",
+      "sha256": "5444690dfc77c5abb0208c55f4596275f6aea5fa3b4e9558d3fab6929f45e8cb",
+      "imports": [
+        "E2.Historical.LightQuanta",
+        "E2.Historical.BrownianMotion",
+        "E2.Historical.MassEnergy"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E2.rms_displacement_of_equilibria",
+        "PalomarEinstein.E2.rms_preBrownian_displacement_of_equilibria",
+        "PalomarEinstein.E2.rms_preBrownian_displacement_of_positive_equilibria"
+      ],
+      "printAxioms": 3,
+      "localImports": [
+        "E2.Historical.LightQuanta",
+        "E2.Historical.BrownianMotion",
+        "E2.Historical.MassEnergy"
+      ]
+    },
+    {
+      "module": "Historical.E13.ParallelTransport",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/Historical/E13/ParallelTransport.lean",
+      "source": "e13/Historical/E13/ParallelTransport.lean",
+      "sha256": "b934bff3108088b3520a00544e09670f326d3becf65b11e3d6e0ae8daae488c1",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "EinsteinSteps.E13.innerDerivative2_eq_zero"
+      ],
+      "printAxioms": 1,
+      "localImports": []
+    },
+    {
+      "module": "Historical.E13.PriorArt",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/Historical/E13/PriorArt.lean",
+      "source": "e13/Historical/E13/PriorArt.lean",
+      "sha256": "d2cc18f748a4126157c01d15d6e35698d7630c218abc3c0bf92f7cf649ee7dad",
+      "imports": [
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "EinsteinSteps.E13.interval_boost",
+        "EinsteinSteps.E13.boost_normalization_exists",
+        "EinsteinSteps.E13.curvatureComponents_formula",
+        "EinsteinSteps.E13.minkowskiMatrix_mul_self",
+        "EinsteinSteps.E13.minkowskiMatrix_det"
+      ],
+      "printAxioms": 5,
+      "localImports": []
+    },
+    {
+      "module": "Historical.Seed.Electrodynamics",
+      "library": "PalomarEinstein",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/Historical/Seed/Electrodynamics.lean",
+      "source": "Historical/Seed/Electrodynamics.lean",
+      "sha256": "f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946",
+      "imports": [
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "axiomDeclarations": [
+        "gamma_sq_mul_sub",
+        "boostX_minkowski",
+        "boostX_minkowski_self"
+      ],
+      "printAxioms": 3,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein",
+      "library": "PalomarEinstein",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein.lean",
+      "source": "PalomarEinstein.lean",
+      "sha256": "a428c7e34f321e08dac91f244e8fad5c23b9244b36fc07efae39e65ba72f8123",
+      "imports": [
+        "PalomarEinstein.HistoricalSeed",
+        "PalomarEinstein.E4",
+        "PalomarEinstein.E5",
+        "PalomarEinstein.E7",
+        "PalomarEinstein.E7.Controls",
+        "PalomarEinstein.E1",
+        "PalomarEinstein.E1.Audit",
+        "PalomarEinstein.E11",
+        "PalomarEinstein.E11.Controls",
+        "PalomarEinstein.E13",
+        "PalomarEinstein.E14",
+        "E2",
+        "E2.Controls",
+        "PalomarEinstein.E6.Cosmology",
+        "PalomarEinstein.E8",
+        "PalomarEinstein.E8.Controls",
+        "PalomarEinstein.E8.Audit",
+        "PalomarEinstein.E10",
+        "PalomarEinstein.E3",
+        "PalomarEinstein.E3.Controls",
+        "PalomarEinstein.E9",
+        "PalomarEinstein.E9.Axioms",
+        "PalomarEinstein.E12"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.HistoricalSeed",
+        "PalomarEinstein.E4",
+        "PalomarEinstein.E5",
+        "PalomarEinstein.E7",
+        "PalomarEinstein.E7.Controls",
+        "PalomarEinstein.E1",
+        "PalomarEinstein.E1.Audit",
+        "PalomarEinstein.E11",
+        "PalomarEinstein.E11.Controls",
+        "PalomarEinstein.E13",
+        "PalomarEinstein.E14",
+        "E2",
+        "E2.Controls",
+        "PalomarEinstein.E6.Cosmology",
+        "PalomarEinstein.E8",
+        "PalomarEinstein.E8.Controls",
+        "PalomarEinstein.E8.Audit",
+        "PalomarEinstein.E10",
+        "PalomarEinstein.E3",
+        "PalomarEinstein.E3.Controls",
+        "PalomarEinstein.E9",
+        "PalomarEinstein.E9.Axioms",
+        "PalomarEinstein.E12"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1.lean",
+      "source": "e1/PalomarEinstein/E1.lean",
+      "sha256": "beee6e869efca7b03277afb481e2b64437947c6c8b3c36792887c4bc8915871e",
+      "imports": [
+        "PalomarEinstein.E1.Controls"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E1.Controls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1.Audit",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Audit.lean",
+      "source": "e1/PalomarEinstein/E1/Audit.lean",
+      "sha256": "96bf5b55869c4392514c1c57cabaae2556a0d9f54c85aa0504631516b9fe5136",
+      "imports": [
+        "PalomarEinstein.E1"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E1.Minkowski.boostWith_form",
+        "PalomarEinstein.E1.Minkowski.boostWith_inverse",
+        "PalomarEinstein.E1.Minkowski.form_transverseUnit",
+        "PalomarEinstein.E1.gamma_sq_mul",
+        "PalomarEinstein.E1.seed_gamma_identity_refuted",
+        "PalomarEinstein.E1.boostWith_minkowski",
+        "PalomarEinstein.E1.boostX_minkowski",
+        "PalomarEinstein.E1.boostX_lightCone_iff",
+        "PalomarEinstein.E1.boost_changes_simultaneity",
+        "PalomarEinstein.E1.boostX_inverse",
+        "PalomarEinstein.E1.boost_moving_clock_time",
+        "PalomarEinstein.E1.addVelocity_admissible",
+        "PalomarEinstein.E1.sqrt_addVelocity",
+        "PalomarEinstein.E1.lorentzGamma_addVelocity",
+        "PalomarEinstein.E1.boostX_comp",
+        "PalomarEinstein.E1.addVelocity_assoc",
+        "PalomarEinstein.E1.transformed_speed_sq",
+        "PalomarEinstein.E1.transformed_speed_sqrt",
+        "PalomarEinstein.E1.transformed_speed_sqrt_sublight",
+        "PalomarEinstein.E1.transformed_speed_sqrt_lt_one",
+        "PalomarEinstein.E1.scale_sign_disjunction",
+        "PalomarEinstein.E1.transcription_p906_counterexample",
+        "PalomarEinstein.E1.superluminal_gamma_normalization_counterexample",
+        "PalomarEinstein.E1.unnormalized_null_counterexample",
+        "PalomarEinstein.E1.unnormalized_boost_interval_counterexample",
+        "PalomarEinstein.E1.addVelocity_zero_denominator_counterexample",
+        "PalomarEinstein.E1.speed_sqrt_requires_positive_denominator",
+        "PalomarEinstein.E1.signed_sublight_composition_example"
+      ],
+      "printAxioms": 28,
+      "localImports": [
+        "PalomarEinstein.E1"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1.Controls",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Controls.lean",
+      "source": "e1/PalomarEinstein/E1/Controls.lean",
+      "sha256": "1184f176d46587df66f09d24e50e3db6108dec2d93b2db661faa625e40948037",
+      "imports": [
+        "PalomarEinstein.E1.Historical"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E1.Historical"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1.Historical",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Historical.lean",
+      "source": "e1/PalomarEinstein/E1/Historical.lean",
+      "sha256": "dbd0b40de7760da117190f11b234f6c4a766d68794d0911d7caed023351b79a1",
+      "imports": [
+        "PalomarEinstein.E1.Velocity",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E1.Velocity"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1.Kinematics",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Kinematics.lean",
+      "source": "e1/PalomarEinstein/E1/Kinematics.lean",
+      "sha256": "5a8c3175686956c18939398104812a026b641db41386461a413bf727fe106d40",
+      "imports": [
+        "PalomarEinstein.E1.Minkowski",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E1.Minkowski"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E1.Minkowski",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Minkowski.lean",
+      "source": "e1/PalomarEinstein/E1/Minkowski.lean",
+      "sha256": "53f3ac7cc64fadbe5080f280e4116650c072e3e47d0a59404facc48095642c34",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E1.Velocity",
+      "library": "E1Boosts",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/PalomarEinstein/E1/Velocity.lean",
+      "source": "e1/PalomarEinstein/E1/Velocity.lean",
+      "sha256": "5799617392d493ce656e75cac27633e0b88ae33cf6e6215a093afa1b228264e4",
+      "imports": [
+        "PalomarEinstein.E1.Kinematics"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E1.Kinematics"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E10",
+      "library": "E10Conservation",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e10/PalomarEinstein/E10.lean",
+      "source": "e10/PalomarEinstein/E10.lean",
+      "sha256": "843d5d297a8b8a9b3ed9f38a458db6d1bf561a8832ee8894436efc2e23f5f886",
+      "imports": [
+        "PalomarEinstein.E10.Conservation"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E10.Conservation"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E10.Audit",
+      "library": "E10Conservation",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e10/PalomarEinstein/E10/Audit.lean",
+      "source": "e10/PalomarEinstein/E10/Audit.lean",
+      "sha256": "86f2b07555c0dd723d4ec7db2ad0da4eb2c7c30a5d69c4763c8956137b6a48c3",
+      "imports": [
+        "PalomarEinstein.E10.Controls"
+      ],
+      "axiomDeclarations": [
+        "EinsteinSteps.Conservation.second_bianchi_at_connection_zero",
+        "EinsteinSteps.Conservation.twice_contracted_second_bianchi",
+        "EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative",
+        "EinsteinSteps.Conservation.einsteinLambda_divergence_zero",
+        "EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero",
+        "EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation",
+        "EinsteinSteps.Conservation.reduce_52_to_52a",
+        "EinsteinSteps.Conservation.conservation_56_of_55_and_52a"
+      ],
+      "printAxioms": 8,
+      "localImports": [
+        "PalomarEinstein.E10.Controls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E10.Conservation",
+      "library": "E10Conservation",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e10/PalomarEinstein/E10/Conservation.lean",
+      "source": "e10/PalomarEinstein/E10/Conservation.lean",
+      "sha256": "27b94f9699cb73a7db5ad33f3954221018733eeb33ecd00588da44c132374d48",
+      "imports": [
+        "PalomarEinstein.E10.Historical.Conservation"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E10.Historical.Conservation"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E10.Controls",
+      "library": "E10Conservation",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e10/PalomarEinstein/E10/Controls.lean",
+      "source": "e10/PalomarEinstein/E10/Controls.lean",
+      "sha256": "24c09653c3bd59604d1ed6ea8a79929f226d747db7908f59c7daf1cafea7dbbe",
+      "imports": [
+        "PalomarEinstein.E10.Conservation",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "curvatureDerivative_first",
+        "curvatureDerivative_last",
+        "curvatureDerivative_bianchi",
+        "wrongInverseMetric_reduced_divergence",
+        "inverse_metric_is_necessary",
+        "fullLeibniz_needs_inverse_metricity",
+        "fullLeibniz_needs_inverse_metric_inverse_derivative",
+        "source_trace_reversal_dimensionTwo_counterexample",
+        "zero_coupling_matter_counterexample"
+      ],
+      "printAxioms": 9,
+      "localImports": [
+        "PalomarEinstein.E10.Conservation"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E10.Historical.Conservation",
+      "library": "E10Conservation",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e10/PalomarEinstein/E10/Historical/Conservation.lean",
+      "source": "e10/PalomarEinstein/E10/Historical/Conservation.lean",
+      "sha256": "a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "second_bianchi_at_connection_zero",
+        "twice_contracted_second_bianchi",
+        "ricci_divergence_eq_half_scalarDerivative",
+        "einsteinLambda_divergence_zero",
+        "full_einsteinLambda_divergence_zero",
+        "matter_divergence_zero_of_field_equation",
+        "reduce_52_to_52a",
+        "conservation_56_of_55_and_52a"
+      ],
+      "printAxioms": 8,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E11",
+      "library": "E11Geodesics",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E11.lean",
+      "source": "PalomarEinstein/E11.lean",
+      "sha256": "edb72a3faf5ad82fe27293f2bfa57a9ac004a6d441f8799575c35da0042ce727",
+      "imports": [
+        "PalomarEinstein.E11.Historical.Geodesics",
+        "PalomarEinstein.E11.ConservedSpeed"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E11.Historical.Geodesics",
+        "PalomarEinstein.E11.ConservedSpeed"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E11.ConservedSpeed",
+      "library": "E11Geodesics",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E11/ConservedSpeed.lean",
+      "source": "PalomarEinstein/E11/ConservedSpeed.lean",
+      "sha256": "e97e4a394d8835a94e4b54fc7b9412a9bcc1fe59efb9e51dfa4559844fd141d8",
+      "imports": [
+        "PalomarEinstein.E11.Historical.Geodesics",
+        "Mathlib.Analysis.Calculus.MeanValue"
+      ],
+      "axiomDeclarations": [
+        "eq_of_hasDerivAt_zero_everywhere",
+        "squaredSpeed_constant_of_affineResidual"
+      ],
+      "printAxioms": 2,
+      "localImports": [
+        "PalomarEinstein.E11.Historical.Geodesics"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E11.Controls",
+      "library": "E11Geodesics",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E11/Controls.lean",
+      "source": "PalomarEinstein/E11/Controls.lean",
+      "sha256": "46d49af14e6a5ba59fc137dfa30fbb7640252dc21cd75fe49c5cc753167a1d3a",
+      "imports": [
+        "PalomarEinstein.E11.Historical.Geodesics"
+      ],
+      "axiomDeclarations": [
+        "degenerate_covariant_residual_zero",
+        "degenerate_affine_residual_nonzero",
+        "asymmetricMetric2_not_symmetric",
+        "asymmetric_covariant_residual_zero",
+        "asymmetric_literal_residual_nonzero",
+        "asymmetric_speedDerivative_nonzero",
+        "wrong_sign_truncation_rejected",
+        "wrong_factor_truncation_rejected",
+        "non_fixed_endpoint_actionCross_nonzero"
+      ],
+      "printAxioms": 9,
+      "localImports": [
+        "PalomarEinstein.E11.Historical.Geodesics"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E11.Historical.Geodesics",
+      "library": "E11Geodesics",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E11/Historical/Geodesics.lean",
+      "source": "PalomarEinstein/E11/Historical/Geodesics.lean",
+      "sha256": "c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f",
+      "imports": [
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      ],
+      "axiomDeclarations": [
+        "covariantEL_zero_iff_affineResidual_zero",
+        "sourceResidual_zero_iff_affineResidual_zero",
+        "weakInverse4_mul",
+        "newtonian_four_dimensional_example",
+        "affineResidual_zero_iff_einstein_motion",
+        "newtonian_truncated_motion",
+        "affineResidual_constant_metric",
+        "speedDerivative_eq_two_covariantEL",
+        "speedDerivative_zero_of_affineResidual",
+        "hasDerivAt_squaredSpeed",
+        "hasDerivAt_squaredSpeed_zero_of_affineResidual",
+        "hasDerivAt_flatAction",
+        "integral_actionCross_zero_of_fixedEndpoints",
+        "hasDerivAt_flatAction_zero_of_fixedEndpoints"
+      ],
+      "printAxioms": 14,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E12",
+      "library": "E12Normalization",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e12-normalization/PalomarEinstein/E12.lean",
+      "source": "e12-normalization/PalomarEinstein/E12.lean",
+      "sha256": "5dce17fb7f7036f7f5d22f4f950b4a053079d75b69cb74f4324c1788d575ef49",
+      "imports": [
+        "PalomarEinstein.E12.NormalizationCore",
+        "PalomarEinstein.E12.OffDiagonal",
+        "PalomarEinstein.E12.RegressionControls",
+        "PalomarEinstein.E12.ConventionControls"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E12.NormalizationCore",
+        "PalomarEinstein.E12.OffDiagonal",
+        "PalomarEinstein.E12.RegressionControls",
+        "PalomarEinstein.E12.ConventionControls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E12.ConventionControls",
+      "library": "E12Normalization",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e12-normalization/PalomarEinstein/E12/ConventionControls.lean",
+      "source": "e12-normalization/PalomarEinstein/E12/ConventionControls.lean",
+      "sha256": "9d8a532c883145a8fcee6243d39936c405579e6f93a8b4fce1a228d4f50d6f92",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "sourceRicci_eq_neg_contractedRicci",
+        "contractedRicci_constantCurvature2",
+        "sourceRicci_constantCurvature2",
+        "ricci_conventions_not_unconditionally_equal"
+      ],
+      "printAxioms": 4,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E12.NormalizationCore",
+      "library": "E12Normalization",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e12-normalization/PalomarEinstein/E12/NormalizationCore.lean",
+      "source": "e12-normalization/PalomarEinstein/E12/NormalizationCore.lean",
+      "sha256": "11f236c27febd5b40a17f60e285f713bec9b82123dc47cc03838e1dc1e9d2a64",
+      "imports": [
+        "Init.Data.Int"
+      ],
+      "axiomDeclarations": [
+        "upperFirst_reindex_leftInverse",
+        "lowerLowerUpper_reindex_leftInverse",
+        "torsionFree_reindex_iff",
+        "metricResidual_reindex",
+        "torsionFreeNonmetric_torsionFree",
+        "torsionFreeNonmetric_residual",
+        "torsionFreeNonmetric_residual_100",
+        "torsionFreeNonmetric_not_metricCompatible",
+        "torsionedButMetric_torsion",
+        "torsionedButMetric_not_torsionFree",
+        "torsionedButMetric_metricCompatible",
+        "torsionFree_does_not_imply_metricCompatible",
+        "metricCompatible_does_not_imply_torsionFree",
+        "offDiagonal_twice_first_kind",
+        "offDiagonal_missing_half",
+        "offDiagonal_values_distinct",
+        "spatial_delta_trace",
+        "spacetime_delta_trace",
+        "interval1916_spatial",
+        "interval1916_time",
+        "intervalPlusMinus_spatial",
+        "intervalPlusMinus_time"
+      ],
+      "printAxioms": 22,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E12.OffDiagonal",
+      "library": "E12Normalization",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e12-normalization/PalomarEinstein/E12/OffDiagonal.lean",
+      "source": "e12-normalization/PalomarEinstein/E12/OffDiagonal.lean",
+      "sha256": "7330ab3ed1453088ea4a6e569d6f52cffa270bc05b8e367a5c7e35f613b98852",
+      "imports": [
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Prod",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "axiomDeclarations": [
+        "hasFDerivAt_metric_00",
+        "hasFDerivAt_metric_11",
+        "hasFDerivAt_metric_01",
+        "hasFDerivAt_metric_10",
+        "coordDeriv_metric_00",
+        "coordDeriv_metric_11",
+        "coordDeriv_metric_01",
+        "coordDeriv_metric_10",
+        "metricDeriv_eq",
+        "firstKind_001",
+        "unhalvedFirstKind_001",
+        "firstKind_001_eq_half_unhalved",
+        "inverse_mul_metric",
+        "metric_mul_inverse",
+        "secondKind_000",
+        "secondKind_100",
+        "secondKind_eq",
+        "unhalvedSecondKind_000",
+        "unhalvedSecondKind_100",
+        "origin_secondKind",
+        "metricResidual_eq_zero",
+        "positive_definite_minors"
+      ],
+      "printAxioms": 22,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E12.RegressionControls",
+      "library": "E12Normalization",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e12-normalization/PalomarEinstein/E12/RegressionControls.lean",
+      "source": "e12-normalization/PalomarEinstein/E12/RegressionControls.lean",
+      "sha256": "055df8ee241535b01852cd7c4485b4e28979e328c0a255a429306bb5fec6a330",
+      "imports": [
+        "PalomarEinstein.HistoricalSeed",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "axiomDeclarations": [
+        "sqrt_mul_seedGamma_sq",
+        "false_gamma_identity_refuted",
+        "false_gamma_identity_at_half",
+        "slender_oneSided_inverse",
+        "slender_metric_product_not_identity",
+        "rectangular_frame_counterexample",
+        "badRmsD_matches_diffusion_formula",
+        "badRmsD_ne_zero",
+        "unrestricted_rms_counterexample"
+      ],
+      "printAxioms": 9,
+      "localImports": [
+        "PalomarEinstein.HistoricalSeed"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E13",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/PalomarEinstein/E13.lean",
+      "source": "e13/PalomarEinstein/E13.lean",
+      "sha256": "957e05032fa49e7710e3fbbe6c60bbe1c2b1e88a99c56143bf10894ce0ac148b",
+      "imports": [
+        "PalomarEinstein.E13.PriorArt",
+        "PalomarEinstein.E13.Transport",
+        "PalomarEinstein.E13.Controls"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E13.PriorArt",
+        "PalomarEinstein.E13.Transport",
+        "PalomarEinstein.E13.Controls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E13.Controls",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/PalomarEinstein/E13/Controls.lean",
+      "source": "e13/PalomarEinstein/E13/Controls.lean",
+      "sha256": "3b8c9967d46ed2d312757382cd427190e26a90a68cd94035fa6fd08c3f99907a",
+      "imports": [
+        "PalomarEinstein.E13.Transport",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E13.wrongMetric_compatible_with_transposed_indices",
+        "PalomarEinstein.E13.wrongMetric_not_compatible_with_correct_indices",
+        "PalomarEinstein.E13.wrongXi_parallel",
+        "PalomarEinstein.E13.wrongEta_parallel",
+        "PalomarEinstein.E13.wrongMetric_innerDerivative_eq_neg_one",
+        "PalomarEinstein.E13.fixtureMetric_hasDerivAt",
+        "PalomarEinstein.E13.fixtureVector_hasDerivAt",
+        "PalomarEinstein.E13.fixture_inner_constant",
+        "PalomarEinstein.E13.fixture_inner_value"
+      ],
+      "printAxioms": 9,
+      "localImports": [
+        "PalomarEinstein.E13.Transport"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E13.PriorArt",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/PalomarEinstein/E13/PriorArt.lean",
+      "source": "e13/PalomarEinstein/E13/PriorArt.lean",
+      "sha256": "532e387e87cb86cf53208f8e732a7ce6e8972b9e2618d79d97f9a84291c2fefb",
+      "imports": [
+        "Historical.E13.PriorArt"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E13.interval_boost",
+        "PalomarEinstein.E13.boost_normalization_exists",
+        "PalomarEinstein.E13.curvatureComponents_formula",
+        "PalomarEinstein.E13.minkowskiMatrix_mul_self",
+        "PalomarEinstein.E13.minkowskiMatrix_det",
+        "PalomarEinstein.E13.ricci_component_count_at_one",
+        "PalomarEinstein.E13.ricci_component_count_at_two",
+        "PalomarEinstein.E13.ricci_component_count_at_three",
+        "PalomarEinstein.E13.ricci_component_count_at_four",
+        "PalomarEinstein.E13.ricci_surface_case_count_correction"
+      ],
+      "printAxioms": 10,
+      "localImports": [
+        "Historical.E13.PriorArt"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E13.Transport",
+      "library": "E13PriorArt",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13/PalomarEinstein/E13/Transport.lean",
+      "source": "e13/PalomarEinstein/E13/Transport.lean",
+      "sha256": "5533ae91be08b47dc9bf05f5d1b2514c7d77e82f78f15bf5722d17329f9c80c3",
+      "imports": [
+        "Historical.E13.ParallelTransport",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.MeanValue"
+      ],
+      "axiomDeclarations": [
+        "EinsteinSteps.E13.innerDerivative2_eq_zero",
+        "PalomarEinstein.E13.hasDerivAt_inner2_zero",
+        "PalomarEinstein.E13.inner2_constant_of_parallelTransport",
+        "PalomarEinstein.E13.inner2_self_constant_of_parallelTransport"
+      ],
+      "printAxioms": 4,
+      "localImports": [
+        "Historical.E13.ParallelTransport"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E14",
+      "library": "E14Corpus",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e14-corpus/PalomarEinstein/E14.lean",
+      "source": "e14-corpus/PalomarEinstein/E14.lean",
+      "sha256": "4d69ab75edd36747ac56cf88a8018ced102935a386bbd75abc8c8bc38d242694",
+      "imports": [
+        "PalomarEinstein.E14.CorpusInventory"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E14.CorpusInventory"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E14.CorpusInventory",
+      "library": "E14Corpus",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e14-corpus/PalomarEinstein/E14/CorpusInventory.lean",
+      "source": "e14-corpus/PalomarEinstein/E14/CorpusInventory.lean",
+      "sha256": "8e1f3ba8b321b7681d6545fd91585e92767778ce7fa02d6187e8e93d09d318c3",
+      "imports": [],
+      "axiomDeclarations": [
+        "document_count",
+        "complete_facsimile_count",
+        "pagination_conflict_count",
+        "translation_revision_count",
+        "access_partition",
+        "cpae_ids_nodup",
+        "cpae_identified_count",
+        "distinct_schilpp_count",
+        "november_document_count",
+        "november_schilpp_count",
+        "schilpp_83_document_keys",
+        "waves_bibliographic_identity",
+        "foundations_bibliographic_identity",
+        "canonical_1918_not_adjacent_swaps",
+        "november4_expected_page_count",
+        "november4_retrieved_page_count",
+        "november4_exact_missing_terminal_page",
+        "lawson_core_row_is_revised_translation",
+        "lawson_first_1920_access_partition",
+        "core_access_is_not_full_corpus_coverage"
+      ],
+      "printAxioms": 20,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E3",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3.lean",
+      "source": "e3/PalomarEinstein/E3.lean",
+      "sha256": "e2ff6b994b8a73d65d7ce79cd02c42a27392de02acc0decb28e3fdd8fa701e6b",
+      "imports": [
+        "PalomarEinstein.E3.Integrated"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E3.Integrated"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E3.Controls",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3/Controls.lean",
+      "source": "e3/PalomarEinstein/E3/Controls.lean",
+      "sha256": "10c9bd870a36783006a38acaf7c962c4207e794e63db5250996aeb7c9cad2910",
+      "imports": [
+        "PalomarEinstein.E3"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E3"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E3.Historical.Clock",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3/Historical/Clock.lean",
+      "source": "e3/PalomarEinstein/E3/Historical/Clock.lean",
+      "sha256": "3f68cf313b7acbf0620dd85c0ed0bb6d75ea24715b514797fa2afce8b55300ea",
+      "imports": [
+        "Mathlib.Analysis.Complex.Exponential",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E3.Historical.Dynamics",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3/Historical/Dynamics.lean",
+      "source": "e3/PalomarEinstein/E3/Historical/Dynamics.lean",
+      "sha256": "c71a5b573ef8e823542dbb098619e0f83753370a4526cae47b82e3a20d896e08",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Mul"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E3.Historical.Metric",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3/Historical/Metric.lean",
+      "source": "e3/PalomarEinstein/E3/Historical/Metric.lean",
+      "sha256": "a2c422c44c4b938ef817a4e5f501e01ef0e6cee987ba57bdc1a5f042fab3453b",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E3.Integrated",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/PalomarEinstein/E3/Integrated.lean",
+      "source": "e3/PalomarEinstein/E3/Integrated.lean",
+      "sha256": "09cdd56909ce071bf00eaca4ea54ff67124bd9c473fbbcdeab87d9a121ce1c65",
+      "imports": [
+        "PalomarEinstein.E3.Historical.Clock",
+        "PalomarEinstein.E3.Historical.Metric",
+        "PalomarEinstein.E3.Historical.Dynamics"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E3.Historical.Clock",
+        "PalomarEinstein.E3.Historical.Metric",
+        "PalomarEinstein.E3.Historical.Dynamics"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E4",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4.lean",
+      "sha256": "ea86488163c50ee12ac60e6efd8e74e2d97d44fa9dfde95d1799af9efcf4fcc8",
+      "imports": [
+        "PalomarEinstein.E4.TraceReversal",
+        "PalomarEinstein.E4.DimensionControls",
+        "PalomarEinstein.E4.Perihelion",
+        "PalomarEinstein.E4.FoundationCorrections"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.november25_iff_modernTraceReversed",
+        "PalomarEinstein.E4.contract_eq_componentContraction_of_symm",
+        "PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control",
+        "PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample",
+        "PalomarEinstein.E4.restored_prefactor_first_order",
+        "PalomarEinstein.E4.literal_prefactor_first_order",
+        "PalomarEinstein.E4.perihelion_eq13_of_rootSum",
+        "PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler",
+        "PalomarEinstein.E4.alternating_rankFive_dimensionFour",
+        "PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating"
+      ],
+      "printAxioms": 10,
+      "localImports": [
+        "PalomarEinstein.E4.TraceReversal",
+        "PalomarEinstein.E4.DimensionControls",
+        "PalomarEinstein.E4.Perihelion",
+        "PalomarEinstein.E4.FoundationCorrections"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E4.Contraction",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/Contraction.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4/Contraction.lean",
+      "sha256": "c972c0e60632893d65f7d322763878087d4179b0cdfa5a37df801a117d28520c",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.LinearAlgebra.Matrix.Trace"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.contract_of_inverse",
+        "PalomarEinstein.E4.contract_eq_componentContraction_of_symm",
+        "PalomarEinstein.E4.contract_of_inverse_four"
+      ],
+      "printAxioms": 3,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E4.DimensionControls",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4/DimensionControls.lean",
+      "sha256": "5901dae32b151de31ab51ae2063696cfb8d0358f30f28a785bdf30f4446370e2",
+      "imports": [
+        "PalomarEinstein.E4.TraceReversal",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.dimensionTwo_traceAdjustedSource_identity",
+        "PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample",
+        "PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control"
+      ],
+      "printAxioms": 3,
+      "localImports": [
+        "PalomarEinstein.E4.TraceReversal"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E4.FoundationCorrections",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean",
+      "sha256": "e6755c01b6d92be4ad3e7f058294a5d980946ed877ed22cc5251135f8d6378c9",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Data.Fintype.Pigeonhole",
+        "Mathlib.Logic.Equiv.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.nonzeroSymmetricRankFive_symmetric",
+        "PalomarEinstein.E4.nonzeroSymmetricRankFive_nonzero",
+        "PalomarEinstein.E4.symmetric_and_alternating_rankFive_eq_zero",
+        "PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating",
+        "PalomarEinstein.E4.alternating_rankFive_dimensionFour"
+      ],
+      "printAxioms": 5,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E4.Perihelion",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/Perihelion.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4/Perihelion.lean",
+      "sha256": "225f7996cacf8d83032c5c5dd72627085e2116f47919b01c068218e61968dcd6",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.restored_prefactor_first_order",
+        "PalomarEinstein.E4.literal_prefactor_first_order",
+        "PalomarEinstein.E4.perihelion_first_order_coefficients_distinct",
+        "PalomarEinstein.E4.perihelion_turning_point_sum",
+        "PalomarEinstein.E4.perihelion_eq13_of_rootSum",
+        "PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler"
+      ],
+      "printAxioms": 6,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E4.TraceReversal",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean",
+      "sha256": "aed3007b0b83ee8aaffa91a78189472aebeb2a0e289be3ee405c4cb46dd2b694",
+      "imports": [
+        "PalomarEinstein.E4.Contraction",
+        "Mathlib.Tactic.Abel",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Module",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E4.contract_traceAdjustedSource_dim",
+        "PalomarEinstein.E4.november25_to_modernTraceReversed",
+        "PalomarEinstein.E4.modernTraceReversed_to_november25",
+        "PalomarEinstein.E4.november25_iff_modernTraceReversed"
+      ],
+      "printAxioms": 4,
+      "localImports": [
+        "PalomarEinstein.E4.Contraction"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E5",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5.lean",
+      "sha256": "4c9938b38698c77e9164dbd9140c991bd7f4d025d9e2692e7300e640c8d9aefa",
+      "imports": [
+        "PalomarEinstein.E5.Lorentz",
+        "PalomarEinstein.E5.Measurements",
+        "PalomarEinstein.E5.Fizeau",
+        "PalomarEinstein.E5.Conventions",
+        "PalomarEinstein.E5.AppendixControls"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.appendixI_coefficients",
+        "PalomarEinstein.E5Lawson.boost_interval",
+        "PalomarEinstein.E5Lawson.relativity_of_simultaneity",
+        "PalomarEinstein.E5Lawson.moving_rod_length_contraction",
+        "PalomarEinstein.E5Lawson.coordinate_time_of_proper_time",
+        "PalomarEinstein.E5Lawson.boost_worldline_velocity_addition",
+        "PalomarEinstein.E5Lawson.fizeau_first_order_remainder",
+        "PalomarEinstein.E5Lawson.fizeau_first_order_not_exact",
+        "PalomarEinstein.E5Lawson.imaginary_time_identity",
+        "PalomarEinstein.E5Lawson.real_minkowski_not_euclidean",
+        "PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control",
+        "PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity",
+        "PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval"
+      ],
+      "printAxioms": 13,
+      "localImports": [
+        "PalomarEinstein.E5.Lorentz",
+        "PalomarEinstein.E5.Measurements",
+        "PalomarEinstein.E5.Fizeau",
+        "PalomarEinstein.E5.Conventions",
+        "PalomarEinstein.E5.AppendixControls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E5.AppendixControls",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5/AppendixControls.lean",
+      "sha256": "06b15366be79275d6781cacf8a68a8148ee24ea3229b77c8559871e5bedc7a95",
+      "imports": [
+        "PalomarEinstein.E5.Lorentz",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.lightCoefficient_sq_sub",
+        "PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity",
+        "PalomarEinstein.E5Lawson.scaleEvent_nullCone",
+        "PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval",
+        "PalomarEinstein.E5Lawson.reverseTime_interval"
+      ],
+      "printAxioms": 5,
+      "localImports": [
+        "PalomarEinstein.E5.Lorentz"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E5.Conventions",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Conventions.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5/Conventions.lean",
+      "sha256": "19261456e90e78ae44cb2835e77fd92f6e2d5bf635842a5216e3d8bdc1a6d7ec",
+      "imports": [
+        "PalomarEinstein.E5.Lorentz",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.gravitational_inertial_ratio",
+        "PalomarEinstein.E5Lawson.imaginary_time_identity",
+        "PalomarEinstein.E5Lawson.real_minkowski_not_euclidean",
+        "PalomarEinstein.E5Lawson.gaussian_cartesian",
+        "PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control"
+      ],
+      "printAxioms": 5,
+      "localImports": [
+        "PalomarEinstein.E5.Lorentz"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E5.Fizeau",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Fizeau.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5/Fizeau.lean",
+      "sha256": "fb58a5cde254989ba5639b2680ea9d21960dccb85394976ce324261a3ff61132",
+      "imports": [
+        "PalomarEinstein.E5.Lorentz",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.addVelocity_equation",
+        "PalomarEinstein.E5Lawson.addVelocity_unique",
+        "PalomarEinstein.E5Lawson.boost_worldline_velocity_addition",
+        "PalomarEinstein.E5Lawson.fizeau_first_order_remainder",
+        "PalomarEinstein.E5Lawson.fizeau_refractive_index",
+        "PalomarEinstein.E5Lawson.fizeau_first_order_not_exact"
+      ],
+      "printAxioms": 6,
+      "localImports": [
+        "PalomarEinstein.E5.Lorentz"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E5.Lorentz",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Lorentz.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5/Lorentz.lean",
+      "sha256": "22066c0e708089ff8a8eb43adcb076c18766f9ebb48a9dd1bf36cb2f18b1d7ce",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Tactic.Ext",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.appendixI_coefficients",
+        "PalomarEinstein.E5Lawson.sourceBoost_eq_boost",
+        "PalomarEinstein.E5Lawson.boost_interval",
+        "PalomarEinstein.E5Lawson.positive_light_ray"
+      ],
+      "printAxioms": 4,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E5.Measurements",
+      "library": "E4E5Historical",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e4-e5-historical/PalomarEinstein/E5/Measurements.lean",
+      "source": "e4-e5-historical/PalomarEinstein/E5/Measurements.lean",
+      "sha256": "84b8531c579ad6e975e5864fb959b81ff0fa151f2e8f79f60178ae0e186937e1",
+      "imports": [
+        "PalomarEinstein.E5.Lorentz",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E5Lawson.relativity_of_simultaneity",
+        "PalomarEinstein.E5Lawson.moving_rod_rest_length",
+        "PalomarEinstein.E5Lawson.moving_rod_length_contraction",
+        "PalomarEinstein.E5Lawson.proper_time_at_boosted_origin",
+        "PalomarEinstein.E5Lawson.coordinate_time_of_proper_time"
+      ],
+      "printAxioms": 5,
+      "localImports": [
+        "PalomarEinstein.E5.Lorentz"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E6.Cosmology",
+      "library": "E6Cosmology",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e6/PalomarEinstein/E6/Cosmology.lean",
+      "source": "e6/PalomarEinstein/E6/Cosmology.lean",
+      "sha256": "b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.Calculus.Deriv.Basic",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.FDeriv.Prod",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Shift",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E6.Cosmology1917.sphericalMetric_symm",
+        "PalomarEinstein.E6.Cosmology1917.sphericalMetricDerivative_zero",
+        "PalomarEinstein.E6.Cosmology1917.sphericalSecondMetricJet_metric_symm",
+        "PalomarEinstein.E6.Cosmology1917.dGammaOfSecondMetricJet_spherical",
+        "PalomarEinstein.E6.Cosmology1917.standardRicciZero_of_secondMetricJet",
+        "PalomarEinstein.E6.Cosmology1917.standardRicciZero_spherical",
+        "PalomarEinstein.E6.Cosmology1917.einsteinScalar_spherical",
+        "PalomarEinstein.E6.Cosmology1917.fieldResiduals_zero_iff",
+        "PalomarEinstein.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust",
+        "PalomarEinstein.E6.Cosmology1917.mass_forms",
+        "PalomarEinstein.E6.Waves1918.planeWave_vacuum",
+        "PalomarEinstein.E6.Waves1918.ttAmplitude_harmonic",
+        "PalomarEinstein.E6.Waves1918.ttAmplitude_spatial_trace",
+        "PalomarEinstein.E6.Cosmology1917.ricci_factor_two_control",
+        "PalomarEinstein.E6.Cosmology1917.einstein_source_sign_control",
+        "PalomarEinstein.E6.Cosmology1917.positive_dust_zero_lambda_residual_control",
+        "PalomarEinstein.E6.Waves1918.planeWaveSpeed_vacuum_residual",
+        "PalomarEinstein.E6.Waves1918.speed_two_residual_control",
+        "PalomarEinstein.E6.Waves1918.speed_two_residual_nonzero",
+        "PalomarEinstein.E6.Waves1918.longitudinal_harmonic_control",
+        "PalomarEinstein.E6.Waves1918.gaugeSignWitness_harmonic",
+        "PalomarEinstein.E6.Waves1918.wrong_gauge_sign_control",
+        "PalomarEinstein.E6.Waves1918.untracedAmplitude_harmonic",
+        "PalomarEinstein.E6.Waves1918.untracedAmplitude_spatial_trace_control"
+      ],
+      "printAxioms": 24,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E7",
+      "library": "E7UnifiedField",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e7-unified-field/PalomarEinstein/E7.lean",
+      "source": "e7-unified-field/PalomarEinstein/E7.lean",
+      "sha256": "72239a9f82717b57e01c977fb10312cc0a14485a738ec5cfacc16aaf89f6ae5b",
+      "imports": [
+        "PalomarEinstein.E7.LaterUnified"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E7.LaterUnified"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E7.Controls",
+      "library": "E7UnifiedField",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e7-unified-field/PalomarEinstein/E7/Controls.lean",
+      "source": "e7-unified-field/PalomarEinstein/E7/Controls.lean",
+      "sha256": "92b007c6937b74f8e9779dab0f6827948e6dd84d940fc34784d0a50041cad085",
+      "imports": [
+        "PalomarEinstein.E7.LaterUnified",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [
+        "wideJ_wideH_left_identity",
+        "wideH_wideJ_metric_product_entry",
+        "wideH_wideJ_metric_product_not_identity",
+        "left_dual_identity_not_sufficient",
+        "tallFrame_right_identity",
+        "tallFrame_metric_product_entry",
+        "tallFrame_metric_product_not_identity",
+        "right_dual_identity_not_sufficient",
+        "nonorthogonal_rotation_control",
+        "characteristic_two_obstructs_elimination",
+        "fixture_linearized_compatibility",
+        "fixture_linearized_formula",
+        "fixture_linearized_wrong_sign",
+        "fixture_linearized_missing_half",
+        "decomposition_half_parts"
+      ],
+      "printAxioms": 15,
+      "localImports": [
+        "PalomarEinstein.E7.LaterUnified"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E7.LaterUnified",
+      "library": "E7UnifiedField",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e7-unified-field/PalomarEinstein/E7/LaterUnified.lean",
+      "source": "e7-unified-field/PalomarEinstein/E7/LaterUnified.lean",
+      "sha256": "f179b55c0c50747ddd1a5273601c1fe77b82032369acb4166dee972bb41dd89b",
+      "imports": [
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.LinearAlgebra.Matrix.SemiringInverse",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Ring"
+      ],
+      "axiomDeclarations": [
+        "eq_zero_of_symmFirstTwo_skewLast",
+        "lastSkewPart_skewLast",
+        "connection_symm_last_of_nil_torsion",
+        "conjugate_involutive",
+        "symmetricPart_isSymmetric",
+        "antisymmetricPart_isAntisymmetric",
+        "eq_symmetricPart_add_antisymmetricPart",
+        "decomposition_unique",
+        "connection_of_linearized_metric_compatibility",
+        "frameMetric_rotateFrame",
+        "dual_identity_left_rotateFrame",
+        "dual_identity_right_rotateFrame",
+        "frameMetric_mul_dualMetric",
+        "frameMetric_mul_dualMetric_swap",
+        "dual_identity_right_of_left_of_equiv",
+        "dual_identity_left_of_right_of_equiv",
+        "frameMetric_mul_dualMetric_of_left_of_equiv",
+        "frameMetric_mul_dualMetric_of_right_of_equiv",
+        "weitzenboeck_rotateFrame"
+      ],
+      "printAxioms": 19,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E8",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8.lean",
+      "source": "PalomarEinstein/E8.lean",
+      "sha256": "6368bd0b590ff955a7b53281e3eeb8505806f7d5b919f4453e17e4456f0c18f2",
+      "imports": [
+        "PalomarEinstein.E8.TensorCore",
+        "PalomarEinstein.E8.InverseMetric",
+        "PalomarEinstein.E8.Polar"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E8.TensorCore",
+        "PalomarEinstein.E8.InverseMetric",
+        "PalomarEinstein.E8.Polar"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E8.Audit",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/Audit.lean",
+      "source": "PalomarEinstein/E8/Audit.lean",
+      "sha256": "02964a6eb87087843ab996f14da0ff92f6f4a089274256079c1e7a99e3c39c32",
+      "imports": [
+        "PalomarEinstein.E8",
+        "PalomarEinstein.E8.Controls"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E8.covariant_metric_eq_zero",
+        "PalomarEinstein.E8.covariant_covector_curl",
+        "PalomarEinstein.E8.lowered_eq_christoffelFirst",
+        "PalomarEinstein.E8.leviCivita_component_uniqueness",
+        "PalomarEinstein.E8.minkowski_signature",
+        "PalomarEinstein.E8.christoffelFirst_flat",
+        "PalomarEinstein.E8.christoffel_flat",
+        "PalomarEinstein.E8.minkowski_christoffel_flat",
+        "PalomarEinstein.E8.christoffel_mul_metric_at",
+        "PalomarEinstein.E8.christoffel_mul_metric_right_at",
+        "PalomarEinstein.E8.covariant_metric_eq_zero_at",
+        "PalomarEinstein.E8.coordDeriv_inverse_contract",
+        "PalomarEinstein.E8.covariant_inverse_eq_zero",
+        "PalomarEinstein.E8.christoffel_covariant_inverse_eq_zero",
+        "PalomarEinstein.E8.polar_inverse",
+        "PalomarEinstein.E8.polar_first_011",
+        "PalomarEinstein.E8.polar_first_110",
+        "PalomarEinstein.E8.polar_second_011",
+        "PalomarEinstein.E8.polar_second_110",
+        "PalomarEinstein.E8.polar_first_010",
+        "PalomarEinstein.E8.polar_covariant_metric_eq_zero",
+        "PalomarEinstein.E8.polar_wrong_raising",
+        "PalomarEinstein.E8.Controls.polar_zero_admits_no_inverse",
+        "PalomarEinstein.E8.Controls.polar_first_nonzero",
+        "PalomarEinstein.E8.Controls.dropping_half_rejected",
+        "PalomarEinstein.E8.Controls.wrong_raising_rejected",
+        "PalomarEinstein.E8.Controls.wrong_sign_rejected"
+      ],
+      "printAxioms": 27,
+      "localImports": [
+        "PalomarEinstein.E8",
+        "PalomarEinstein.E8.Controls"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E8.Controls",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/Controls.lean",
+      "source": "PalomarEinstein/E8/Controls.lean",
+      "sha256": "8971d83b153c67b9f6c8d03f39dbec634e23c8e75b27a6c6023d38c3a1fd1d91",
+      "imports": [
+        "PalomarEinstein.E8.Polar"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E8.Polar"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E8.Historical.TensorCore",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/Historical/TensorCore.lean",
+      "source": "PalomarEinstein/E8/Historical/TensorCore.lean",
+      "sha256": "212999f3d8a1c3b606943cc279679b75d58c546f61dcdc06996e37f28914924a",
+      "imports": [
+        "Mathlib.Analysis.Calculus.FDeriv.Basic",
+        "Mathlib.Analysis.Calculus.FDeriv.Const",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "axiomDeclarations": [
+        "EinsteinSteps.E8.christoffel_mul_metric",
+        "EinsteinSteps.E8.christoffelFirst_lower_symmetric",
+        "EinsteinSteps.E8.christoffel_lower_symmetric",
+        "EinsteinSteps.E8.christoffel_mul_metric_right",
+        "EinsteinSteps.E8.covariant_metric_eq_zero",
+        "EinsteinSteps.E8.covariant_covector_antisymm",
+        "EinsteinSteps.E8.christoffel_covector_antisymm",
+        "EinsteinSteps.E8.christoffelFirst_pair",
+        "EinsteinSteps.E8.metric_compatible_lowered",
+        "EinsteinSteps.E8.lowered_eq_christoffelFirst",
+        "EinsteinSteps.E8.raise_lowered",
+        "EinsteinSteps.E8.eq_christoffel_of_torsionFree_metricCompatible",
+        "EinsteinSteps.E8.einsteinMinkowski_diagonal",
+        "EinsteinSteps.E8.christoffelFirst_const",
+        "EinsteinSteps.E8.christoffel_const",
+        "EinsteinSteps.E8.einsteinMinkowski_christoffel"
+      ],
+      "printAxioms": 16,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E8.InverseMetric",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/InverseMetric.lean",
+      "source": "PalomarEinstein/E8/InverseMetric.lean",
+      "sha256": "62c9a3f95b33d4ec0c18cda0fca0c82f5235abdae1b0694d03bd0b42d043beed",
+      "imports": [
+        "PalomarEinstein.E8.Historical.TensorCore",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Tactic.NoncommRing",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Add"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E8.Historical.TensorCore"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E8.Polar",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/Polar.lean",
+      "source": "PalomarEinstein/E8/Polar.lean",
+      "sha256": "65706268a531d5647451f3096d1fe184c7d9a26c13943bedeb1b7499eb9e2f19",
+      "imports": [
+        "PalomarEinstein.E8.TensorCore",
+        "Mathlib.Analysis.Calculus.FDeriv.Pow",
+        "Mathlib.Analysis.Calculus.FDeriv.Prod",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E8.TensorCore"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E8.TensorCore",
+      "library": "E8TensorCore",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/E8/TensorCore.lean",
+      "source": "PalomarEinstein/E8/TensorCore.lean",
+      "sha256": "88c04d01778066490b8a1dd2662a3e658fcaf02655a0bcd839aa7eb7811bfb94",
+      "imports": [
+        "PalomarEinstein.E8.Historical.TensorCore"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E8.Historical.TensorCore"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9.lean",
+      "source": "e9/PalomarEinstein/E9.lean",
+      "sha256": "f9037b6306eda2c89e02f807f72cc8660a348ee6baa83e37524d1384f7d075b6",
+      "imports": [
+        "PalomarEinstein.E9.Geometry",
+        "PalomarEinstein.E9.MetricJet",
+        "PalomarEinstein.E9.DeterminantJet"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.Geometry",
+        "PalomarEinstein.E9.MetricJet",
+        "PalomarEinstein.E9.DeterminantJet"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.Axioms",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/Axioms.lean",
+      "source": "e9/PalomarEinstein/E9/Axioms.lean",
+      "sha256": "afec1120d5fae493209d36877d9187db2e0e2d75b50d782bfb1bc00ec0e6b51c",
+      "imports": [
+        "PalomarEinstein.E9.Controls",
+        "PalomarEinstein.E9.DeterminantJet"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E9.toy_einsteinR_00",
+        "PalomarEinstein.E9.toy_einsteinS_00",
+        "PalomarEinstein.E9.toy_contract_ne_einsteinR",
+        "PalomarEinstein.E9.toy_eq43_wrong_sign",
+        "PalomarEinstein.E9.toy_normalRiemann_wrong_factor",
+        "PalomarEinstein.E9.toy_scalar_delta_two_dim_checked",
+        "PalomarEinstein.E9.nonsymmetricH_not_symmetric",
+        "PalomarEinstein.E9.toy_ricci_nonsymmetricH_01",
+        "PalomarEinstein.E9.toy_ricci_nonsymmetricH_10",
+        "PalomarEinstein.E9.ricci_symm_requires_inverse_symmetry_control",
+        "PalomarEinstein.E9.nonsymGamma_trace",
+        "PalomarEinstein.E9.nonsymGamma_not_lower_symmetric",
+        "PalomarEinstein.E9.nonsymGamma_second",
+        "PalomarEinstein.E9.zeroQ2_comm",
+        "PalomarEinstein.E9.nonsymGamma_eq44_fails",
+        "PalomarEinstein.E9.oneGamma_lower_symmetric",
+        "PalomarEinstein.E9.oneGamma_second",
+        "PalomarEinstein.E9.zeroQ1_comm",
+        "PalomarEinstein.E9.oneGamma_trace_fails",
+        "PalomarEinstein.E9.oneGamma_eq44_fails",
+        "PalomarEinstein.E9.badDG_second",
+        "PalomarEinstein.E9.badQ_not_comm",
+        "PalomarEinstein.E9.badQ_eq44_fails",
+        "PalomarEinstein.E9.toyScalar_pos",
+        "PalomarEinstein.E9.hasFDerivAt_toyLogSqrtDet",
+        "PalomarEinstein.E9.coordDeriv_toyLogSqrtDet",
+        "PalomarEinstein.E9.hasFDerivAt_toyScalar_inv_zero",
+        "PalomarEinstein.E9.hasFDerivAt_toyLogRatio_zero",
+        "PalomarEinstein.E9.secondCoordDeriv_toyLogSqrtDet",
+        "PalomarEinstein.E9.toyL_eq_analytic",
+        "PalomarEinstein.E9.toyQ_eq_analytic",
+        "PalomarEinstein.E9.analytic_toy_eq44_00",
+        "PalomarEinstein.E9.analytic_toy_einsteinS_00",
+        "PalomarEinstein.E9.lower_antisymm_last",
+        "PalomarEinstein.E9.lower_first_bianchi",
+        "PalomarEinstein.E9.scalar_delta_two_dim",
+        "PalomarEinstein.E9.Historical.delta_mul_delta",
+        "PalomarEinstein.E9.Historical.eq43_antisymm_last",
+        "PalomarEinstein.E9.Historical.eq43_first_bianchi",
+        "PalomarEinstein.E9.Historical.normalRiemann_eq_secondChristoffel",
+        "PalomarEinstein.E9.Historical.eq44_contraction",
+        "PalomarEinstein.E9.Historical.einsteinS_eq_zero_of_unimodular",
+        "PalomarEinstein.E9.Historical.lower_dGamma_normal",
+        "PalomarEinstein.E9.Historical.lower_eq43_normal",
+        "PalomarEinstein.E9.Historical.normalRiemann_antisymm_first",
+        "PalomarEinstein.E9.Historical.normalRiemann_antisymm_last",
+        "PalomarEinstein.E9.Historical.normalRiemann_first_bianchi",
+        "PalomarEinstein.E9.Historical.normalRiemann_pair_symm",
+        "PalomarEinstein.E9.Historical.ricci_lower",
+        "PalomarEinstein.E9.Historical.ricci_lower_eq43",
+        "PalomarEinstein.E9.Historical.curvature_rotate",
+        "PalomarEinstein.E9.Historical.ricci_symm",
+        "PalomarEinstein.E9.Historical.ricci_normalRiemann_symm",
+        "PalomarEinstein.E9.Historical.toyH_comm",
+        "PalomarEinstein.E9.Historical.toyH_metric",
+        "PalomarEinstein.E9.Historical.delta_inverse",
+        "PalomarEinstein.E9.Historical.toy_eq43_B0101",
+        "PalomarEinstein.E9.Historical.toy_contract43_00",
+        "PalomarEinstein.E9.Historical.toy_ricci_lower_eq43_00",
+        "PalomarEinstein.E9.Historical.toy_contract43_11",
+        "PalomarEinstein.E9.Historical.toy_contract43_01",
+        "PalomarEinstein.E9.Historical.toy_normalRiemann_0101",
+        "PalomarEinstein.E9.Historical.toy_ricci_00",
+        "PalomarEinstein.E9.Historical.toy_ricci_11",
+        "PalomarEinstein.E9.Historical.toy_scalar",
+        "PalomarEinstein.E9.Historical.toy_trace",
+        "PalomarEinstein.E9.Historical.toy_second",
+        "PalomarEinstein.E9.Historical.toy_Qcomm",
+        "PalomarEinstein.E9.Historical.toy_Gamma_symm",
+        "PalomarEinstein.E9.Historical.toy_eq44_00",
+        "PalomarEinstein.E9.Historical.toy_eq44_11",
+        "PalomarEinstein.E9.Historical.toy_lower_eq43",
+        "PalomarEinstein.E9.toyMetric_00",
+        "PalomarEinstein.E9.toyMetric_01",
+        "PalomarEinstein.E9.toyMetric_10",
+        "PalomarEinstein.E9.toyMetric_11",
+        "PalomarEinstein.E9.toyMetric_symm",
+        "PalomarEinstein.E9.toyMetric_zero_eq_delta",
+        "PalomarEinstein.E9.toyMetric_det",
+        "PalomarEinstein.E9.toyMetric_det_pos",
+        "PalomarEinstein.E9.hasFDerivAt_toyScalar",
+        "PalomarEinstein.E9.coordDeriv_toyScalar",
+        "PalomarEinstein.E9.coordDeriv_const",
+        "PalomarEinstein.E9.coordDeriv_toyMetric_zero",
+        "PalomarEinstein.E9.secondCoordDeriv_toyMetric_const",
+        "PalomarEinstein.E9.secondCoordDeriv_toyScalar",
+        "PalomarEinstein.E9.secondCoordDeriv_toyMetric",
+        "PalomarEinstein.E9.secondCoordDeriv_toyMetric_eq",
+        "PalomarEinstein.E9.secondCoordDeriv_toyMetric_comm",
+        "PalomarEinstein.E9.secondCoordDeriv_toyMetric_metric",
+        "PalomarEinstein.E9.toyMetric_christoffelFirst_zero",
+        "PalomarEinstein.E9.toyGamma_eq_metric_christoffel",
+        "PalomarEinstein.E9.toyDGamma_eq_analytic_secondJet",
+        "PalomarEinstein.E9.toy_lower_eq43_analytic",
+        "PalomarEinstein.E9.analytic_normalRiemann_0101",
+        "PalomarEinstein.E9.analytic_toy_scalar"
+      ],
+      "printAxioms": 96,
+      "localImports": [
+        "PalomarEinstein.E9.Controls",
+        "PalomarEinstein.E9.DeterminantJet"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.Controls",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/Controls.lean",
+      "source": "e9/PalomarEinstein/E9/Controls.lean",
+      "sha256": "b260fc7756101f48374b43fa9bfcda8fc2fe366dcbb4e055c0231b1e87a18225",
+      "imports": [
+        "PalomarEinstein.E9.Historical.CurvatureExamples",
+        "PalomarEinstein.E9.Geometry"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.Historical.CurvatureExamples",
+        "PalomarEinstein.E9.Geometry"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.DeterminantJet",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/DeterminantJet.lean",
+      "source": "e9/PalomarEinstein/E9/DeterminantJet.lean",
+      "sha256": "269fdf65af9d7ef77a978391dce9ab0fb38ad260717c475461ca2b72414c1af3",
+      "imports": [
+        "PalomarEinstein.E9.MetricJet",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.MetricJet"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.Geometry",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/Geometry.lean",
+      "source": "e9/PalomarEinstein/E9/Geometry.lean",
+      "sha256": "c2abdd3882350741877072dd6236ba61708b24d38c74cf3c47ba1e2cb1255309",
+      "imports": [
+        "PalomarEinstein.E9.Historical.Curvature",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.Historical.Curvature"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.Historical.Curvature",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/Historical/Curvature.lean",
+      "source": "e9/PalomarEinstein/E9/Historical/Curvature.lean",
+      "sha256": "5ce3c05773e417ac08bb5c4ea08fe84815b4597773aeac23f85c9b22b67032e4",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": []
+    },
+    {
+      "module": "PalomarEinstein.E9.Historical.CurvatureExamples",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/Historical/CurvatureExamples.lean",
+      "source": "e9/PalomarEinstein/E9/Historical/CurvatureExamples.lean",
+      "sha256": "34ed029e209b48ec6952890b69cc33a48850310352e8cf4bc8a7fc93b64ddc60",
+      "imports": [
+        "PalomarEinstein.E9.Historical.Curvature",
+        "Mathlib.Algebra.BigOperators.Fin"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.Historical.Curvature"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.E9.MetricJet",
+      "library": "E9Curvature",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e9/PalomarEinstein/E9/MetricJet.lean",
+      "source": "e9/PalomarEinstein/E9/MetricJet.lean",
+      "sha256": "70add506f4714a69d6d46e7fa066c2c353360ea5d8c2489f07ff399f3c154baa",
+      "imports": [
+        "PalomarEinstein.E9.Historical.CurvatureExamples",
+        "Mathlib.Analysis.Calculus.FDeriv.Pow",
+        "Mathlib.Analysis.Calculus.FDeriv.Pi",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul"
+      ],
+      "axiomDeclarations": [],
+      "printAxioms": 0,
+      "localImports": [
+        "PalomarEinstein.E9.Historical.CurvatureExamples"
+      ]
+    },
+    {
+      "module": "PalomarEinstein.HistoricalSeed",
+      "library": "PalomarEinstein",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/PalomarEinstein/HistoricalSeed.lean",
+      "source": "PalomarEinstein/HistoricalSeed.lean",
+      "sha256": "b5db2f94b6547042ca45ed74c6d5e14baf7a02b95ad7c389b5676b2c4a9532fd",
+      "imports": [
+        "Historical.Seed.Electrodynamics"
+      ],
+      "axiomDeclarations": [
+        "gamma_normalization",
+        "boost_bilinear_invariant"
+      ],
+      "printAxioms": 2,
+      "localImports": [
+        "Historical.Seed.Electrodynamics"
+      ]
+    },
+    {
+      "module": "checks.Axioms",
+      "library": "E3EquivalenceEntwurf",
+      "path": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e3/checks/Axioms.lean",
+      "source": "e3/checks/Axioms.lean",
+      "sha256": "2fdeea87a60e231a6d99513c9bfe566225ee15f7d70f281f098f5c9fcace99ea",
+      "imports": [
+        "PalomarEinstein.E3",
+        "PalomarEinstein.E3.Controls"
+      ],
+      "axiomDeclarations": [
+        "PalomarEinstein.E3.acceleratedLocalTime_eq_mul_clockRate",
+        "PalomarEinstein.E3.localTime_of_firstOrder_simultaneity",
+        "PalomarEinstein.E3.gravitationalLocalTime",
+        "PalomarEinstein.E3.localTime_rate_factor",
+        "PalomarEinstein.E3.firstOrderClockRate_pos",
+        "PalomarEinstein.E3.firstOrderClockRate_neg",
+        "PalomarEinstein.E3.acceleratedLocalTime_pos",
+        "PalomarEinstein.E3.acceleratedLocalTime_neg",
+        "PalomarEinstein.E3.acceleratedLocalTime_sub",
+        "PalomarEinstein.E3.exponential_minus_firstOrder",
+        "PalomarEinstein.E3.exponential_firstOrder_gap_positive",
+        "PalomarEinstein.E3.exponential_firstOrder_gap_negative",
+        "PalomarEinstein.E3.exponential_ne_firstOrder",
+        "PalomarEinstein.E3.abs_exponential_minus_firstOrder_le",
+        "PalomarEinstein.E3.hasDerivAt_acceleratedLocalTime_tau",
+        "PalomarEinstein.E3.hasDerivAt_firstOrderClockRate_xi",
+        "PalomarEinstein.E3.hasDerivAt_acceleratedLocalTime_xi",
+        "PalomarEinstein.E3.hasDerivAt_exponentialLocalTime_tau",
+        "PalomarEinstein.E3.effectiveLightSpeed_eq_add_div",
+        "PalomarEinstein.E3.hasDerivAt_effectiveLightSpeed_phi",
+        "PalomarEinstein.E3.hasDerivAt_effectiveLightSpeed_gamma_xi",
+        "PalomarEinstein.E3.entwurfMetric_00",
+        "PalomarEinstein.E3.entwurfMetric_33",
+        "PalomarEinstein.E3.entwurfMetric_03",
+        "PalomarEinstein.E3.entwurfInverse_33",
+        "PalomarEinstein.E3.entwurfMetric_transpose",
+        "PalomarEinstein.E3.entwurfMetric_det",
+        "PalomarEinstein.E3.entwurfMetric_det_ne_zero_iff",
+        "PalomarEinstein.E3.entwurfInverse_mul_metric",
+        "PalomarEinstein.E3.entwurfMetric_mul_inverse",
+        "PalomarEinstein.E3.entwurfInverse_unique_left",
+        "PalomarEinstein.E3.entwurfInverse_unique_right",
+        "PalomarEinstein.E3.entwurfMetric_quadratic",
+        "PalomarEinstein.E3.hasDerivAt_staticHamiltonian_q",
+        "PalomarEinstein.E3.hasDerivAt_staticHamiltonian_c",
+        "PalomarEinstein.E3.staticForce_eq_deriv_staticHamiltonian_mul",
+        "PalomarEinstein.E3.staticForce_at_rest",
+        "PalomarEinstein.E3.staticForce_at_rest_of_negative_c",
+        "PalomarEinstein.E3.staticLegendreEnergy_eq",
+        "PalomarEinstein.E3.staticLegendreEnergy_at_rest",
+        "PalomarEinstein.E3.hasDerivAt_staticHamiltonian_c_at_rest",
+        "PalomarEinstein.E3.effectiveLightSpeed_eq_mul_firstOrderClockRate",
+        "PalomarEinstein.E3.entwurfMetric_quadratic_eq_radicand_mul",
+        "PalomarEinstein.E3.entwurfMetric_invertible_package",
+        "PalomarEinstein.E3.zero_c_inverse_control",
+        "PalomarEinstein.E3.unrestricted_inverse_control",
+        "PalomarEinstein.E3.opposite_signature_spatial_control",
+        "PalomarEinstein.E3.exponential_identity_control",
+        "PalomarEinstein.E3.unrestricted_clock_positivity_control",
+        "PalomarEinstein.E3.negative_time_exponential_gap_control",
+        "PalomarEinstein.E3.negative_c_force_control",
+        "PalomarEinstein.E3.local_sign_identification_control"
+      ],
+      "printAxioms": 52,
+      "localImports": [
+        "PalomarEinstein.E3",
+        "PalomarEinstein.E3.Controls"
+      ]
+    }
+  ]
+}

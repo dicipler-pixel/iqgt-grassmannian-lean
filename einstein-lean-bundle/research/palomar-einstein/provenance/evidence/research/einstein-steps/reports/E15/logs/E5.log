@@ -1,0 +1,23 @@
+independent E15 command: lean -j 1 retained/E5/Lawson.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2b79e91880a3f7fb7818505bfcade36fdfc637cfabdf4ff5223b9b9ebf8d4ea5  retained/E5/Lawson.lean
+retained/E5/Lawson.lean:331:18: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EinsteinSteps.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.relativity_of_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.proper_time_at_boosted_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.moving_rod_length_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.coordinate_time_of_proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.fizeau_refractive_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.gravitational_inertial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E5Lawson.gaussian_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=3.75 maxrss_kb=2334124 exit=0
+exit_status=0

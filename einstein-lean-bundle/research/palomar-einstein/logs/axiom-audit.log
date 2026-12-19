@@ -1,0 +1,8 @@
+command: python3 scripts/audit_build_log.py logs/final-axiom-report.log
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein
+PASS: exit status 0; no error markers; per-module warning triage accepted (60 pinned historical warnings)
+PASS: every one of 78 integrated source SHA-256 values occurs in log
+PASS: all 546 registered #print declarations are covered by compiled reports
+PASS: 1866 bracketed axiom reports and 128 axiom-free reports
+PASS: axiom multiset is restricted to {propext, Classical.choice, Quot.sound}: {"Classical.choice": 1823, "Quot.sound": 1826, "propext": 1866}
+exit_status=0

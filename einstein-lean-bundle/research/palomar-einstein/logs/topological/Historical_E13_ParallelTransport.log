@@ -1,0 +1,17 @@
+module=Historical.E13.ParallelTransport
+source=e13/Historical/E13/ParallelTransport.lean
+source_sha256=b934bff3108088b3520a00544e09670f326d3becf65b11e3d6e0ae8daae488c1
+command=lake build +Historical.E13.ParallelTransport
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +Historical.E13.ParallelTransport
+ℹ [2/2] Replayed Historical.E13.ParallelTransport
+info: e13/Historical/E13/ParallelTransport.lean:51:0: 'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.12 maxrss_kb=111968 exit=0
+
+elapsed_seconds=0.130
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/Historical/E13/ParallelTransport.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

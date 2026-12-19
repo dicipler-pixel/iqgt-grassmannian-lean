@@ -1,0 +1,14 @@
+independent E15 resubmission command: lean -j 1 retained/E1/E1.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+13a27b6aafedc3752aa6a6a58594f9ce498ece44f127ea6d2630fdc0f36bbbf3  retained/E1/E1.lean
+'EinsteinSteps.E1.gamma_sq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.seed_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.boost_changes_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.boostX_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.boost_moving_clock_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.addVelocity_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.transformed_speed_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E1.transcription_p906_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=2.22 maxrss_kb=2539364 exit=0
+exit_status=0

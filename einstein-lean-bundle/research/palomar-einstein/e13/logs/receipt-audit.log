@@ -1,0 +1,10 @@
+command: python3 research/palomar-einstein/e13/scripts/verify_receipts.py research/palomar-einstein/e13/logs/build-focused.log
+293a66b5367434c5a1004e4725b08a88d296ae6dff485d9f7e4f49616f987c31  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/scripts/verify_receipts.py
+7677d39942936f0d56f5c6794109fe7945b4d4a4e795a1e9404053fdd7a33737  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e13/DECLARATIONS.tsv
+verified Lean sources: 6
+verified declaration ledger rows: 28
+verified axiom reports in log: 28
+permitted axioms: propext, Classical.choice, Quot.sound
+forbidden construct scan: PASS
+E13 build receipt audit: PASS
+exit_status=0

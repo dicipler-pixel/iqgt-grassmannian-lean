@@ -1,0 +1,15 @@
+command: python3 tools/check_inventory.py --lane-root . --repo-root /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus
+validated_rows=16
+access_partition=14+1+1: PASS
+cpae_identified=15 distinct_schilpp=15 november=4/3: PASS
+canonical_1918=Schilpp 119/112; CPAE 7.1/7.4: PASS
+source_files=41 hashes_verified=41
+Lean row/key/identifier/status bytes and 20-declaration ledger: PASS
+Princeton CPAE 6.21/7.1/7.4 anchors: PASS
+4 Nov: metadata 778–786/9 pages; PDF 8 pages, terminal printed 785: PASS
+PG #30155 revised-1924 and omitted-Appendix-V anchors: PASS
+PG #5001 Methuen-1920 catalogue + edited 36-division HTML (not facsimile): PASS
+Schilpp OCR 112/113/119/120 bibliographic anchors: PASS (OCR not equation evidence)
+E14 bounded access gate: PASS (not whole-corpus or mathematical completion)
+exit_status=0

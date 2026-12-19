@@ -1,0 +1,14 @@
+E1-legacy: PASS status=0 elapsed=0.555s log=logs/controls/E1-legacy.log
+E1-extended: PASS status=0 elapsed=0.499s log=logs/controls/E1-extended.log
+E2-baseline-numeric: PASS status=0 elapsed=0.009s log=logs/controls/E2-baseline-numeric.log
+E2-integrated-numeric: PASS status=0 elapsed=0.009s log=logs/controls/E2-integrated-numeric.log
+E3-symbolic: PASS status=0 elapsed=0.294s log=logs/controls/E3-symbolic.log
+E4-foundation: PASS status=0 elapsed=0.292s log=logs/controls/E4-foundation.log
+E4-perihelion: PASS status=0 elapsed=0.078s log=logs/controls/E4-perihelion.log
+E4E5-source-glyphs: PASS status=0 elapsed=0.097s log=logs/controls/E4E5-source-glyphs.log
+E8-polar: PASS status=0 elapsed=0.245s log=logs/controls/E8-polar.log
+E11-geodesics: PASS status=0 elapsed=0.228s log=logs/controls/E11-geodesics.log
+E12-normalization: PASS status=0 elapsed=0.251s log=logs/controls/E12-normalization.log
+E13-historical: PASS status=0 elapsed=0.393s log=logs/controls/E13-historical.log
+E13-controls: PASS status=0 elapsed=0.174s log=logs/controls/E13-controls.log
+CONTROL TOTAL: 13; failures=0

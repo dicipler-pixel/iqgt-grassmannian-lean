@@ -1,0 +1,8 @@
+Python 3.12.14
+COMMAND python3 scripts/verify_desitter.py
+cb4223a65075ca3a098376af3f35c1b0040be7c6ad038cb201255140adab7838  scripts/verify_desitter.py
+PASS de Sitter: source G=-R = 3 H^2 g for all 16 components; lambda=3 H^2, T=0
+PASS Einstein static cylinder: G_44=0 and G_ij=2 R^(-2) g_ij
+Thus (13a) gives lambda=kappa*rho/2=R^(-2) in both independent components
+TIME 0:01.63 MEM 61080KB
+EXIT 0

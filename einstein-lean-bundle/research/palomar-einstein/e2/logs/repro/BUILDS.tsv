@@ -1,0 +1,8 @@
+module	source	source_sha256	exit_status	log
+E2.Foundations	E2/Foundations.lean	8ca1c3cd33dc10837a78f212456f3d2ac4523db60021cccd2ab0d6b2801f7579	0	E2.Foundations.log
+E2.Historical.LightQuanta	E2/Historical/LightQuanta.lean	b57206cb3cc2878c97438dcadf65332fb00e0bb70f0c5b6895c09886a7da6637	0	E2.Historical.LightQuanta.log
+E2.Historical.BrownianMotion	E2/Historical/BrownianMotion.lean	487dfcfbd4183a62d4f99c179a4f5961e0dbef925001085fe91b850734610270	0	E2.Historical.BrownianMotion.log
+E2.Historical.MassEnergy	E2/Historical/MassEnergy.lean	869db24c4ff8f0d062662aee63cd30fd32a79ba0462a8b6eb516077212c0d964	0	E2.Historical.MassEnergy.log
+E2.Integrated	E2/Integrated.lean	5444690dfc77c5abb0208c55f4596275f6aea5fa3b4e9558d3fab6929f45e8cb	0	E2.Integrated.log
+E2.Controls	E2/Controls.lean	4249e62ba675090518769e3a9c0821859561d37d4165fdcf518cb0c740cdc051	0	E2.Controls.log
+E2	E2.lean	3a42f870002f4d38d28891809128ef0d1b0d5fe5482102cc6417379f2a14ff4a	0	E2.log

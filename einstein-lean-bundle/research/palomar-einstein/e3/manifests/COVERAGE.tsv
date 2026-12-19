@@ -1,0 +1,53 @@
+anchor	declaration	module	layer	exact_scope
+1907_eq30_coefficient	acceleratedLocalTime_eq_mul_clockRate	PalomarEinstein/E3/Historical/Clock.lean	definitional_identity	Definition unfolds to τ times firstOrderClockRate; no exact-motion claim.
+1907_eq30	localTime_of_firstOrder_simultaneity	PalomarEinstein/E3/Historical/Clock.lean	first_order_coefficient	c≠0; supplied first-order simultaneity and v=γτ premises; 1908 approximation retained.
+1907_eq30a	gravitationalLocalTime	PalomarEinstein/E3/Historical/Clock.lean	first_order_coefficient	Only premise Φ=γξ; no nonhomogeneous-field theorem.
+1907_eq30_rate	localTime_rate_factor	PalomarEinstein/E3/Historical/Clock.lean	first_order_coefficient	Nonzero system time τ; formal ratio only.
+modern_domain_guard	firstOrderClockRate_pos	PalomarEinstein/E3/Historical/Clock.lean	finite_domain	Positivity requires −1<γξ/c².
+modern_domain_guard	firstOrderClockRate_neg	PalomarEinstein/E3/Historical/Clock.lean	finite_domain	Negativity follows for γξ/c²<−1.
+modern_domain_guard	acceleratedLocalTime_pos	PalomarEinstein/E3/Historical/Clock.lean	finite_domain	τ>0 and −1<γξ/c²; no unrestricted physical clock claim.
+modern_domain_guard	acceleratedLocalTime_neg	PalomarEinstein/E3/Historical/Clock.lean	finite_domain	τ>0 and γξ/c²<−1; explicit failure region.
+modern_strengthening	acceleratedLocalTime_sub	PalomarEinstein/E3/Historical/Clock.lean	finite_coefficient	Exact difference of two linearized clocks at fixed τ,γ,c.
+1907_p457_residual	exponential_minus_firstOrder	PalomarEinstein/E3/Historical/Clock.lean	finite_coefficient	Exact residual τ(e^u−1−u); exponential remains separate.
+1907_p457_residual_proof	exponential_firstOrder_gap_positive	PalomarEinstein/E3/Historical/Clock.lean	finite_inequality	τ>0 and u≠0; signed residual strictly positive.
+modern_domain_guard	exponential_firstOrder_gap_negative	PalomarEinstein/E3/Historical/Clock.lean	finite_inequality	τ<0 and u≠0; signed residual strictly negative.
+modern_strengthening	exponential_ne_firstOrder	PalomarEinstein/E3/Historical/Clock.lean	finite_counteridentity	τ>0 and u≠0; rejects exact exponential/truncation identification.
+modern_strengthening	abs_exponential_minus_firstOrder_le	PalomarEinstein/E3/Historical/Clock.lean	local_error_bound	If |u|≤1 then absolute clock residual ≤|τ|u²; Mathlib exp bound used explicitly.
+1907_eq30_tau_derivative	hasDerivAt_acceleratedLocalTime_tau	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	Fixed γ,ξ,c; no differentiability assumptions beyond explicit polynomial formula.
+modern_strengthening	hasDerivAt_firstOrderClockRate_xi	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	Fixed γ,c; derivative γ/c², no additional domains needed for division-as-function.
+modern_strengthening	hasDerivAt_acceleratedLocalTime_xi	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	Fixed τ,γ,c; derivative τ(γ/c²).
+modern_strengthening	hasDerivAt_exponentialLocalTime_tau	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	Exponential comparison has derivative e^u, not 1+u.
+1907_section20	effectiveLightSpeed_eq_add_div	PalomarEinstein/E3/Historical/Clock.lean	finite_coefficient	c≠0; c(1+Φ/c²)=c+Φ/c.
+modern_strengthening	hasDerivAt_effectiveLightSpeed_phi	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	c≠0; potential derivative 1/c.
+modern_strengthening	hasDerivAt_effectiveLightSpeed_gamma_xi	PalomarEinstein/E3/Historical/Clock.lean	actual_scalar_derivative	c≠0 and substitution Φ=γξ; spatial derivative γ/c.
+1913_section2_indices	entwurfMetric_00	PalomarEinstein/E3/Historical/Metric.lean	finite4_definition	Zero-based spatial index 0 has covariant entry −1.
+1913_section2_indices	entwurfMetric_33	PalomarEinstein/E3/Historical/Metric.lean	finite4_definition	Zero-based time index 3 has covariant entry c².
+1913_section2_indices	entwurfMetric_03	PalomarEinstein/E3/Historical/Metric.lean	finite4_definition	Off-diagonal 03 entry is zero.
+1913_section2_inverse_indices	entwurfInverse_33	PalomarEinstein/E3/Historical/Metric.lean	finite4_definition	Contravariant time entry is (c²)⁻¹; inverse identities separately need c≠0.
+1913_section2_symmetry	entwurfMetric_transpose	PalomarEinstein/E3/Historical/Metric.lean	finite4_symmetry	Diagonal covariant metric is symmetric for every real c.
+1913_section2_determinant	entwurfMetric_det	PalomarEinstein/E3/Historical/Metric.lean	finite4_determinant	det g=−c²; no manifold determinant density claim.
+modern_invertibility_guard	entwurfMetric_det_ne_zero_iff	PalomarEinstein/E3/Historical/Metric.lean	finite4_invertibility	Nonzero determinant iff c≠0.
+1913_section2_inverse	entwurfInverse_mul_metric	PalomarEinstein/E3/Historical/Metric.lean	finite4_inverse	c≠0; inverse times covariant metric is identity.
+1913_section2_inverse	entwurfMetric_mul_inverse	PalomarEinstein/E3/Historical/Metric.lean	finite4_inverse	c≠0; covariant metric times inverse is identity; orientation not swapped.
+modern_strengthening	entwurfInverse_unique_left	PalomarEinstein/E3/Historical/Metric.lean	finite4_inverse	c≠0 and Bg=I imply B is displayed inverse.
+modern_strengthening	entwurfInverse_unique_right	PalomarEinstein/E3/Historical/Metric.lean	finite4_inverse	c≠0 and gB=I imply B is displayed inverse.
+1913_section2_line_element	entwurfMetric_quadratic	PalomarEinstein/E3/Historical/Metric.lean	finite4_quadratic_form	Full double sum gives −dx²−dy²−dz²+c²dt²; opposite §3 signs not identified.
+1913_section1_speed_derivative	hasDerivAt_staticHamiltonian_q	PalomarEinstein/E3/Historical/Dynamics.lean	actual_scalar_derivative	0<c²−q²; scalar speed parameter, not arbitrary vector-field derivative.
+1913_section1_c_derivative	hasDerivAt_staticHamiltonian_c	PalomarEinstein/E3/Historical/Dynamics.lean	actual_scalar_derivative	0<c²−q² at fixed scalar q; actual HasDerivAt for H.
+1913_section1_force_chain_rule	staticForce_eq_deriv_staticHamiltonian_mul	PalomarEinstein/E3/Historical/Dynamics.lean	actual_scalar_derivative	0<c²−q²; coefficient identity times supplied spatial c-gradient, not full Euler–Lagrange theorem.
+1913_section1_rest_force	staticForce_at_rest	PalomarEinstein/E3/Historical/Dynamics.lean	finite_sign_identity	q=0 and c>0 give force −m cGradient.
+modern_sign_guard	staticForce_at_rest_of_negative_c	PalomarEinstein/E3/Historical/Dynamics.lean	finite_countermodel	q=0 and c<0 give opposite force +m cGradient.
+modern_strengthening	staticLegendreEnergy_eq	PalomarEinstein/E3/Historical/Dynamics.lean	finite_legendre_identity	0<c²−q²; scalar Legendre transform equals mc²/√(c²−q²).
+modern_strengthening	staticLegendreEnergy_at_rest	PalomarEinstein/E3/Historical/Dynamics.lean	finite_legendre_identity	c>0 and q=0 give E=mc.
+1913_section1_rest_c_derivative	hasDerivAt_staticHamiltonian_c_at_rest	PalomarEinstein/E3/Historical/Dynamics.lean	actual_scalar_derivative	c>0 at q=0 gives derivative −m without approximation.
+modern_wrapper	effectiveLightSpeed_eq_mul_firstOrderClockRate	PalomarEinstein/E3/Integrated.lean	finite_coefficient_wrapper	Only Φ=γξ; joins 1907 coefficients, not Maxwell dynamics.
+modern_wrapper	entwurfMetric_quadratic_eq_radicand_mul	PalomarEinstein/E3/Integrated.lean	finite_coefficient_wrapper	dt≠0 and supplied q²=spatial-speed-square/dt²; interval=(c²−q²)dt², not geodesics.
+modern_wrapper	entwurfMetric_invertible_package	PalomarEinstein/E3/Integrated.lean	finite4_inverse_wrapper	c≠0 gives nonzero determinant and both finite inverse identities.
+negative_zero_c	zero_c_inverse_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	At c=0 the (3,3) entry disproves inverse identity.
+negative_zero_c	unrestricted_inverse_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	Rejects ∀c inverse identity.
+negative_signature	opposite_signature_spatial_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	Unit spatial interval is −1, not +1.
+negative_exact_substitution	exponential_identity_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	At τ=u=1 exponential differs from first-order clock.
+negative_clock_domain	unrestricted_clock_positivity_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	At u=−2 and τ=1 linear clock is −1.
+negative_time_domain	negative_time_exponential_gap_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	At τ=−1,u=1 signed residual is negative.
+negative_force_domain	negative_c_force_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	m=gradient=1,c=−1,q=0 gives force +1, not −1.
+negative_section3_identification	local_sign_identification_control	PalomarEinstein/E3/Controls.lean	finite_countermodel	Unit spatial interval plus one is zero; literal opposite-sign identification rejected without resolving edition issue.

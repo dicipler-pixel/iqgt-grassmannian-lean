@@ -1,0 +1,8 @@
+Command: env -u LEAN_PATH lean research/einstein-steps/Lean/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Started (UTC): 2026-12-17T23:14:17Z
+97aa361203bb692ad8600bccf7f9053b167d9bd340c87dbe87f811d433659c4b  research/einstein-steps/Lean/Electrodynamics.lean
+research/einstein-steps/Lean/Electrodynamics.lean:1:0: error: unknown module prefix 'Mathlib'
+
+No directory 'Mathlib' or file 'Mathlib.olean' in the search path entries:
+/opt/lean.4.35.0-56a005855ea1/lib/lean

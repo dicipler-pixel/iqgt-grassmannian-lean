@@ -1,0 +1,6 @@
+COMMAND: pdftotext page-local layout extraction from hashed 54-page facsimile
+a5e4c818602cfb73414abf33b1d6ce8dc77147202854f6be2c3ce587e65fe58d  ../../smxs5s3ep/m11/sources/einstein-1916-zenodo.pdf
+c7cb071050ad07d327186b7514630e1fcf63967e0a3a492d65a04f8cc3bacbaa  source-audit/journal-p802.txt
+9bd0d96f650d79583e652d7aed651aa2e16b46735e82856031d0bc4a8e2ea429  source-audit/journal-pp790-792.txt
+09a8732973c5db5157cf84019ee31162955bcd6e2f6d7968853f917b9770360a  source-audit/journal-pp816-817.txt
+EXIT_STATUS=0

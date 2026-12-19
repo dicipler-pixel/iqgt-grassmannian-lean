@@ -1,0 +1,14 @@
+COMMAND=MATHLIB_NO_CACHE_ON_UPDATE=1 HTTPS_PROXY=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 ALL_PROXY=http://127.0.0.1:9 lake -j 1 build PalomarEinstein.E3:olean
+WORKDIR=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+e2ff6b994b8a73d65d7ce79cd02c42a27392de02acc0decb28e3fdd8fa701e6b  e3/PalomarEinstein/E3.lean
+3f68cf313b7acbf0620dd85c0ed0bb6d75ea24715b514797fa2afce8b55300ea  e3/PalomarEinstein/E3/Historical/Clock.lean
+a2c422c44c4b938ef817a4e5f501e01ef0e6cee987ba57bdc1a5f042fab3453b  e3/PalomarEinstein/E3/Historical/Metric.lean
+c71a5b573ef8e823542dbb098619e0f83753370a4526cae47b82e3a20d896e08  e3/PalomarEinstein/E3/Historical/Dynamics.lean
+09cdd56909ce071bf00eaca4ea54ff67124bd9c473fbbcdeab87d9a121ce1c65  e3/PalomarEinstein/E3/Integrated.lean
+EXIT_STATUS=1
+Command exited with non-zero status 1
+ELAPSED=0.03
+MAXRSS_KB=102688
+

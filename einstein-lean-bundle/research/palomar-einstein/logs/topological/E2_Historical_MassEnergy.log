@@ -1,0 +1,22 @@
+module=E2.Historical.MassEnergy
+source=e2/E2/Historical/MassEnergy.lean
+source_sha256=869db24c4ff8f0d062662aee63cd30fd32a79ba0462a8b6eb516077212c0d964
+command=lake build +E2.Historical.MassEnergy
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +E2.Historical.MassEnergy
+ℹ [3/3] Replayed E2.Historical.MassEnergy
+info: e2/E2/Historical/MassEnergy.lean:102:0: 'PalomarEinstein.E2.lorentzFactor_sub_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:103:0: 'PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:104:0: 'PalomarEinstein.E2.opposite_pulse_transformedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:105:0: 'PalomarEinstein.E2.emission_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:106:0: 'PalomarEinstein.E2.kineticEnergy_drop_of_same_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:107:0: 'PalomarEinstein.E2.mass_loss_of_truncated_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.13 maxrss_kb=113840 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/E2/Historical/MassEnergy.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

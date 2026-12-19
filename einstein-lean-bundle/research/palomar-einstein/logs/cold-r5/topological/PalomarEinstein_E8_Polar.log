@@ -1,0 +1,35 @@
+module=PalomarEinstein.E8.Polar
+source=PalomarEinstein/E8/Polar.lean
+source_sha256=65706268a531d5647451f3096d1fe184c7d9a26c13943bedeb1b7499eb9e2f19
+command=lake build +PalomarEinstein.E8.Polar
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E8.Polar
+ℹ [2/4] Replayed PalomarEinstein.E8.Historical.TensorCore
+info: PalomarEinstein/E8/Historical/TensorCore.lean:366:0: 'EinsteinSteps.E8.christoffel_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:367:0: 'EinsteinSteps.E8.christoffelFirst_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:368:0: 'EinsteinSteps.E8.christoffel_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:369:0: 'EinsteinSteps.E8.christoffel_mul_metric_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:370:0: 'EinsteinSteps.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:371:0: 'EinsteinSteps.E8.covariant_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:372:0: 'EinsteinSteps.E8.christoffel_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:373:0: 'EinsteinSteps.E8.christoffelFirst_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:374:0: 'EinsteinSteps.E8.metric_compatible_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:375:0: 'EinsteinSteps.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:376:0: 'EinsteinSteps.E8.raise_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:377:0: 'EinsteinSteps.E8.eq_christoffel_of_torsionFree_metricCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:378:0: 'EinsteinSteps.E8.einsteinMinkowski_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:379:0: 'EinsteinSteps.E8.christoffelFirst_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:380:0: 'EinsteinSteps.E8.christoffel_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:381:0: 'EinsteinSteps.E8.einsteinMinkowski_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4/4] Built PalomarEinstein.E8.Polar (1.7s)
+Build completed successfully (4 jobs).
+elapsed=1.73 maxrss_kb=2648944 exit=0
+
+elapsed_seconds=1.735
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E8/Polar.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

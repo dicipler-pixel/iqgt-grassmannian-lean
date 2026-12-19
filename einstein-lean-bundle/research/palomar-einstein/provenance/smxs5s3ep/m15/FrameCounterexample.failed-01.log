@@ -1,0 +1,43 @@
+command: lean -j 1 FrameCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+FrameCounterexample.lean:17:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix μ a ℝ) (Matrix a μ ℝ) ?m.7
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+FrameCounterexample.lean:21:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+FrameCounterexample.lean:22:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+FrameCounterexample.lean:25:4: error: typeclass instance problem is stuck
+  HMul (Matrix (Fin 1) (Fin 2) ?m.4) (Matrix (Fin 2) (Fin 1) ?m.5) ℕ
+
+Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `HMul` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+FrameCounterexample.lean:31:4: error: typeclass instance problem is stuck
+  HMul (Matrix (Fin 2) (Fin 2) ?m.7) (Matrix (Fin 2) (Fin 2) ?m.14) ℕ
+
+Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `HMul` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+FrameCounterexample.lean:39:5: error: typeclass instance problem is stuck
+  HMul (Matrix (Fin 1) (Fin 2) ?m.4) (Matrix (Fin 2) (Fin 1) ?m.5) ℕ
+
+Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `HMul` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+FrameCounterexample.lean:43:14: error(lean.unknownIdentifier): Unknown constant `overcompleteFrame_dual_identity`
+FrameCounterexample.lean:44:14: error(lean.unknownIdentifier): Unknown constant `overcompleteFrame_metric_product_not_identity`
+FrameCounterexample.lean:45:14: error(lean.unknownIdentifier): Unknown constant `rectangular_frame_counterexample`
+Command exited with non-zero status 1
+elapsed=32.49 maxrss_kb=1080880 exit=1

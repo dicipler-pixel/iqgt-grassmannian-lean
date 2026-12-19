@@ -1,0 +1,21 @@
+module	declaration	source_keys	layer	statement_scope
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.document_count	*	access-arithmetic	There are exactly 16 rows in the bounded early-core data, not 16 whole-corpus completions.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.complete_facsimile_count	*	access-arithmetic	Exactly 14 core rows have complete original-facsimile access status.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.pagination_conflict_count	1915-11-04	access-gap	Exactly one core row has the 4-November pagination-conflict status.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.translation_revision_count	1920-lawson-target	access-gap	Exactly one core row has the revised-authorized-translation status.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.access_partition	*	access-arithmetic	The 14+1+1 partition exhausts the 16-row bounded core.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.cpae_ids_nodup	*	cross-index	CPAE volume/document identifiers present in the ledger have no duplicates.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.cpae_identified_count	*	cross-index	Fifteen rows have CPAE identifiers; the Lawson target row has none.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.distinct_schilpp_count	*	cross-index	The 16 rows use 15 distinct Schilpp numbers; Schilpp is not a one-to-one row key.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.november_document_count	1915-11-04;1915-11-11;1915-11-18;1915-11-25	cross-index	Four November 1915 documents remain distinct.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.november_schilpp_count	1915-11-04;1915-11-11;1915-11-18;1915-11-25	cross-index	The four November documents use three distinct Schilpp identifiers.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.schilpp_83_document_keys	1915-11-04;1915-11-11	cross-index	Schilpp 83 indexes exactly the 4-November article and 11-November addendum within this core.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.waves_bibliographic_identity	1918-waves	cross-index	Gravitationswellen maps to Schilpp 119 and CPAE 7.1.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.foundations_bibliographic_identity	1918-foundations	cross-index	Prinzipielles maps to Schilpp 112 and CPAE 7.4.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.canonical_1918_not_adjacent_swaps	1918-waves;1918-foundations	negative-control	The canonical maps are unequal to the recorded 112/119/113/120 and 7.1/7.4 swap controls.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.november4_expected_page_count	1915-11-04	access-gap	The bibliographic printed span 778–786 has nine pages arithmetically.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.november4_retrieved_page_count	1915-11-04	access-gap	The retrieved span through printed page 785 agrees arithmetically with eight PDF pages.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.november4_exact_missing_terminal_page	1915-11-04	access-gap	The recorded retrieved last page 785 immediately precedes expected page 786; this is not a proof of missing content beyond witness data.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.lawson_core_row_is_revised_translation	1920-lawson-target	access-gap	The core Lawson witness retains revised-translation status, not complete first-1920 facsimile status.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.lawson_first_1920_access_partition	1920-lawson-target	access-gap	The retained ledger distinguishes zero verified untouched Methuen-1920 facsimiles from one edited electronic witness.
+PalomarEinstein.E14.CorpusInventory	PalomarEinstein.E14.CorpusCoverage.core_access_is_not_full_corpus_coverage	*	scope-bound	Combines the bounded access counts; the name explicitly disclaims a full-corpus mathematical coverage theorem.

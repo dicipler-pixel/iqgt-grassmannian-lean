@@ -1,0 +1,21 @@
+command: lean -j 1 FrameCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+FrameCounterexample.lean:29:49: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_two`
+FrameCounterexample.lean:26:59: error: unsolved goals
+case «0».«0»
+⊢ (∑ j,
+      (match j, 0 with
+        | 0, 0 => 1
+        | x, x_1 => 0) *
+        match j, 0 with
+        | 0, 0 => 1
+        | x, x_1 => 0) =
+    1
+FrameCounterexample.lean:36:4: error(lean.unknownIdentifier): Unknown constant `Fin.sum_univ_two`
+'EinsteinSteps.E15.overcompleteFrame_dual_identity' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.overcompleteFrame_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.E15.rectangular_frame_counterexample' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+elapsed=53.66 maxrss_kb=1168288 exit=1

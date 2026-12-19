@@ -1,0 +1,6 @@
+E3 declarations: 52; accepted baseline present: 14
+PalomarEinstein/E3/Historical/Clock.lean: 21
+PalomarEinstein/E3/Historical/Metric.lean: 12
+PalomarEinstein/E3/Historical/Dynamics.lean: 8
+PalomarEinstein/E3/Integrated.lean: 3
+PalomarEinstein/E3/Controls.lean: 8

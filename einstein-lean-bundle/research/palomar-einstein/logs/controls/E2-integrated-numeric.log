@@ -1,0 +1,21 @@
+id=E2-integrated-numeric
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e2
+command=python3 scripts/integrated_checks.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=097c9406bfcc16c1c4058787b0fc8b14ef601d2561914a1de754228fcf186714  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e2/scripts/integrated_checks.py
+light section 2 printed alpha: N=6.17048625006e+22, inverse=1.62061782406e-23 g
+light section 2 candidate alpha repair: N=6.17048625006e+23
+light section 8 Pi*10^-8=4.3384951875 V
+light section 8 literal printed Pi*10^7=4.3384951875e+15 (not 4.3 V)
+photoelectric slope checks: per-electron and gram-equivalent normalizations PASS
+Brownian section 5 radius=5e-05 cm
+Brownian section 5 lambda(1 s)=0.794783283342 micron; lambda(60 s)=6.15636484045 micron
+three-coordinate second-moment arithmetic: 3*(2Dt)=6Dt PASS
+mass-energy beta=1/2 residual=0.0297005383793, factored=0.0297005383793
+mass-energy exact residual positivity/formula checks: PASS
+negative control: zero-speed mass-loss cancellation rejected PASS
+ALL E2 INTEGRATED NUMERICAL CHECKS PASSED
+
+elapsed_seconds=0.008
+exit_status=0
+control_result=PASS

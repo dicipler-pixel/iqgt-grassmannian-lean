@@ -1,0 +1,47 @@
+UTC: 2026-12-18T13:02:34Z
+command: /usr/bin/time -v python3 scripts/normalization_checks.py
+Python 3.12.14
+951b31f8fd3322a867bb038385b53fab1943293db4734791203a71c250378c86  scripts/normalization_checks.py
+PASS independence: symmetric nonmetric residual[001]=-1 and [100]=-2
+PASS independence: torsioned metric-compatible residual all zero; torsion[001]=1
+PASS upper-first/lower-lower-upper reindex round trip
+PASS off-diagonal inverse: both matrix products are identity
+  Gamma^0_00 = 4*x/(4*x**2 - 1)
+  Gamma^0_01 = 0
+  Gamma^0_10 = 0
+  Gamma^0_11 = 0
+  Gamma^1_00 = -2/(4*x**2 - 1)
+  Gamma^1_01 = 0
+  Gamma^1_10 = 0
+  Gamma^1_11 = 0
+PASS all 8 covariant metric residuals = 0 for the halved formula
+PASS factor-two: [00,1]=2, not 4; at x=0, Gamma^1_00=2, not 4
+PASS false gamma identity: left side is 1, false right side is 3/4
+PASS rectangular control: J^T H = I_1 but (HH^T)(JJ^T) = diag(1,0)
+PASS unrestricted RMS control: t=-1 makes right side zero while left radicand=1/3
+PASS curvature interface: sourceRicci=-contractedRicci; values at (0,0) are -1,+1
+ALL ASSERTIONS PASSED
+	Command being timed: "python3 scripts/normalization_checks.py"
+	User time (seconds): 0.27
+	System time (seconds): 0.05
+	Percent of CPU this job got: 58%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 31
+	Minor (reclaiming a frame) page faults: 12210
+	Voluntary context switches: 747
+	Involuntary context switches: 207
+	Swaps: 0
+	File system inputs: 62064
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0

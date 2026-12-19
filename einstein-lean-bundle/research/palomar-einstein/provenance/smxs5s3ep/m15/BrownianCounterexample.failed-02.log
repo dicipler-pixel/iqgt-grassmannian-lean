@@ -1,0 +1,11 @@
+command: lean -j 1 BrownianCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+BrownianCounterexample.lean:38:36: error: not a positivity goal
+'EinsteinSteps.E15.badRmsD_matches_diffusion_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.rms_displacement_elimination_counterexample' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Command exited with non-zero status 1
+elapsed=60.95 maxrss_kb=1017096 exit=1

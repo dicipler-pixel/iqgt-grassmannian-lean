@@ -1,0 +1,3 @@
+PalomarEinstein.E9: PASS exit=0 elapsed=6.653s preexisting=false log=logs/topological/PalomarEinstein_E9.log
+PalomarEinstein.E9.Axioms: PASS exit=0 elapsed=2.537s preexisting=false log=logs/topological/PalomarEinstein_E9_Axioms.log
+TOPOLOGICAL RESULT: 2/2 modules passed

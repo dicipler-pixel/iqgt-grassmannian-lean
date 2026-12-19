@@ -1,0 +1,75 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+COMMAND lean -j 1 PalomarEinstein/E6/Cosmology.lean
+b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e  PalomarEinstein/E6/Cosmology.lean
+'PalomarEinstein.E6.Cosmology1917.sphericalMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.sphericalMetricDerivative_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.sphericalSecondMetricJet_metric_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.dGammaOfSecondMetricJet_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.standardRicciZero_of_secondMetricJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.standardRicciZero_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.einsteinScalar_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.fieldResiduals_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.mass_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.planeWave_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.ttAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.ttAmplitude_spatial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.ricci_factor_two_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.einstein_source_sign_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.positive_dust_zero_lambda_residual_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Waves1918.planeWaveSpeed_vacuum_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.speed_two_residual_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.speed_two_residual_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.longitudinal_harmonic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.gaugeSignWitness_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.wrong_gauge_sign_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.untracedAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.untracedAmplitude_spatial_trace_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TIME 0:05.07 MEM 2678576KB
+EXIT 0
+Python 3.12.14
+COMMAND python3 scripts/verify.py
+cfadebbd6fc3aa1f7ad504e21d611120092eafea9f78e4bdd8fd22dbfc07c0df  scripts/verify.py
+PASS: all 81 second metric-jet component identities
+PASS: all 81 Christoffel-derivative component identities
+PASS: standard Ricci R_bd = 2 K delta_bd; Einstein G=-R has scalar +6K for spatial inverse -delta
+TIME 0:00.63 MEM 57256KB
+EXIT 0
+Python 3.12.14
+COMMAND python3 scripts/verify_desitter.py
+cb4223a65075ca3a098376af3f35c1b0040be7c6ad038cb201255140adab7838  scripts/verify_desitter.py
+PASS de Sitter: source G=-R = 3 H^2 g for all 16 components; lambda=3 H^2, T=0
+PASS Einstein static cylinder: G_44=0 and G_ij=2 R^(-2) g_ij
+Thus (13a) gives lambda=kappa*rho/2=R^(-2) in both independent components
+TIME 0:01.63 MEM 61080KB
+EXIT 0
+COMMAND python3 scripts/check_receipt.py
+PASS: source SHA-256 b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e
+PASS: Lean 4.35.0, exact focused command, exit 0, no warnings/errors
+PASS: exact 24-declaration receipt and permitted axioms only
+PASS: curvature factor/sign, positive-dust, speed, longitudinal, gauge-sign, and trace controls present
+EXIT 0
+COMMAND python3 scripts/check_manifest.py
+PASS: manifest matches source SHA and exact 19 imports
+PASS: 24 declaration rows exactly match #print axioms commands
+PASS: recomputed hashes for all 8 retained Lean/script/primary inputs
+PASS: Lean/mathlib pins and explicit analytic/corpus noncoverage flags match root
+EXIT 0

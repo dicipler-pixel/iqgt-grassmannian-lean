@@ -1,0 +1,13 @@
+PASS: (1-add²)D²=(1-v²)(1-w²)
+PASS: both cleared boost-composition components
+PASS: cleared velocity-associativity residual
+PASS: finite-block residuals for transverse dimensions 0,...,5
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/scripts/verify_extended_algebra.py", line 50, in <module>
+    assert s.trigsimp(s.expand(D**2-N-(1-v**2)*(1-w**2))) == 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+elapsed=0:01.17 max_rss_kb=55184
+
+exit_status: 1

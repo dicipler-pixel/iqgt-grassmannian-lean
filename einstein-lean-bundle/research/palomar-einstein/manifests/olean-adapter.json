@@ -1,0 +1,519 @@
+{
+  "schema": "palomar-einstein-prebuilt-olean-adapter-v1",
+  "mathlibHead": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "leanCommit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "environmentSha256": "788687b6bf326d39676d6109c0facff75b531174bcef6c81f281416f3ce08785",
+  "scriptSha256": "06162a426a87cf2b65153dca30e70063c6a61b07a27c3172a597397711845e06",
+  "configuredLeanPathSha256": "bc81e8ae4b26ddcb63936a7f78297338e99d8fa92beb15ba378357480620e182",
+  "missingOptionalRoots": [
+    "/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean",
+    "/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean"
+  ],
+  "links": [
+    {
+      "name": "Batteries",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ilean",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ilean.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ir",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ir",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ir.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ir.sig",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean.private",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean.private.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean.server",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.olean.server.hash",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Batteries.trace",
+      "source": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries.trace",
+      "artifactRoot": "/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ilean",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ilean.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ir",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ir",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ir.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ir.sig",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean.private",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean.private.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean.server",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.olean.server.hash",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Qq.trace",
+      "source": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean/Qq.trace",
+      "artifactRoot": "/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ilean",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ilean.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ir",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ir",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ir.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ir.sig",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean.private",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean.private.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean.server",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.olean.server.hash",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "Aesop.trace",
+      "source": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean/Aesop.trace",
+      "artifactRoot": "/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean"
+    },
+    {
+      "name": "ProofWidgets",
+      "source": "/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean/ProofWidgets",
+      "artifactRoot": "/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean"
+    },
+    {
+      "name": "ImportGraph",
+      "source": "/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean/ImportGraph",
+      "artifactRoot": "/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ilean",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ilean.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ir",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ir",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ir.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ir.sig",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean.private",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean.private.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean.server",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.olean.server.hash",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "LeanSearchClient.trace",
+      "source": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean/LeanSearchClient.trace",
+      "artifactRoot": "/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ilean",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ilean.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ir",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ir",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ir.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ir.sig",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean.private",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean.private.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean.server",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.olean.server.hash",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Plausible.trace",
+      "source": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean/Plausible.trace",
+      "artifactRoot": "/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cache",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Cache",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ilean",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ilean",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ilean.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ilean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ir",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ir",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ir.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ir.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ir.sig",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ir.sig",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.ir.sig.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.ir.sig.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean.private",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean.private",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean.private.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean.private.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean.server",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean.server",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.olean.server.hash",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.olean.server.hash",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Mathlib.trace",
+      "source": "/opt/mathlib/.lake/build/lib/lean/Mathlib.trace",
+      "artifactRoot": "/opt/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ilean",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ilean",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ilean.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ilean.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ir",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ir",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ir.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ir.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ir.sig",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ir.sig",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.ir.sig.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.ir.sig.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean.private",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean.private",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean.private.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean.private.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean.server",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean.server",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.olean.server.hash",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.olean.server.hash",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    },
+    {
+      "name": "Cslib.trace",
+      "source": "/opt/cslib/.lake/build/lib/lean/Cslib.trace",
+      "artifactRoot": "/opt/cslib/.lake/build/lib/lean"
+    }
+  ]
+}

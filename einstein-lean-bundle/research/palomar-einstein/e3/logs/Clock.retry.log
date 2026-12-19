@@ -1,0 +1,28 @@
+PalomarEinstein/E3/Historical/Clock.lean:148:2: error: Type mismatch: After simplification, term
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (HasDerivAt.const_mul γ (hasDerivAt_id ξ)) (c ^ 2))
+ has type
+  HasFDerivAtFilter (fun x => 1 + γ * x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (γ * 1 / c ^ 2))
+    (nhds ξ ×ˢ pure ξ)
+but is expected to have type
+  HasDerivAt (fun x => 1 + γ * x / c ^ 2) (γ / c ^ 2) ξ
+PalomarEinstein/E3/Historical/Clock.lean:156:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?τ * firstOrderClockRate ?γ ?ξ ?c
+in the target expression
+  HasDerivAt (fun y => τ * firstOrderClockRate γ y c) (τ * (γ / c ^ 2)) ξ
+
+τ γ ξ c : ℝ
+h : HasDerivAt (fun y => τ * firstOrderClockRate γ y c) (τ * (γ / c ^ 2)) ξ
+⊢ HasDerivAt (fun x => acceleratedLocalTime τ γ x c) (τ * (γ / c ^ 2)) ξ
+PalomarEinstein/E3/Historical/Clock.lean:179:4: error: Type mismatch: After simplification, term
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (hasDerivAt_id Φ) (c ^ 2))
+ has type
+  HasFDerivAtFilter (fun x => 1 + x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (1 / c ^ 2)) (nhds Φ ×ˢ pure Φ)
+but is expected to have type
+  HasDerivAt (fun x => 1 + x / c ^ 2) (1 / c ^ 2) Φ
+PalomarEinstein/E3/Historical/Clock.lean:189:4: error: Type mismatch: After simplification, term
+  HasFDerivAtFilter.const_add 1 (HasDerivAt.div_const (HasDerivAt.const_mul γ (hasDerivAt_id ξ)) (c ^ 2))
+ has type
+  HasFDerivAtFilter (fun x => 1 + γ * x / c ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (γ * 1 / c ^ 2))
+    (nhds ξ ×ˢ pure ξ)
+but is expected to have type
+  HasDerivAt (fun x => 1 + γ * x / c ^ 2) (γ / c ^ 2) ξ

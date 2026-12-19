@@ -1,0 +1,7 @@
+command: python3 scripts/check_manifest.py
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e6
+PASS: manifest matches source SHA and exact 19 imports
+PASS: 24 declaration rows exactly match #print axioms commands
+PASS: recomputed hashes for all 8 retained Lean/script/primary inputs
+PASS: Lean/mathlib pins and explicit analytic/corpus noncoverage flags match root
+exit_status=0

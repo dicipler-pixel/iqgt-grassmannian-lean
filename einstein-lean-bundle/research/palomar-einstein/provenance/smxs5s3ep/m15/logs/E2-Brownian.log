@@ -1,0 +1,9 @@
+independent E15 command: lean -j 1 retained/E2/Brownian.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+e6a211485766300b5687e7786d2555da9c25ae3676481e97fc78bf052c469338  retained/E2/Brownian.lean
+'EinsteinSteps.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=2.61 maxrss_kb=3432668 exit=0
+exit_status=0

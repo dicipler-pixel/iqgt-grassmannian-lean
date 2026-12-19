@@ -1,0 +1,376 @@
+Wirkung. 
+
+Herr Planck geht in seiner Abhandlung „Zur Dynamik bewegter 
+Systeme“ vom Prinzip der kleinsten Wirkung (und von den Trans- 
+formationsgleichungen für Druck und Temperatur der Hohlraumstrah- 
+lung) aus!) und gelangt zu Resultaten, mit welchen die hier ent- 
+wickelten übereinstimmen. Es erhebt sich daher die Frage, wie die 
+Grundlagen seiner und der vorliegenden Untersuchung zusammen- 
+hängen. 
+
+Wir sind ausgegangen vom Energieprinzip und vom Prinzip von 
+der Erhaltung der Bewegungsgröße. Nennen wir Fr, Fy, Fx die 
+Komponenten der Resultierenden der auf das System wirkenden Kräfte, 
+so können wir die von uns benutzten Prinzipien für umkehrbare Pro- 
+zesse und ein System, dessen Zustand durch die Variabeln q}, V, T 
+bestimmt ist, so formulieren: 
+
+
+d E= Fidr + Fydy+ FRd2—pdV + Tds (28) 
+F: = er etc, (29) 
+dt 
+
+
+Aus diesen Gleichungen erhält man, wenn man beachtet, daß 
+F,dr=F,xdt=rlG=d(r G,) — Grdx ete. 
+und 
+Tdn=d(Tn)— dT, 
+die Beziehung 
+d(— E+ Ty+q G)=Grde+ Gydy + Gadx+pdV +d T. 
+Da auch die rechte Seite dieser Gleichung ein vollständiges Diffe- 
+
+
+rential sein muß, so folgt unter Berücksichtigung von (29): ’ 
+II , | 
+mn IM, 4M, 
+di 5 or at \ È Ji i dt l Ox 
+oll o/l 
+a: Ye 
+
+
+Dies sind aber die mittels des Prinzips der kleinsten Wirkung ableit- 
+baren Gleichungen, von denen Herr Planck ausgegangen ist. 
+
+
+1) M. Planck, Zur Dynamik bewegter Systeme. Sitzungsber d. kel. 
+Preuß. Akad. d. Wissensch. 1907. 
+
+
+a 
+
+
+454 Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 
+
+
+V. Relativititsprinzip und Gravitation. 
+$ 17. Beschleunigtes Bezugssystem und Gravitationsfeld. 
+
+
+Bisher haben wir das Prinzip der Relativität, d. h. die Voraus- 
+setzung der Unabhängigkeit der Naturgesetze vom Bewegungszustande 
+des Bezugssystems, nur auf beschleunigungsfreie Bezugssysteme 
+angewendet. Ist es denkbar, daß das Prinzip der Relativität auch für 
+Systeme gilt, welche relativ zueinander beschleunigt sind? 
+
+Es ist zwar hier nicht der Ort für die eingehende Behandlung 
+dieser Frage. Da sich diese aber jedem aufdrängen muß, der die bis- 
+herigen Anwendungen des Relativitätsprinzips verfolgt hat, will ich es 
+nicht unterlassen, zu der Frage hier Stellung zu nehmen. 
+
+Wir betrachten zwei Bewegungssysteme 2, und 3. 2, sei in 
+Richtung seiner X-Achse beschleunigt, und es sei y die (zeitlich kon- 
+stante) Größe dieser Beschleunigung. 2, sei ruhend; es befinde sich 
+aber in einem homogenen Gravitationsfelde, das allen Gegenständen die 
+Beschleunigung — y in Richtung der X-Achse erteilt, 
+
+Soweit wir wissen, unterscheiden sich die physikalischen Gesetze 
+in bezug auf £; nicht von denjenigen in bezug auf 3,; es liegt dies 
+daran, daß alle Körper im Gravitationsfelde gleich beschleunigt werden. 
+Wir haben daher bei dem gegenwärtigen Stande unserer Erfahrung keinen 
+Anlaß zu der Annahme, daß sich die Systeme 2, und 3, in irgendeiner 
+Beziehung voneinander unterscheiden, und wollen daher im folgenden 
+die völlige physikalische Gleichwertigkeit von Gravitationsfeld und ent- 
+sprechender Beschleunigung des Bezugssystems annehmen, 
+
+Diese Annahme erweitert das Prinzip der Relativität auf den Fall 
+der gleichförmig beschleunigten Translationsbewegung des Bezugssystems. 
+Der heuristische Wert der Annahme liegt darin, daß sie ein homogenes 
+Gravitationsfeld durch ein gleichförmig beschleunigtes Bezugssystem zu 
+ersetzen gestattet, welch letzterer Fall bis zu einem gewissen Grade 
+der theoretischen Behandlung zugänglich ist. 
+
+
+S 13. Raum und Zeit in einem gleichförmig beschleunigten 
+Bezugssystem. 
+
+
+Wir betrachten zunächst einen Körper, dessen einzelne matericlle 
+Punkte zu einer bestimmten Zeit ¢ des beschleunigungsfreien Bezugs- 
+systems JS, relativ zu © keine Geschwindigkeit, jedoch eine gewisse 
+Beschleunigung besitzen. Was für einen Einfluß hat diese Beschleu- 
+nigung y auf die Gestalt des Körpers in bezug auf S? 
+
+Falls ein derartiger Einfluß vorhanden ist, wird er in einer Dila- 
+
+
+Einstein, Relativitätsprinzip u, die aus demselben gezog. Folgerungen. 455 
+
+
+tation nach konstantem Verhältnis in der Beschleunigungsrichtung so- 
+wie eventuell in den beiden dazu senkrechten Richtungen bestehen; 
+denn ein Einfluß anderer Art ist aus Symmetriegründen ausgeschlossen. 
+Jene von der Beschleunigung herrührenden Dilatationen müssen (falls 
+solche überhaupt existieren) gerade Funktionen von y sein; sie können 
+also vernachlässigt werden, wenn man sich auf den Fall beschränkt, daß 
+y so klein ist, daß Glieder zweiten und höheren Grades in y vernach- 
+lässigt werden dürfen. Da wir uns im folgenden auf diesen Fall be- 
+schränken wollen, haben wir also einen Einfluß der Beschleunigung auf 
+die Gestalt eines Körpers nicht anzunehmen. 
+
+Wir betrachten nun ein relativ zu dem beschleunigungsfreien Be- 
+zugssystem S in Richtung von dessen X-Achse gleichförmig beschleu- 
+nigtes Bezugssystem &. Uhren besw. Maßstab von © seien, ruhend 
+untersucht, gleich den Uhren bezw. dem Maßstab von S. Der Koor- 
+dinatenanfang von & bewege sich auf der X-Achse von ©, und die 
+Achsen von © seien denen von S dauernd parallel. Es existiert in 
+jedem Augenblick ein unbeschleunigtes Bezugssystem S’, dessen Koor- 
+dinatenachsen in dem betreffenden Augenblick (zu einer bestimmten 
+Zeit ¢’ von S’ mit den Koordinatenachsen von X zusammen fallen. Be- 
+sitzt ein Punktereignis, welches zu dieser Zeit ¢’ stattfindet, in bezug 
+auf & die Koordinaten $, 7, Č, so ist 
+
+
+roa 
+ro 
+Y =) ’ 
+x ==% | 
+
+
+weil ein Einfluß der Beschleunigung auf die Gestalt der zur Messung 
+von & 7), & benutzten Meßkörper nach dem Obigen nicht anzunehmen 
+ist. Wir wollen uns ferner vorstellen, daß die Uhren von Æ zu dieser 
+Zeit ¢’ von S’ so gerichtet werden, daß ihre Angabe in diesem 
+Augenblick gleich t’ ist. Wie steht es mit dem Gang der Uhren in 
+dem nächsten Zeitteilchen 7? 
+
+Zunächst haben wir zu berücksichtigen, daß ein spezifischer Ein- 
+flu8 der Beschleunigung auf den Gang der Uhren von I nicht in 
+Betracht fällt, da dieser von der Ordnung y? sein müßte. Da ferner 
+der Einfluß der während r erlangten Geschwindigkeit auf den Gang 
+der Uhren zu vernachlässigen ist, und ebenso die während der Zeit 7 
+von den Uhren relativ zu denen von S’ zurückgelegten Wege von der 
+Ordnung rT2, also zu vernachlässigen sind, so sind für das Zeitelement 7 
+die Angaben der Uhren von S durch die Angaben der Uhren von S’ 
+vollkommen nutzbar. 
+
+Aus dem Vorangehenden folgt, daß sich das Licht im Vakuum 
+
+
+456 Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 
+
+
+relativ zu £ im Zeitelement t mit der universellen Geschwindigkeit c 
+fortpflanzt, falls wir die Gleichzeitigkeit in dem relativ zu £ momentan 
+ruhenden System S” definieren, und zur Zeit- bzw. Längenmessung 
+Uhren bzw. Maßstäbe verwenden, welche jenen gleich sind, die in 
+unbeschleunigten Systemen zur Ausmessung von Zeit und Raum benutzt 
+werden. Das Prinzip von der Konstanz der Lichtgeschwindigkeit läßt 
+sich also auch hier zur Definition der Gleichzeitigkeit verwenden, falls 
+man sich auf sehr kleine Lichtwege beschränkt. 
+
+Wir denken uns nun die Uhren von Æ in der angegebenen Weise 
+zu derjenigen Zeit =0 von S gerichtet, in welcher & relativ zu S 
+momentan ruht. Der Inbegriff der Angaben der so gerichteten Uhren von 
+= werde die „Ortszeit“ o des Systems 2 genannt. Die physikalische 
+Bedeutung der Ortszeit o ist, wie man unmittelbar erkennt, die folgende. 
+Bedient man sich zur zeitlichen Wertung der in den einzelnen Raum- 
+elementen von © stattfindenden Vorgänge jener Ortszeit o, so können 
+die Gesetze, denen jene Vorgänge gehorchen, nicht von der Lage des 
+betreffenden Raumelementes, d. h. von dessen Koordinaten, abhängen, 
+falls man sich in den verschiedenen Raumelementen nicht nur gleichen 
+Uhren, sondern auch sonst gleicher Meßmittel bedient. 
+
+Dagegen dürfen wir nicht die Lokalzeit ø als die „Zeit“ von 2 
+schlechthin bezeichnen, und zwar deshalb, weil zwei in verschiedenen 
+Punkten von 3 stattfindende Punktereignisse nicht dann im Sinne 
+unserer obigen Definition gleichzeitig sind, wenn ihre Lokalzeiten 6 
+einander gleich sind. Da nämlich irgend zwei Uhren von & zur Zeit 
+t= Q0 in bezug auf © synchron sind und den nämlichen Bewegungen 
+unterworfen werden, so bleiben sie dauernd in bezug auf S synchron. 
+Aus diesem Grunde laufen sie aber gemäß $ 4 in bezug auf ein 
+momentan relativ zu & ruhendes, in bezug auf © bewegtes Bezugs- 
+system S’ nicht synchron, also gemäß unserer Definition auch nicht 
+in bezug auf 2. 
+
+Wir definieren nun die „Zeit“ 7 des Systems 2 als den Inbegriff 
+derjenigen Angaben der im Koordinatenanfangspunkt von © befind- 
+lichen Uhr, welche mit den zeitlich zu wertenden Ereignissen im Sinne 
+der obigen Definition gleichzeitig sind.) 
+
+Wir wollen jetzt die Beziehung aufsuchen, welche zwischen der 
+Zeit t und der Ortszeit ø eines Punktereignisses besteht. Aus der 
+ersten der Gleichungen (1) folgt, daß zwei Ereignisse in bezug auf S’, 
+also auch in bezug auf © gleichzeitig sind, wenn 
+
+1) Das Zeichen „t“ ist also hier in einem anderen Sinne verwendet 
+als oben. 
+
+
+Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 457 
+
+
+v v 
+t — a2 =h a 
+wobei die Indizes die Zugehörigkeit zu dem einen bzw. andern Punkt- 
+ereignis andeuten soll. Wir beschränken uns nun zunächst auf die 
+Betrachtung so kurzer Zeiten!), daß alle Glieder, welche die zweite 
+oder eine höhere Potenz von t oder v enthalten, weggelassen werden 
+dürfen; dann haben wir mit Rücksicht auf (1) und (29) zu setzen: 
+nen —y=h-$ 
+t =6 lp = 0, 
+v= yt(=/7T, 
+so daB wir aus obiger Gleichung erhalten: 
+
+
+T 
+o — 0 = y (& —&). 
+
+
+Verlegen wir das erste Punktereignis in den Koordinatenanfang, so 
+
+
+daß o, =T und = 0, so erhalten wir unter Weglassung des Index 
+für das zweite Punktereignis 
+
+
+o=r(1+ 5). (30) 
+
+
+Ta , 
+
+
+ál 
+
+Diese Gleichung gilt zunächst, wenn r und § unterhalb gewisser 
+Grenzen liegen. Sie gilt offenbar für beliebig große t, falls die Be- 
+schleunigung y mit Bezug auf Æ konstant ist, weil die Beziehung 
+zwischen 6 und t dann linear sein muß. Für beliebig große § gilt 
+Gleichung (30) nicht. Daraus, daß die Wahl des Koordinatenanfangs- 
+punktes auf die Relation nicht von Einfluß sein darf, schließt man 
+nämlich, daß die Gleichung (30) genau genommen durch die Gleichung 
+
+‘5 
+o=Te“ 
+ersetzt werden müßte. Wir wollen jedoch an der Formel (30) fest- 
+halten. 
+
+Gleichung (30) ist nach $ 17 auch auf ein Koordinatensytem an- 
+zuwenden, in dem ein homogenes Schwerfeld wirkt. In diesem Falle 
+haben wir Ø= y zu setzen, wobei ® das Potential der Schwerkraft 
+bedeutet, so dab wir erhalten 
+
+
+p | 
+
+o=r(1 4) (30a) 
+Wir haben zweierlei Zeiten für © definiert. Welcher von beiden 
+Definitionen haben wir uns für die verschiedenen Fälle zu bedienen? 
+Nehmen wir an, es existicre an zwei Orten verschiedenen Gravitations- 
+1) Hierdurch wird gemäß (1) auch eine gewisse Beschränkung in bezug 
+
+auf die Werte von =x angenommen. 
+
+Jahrb, d. Radioaktivität u. Elektronik. IV. 3l 
+
+
+458 Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 
+
+
+potentials (5) je ein physikalisches System, und wir wollen ihre 
+physikalischen Größen vergleichen. Zu diesem Zwecke werden wir 
+wohl am natürlichsten folgendermaßen vorgehen: Wir begeben uns mit 
+unseren Meßmitteln zuerst zu dem ersten physikalischen System und 
+führen dort unsere Messungen aus; hierauf begeben wir uns samt 
+unsern Meßmitteln nach dem zweiten System, um hier die gleichen 
+Messungen auszuführen. Ergeben die Messungen da und dort die 
+gleichen Resultate, so werden wir die beiden physikalischen Systeme 
+als „gleich“ bezeichnen. Unter den g:nannten MeBmitteln befindet sich 
+eine Uhr, mit welcher wir Lokalzeiten ø messen. Daraus folgt, daß 
+wir uns zum Definieren der physikalischen Größen an einem Orte des 
+Schwerfeldes naturgemäß der Zeit øo bedienen. 
+
+Handelt es sich aber um ein Phänomen, bei welchem an Orten 
+verschiedenen Gravitationspotentials befindliche Gegenstände gleichzeitig 
+berücksichtigt werden müssen, so haben wir uns bei den Gliedern, in 
+welchen die Zeit explizite (d. h. nicht nur bei der Definition physi- 
+kalischer Größen) vorkommt, der Zeit r zu bedienen, da sonst die 
+Gleichzeitigkeit der Ereignisse nicht durch die Gleichheit der Zeitwerte 
+beider Ereignisse ausgedrückt würde. Da bei der Definition der Zeit t 
+nicht ein willkürlich gewählter Zeitpunkt, wohl aber eine an einem 
+willkürlich gewählten Orte befindliche Uhr benutzt ist, so können bei 
+Benutzung der Zeit t die Naturgesetze nicht mit der Zeit, wohl aber 
+mit dem Orte variieren. 
+
+
+§ 19. Einfluß des Gravitationsfeldes auf Uhren. 
+
+
+Befindet sich in einem Punkte P? vom Gravitationspotential ® eine 
+Uhr, welche die Ortszeit angibt, so sind gemäß (30a) ihre Angaben 
+
+
+(1 + 5) mal größer als die Zeit t, d.h. sie läuft (145) mal 
+
+
+schneller als eine gleich beschaffene, im Koordinatenanfangspunkt be- 
+findliche Uhr. Ein irgendwo im Raume befindlicher Beobachter nehme 
+die Angaben dieser beiden Uhren irgendwie, z. B. auf optischem Wege, 
+wahr. Da die Zeit Ar, welche zwischen dem Zeitpunkt einer Angabe 
+einer der Uhren und der Wahrnehmung dieser Angabe durch den 
+Beobachter verstreicht, von t unabhängig ist, so läuft die Uhr in P 
+
+
+N p 
+für einen irgendwo im Raume befindlichen Beobachter (1 + 2) mal 
+
+
+schneller als die Uhr im Koordinatenanfangspunkt. In diesem Sinne 
+können wir sagen, daß der in der Uhr sich abspielende Vorgang — 
+und allgemeiner jeder physikalische Prozeß — desto schneller abläuft, 
+
+
+Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 459 
+
+
+je größer das Gravitationspotential des Ortes ist, an dem er sich 
+abspielt. 
+
+Es gibt nun „Uhren“, welche an Orten verschiedenen Gravitations- 
+potentials vorhanden sind und deren Ganggeschwindigkeit sehr genau 
+kontrolliert werden kann; es sind dies die Erzeuger der Spektrallinien. 
+Aus dem Obigen schließt man!), daß von der Sonnenoberfläche kom- 
+mendes Licht, welches von einem solchen Erzeuger herrührt, eine um 
+etwa zwei Millionstel größere Wellenlänge besitzt, als das von gleichen 
+Stoffen auf der Erde erzeugte Licht. 
+
+
+$ 20. Einfluß der Schwere auf die elektromagnetischen 
+Vorgänge. 
+
+Beziehen wir einen elektromagnetischen Vorgang in einem Zeit- 
+punkt auf ein beschleunigungsfreies Bezugssystem S’, das momentan 
+relativ zu dem wie oben beschleunigten Bezugssystem & ruht, so gelten 
+gemäß (5) und (6) die Gleichungen 
+
+1/,,,eX\ oN om 
+i (e ur + ar) ai a etc. 
+
+und 
+
+191 ƏY 97 
+
+Sp mr ete. 
+
+c òt 0x oy 
+Nach dem Obigen können wir die auf S’ bezogenen Größen @, w, X’, 
+L’, x ete. den entsprechenden auf &° bezogenen Größen ọ, u, X, L, 
+§ etc. ohne weiteres gleichsetzen, falls wir uns auf eine unendlich 
+kurze Zeit beschränken?), welche der Zeit der relativen Ruhe von S’ 
+und X unendlich nahe liegt. Ferner haben wir ¢’ durch die Lokal- 
+zeit 0 zu ersetzen. Dagegen dürfen wir nicht einfach 
+
+do 
+ot òo 
+
+setzen, und zwar deshalb, weil ein in bezug auf & ruhender Punkt, 
+auf den sich die auf £ transformierten Gleichungen beziehen sollen, 

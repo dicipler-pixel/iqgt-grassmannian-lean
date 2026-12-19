@@ -1,0 +1,24 @@
+module=PalomarEinstein.E4.TraceReversal
+source=e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean
+source_sha256=aed3007b0b83ee8aaffa91a78189472aebeb2a0e289be3ee405c4cb46dd2b694
+command=lake build +PalomarEinstein.E4.TraceReversal
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E4.TraceReversal
+ℹ [2/3] Replayed PalomarEinstein.E4.Contraction
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:79:0: 'PalomarEinstein.E4.contract_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:80:0: 'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:81:0: 'PalomarEinstein.E4.contract_of_inverse_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Built PalomarEinstein.E4.TraceReversal (1.3s)
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:96:0: 'PalomarEinstein.E4.contract_traceAdjustedSource_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:97:0: 'PalomarEinstein.E4.november25_to_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:98:0: 'PalomarEinstein.E4.modernTraceReversed_to_november25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/TraceReversal.lean:99:0: 'PalomarEinstein.E4.november25_iff_modernTraceReversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=1.33 maxrss_kb=2053536 exit=0
+
+elapsed_seconds=1.335
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E4/TraceReversal.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

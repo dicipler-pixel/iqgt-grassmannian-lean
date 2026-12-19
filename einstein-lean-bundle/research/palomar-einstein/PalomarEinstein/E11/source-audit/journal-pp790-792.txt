@@ -1,0 +1,132 @@
+i90                              -4. Einstein.
+
+      Beispiele :
+                             A,, = 9"" - l o ,
+                             A = 9pV _ . i ? l V .
+Besonders sei auf folgende Bildungen hingewiesen :
+                          =g~ag'PA,,,
+                          All'
+
+
+
+                          AlLv    = 9 p a 9.8 A a S
+(,,Ergilnzung" d es ko var ian ten b m . kon travar iaiit en Tensors)
+un d
+                        Bp v = !/cv 9"' ' a g .
+Wir nennen BL6vden xu Q l v geborigen reduzierten Tecsor.
+halog
+                          Biiv = ~ " y a 88 ' 8 .
+
+Es sei bemerkt, daB 9"' nichts anderes ist als die Erghzung
+vow g p V . Denn man hat
+                 g!'a 9'8 gap = 9"' aav = 9"'.
+
+      $j9.   Gleichung der geodiitiechen Linie (bsw. der Punkt-
+                             bewegung).
+     Da das ,,Liiiienelement" d s eine unabhangig rom Koordi-
+natensystem definierte GroBe ist, hat such die zwischen mei
+Punkten PI uiid P2 des vierdimensionalen Kontinuums ge-
+aogene Linie, fiir welche J d s ein Extremum ist (geodiitische
+Linie), eine Ton der Koordinatenwahl unabhangige Bedeutung.
+Ihre Gleichung ist
+(20)                     d-{s"..,  = 0.
+                                   pa
+Aus dieser Gleichung findet man in bekannter Weise durch
+Ausfiihrung der Variation vier t,otale Differentialgleichungen,
+welche diese geodatische h i e bestimmen ; diese Ableitung
+sol1 der Vollstlindigkeit halber hier Platz finden. Es sei 1eine
+Funktion der Koordinaten a;; diese definiert eine Schar von
+Fliichen, welche die gesuchte geodgtische Linie sowie alle ihr
+uiiendlich benachbarten, durch die Punkte PIund P, gezoge
+nen Linien schneiden. Jede solche Kurve kann dapn dadurcb
+gegeben gedacht werden, claB ihre Koordinaten zv in Funk-
+tion von 1 ausgedriiolit werden. Das Zeichen $ entsprecbe
+dem Ubergang 1 7 0 1 1 eineiii Punkte der gesuchten geodatischt.11
+        Die Grundlage der allgemeine?~Relativitatstheork                 791
+
+h i e zu demjenigen Punkte einer benachbarten Kurve, welcher
+zu dem niimlichen 1 gehort,. Dann IiiBt sich (20) durch
+
+
+
+
+ersetzen. Da aber
+
+
+so erhalt man nach Einset,zen von 6 w in (20a) mit Rucksicht
+darauf, dal3
+
+iiach partieller Integration
+
+
+(50b)
+
+              I   (T
+                       =   L 9rv d +
+                           dl   (w dl}      2u
+                                              1   asp.
+                                                  dr,
+                                                         dz,   dx,
+                                                               .-
+                                                         t l 1 dl.
+Hieraus folgt wegen der freien Wahlbarkeit der 6 zrrdas Ver-
+                                                                     .
+
+schwinden der x o . Also sind
+(204                         x, = 0
+die Oleichungen tler geodiitjschen Llnir. 1st auf dei betrach-
+teten geodatischen Linie nicht d s = 0, so konnen wir als
+Parameter rl die suf der geodiitischen Linie gemessene ,,Bogen-
+lange" s wahlen. Dann wird u: = 1 . und nian erhalt an Stelle
+Jon ( 2 0 ~ )
+
+
+o(jer durch    bloSe Anderung der Bezeichnungsweise
+
+
+wobpi nach C h r i s t 1 o f f e l geset.zt ist
+
+
+Mult8iyliziert nian endlich (20tl) mit y"' (8uBere Multiplikation
+bezuglieh T, innere beziiglich c), so erhiilt man schlieSlich als
+eiitlgiiltige Form der Gleichung der geodiitischen Linie
+792                        A . Einstein.
+
+(22)                 dsP
+Hierbei ist nach Christoffel geset,zt
+(23)
+
+       8 10. Die Bildung von Tensoren durch Differentfation.
+     Gestutzt auf die Gleichung der geodiitischen Linie konnen
+wir nun leioht die Gesetze ableiten, nach welchen durch Diffe-
+rentiation aus Tensoren neue Tensoren gebildet werden konnen.
+Dadurch werden wir erst in den Stand gesetzt, allgemein ko-
+variante Differentialgleichungen aufzustellen. Wir erreichen
+dies Ziel durch wiederholte Anwendung des folgenden ein-
+fnchen Satzes.
+     1st in unsereni Kontinuum eine Kurve gegeben, deren
+Punkte duroh die Bogendistanz s von einem Fixpunkt auf
+der Kurve charakt,erisiert sind, ist, ferner y eine invariante
+Raumfunktion, so ist auch d p , / d s eine Invariante. Der Be-
+u-eis liegt darin, da13 sowohl dp, als auch ds In\-ariante sind.
+     Da
+
+so ist auch
+
+
+eine Invariante, uncl zwar fur alle Kurven, die von eineni
+Punkte des Kontinuums ausgehen, d. h. fiir beliebige Wahl
+iles Vektors der d xu. Daraus folgt unniittelbar, da13
+
+
+ein kovarianter Vierervektor ist (Gradient von y ) .
+    Nach unserem Satze ist ebenso der auf einer Kurve ge-
+n ommene Differential quotient
+
+
+pine Invariante. Durch Einsetzen von y erhalten wir zunachst
+
+
+Hieraus l&Bt sich zuniichst die Existenz eines Tensors
+nicht ableiten. Setzen wir nun aber fest, daB die Kurve,
+

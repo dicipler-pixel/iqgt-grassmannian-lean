@@ -1,0 +1,15 @@
+module=PalomarEinstein.E9.DeterminantJet
+source=e9/PalomarEinstein/E9/DeterminantJet.lean
+source_sha256=269fdf65af9d7ef77a978391dce9ab0fb38ad260717c475461ca2b72414c1af3
+command=lake build +PalomarEinstein.E9.DeterminantJet
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E9.DeterminantJet
+Build completed successfully (5 jobs).
+elapsed=0.12 maxrss_kb=113932 exit=0
+
+elapsed_seconds=0.128
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E9/DeterminantJet.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

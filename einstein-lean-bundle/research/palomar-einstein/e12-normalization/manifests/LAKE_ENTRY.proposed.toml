@@ -1,0 +1,15 @@
+# Proposal for P1, not a second root manifest and not an externally certified pin.
+[[lean_lib]]
+name = "E12Normalization"
+srcDir = "e12-normalization"
+allowNonModules = true
+roots = ["PalomarEinstein.E12", "PalomarEinstein.E12.NormalizationCore",
+         "PalomarEinstein.E12.OffDiagonal", "PalomarEinstein.E12.RegressionControls",
+         "PalomarEinstein.E12.ConventionControls"]
+
+# Copy member files preserving their import paths:
+# .ultramath/smxszekzx/m12/PalomarEinstein/E12.lean
+# .ultramath/smxszekzx/m12/PalomarEinstein/E12/NormalizationCore.lean
+# .ultramath/smxszekzx/m12/PalomarEinstein/E12/OffDiagonal.lean
+# .ultramath/smxszekzx/m12/PalomarEinstein/E12/RegressionControls.lean
+# .ultramath/smxszekzx/m12/PalomarEinstein/E12/ConventionControls.lean

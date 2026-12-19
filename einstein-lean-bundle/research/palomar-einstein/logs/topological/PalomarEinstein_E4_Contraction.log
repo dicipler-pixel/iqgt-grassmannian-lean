@@ -1,0 +1,19 @@
+module=PalomarEinstein.E4.Contraction
+source=e4-e5-historical/PalomarEinstein/E4/Contraction.lean
+source_sha256=c972c0e60632893d65f7d322763878087d4179b0cdfa5a37df801a117d28520c
+command=lake build +PalomarEinstein.E4.Contraction
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E4.Contraction
+ℹ [2/2] Replayed PalomarEinstein.E4.Contraction
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:79:0: 'PalomarEinstein.E4.contract_of_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:80:0: 'PalomarEinstein.E4.contract_eq_componentContraction_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/Contraction.lean:81:0: 'PalomarEinstein.E4.contract_of_inverse_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=113988 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E4/Contraction.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

@@ -1,0 +1,26 @@
+id=E12-normalization
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5
+command=python3 .ultramath/smxs5s3ep/m12/normalization_checks.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=1da4ffb8794c9bdc6d4c2fb26f6e2fe9670fcd67b7cbeec770b5e76bb1b06543  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/.ultramath/smxs5s3ep/m12/normalization_checks.py
+PASS symmetric nonmetric: all 8 torsions = 0; residual[0,0,1] = -1
+PASS torsioned metric: all 8 metric residuals = 0; torsion[0,0,1] = 1
+  symmetric residuals: {(0, 0, 1): '-1', (0, 1, 0): '-1', (1, 0, 0): '-2'}
+  torsioned torsions: {(0, 0, 1): '1', (0, 1, 0): '-1'}
+PASS inverse: g * g^{-1} = I; positive definite when |2x| < 1
+PASS all second-kind coefficients:
+  Γ^0_00 = 4*x/(4*x**2 - 1)
+  Γ^0_01 = 0
+  Γ^0_10 = 0
+  Γ^0_11 = 0
+  Γ^1_00 = -2/(4*x**2 - 1)
+  Γ^1_01 = 0
+  Γ^1_10 = 0
+  Γ^1_11 = 0
+PASS all 8 covariant metric residuals = 0 for the halved formula
+PASS factor-two: [00,1]=2, not 4; at x=0, Γ^1_00=2, not 4
+ALL ASSERTIONS PASSED
+
+elapsed_seconds=0.250
+exit_status=0
+control_result=PASS

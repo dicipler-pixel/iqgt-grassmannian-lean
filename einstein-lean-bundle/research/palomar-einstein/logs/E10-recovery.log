@@ -1,0 +1,91 @@
+command: bash scripts/build_focused.sh
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e10
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10/Historical/Conservation.olean PalomarEinstein/E10/Historical/Conservation.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53  PalomarEinstein/E10/Historical/Conservation.lean
+'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=5.79 maxrss_kb=1944724 exit=0
+exit_status=0
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10/Conservation.olean PalomarEinstein/E10/Conservation.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+27b94f9699cb73a7db5ad33f3954221018733eeb33ecd00588da44c132374d48  PalomarEinstein/E10/Conservation.lean
+elapsed_s=0.75 maxrss_kb=1874304 exit=0
+exit_status=0
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10/Controls.olean PalomarEinstein/E10/Controls.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+24c09653c3bd59604d1ed6ea8a79929f226d747db7908f59c7daf1cafea7dbbe  PalomarEinstein/E10/Controls.lean
+'PalomarEinstein.E10.Controls.curvatureDerivative_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.wrongInverseMetric_reduced_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.inverse_metric_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metricity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metric_inverse_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.source_trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.zero_coupling_matter_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed_s=2.50 maxrss_kb=1954336 exit=0
+exit_status=0
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10.olean PalomarEinstein/E10.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+843d5d297a8b8a9b3ed9f38a458db6d1bf561a8832ee8894436efc2e23f5f886  PalomarEinstein/E10.lean
+elapsed_s=0.73 maxrss_kb=1873388 exit=0
+exit_status=0
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10/Audit.olean PalomarEinstein/E10/Audit.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+86f2b07555c0dd723d4ec7db2ad0da4eb2c7c30a5d69c4763c8956137b6a48c3  PalomarEinstein/E10/Audit.lean
+'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=0.78 maxrss_kb=1876204 exit=0
+exit_status=0
+E10_RECOVERY_GATE_PASS
+sources=5 nonempty_objects=5 clean_logs=5
+unique_audited_declarations=17 permitted_axiom_subsets_only
+accepted_history_changed=false accepted_source_sha256=a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53
+symbolic=1024_Bianchi_and_4_Ricci_4_Einstein_components_nonzero_D=72
+scope=conditional finite component layer; not analytic Bianchi or source equation 55
+exit_status=0

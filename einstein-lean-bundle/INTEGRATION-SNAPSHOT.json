@@ -1,0 +1,35 @@
+{
+  "additional_verified_receipts_included": [
+    "logs/ and logs/topological/ receipts produced by the successful gate, including five previously unlisted logs"
+  ],
+  "archive_payload_paths": 1321,
+  "axiom_declarations_excluding_header": 546,
+  "closed_P1_receipt_hashes_verified": 306,
+  "controls": {
+    "successful": 16,
+    "total": 16
+  },
+  "final_gate_command": "research/palomar-einstein/scripts/gate.sh",
+  "final_gate_exit_status": 0,
+  "integration_source_manifest_entries": 1392,
+  "module_results": 78,
+  "notes": [
+    "Current final gate was a complete gate replay after an explicit earlier --fresh module build and subsequent exact-source input reconciliation. Earlier failed packaging attempts and original receipts are preserved.",
+    "INTEGRATION-SHA256SUMS covers selected source/evidence payloads, restored raw inputs and packaging notes/logs, not regenerated build caches.",
+    "The original ZIP and original mirror files remain available in the project VM and are byte-identical to the time of packaging."
+  ],
+  "original_archive_Lean_sources": 192,
+  "original_project_Lean_sources_unchanged": true,
+  "regenerable_artifacts_excluded": [
+    ".lake/",
+    ".scratch/",
+    "*.olean",
+    "*.ilean",
+    "*.pyc",
+    "__pycache__/"
+  ],
+  "restored_declared_raw_input_files": 58,
+  "scope": "finite/local/source-bounded; not full GR or complete Einstein corpus",
+  "standalone_archive_bytes": 88619270,
+  "standalone_archive_sha256": "4575bfd464b5a10d6d2ad7a161f563e7035a4d9c1167f683b5a245b82151ca6c"
+}

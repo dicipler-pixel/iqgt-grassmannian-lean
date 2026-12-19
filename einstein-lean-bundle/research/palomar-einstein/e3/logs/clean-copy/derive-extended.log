@@ -1,0 +1,10 @@
+interval/radicand residual: 0
+regular dH/dq: m*q/sqrt(pos_c**2 - q**2)
+Legendre E and E(q=0): m*pos_c**2/sqrt(pos_c**2 - q**2) m*pos_c
+rest force c=+1: -grad*m ; c=-1: grad*m
+raw negative-c expression: grad*m
+c=0 inverse product (temporal entry): 0
+unit spatial interval: -1
+linear clock at u=-2: -1
+exp gap series and gap(1): u**2/2 + u**3/6 + O(u**4) -2 + E
+ALL EXTENDED EXACT CHECKS PASSED

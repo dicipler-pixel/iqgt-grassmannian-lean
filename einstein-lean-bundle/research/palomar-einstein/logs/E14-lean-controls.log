@@ -1,0 +1,57 @@
+command: python3 tools/lean_controls.py --lane-root .
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus
+source_sha256=8e1f3ba8b321b7681d6545fd91585e92767778ce7fa02d6187e8e93d09d318c3
+command=lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+command=lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/lean/PalomarEinstein/E14/CorpusInventory.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/PalomarEinstein/E14/CorpusInventory.lean
+'PalomarEinstein.E14.CorpusCoverage.document_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.complete_facsimile_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.pagination_conflict_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.translation_revision_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.access_partition' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.cpae_ids_nodup' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.cpae_identified_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.distinct_schilpp_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november_document_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november_schilpp_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.schilpp_83_document_keys' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.waves_bibliographic_identity' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.foundations_bibliographic_identity' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.canonical_1918_not_adjacent_swaps' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_expected_page_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_retrieved_page_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_exact_missing_terminal_page' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.lawson_core_row_is_revised_translation' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.lawson_first_1920_access_partition' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.core_access_is_not_full_corpus_coverage' does not depend on any axioms
+positive_exit_status=0
+positive_axioms=20/20 with no axioms: PASS
+command=lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/lean/PalomarEinstein/E14.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/PalomarEinstein/E14.lean
+umbrella_exit_status=0
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/all_16_called_complete.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/all_16_called_complete.lean:3:47: error: Tactic `decide` proved that the proposition
+  completeFacsimiles.length = 16
+is false
+all_16_called_complete: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/waves_called_Schilpp_112.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/waves_called_Schilpp_112.lean:3:50: error: Tactic `decide` proved that the proposition
+  schilppOf "1918-waves" = some 112
+is false
+waves_called_Schilpp_112: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/foundations_called_CPAE_7_1.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/foundations_called_CPAE_7_1.lean:3:56: error: Tactic `decide` proved that the proposition
+  cpaeOf "1918-foundations" = some (7, 1)
+is false
+foundations_called_CPAE_7_1: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/terminal_785_called_786.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/terminal_785_called_786.lean:3:57: error: Tactic `decide` proved that the proposition
+  november4TerminalGap.retrievedLast = 786
+is false
+terminal_785_called_786: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/Lawson_called_original_complete.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-eft4pc_k/Lawson_called_original_complete.lean:3:80: error: Tactic `decide` proved that the proposition
+  accessOf "1920-lawson-target" = some Evidence.originalFacsimileComplete
+is false
+Lawson_called_original_complete: EXPECTED REJECTION with nonzero status 1: PASS
+lean_negative_controls=5: PASS
+exit_status=0

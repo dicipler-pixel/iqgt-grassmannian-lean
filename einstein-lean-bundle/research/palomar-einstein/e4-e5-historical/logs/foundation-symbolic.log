@@ -1,0 +1,13 @@
+COMMAND=python3 .ultramath/smxs5s3ep/m4/checks/foundation.py
+sympy 1.14.0
+9b86de39506429b802e11f0ac15b5cb504803687674071473d6ca1a40053d301  .ultramath/smxs5s3ep/m4/checks/foundation.py
+I3 = 2/delta**2
+Ix5 = 2/(3*delta**2)
+I3 + 3*Ix5 = 4/delta**2
+-alpha*delta/2*(I3 + 3*Ix5) = -2*alpha/delta
+kappa = 8*pi*G/c^2 = 1.866397643667e-26 (SI analogue of printed cgs 1.87e-27)
+solar-limb 2*alpha/Delta = 1.751243281 arcsec
+Jupiter-limb 2*alpha/Delta = 0.016267393 arcsec
+Modern rounded constants; the 1916 paper prints 1.7 and 0.02 arcsec.
+ELAPSED=0.33 MAXRSS=57344
+EXIT_STATUS=0

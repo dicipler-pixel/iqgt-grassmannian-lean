@@ -1,0 +1,39 @@
+command: lean ElectrodynamicsSeed.lean (initial snapshot d2ca...)
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ElectrodynamicsSeed.lean:22:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+ElectrodynamicsSeed.lean:25:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'lorentzGamma', which is 'noncomputable'
+ElectrodynamicsSeed.lean:33:32: error: linarith failed to find a contradiction
+v : ℝ
+hv : |v| < 1
+a✝ : 1 - v ^ 2 < 0
+⊢ False
+failed
+ElectrodynamicsSeed.lean:34:62: error: Type mismatch
+  rfl
+has type
+  ?m.107 = ?m.107
+but is expected to have type
+  lorentzGamma v = (√(1 - v ^ 2))⁻¹
+ElectrodynamicsSeed.lean:43:34: error: linarith failed to find a contradiction
+v : ℝ
+hv : |v| < 1
+a b : Vec4
+hgamma : (√(1 - v ^ 2) * lorentzGamma v) ^ 2 = 1 - v ^ 2
+a✝ : 1 - v ^ 2 ≤ 0
+⊢ False
+failed
+ElectrodynamicsSeed.lean:40:59: error: unsolved goals
+v : ℝ
+hv : |v| < 1
+a b : Vec4
+hgamma : (√(1 - v ^ 2) * lorentzGamma v) ^ 2 = 1 - v ^ 2
+hgpos : √(1 - v ^ 2) ≠ 0
+⊢ -(lorentzGamma v ^ 2 * a.t * v ^ 2 * b.t) + lorentzGamma v ^ 2 * a.t * b.t + lorentzGamma v ^ 2 * v ^ 2 * a.x * b.x -
+          lorentzGamma v ^ 2 * a.x * b.x -
+        a.y * b.y -
+      a.z * b.z =
+    a.t * b.t - a.x * b.x - a.y * b.y - a.z * b.z
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+elapsed=5:14.64 max_rss_kb=2822472

@@ -1,0 +1,11 @@
+PASS: (1-add²)D²=(1-v²)(1-w²)
+PASS: both cleared boost-composition components
+PASS: cleared velocity-associativity residual
+PASS: finite-block residuals for transverse dimensions 0,...,5
+PASS: speed numerator and D²-N=(1-v²)(1-w²)
+PASS: negative-denominator sqrt counterexample gives opposite signs
+PASS: null-control and signed-composition fixtures
+ALL EXTENDED SYMBOLIC CHECKS PASSED
+elapsed=0:00.72 max_rss_kb=55932
+
+exit_status: 0

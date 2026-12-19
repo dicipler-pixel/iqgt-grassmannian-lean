@@ -1,0 +1,29 @@
+declaration	result	hypotheses	scope
+PalomarEinstein.E1.Minkowski.boostWith_form	form(boost g v a)(boost g v b)=form a b	g²(1-v²)=1; finite n	finite real bilinear algebra with n transverse coordinates
+PalomarEinstein.E1.Minkowski.boostWith_inverse	boost g (-v)(boost g v a)=a	g²(1-v²)=1; finite n	finite algebraic inverse
+PalomarEinstein.E1.Minkowski.form_timeUnit	form=+1	none	coordinate sign fixture only
+PalomarEinstein.E1.Minkowski.form_longitudinalUnit	form=-1	none	coordinate sign fixture only
+PalomarEinstein.E1.Minkowski.form_transverseUnit	form=-1	j : Fin n	coordinate sign fixture only; no Sylvester-theorem claim
+PalomarEinstein.E1.gamma_sq_mul	γ²(1-v²)=1	Admissible v means |v|<1	normalized real gamma algebra
+PalomarEinstein.E1.seed_gamma_identity_refuted	old seed identity false	|v|<1 and v≠0	focused negative control
+PalomarEinstein.E1.boostX_minkowski	boost preserves full (+---) form	|v|<1	modern finite-coordinate strengthening of light-sphere calculation
+PalomarEinstein.E1.boostWith_null_of_null	NOT A DECLARATION	no theorem is asserted	removed false strengthening; see unnormalized_null_counterexample
+PalomarEinstein.E1.boostX_inverse	boost (-v) cancels boost v	|v|<1	finite algebraic inverse
+PalomarEinstein.E1.boost_moving_clock_time	τ=t√(1-v²) at x=vt	|v|<1	exact clock rate; no fourth-order error estimate
+PalomarEinstein.E1.addVelocity_admissible	|(v+w)/(1+vw)|<1	|v|<1 and |w|<1	signed collinear sublight closure
+PalomarEinstein.E1.sqrt_addVelocity	√(1-add²)=√(1-v²)√(1-w²)/(1+vw)	|v|<1 and |w|<1	positive square-root identity
+PalomarEinstein.E1.lorentzGamma_addVelocity	γ(add)=γ(v)γ(w)(1+vw)	|v|<1 and |w|<1	new gamma composition identity
+PalomarEinstein.E1.boostX_comp	boost v (boost w a)=boost(add v w)a	|v|<1 and |w|<1	new full parallel-boost composition law
+PalomarEinstein.E1.addVelocity_assoc	add(add v w)u=add v(add w u)	all three inputs |·|<1	new signed associativity theorem
+PalomarEinstein.E1.addVelocity_neg_self	add v (-v)=0	|v|<1	admissible inverse; totalized division not used physically at poles
+PalomarEinstein.E1.transformed_speed_sq	Ux²+Uy²=N/D²	|v|<1 and D≠0	facsimile-correct cosine denominator; finite two-dimensional algebra
+PalomarEinstein.E1.transformed_speed_sqrt	√(Ux²+Uy²)=√N/D	|v|<1; D>0; N≥0	new unsigned-speed theorem
+PalomarEinstein.E1.speedDenominator_pos	D>0	|v|<1 and |w|<1	physical domain supply
+PalomarEinstein.E1.speedNumerator_nonneg	N≥0	|v|<1 and |w|<1	derived from squared-speed identity
+PalomarEinstein.E1.transformed_speed_sqrt_sublight	√(Ux²+Uy²)=√N/D	|v|<1 and |w|<1	physical unsigned-speed formula
+PalomarEinstein.E1.transformed_speed_sqrt_lt_one	√(Ux²+Uy²)<1	|v|<1 and |w|<1	new general-angle signed sublight closure
+PalomarEinstein.E1.scale_sign_disjunction	p=1 or p=-1	pm=1 and p=m	positivity/orientation remains an external choice
+PalomarEinstein.E1.transcription_p906_counterexample	direct/facsimile 7/16; transcription-sine 7/25	numeric v=w=1/2 alpha=π/2	transcription-only correction; no Einstein publication error
+PalomarEinstein.E1.unnormalized_null_counterexample	initial null; scaled interval 12	numeric fixture	positive transverse component makes failure visible
+PalomarEinstein.E1.speed_sqrt_requires_positive_denominator	D=-1 N=49/4 and unsigned formula unequal	numeric fixture	D≠0 and N≥0 are insufficient for unsigned formula
+PalomarEinstein.E1.addVelocity_zero_denominator_counterexample	D=0 and add 1 (-1)=0 in Lean	totalized numeric fixture	no unrestricted physical light-composition claim

@@ -1,0 +1,19 @@
+id=E13-controls
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e13
+command=python3 scripts/verify_controls.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=0ff898c55e2d2327ffc19150c7e6df6283eb51a795908c3afb1bc709e40f045d  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e13/scripts/verify_controls.py
+wrong-curve-index compatibility residual: [0, 0, 0, 0]
+correct-order required dg values (not all zero): [0, 1, 1, 0]
+wrong-curve-index inner derivative: -1
+exponential fixture inner product: c*d + 1
+exponential fixture inner derivative: 0
+curvature component count n=1: 0
+curvature component count n=2: 1
+curvature component count n=3: 6
+curvature component count n=4: 20
+E13 symbolic controls: PASS
+
+elapsed_seconds=0.207
+exit_status=0
+control_result=PASS

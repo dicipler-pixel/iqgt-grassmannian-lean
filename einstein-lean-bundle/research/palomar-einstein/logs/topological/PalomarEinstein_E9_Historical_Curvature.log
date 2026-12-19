@@ -1,0 +1,15 @@
+module=PalomarEinstein.E9.Historical.Curvature
+source=e9/PalomarEinstein/E9/Historical/Curvature.lean
+source_sha256=5ce3c05773e417ac08bb5c4ea08fe84815b4597773aeac23f85c9b22b67032e4
+command=lake build +PalomarEinstein.E9.Historical.Curvature
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E9.Historical.Curvature
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=113872 exit=0
+
+elapsed_seconds=0.135
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E9/Historical/Curvature.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS
