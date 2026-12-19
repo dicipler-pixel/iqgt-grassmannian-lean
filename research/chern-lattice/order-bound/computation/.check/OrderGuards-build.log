@@ -1,0 +1,30 @@
+'ChernLattice.OrderBound.Computation.analyticOrderAt_weierstrassP_sub_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.meromorphicOrderAt_weierstrassP_sub_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_analyticOrderAt_weierstrassP_sub_of_deriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_meromorphicOrderAt_weierstrassP_sub_of_deriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.derivWeierstrassP_eq_zero_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.halfPeriod_value_isCubicRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_meromorphicOrderAt_weierstrassP_sub_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.derivWeierstrassP_ne_zero_of_not_isCubicRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.meromorphicOrderAt_weierstrassP_sub_const_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.squarePeriodPair_isZLattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

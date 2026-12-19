@@ -1,0 +1,20 @@
+LogDerivIntegrable.lean:42:5: warning: Variable name `hUd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LogDerivIntegrable.lean:42:31: warning: Variable name `hfin` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfin
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LogDerivIntegrable.lean:109:46: warning: This simp argument is unused:
+  Finite.mem_toFinset
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.mem_support, ne_eq] at hu ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.OrderBound.locallyIntegrable_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]

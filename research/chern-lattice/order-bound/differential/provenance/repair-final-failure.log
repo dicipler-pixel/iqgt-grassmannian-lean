@@ -1,0 +1,101 @@
+Regularity.lean:104:13: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:104:44: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:115:13: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:115:44: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:125:51: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Regularity.lean:130:52: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Regularity.lean:254:4: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:254:35: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+Regularity.lean:257:2: error: ring failed, ring expressions not equal
+p v : ℝ × ℝ
+hN : HasFDerivAt N (fderiv ℝ N p) p
+h0 : HasFDerivAt (fun x => N x 0) (ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p) p
+h1 : HasFDerivAt (fun x => N x 1) (ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p) p
+h2 : HasFDerivAt (fun x => N x 2) (ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p) p
+hn :
+  HasFDerivAt
+    ((((fun x => N x 0) * fun x => N x 0) + (fun x => N x 1) * fun x => N x 1) + (fun x => N x 2) * fun x => N x 2)
+    (N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p + N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p +
+        (N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p + N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p) +
+      (N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p + N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p))
+    p
+hc0 : HasFDerivAt (fun x => 1) 0 p
+hc : HasFDerivAt (fun q => normSq (N q)) 0 p
+hn' :
+  HasFDerivAt
+    ((((fun x => N x 0) * fun x => N x 0) + (fun x => N x 1) * fun x => N x 1) + (fun x => N x 2) * fun x => N x 2)
+    (N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p + N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p +
+        (N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p + N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p) +
+      (N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p + N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p))
+    p
+heq : HasFDerivAt (fun q => N q 0 * N q 0 + N q 1 * N q 1 + N q 2 * N q 2) 0 p
+hunique :
+  N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p + N p 0 • ContinuousLinearMap.proj 0 ∘SL fderiv ℝ N p +
+        (N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p + N p 1 • ContinuousLinearMap.proj 1 ∘SL fderiv ℝ N p) +
+      (N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p + N p 2 • ContinuousLinearMap.proj 2 ∘SL fderiv ℝ N p) =
+    0
+hv :
+  planeNormalized p.1 p.2 0 * (fderiv ℝ N p) v 0 + planeNormalized p.1 p.2 0 * (fderiv ℝ N p) v 0 +
+        (planeNormalized p.1 p.2 1 * (fderiv ℝ N p) v 1 + planeNormalized p.1 p.2 1 * (fderiv ℝ N p) v 1) +
+      (planeNormalized p.1 p.2 2 * (fderiv ℝ N p) v 2 + planeNormalized p.1 p.2 2 * (fderiv ℝ N p) v 2) =
+    0 v
+⊢ 0 v * (1 / 2) = 0
+Regularity.lean:253:13: warning: This simp argument is unused:
+  GlobalPeriodic.normSq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, dot, N, ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply,
+    ContinuousLinearMap.comp_apply, ContinuousLinearMap.proj_apply, smul_eq_mul] at hv ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Regularity.lean:253:36: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [GlobalPeriodic.normSq, dot, N, ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply,
+    ContinuousLinearMap.comp_apply, ContinuousLinearMap.proj_apply, smul_eq_mul] at hv ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.GlobalDegree.hasFDerivAt_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.fderiv_N_x_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.normTriple_eq_inv_cube_rawDelta' depends on axioms: [propext, Classical.choice, Quot.sound]

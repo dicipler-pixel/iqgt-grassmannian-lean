@@ -1,0 +1,26 @@
+SphereGraph.lean:41:42: warning: This simp argument is unused:
+  vec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dropPair, normSq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SphereGraph.lean:136:15: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SphereGraph.lean:153:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SphereGraph.lean:177:15: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SphereGraph.lean:195:62: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'ChernLattice.GlobalDegree.dropPair_fst_sq_add_snd_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.normSq_insertPair_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.sphereGraphChart' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,48 @@
+PeriodPair.weierstrassP (L : PeriodPair) (z : ℂ) : ℂ
+@ChernLattice.OrderBound.eventuallyEq_of_secondOrder_of_analyticAt : ∀ {f g : ℂ → ℂ} (c : ℂ),
+  AnalyticAt ℂ f 0 →
+    AnalyticAt ℂ g 0 →
+      f 0 = g 0 →
+        deriv f 0 = deriv g 0 →
+          (∀ᶠ (z : ℂ) in nhds 0, iteratedDeriv 2 f z = 6 * f z ^ 2 + c) →
+            (∀ᶠ (z : ℂ) in nhds 0, iteratedDeriv 2 g z = 6 * g z ^ 2 + c) → f =ᶠ[nhds 0] g
+ChernLattice.OrderBound.derivWeierstrassP_secondOrder : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → deriv L.derivWeierstrassP z = 6 * L.weierstrassP z ^ 2 - L.g₂ / 2
+ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq : ∀ (L : PeriodPair) {z w : ℂ},
+  z ∉ L.lattice →
+    w ∉ L.lattice →
+      L.weierstrassP z = L.weierstrassP w → L.derivWeierstrassP z = L.derivWeierstrassP w → w - z ∈ L.lattice
+ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem : ∀ (L : PeriodPair) {z w : ℂ},
+  z ∉ L.lattice → w ∉ L.lattice → L.weierstrassP z = L.weierstrassP w → w - z ∈ L.lattice ∨ w + z ∈ L.lattice
+ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → ∀ (a : ℂ), meromorphicOrderAt (fun w => L.weierstrassP w - a) z ≤ 2
+ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice →
+    ∀ {a : ℂ},
+      L.weierstrassP z - a = 0 →
+        meromorphicOrderAt (fun w => L.weierstrassP w - a) z = 1 ∨
+          meromorphicOrderAt (fun w => L.weierstrassP w - a) z = 2
+ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → L.derivWeierstrassP z = 0 → 2 * z ∈ L.lattice
+ChernLattice.OrderBound.sum_zeroMultiplicity_le_two : ∀ (L : PeriodPair) (a : ℂ) (s : Finset ℂ),
+  (∀ z ∈ s, z ∉ L.lattice) →
+    (∀ z ∈ s, L.weierstrassP z = a) →
+      (∀ z ∈ s, ∀ w ∈ s, ↑z = ↑w → z = w) → ∑ z ∈ s, ChernLattice.OrderBound.zeroMultiplicity L a z ≤ 2
+'ChernLattice.OrderBound.eventuallyEq_of_secondOrder_of_analyticAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.derivWeierstrassP_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.sum_zeroMultiplicity_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]

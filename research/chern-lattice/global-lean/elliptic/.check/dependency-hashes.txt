@@ -1,0 +1,2 @@
+98623b38a6dc45af6fde00e437876f6079ffc710af0cf4f8ac80f5387f3f3546  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/lean/ChernProjector.lean
+9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff  /opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean

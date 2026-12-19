@@ -1,0 +1,48 @@
+dev/SumProbe.lean:3:7: error(lean.unknownIdentifier): Unknown constant `Finset.sum_tsum`
+dev/SumProbe.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Finset.tsum_sum`
+dev/SumProbe.lean:5:7: error(lean.unknownIdentifier): Unknown identifier `tsum_sum`
+Finset.sum_comm.{u_3, u_4, u_5} {α : Type u_3} {β : Type u_4} {γ : Type u_5} [AddCommMonoid β] {s : Finset γ}
+  {t : Finset α} {f : γ → α → β} : ∑ x ∈ s, ∑ y ∈ t, f x y = ∑ y ∈ t, ∑ x ∈ s, f x y
+Finset.sum_map.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [AddCommMonoid M] (s : Finset ι) (e : ι ↪ κ)
+  (f : κ → M) : ∑ x ∈ Finset.map e s, f x = ∑ x ∈ s, f (e x)
+Finset.sum_equiv.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [AddCommMonoid M] {s : Finset ι}
+  {t : Finset κ} {f : ι → M} {g : κ → M} (e : ι ≃ κ) (hst : ∀ (i : ι), i ∈ s ↔ e i ∈ t) (hfg : ∀ i ∈ s, f i = g (e i)) :
+  ∑ i ∈ s, f i = ∑ i ∈ t, g i
+Equiv.sum_comp.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (g : κ → M) : ∑ i, g (e i) = ∑ i, g i
+tsum_mul_left.{u_1, u_3} {ι : Type u_1} {α : Type u_3} {L : SummationFilter ι} [DivisionSemiring α] [TopologicalSpace α]
+  [IsTopologicalSemiring α] {f : ι → α} {a : α} [T2Space α] : ∑'[L] (x : ι), a * f x = a * ∑'[L] (x : ι), f x
+tsum_mul_right.{u_1, u_3} {ι : Type u_1} {α : Type u_3} {L : SummationFilter ι} [DivisionSemiring α]
+  [TopologicalSpace α] [IsTopologicalSemiring α] {f : ι → α} {a : α} [T2Space α] :
+  ∑'[L] (x : ι), f x * a = (∑'[L] (x : ι), f x) * a
+dev/SumProbe.lean:12:7: error(lean.unknownIdentifier): Unknown identifier `tsum_const_smul`
+MeasureTheory.integral_finset_sum.{u_1, u_5, u_6} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {ι : Type u_6} (s : Finset ι) {f : ι → α → G}
+  (hf : ∀ i ∈ s, Integrable (f i) μ) : ∫ (a : α), ∑ i ∈ s, f i a ∂μ = ∑ i ∈ s, ∫ (a : α), f i a ∂μ
+MeasureTheory.integral_finsetSum.{u_1, u_5, u_6} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {ι : Type u_6} (s : Finset ι) {f : ι → α → G}
+  (hf : ∀ i ∈ s, Integrable (f i) μ) : ∫ (a : α), ∑ i ∈ s, f i a ∂μ = ∑ i ∈ s, ∫ (a : α), f i a ∂μ
+MeasureTheory.integral_const_mul.{u_1, u_6} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α} {L : Type u_6}
+  [RCLike L] (r : L) (f : α → L) : ∫ (a : α), r * f a ∂μ = r * ∫ (a : α), f a ∂μ
+MeasureTheory.integral_indicator.{u_1, u_3} {X : Type u_1} {E : Type u_3} {mX : MeasurableSpace X}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {f : X → E} {s : Set X} {μ : Measure X} (hs : MeasurableSet s) :
+  ∫ (x : X), s.indicator f x ∂μ = ∫ (x : X) in s, f x ∂μ
+MeasureTheory.integral_indicator_const.{u_1, u_3} {X : Type u_1} {E : Type u_3} {mX : MeasurableSpace X}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {μ : Measure X} [CompleteSpace E] (e : E) ⦃s : Set X⦄
+  (s_meas : MeasurableSet s) : ∫ (x : X), s.indicator (fun x => e) x ∂μ = μ.real s • e
+MeasureTheory.integral_indicator_one.{u_1} {X : Type u_1} {mX : MeasurableSpace X} {μ : Measure X} ⦃s : Set X⦄
+  (hs : MeasurableSet s) : ∫ (x : X), s.indicator 1 x ∂μ = μ.real s
+Complex.volume_closedBall (a : ℂ) (r : ℝ) : volume (Metric.closedBall a r) = ENNReal.ofReal r ^ 2 * ↑NNReal.pi
+Complex.volume_ball (a : ℂ) (r : ℝ) : volume (Metric.ball a r) = ENNReal.ofReal r ^ 2 * ↑NNReal.pi
+dev/SumProbe.lean:21:7: error(lean.unknownIdentifier): Unknown identifier `Metric.volume_closedBall`
+Complex.volume_preserving_equiv_real_prod : MeasurePreserving (⇑Complex.measurableEquivRealProd) volume volume
+dev/SumProbe.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Complex.volume_closedBall_eq`
+MeasureTheory.Measure.addHaar_closedBall.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] (x : E) {r : ℝ}
+  (hr : 0 ≤ r) : μ (Metric.closedBall x r) = ENNReal.ofReal (r ^ Module.finrank ℝ E) * μ (Metric.ball 0 1)
+MeasureTheory.Measure.addHaar_ball.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E]
+  [BorelSpace E] [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] [Nontrivial E] (x : E) {r : ℝ}
+  (hr : 0 ≤ r) : μ (Metric.ball x r) = ENNReal.ofReal (r ^ Module.finrank ℝ E) * μ (Metric.ball 0 1)
+MeasureTheory.Measure.addHaar_closedBall_center.{u_2} {E : Type u_2} [NormedAddCommGroup E] [MeasurableSpace E]
+  [BorelSpace E] (μ : Measure E) [μ.IsAddHaarMeasure] (x : E) (r : ℝ) :
+  μ (Metric.closedBall x r) = μ (Metric.closedBall 0 r)

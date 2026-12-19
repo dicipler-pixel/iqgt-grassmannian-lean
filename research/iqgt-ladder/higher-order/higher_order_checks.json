@@ -1,0 +1,65 @@
+{
+  "coordinate_counterexample": {
+    "C_covariant_y_at_0": "0",
+    "C_x_at_0": "0",
+    "C_y_at_0": "2*a",
+    "Q_xx_at_0": "1",
+    "flat_x_Gamma_y_at_0": "2*a",
+    "nonimmersion_det_g_at_0": "0",
+    "nonimmersion_projector_eigenvalues": "{0, 1}; gap = 1",
+    "raw_extra_term_at_0": "2*a"
+  },
+  "extrinsic_qutrit": {
+    "Gamma": "[[[-4/3, 0], [0, 1/3]], [[0, -5/6], [-5/6, 0]]]",
+    "Omega_xy": "-2/9",
+    "Q2": "[[2/9, I/9], [-I/9, 2/9]]",
+    "Q3": "[[[-8/27, -4*I/27], [-4*I/27, 2/27]], [[4*I/27, -5/27], [-5/27, -4*I/27]]]",
+    "T_LC": "[[[0, -I/18], [-I/18, 0]], [[0, 0], [0, -I/9]]]",
+    "g": "Matrix([[2/9, 0], [0, 2/9]])",
+    "nonzero_components": "T[x;xy]=T[x;yx]=-I/18, T[y;yy]=-I/9",
+    "point": "(x,y)=(1,0)",
+    "psi": "(1,x,x+I*y)/sqrt(1+2*x^2+y^2)",
+    "real_parts_of_T_all_zero": true
+  },
+  "mixed_sld": {
+    "Bures_pair_sum_g11": "1/4",
+    "full_rank_Q_F_C_Omega": [
+      "I/8",
+      "0",
+      "I",
+      "-1/4"
+    ],
+    "rank2_Omega_mean": "1",
+    "rank2_Omega_projector": "2",
+    "rank2_QFI_V": "2",
+    "rank2_Q_SLD": "-I/2",
+    "rank2_Q_projector": "-I",
+    "rank2_gVV": "1",
+    "wrong_Q_formula_value": "1/8"
+  },
+  "nonabelian_pair": {
+    "F_hermitian_patch": "Matrix([[0, 0], [0, 0]])",
+    "F_nilpotent_patch": "Matrix([[0, I], [-I, 0]])",
+    "G_xy_hermitian": "Matrix([[0, sqrt(2)/2], [sqrt(2)/2, 0]])",
+    "G_xy_nilpotent": "Matrix([[0, 1/2], [1/2, 0]])",
+    "Q_yy_hermitian": "Matrix([[1/2, 0], [0, 1/2]])",
+    "Q_yy_nilpotent": "Matrix([[0, 0], [0, 1]])",
+    "scalar_Q_both": "Matrix([[2, 0], [0, 1]])",
+    "tr_F_nilpotent": "0",
+    "tr_F_squared_nilpotent": "2"
+  },
+  "spherical_connection": {
+    "Gamma_y_theta_thetatheta": "(-2 + pi)/(-1 + pi)",
+    "Levi_Civita_T_nonzero_components": 0,
+    "Omega_theta_phi": "-sin(theta)/2",
+    "christoffel_from_Re_Q_matches_round_sphere": true,
+    "covariant_identity_residuals": 0,
+    "derivative_identity_residuals": 0,
+    "det_g": "sin(theta)**2/16",
+    "g": "Matrix([[1/4, 0], [0, sin(theta)**2/4]])",
+    "naive_raw_Q3_failure_at_equator_000": "-3*pi/4 + 1/2 + pi**2/4",
+    "nonlinear_tensor_residuals": 0,
+    "raw_Q3_nonzero_components": 6
+  },
+  "status": "PASS"
+}

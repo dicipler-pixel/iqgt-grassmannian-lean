@@ -1,0 +1,7 @@
+'ChernLattice.Global.nhds_le_map_ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInv_ellipticMap_pole_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.nhds_le_map_ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpenMap_ellipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpenMap_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.surjective_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_surjective_on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]

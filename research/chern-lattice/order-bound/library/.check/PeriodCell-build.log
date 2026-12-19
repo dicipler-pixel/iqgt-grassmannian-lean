@@ -1,0 +1,76 @@
+PeriodCell.lean:74:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PeriodCell.lean:76:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PeriodCell.lean:87:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PeriodCell.lean:89:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PeriodCell.lean:153:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PeriodCell.lean:153:24: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ChernLattice.OrderBound.Library.periodBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.Library.isAddFundamentalDomain_periodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.isAddFundamentalDomain_translatedPeriodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.exists_unique_vadd_mem_periodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.isCompact_closedPeriodParallelepiped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.periodCell_subset_closedPeriodParallelepiped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.integral_periodic_translatedPeriodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.integrableOn_periodic_translatedPeriodCell_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.zero_mem_periodCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.Library.lattice_mem_periodCell_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.exists_unique_lattice_mem_translatedPeriodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.eq_of_mem_translatedPeriodCell_of_sub_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.translatedPeriodCell_subset_translatedClosedPeriodParallelepiped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.isCompact_translatedClosedPeriodParallelepiped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+'OrderBound.exists_analytic_pow_eq_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.exists_local_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalNormalForm.lean:87:46: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OrderBound.eventually_forall_pow_mem_nhds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.card_nthRootsFinset_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.exists_eventually_exact_pow_preimages_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.exists_eventually_exact_pow_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]

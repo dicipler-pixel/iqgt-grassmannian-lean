@@ -1,0 +1,162 @@
+PeriodPair.weierstrassP (L : PeriodPair) (z : ℂ) : ℂ
+PeriodPair.meromorphic_weierstrassP (L : PeriodPair) : Meromorphic L.weierstrassP
+PeriodPair.order_weierstrassP (L : PeriodPair) (l₀ : ℂ) (h : l₀ ∈ L.lattice) : meromorphicOrderAt L.weierstrassP l₀ = -2
+PeriodPair.derivWeierstrassP_sq (L : PeriodPair) (z : ℂ) (hz : z ∉ L.lattice) :
+  L.derivWeierstrassP z ^ 2 = 4 * L.weierstrassP z ^ 3 - L.g₂ * L.weierstrassP z - L.g₃
+PeriodPair.latticeBasis (L : PeriodPair) : Module.Basis (Fin 2) ℤ ↥L.lattice
+PeriodPair.weierstrassP_add_coe (L : PeriodPair) (z : ℂ) (l : ↥L.lattice) : L.weierstrassP (z + ↑l) = L.weierstrassP z
+meromorphicOrderAt.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] (f : 𝕜 → E) (x : 𝕜) : WithTop ℤ
+meromorphicOrderAt_eq_int_iff.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} {x : 𝕜} {n : ℤ} (hf : MeromorphicAt f x) :
+  meromorphicOrderAt f x = ↑n ↔ ∃ g, AnalyticAt 𝕜 g x ∧ g x ≠ 0 ∧ ∀ᶠ (z : 𝕜) in 𝓝[≠] x, f z = (z - x) ^ n • g z
+meromorphicOrderAt_logDeriv_eq_neg_one.{u_1} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {x : 𝕜} [CompleteSpace 𝕜]
+  {f : 𝕜 → 𝕜} [CharZero 𝕜] (hf : MeromorphicAt f x) (h₁ : meromorphicOrderAt f x ≠ 0)
+  (h₂ : meromorphicOrderAt f x ≠ ⊤) : meromorphicOrderAt (logDeriv f) x = -1
+meromorphicOrderAt_logDeriv_nonneg.{u_1} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {x : 𝕜} [CompleteSpace 𝕜]
+  {f : 𝕜 → 𝕜} (hf : MeromorphicAt f x) (h : meromorphicOrderAt f x = 0) : 0 ≤ meromorphicOrderAt (logDeriv f) x
+meromorphicOrderAt_comp_add_const_eq_meromorphicOrderAt.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {x c : 𝕜} {f : 𝕜 → E} :
+  meromorphicOrderAt (f ∘ fun x => x + c) x = meromorphicOrderAt f (x + c)
+meromorphicOrderAt_comp_sub_const_eq_meromorphicOrderAt.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {x c : 𝕜} {f : 𝕜 → E} :
+  meromorphicOrderAt (f ∘ fun x => x - c) x = meromorphicOrderAt f (x - c)
+meromorphicOrderAt_add_eq_left_of_lt.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f₁ f₂ : 𝕜 → E} {x : 𝕜} (hf₂ : MeromorphicAt f₂ x)
+  (h : meromorphicOrderAt f₁ x < meromorphicOrderAt f₂ x) : meromorphicOrderAt (f₁ + f₂) x = meromorphicOrderAt f₁ x
+MeromorphicAt.meromorphicOrderAt_comp.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {x : 𝕜} {f : 𝕜 → E} {g : 𝕜 → 𝕜} (hf : MeromorphicAt f (g x))
+  (hg : AnalyticAt 𝕜 g x) (hg_nc : ¬EventuallyConst g (𝓝 x)) :
+  meromorphicOrderAt (f ∘ g) x =
+    meromorphicOrderAt f (g x) * ENat.map Nat.cast (analyticOrderAt (fun x_1 => g x_1 - g x) x)
+MeromorphicNFAt.comp_analyticAt.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} {g : 𝕜 → 𝕜} {x : 𝕜} (hf : MeromorphicNFAt f (g x))
+  (hg : AnalyticAt 𝕜 g x) : MeromorphicNFAt (f ∘ g) x
+MeromorphicOn.divisor.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] (f : 𝕜 → E) (U : Set 𝕜) : locallyFinsuppWithin U ℤ
+MeromorphicOn.divisor_apply.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {U : Set 𝕜} {z : 𝕜} {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} (hf : MeromorphicOn f U) (hz : z ∈ U) :
+  (MeromorphicOn.divisor f U) z = (meromorphicOrderAt f z).untop₀
+MeromorphicOn.divisor_support_finite_of_subset.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {U : Set 𝕜}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} {V : Set 𝕜} (hf : MeromorphicOn f U)
+  (hU : IsCompact U) (hV : V ⊆ U) : (MeromorphicOn.divisor f V).support.Finite
+MeromorphicOn.divisor_ball_support_finite.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] [ProperSpace 𝕜] {f : 𝕜 → E} {R : ℝ} {c : 𝕜}
+  (hf : MeromorphicOn f (Metric.closedBall c R)) : (MeromorphicOn.divisor f (Metric.ball c R)).support.Finite
+MeromorphicOn.divisor_comp_add_const_eq_divisor.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {U : Set 𝕜}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {c x : 𝕜} {f : 𝕜 → E} :
+  (MeromorphicOn.divisor (f ∘ fun x => x + c) U) (x - c) = (MeromorphicOn.divisor f (U + {c})) x
+MeromorphicOn.divisor_comp_sub_const_eq_divisor.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {U : Set 𝕜}
+  {z : 𝕜} {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {c : 𝕜} {f : 𝕜 → E} :
+  (MeromorphicOn.divisor (f ∘ fun x => x - c) U) (z + c) = (MeromorphicOn.divisor f (U - {c})) z
+MeromorphicOn.divisor_ball_comp_sub_const_eq_divisor_ball.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {z : 𝕜}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {c : 𝕜} {R : ℝ} {f : 𝕜 → E} :
+  (MeromorphicOn.divisor (f ∘ fun x => x - c) (Metric.ball c R)) (z + c) = (MeromorphicOn.divisor f (Metric.ball 0 R)) z
+MeromorphicOn.extract_zeros_poles.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {U : Set 𝕜} {f : 𝕜 → E} (h₁f : MeromorphicOn f U)
+  (h₂f : ∀ (u : ↑U), meromorphicOrderAt f ↑u ≠ ⊤) (h₃f : (MeromorphicOn.divisor f U).support.Finite) :
+  ∃ g,
+    AnalyticOnNhd 𝕜 g U ∧
+      (∀ (u : ↑U), g ↑u ≠ 0) ∧
+        f =ᶠ[codiscreteWithin U] (∏ᶠ (u : 𝕜), (fun x => x - u) ^ (MeromorphicOn.divisor f U) u) • g
+MeromorphicOn.exists_canonicalDecomp.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E] {R : ℝ} {f : ℂ → E}
+  (h₁f : MeromorphicOn f (Metric.closedBall 0 R))
+  (h₂f : ∀ (u : ↑(Metric.closedBall 0 R)), meromorphicOrderAt f ↑u ≠ ⊤) : ∃ g, Complex.CanonicalDecomp f g R
+MeromorphicOn.circleAverage_log_norm {c : ℂ} {R : ℝ} {f : ℂ → ℂ} (hR : R ≠ 0)
+  (h₁f : MeromorphicOn f (Metric.closedBall c |R|)) :
+  Real.circleAverage (fun x => Real.log ‖f x‖) c R =
+    ∑ᶠ (u : ℂ), ↑((MeromorphicOn.divisor f (Metric.closedBall c |R|)) u) * Real.log (R * ‖c - u‖⁻¹) +
+        ↑((MeromorphicOn.divisor f (Metric.closedBall c |R|)) c) * Real.log R +
+      Real.log ‖meromorphicTrailingCoeffAt f c‖
+AnalyticOnNhd.circleAverage_log_norm {c : ℂ} {R : ℝ} {f : ℂ → ℂ} (hR : R ≠ 0)
+  (h₁f : AnalyticOnNhd ℂ f (Metric.closedBall c |R|)) (h₂f : f c ≠ 0) :
+  Real.circleAverage (fun x => Real.log ‖f x‖) c R =
+    ∑ᶠ (u : ℂ), ↑((MeromorphicOn.divisor f (Metric.closedBall c |R|)) u) * Real.log (R * ‖c - u‖⁻¹) + Real.log ‖f c‖
+AnalyticOnNhd.sum_divisor_le {c : ℂ} {r R M : ℝ} {f : ℂ → ℂ} (r_pos : 0 < |r|) (r_lt_R : |r| < |R|) (hM : 1 ≤ M)
+  (h₁f : AnalyticOnNhd ℂ f (Metric.closedBall c |R|)) (h₂f : f c ≠ 0) (f_bound : ∀ z ∈ Metric.sphere c |R|, ‖f z‖ ≤ M) :
+  ↑(∑ᶠ (u : ℂ), (MeromorphicOn.divisor f (Metric.closedBall c |r|)) u) ≤ Real.log (M / ‖f c‖) / Real.log (R / r)
+Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable.{u} {E : Type u} [NormedAddCommGroup E]
+  [NormedSpace ℂ E] (f : ℂ → E) (z w : ℂ) (s : Set ℂ) (hs : s.Countable)
+  (Hc : ContinuousOn f (uIcc z.re w.re ×ℂ uIcc z.im w.im))
+  (Hd : ∀ x ∈ Ioo (min z.re w.re) (max z.re w.re) ×ℂ Ioo (min z.im w.im) (max z.im w.im) \ s, DifferentiableAt ℂ f x) :
+  (((∫ (x : ℝ) in z.re..w.re, f (↑x + ↑z.im * Complex.I)) - ∫ (x : ℝ) in z.re..w.re, f (↑x + ↑w.im * Complex.I)) +
+        Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑w.re + ↑y * Complex.I)) -
+      Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑z.re + ↑y * Complex.I) =
+    0
+Complex.integral_boundary_rect_eq_zero_of_continuousOn_of_differentiableOn.{u} {E : Type u} [NormedAddCommGroup E]
+  [NormedSpace ℂ E] (f : ℂ → E) (z w : ℂ) (Hc : ContinuousOn f (uIcc z.re w.re ×ℂ uIcc z.im w.im))
+  (Hd : DifferentiableOn ℂ f (Ioo (min z.re w.re) (max z.re w.re) ×ℂ Ioo (min z.im w.im) (max z.im w.im))) :
+  (((∫ (x : ℝ) in z.re..w.re, f (↑x + ↑z.im * Complex.I)) - ∫ (x : ℝ) in z.re..w.re, f (↑x + ↑w.im * Complex.I)) +
+        Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑w.re + ↑y * Complex.I)) -
+      Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑z.re + ↑y * Complex.I) =
+    0
+Complex.integral_boundary_rect_eq_zero_of_differentiableOn.{u} {E : Type u} [NormedAddCommGroup E] [NormedSpace ℂ E]
+  (f : ℂ → E) (z w : ℂ) (H : DifferentiableOn ℂ f (uIcc z.re w.re ×ℂ uIcc z.im w.im)) :
+  (((∫ (x : ℝ) in z.re..w.re, f (↑x + ↑z.im * Complex.I)) - ∫ (x : ℝ) in z.re..w.re, f (↑x + ↑w.im * Complex.I)) +
+        Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑w.re + ↑y * Complex.I)) -
+      Complex.I • ∫ (y : ℝ) in z.im..w.im, f (↑z.re + ↑y * Complex.I) =
+    0
+circleIntegral.integral_sub_inv_of_mem_ball {c w : ℂ} {R : ℝ} (hw : w ∈ Metric.ball c R) :
+  ∮ (z : ℂ) in C(c, R), (z - w)⁻¹ = 2 * ↑Real.pi * Complex.I
+circleIntegral.integral_sub_inv_smul_sub_smul.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E] (f : ℂ → E)
+  (c w : ℂ) (R : ℝ) : ∮ (z : ℂ) in C(c, R), (z - w)⁻¹ • (z - w) • f z = ∮ (z : ℂ) in C(c, R), f z
+DiffContOnCl.two_pi_i_inv_smul_circleIntegral_sub_inv_smul.{u} {E : Type u} [NormedAddCommGroup E] [NormedSpace ℂ E]
+  [CompleteSpace E] {R : ℝ} {c w : ℂ} {f : ℂ → E} (hf : DiffContOnCl ℂ f (Metric.ball c R)) (hw : w ∈ Metric.ball c R) :
+  (2 * ↑Real.pi * Complex.I)⁻¹ • ∮ (z : ℂ) in C(c, R), (z - w)⁻¹ • f z = f w
+ZSpan.fundamentalDomain.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] : Set E
+ZSpan.mem_fundamentalDomain.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] {m : E} :
+  m ∈ ZSpan.fundamentalDomain b ↔ ∀ (i : ι), (b.repr m) i ∈ Ico 0 1
+ZSpan.fundamentalDomain_isBounded.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Finite ι] [HasSolidNorm K] : Bornology.IsBounded (ZSpan.fundamentalDomain b)
+ZSpan.exist_unique_vadd_mem_fundamentalDomain.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3}
+  [NormedField K] [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K]
+  [IsStrictOrderedRing K] [FloorRing K] [Finite ι] (x : E) : ∃! v, v +ᵥ x ∈ ZSpan.fundamentalDomain b
+ZSpan.isAddFundamentalDomain.{u_1, u_2} {E : Type u_1} {ι : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  (b : Module.Basis ι ℝ E) [Finite ι] [MeasurableSpace E] [OpensMeasurableSpace E] (μ : MeasureTheory.Measure E) :
+  MeasureTheory.IsAddFundamentalDomain (↥(Submodule.span ℤ (range ⇑b))) (ZSpan.fundamentalDomain b) μ
+ZLattice.isAddFundamentalDomain.{u_3, u_4} {ι : Type u_3} {E : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {L : Submodule ℤ E} [DiscreteTopology ↥L] [IsZLattice ℝ L] [Finite ι]
+  (b : Module.Basis ι ℤ ↥L) [MeasurableSpace E] [OpensMeasurableSpace E] (μ : MeasureTheory.Measure E) :
+  MeasureTheory.IsAddFundamentalDomain (↥L) (ZSpan.fundamentalDomain (Module.Basis.ofZLatticeBasis ℝ L b)) μ
+IsZLattice.isCompact_range_of_periodic.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] [TopologicalSpace F] (L : Submodule ℤ E) [DiscreteTopology ↥L] [IsZLattice ℝ L] (f : E → F)
+  (hf : Continuous f) (hf' : ∀ (z w : E), w ∈ L → f (z + w) = f z) : IsCompact (range f)
+Module.Basis.ofZLatticeBasis.{u_1, u_2, u_3} (K : Type u_1) [NormedField K] [LinearOrder K] [IsStrictOrderedRing K]
+  [HasSolidNorm K] [FloorRing K] {E : Type u_2} [NormedAddCommGroup E] [NormedSpace K E] [FiniteDimensional K E]
+  [ProperSpace E] (L : Submodule ℤ E) [DiscreteTopology ↥L] {ι : Type u_3} [hs : IsZLattice K L]
+  (b : Module.Basis ι ℤ ↥L) : Module.Basis ι K E
+Module.Basis.parallelepiped.{u_1, u_3} {ι : Type u_1} {E : Type u_3} [Fintype ι] [NormedAddCommGroup E]
+  [NormedSpace ℝ E] (b : Module.Basis ι ℝ E) : TopologicalSpace.PositiveCompacts E
+AnalyticAt.analyticAt_localInverse.{u_1} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {f : 𝕜 → 𝕜} {x : 𝕜}
+  [CompleteSpace 𝕜] [CharZero 𝕜] (hf : AnalyticAt 𝕜 f x) (hf' : deriv f x ≠ 0) :
+  AnalyticAt 𝕜 (HasStrictDerivAt.localInverse f (deriv f x) x ⋯ hf') (f x)
+HasStrictFDerivAt.localInverse.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F)
+  (f' : E ≃L[𝕜] F) (a : E) [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) : F → E
+HasStrictFDerivAt.eventually_left_inverse.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) :
+  ∀ᶠ (x : E) in 𝓝 a, HasStrictFDerivAt.localInverse f f' a hf (f x) = x
+HasStrictFDerivAt.eventually_right_inverse.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) :
+  ∀ᶠ (y : F) in 𝓝 (f a), f (HasStrictFDerivAt.localInverse f f' a hf y) = y
+MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {s : Set E}
+  {f : E → E} {f' : E → E →L[ℝ] E} [MeasurableSpace E] [BorelSpace E] (μ : MeasureTheory.Measure E) [μ.IsAddHaarMeasure]
+  (hs : MeasurableSet s) (hf' : ∀ x ∈ s, HasFDerivWithinAt f (f' x) s x) (hf : InjOn f s) (g : E → F) :
+  ∫ (x : E) in f '' s, g x ∂μ = ∫ (x : E) in s, |(f' x).det| • g (f x) ∂μ
+'PeriodPair.order_weierstrassP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodPair.derivWeierstrassP_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meromorphicOrderAt_logDeriv_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeromorphicOn.extract_zeros_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeromorphicOn.circleAverage_log_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'circleIntegral.integral_sub_inv_of_mem_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsZLattice.isCompact_range_of_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HasStrictFDerivAt.eventually_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

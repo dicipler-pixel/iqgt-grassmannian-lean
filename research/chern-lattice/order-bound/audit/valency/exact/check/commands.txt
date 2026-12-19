@@ -1,0 +1,5 @@
+cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxtgmnim/m8/.scratch/valency-classification && LEAN_PATH="$PWD:<inherited>" lean -j1 -o RiemannSphere.olean RiemannSphere.lean
+cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxtgmnim/m8/.scratch/valency-classification && LEAN_PATH="$PWD:<inherited>" lean -j1 -o EllipticOpen.olean EllipticOpen.lean
+cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxtgmnim/m8/.scratch/valency-classification && LEAN_PATH="$PWD:<inherited>" lean -j1 -o EllipticFibers.olean EllipticFibers.lean
+cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxtgmnim/m8/.scratch/valency-classification && LEAN_PATH="$PWD:<inherited>" lean -j1 -o WeierstrassExactCount.olean WeierstrassExactCount.lean
+cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxtgmnim/m8/.scratch/valency-classification && LEAN_PATH="$PWD:<inherited>" lean -j1 -o ExactValencyAudit.olean ExactValencyAudit.lean

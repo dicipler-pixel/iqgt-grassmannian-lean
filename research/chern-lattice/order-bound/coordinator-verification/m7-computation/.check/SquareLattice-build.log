@@ -1,0 +1,10 @@
+'ChernLattice.OrderBound.Computation.square_weierstrassP_mul_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_weierstrassP_I_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_weierstrassP_diagonal_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_g₃' depends on axioms: [propext, Classical.choice, Quot.sound]

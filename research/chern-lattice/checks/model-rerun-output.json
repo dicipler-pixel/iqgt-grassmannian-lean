@@ -1,0 +1,48 @@
+{
+  "chart_transition": "H(1/zeta)=H_infinity(zeta), exact",
+  "finite_chart": {
+    "chart": "w=u+iv",
+    "projectors": "orthogonal, idempotent, complementary, rank one",
+    "spectrum": "{-1,+1}; selected cross-gap 2"
+  },
+  "folded_inverse_chart": "eta=zeta*|zeta|^4/(1-(10/3)|zeta|^2+5|zeta|^4), exact",
+  "holomorphic_coordinate_qgt": {
+    "Omega_xy_for_s_pm_1": "Im(Q_xy)=s*A, hence Omega_xy=-2*s*A",
+    "Q_xx": "s**2*(c**2 + d**2)/(u**4 + 2*u**2*v**2 + 2*u**2 + v**4 + 2*v**2 + 1)",
+    "Q_xx_for_s_pm_1": "A; Q_yy=A; Q_xy=I*s*A",
+    "Q_xy": "I*s**3*(c**2 + d**2)/(u**4 + 2*u**2*v**2 + 2*u**2 + v**4 + 2*v**2 + 1)",
+    "Q_yy": "s**2*(c**2 + d**2)/(u**4 + 2*u**2*v**2 + 2*u**2 + v**4 + 2*v**2 + 1)",
+    "det_metric": "A^2",
+    "metric": "A*(dx^2+dy^2), A=(c^2+d^2)/(1+u^2+v^2)^2",
+    "signed_base_curvature_integral_form": "Omega^s=-(s/2)n*area",
+    "zero_derivative": "c=d=0 implies dP_s=0, g=0, det(g)=0"
+  },
+  "ordinary_not_numerical": {
+    "degree": "2, by the two-simple-preimage/pole-count proof in MODEL.md",
+    "note": "No transcendental lattice sum or finite-grid degree claim is made here",
+    "ramification": "{0,1/2,i*beta/2,(1+i*beta)/2}; ordinary proof",
+    "signed_Chern": "C_s=-2*s for dx^dy orientation, by the degree proof"
+  },
+  "pole_chart": {
+    "chart": "zeta=p+iq",
+    "projectors": "orthogonal, idempotent, complementary, rank one",
+    "spectrum": "{-1,+1}; selected cross-gap 2"
+  },
+  "pole_local_coordinate": "zeta=z^2-c2*z^6+O(z^8), so zeta=z^2+O(z^6)",
+  "pole_tangent": "dP_s(0)=0 in the regular zeta=z^2 chart; H(0)=diag(-1,1)",
+  "scaled_fold": {
+    "K": "576/5329",
+    "alpha": "q2*dx+q1*dy",
+    "angular_metric_on_t": "K*(q1^2+q2^2)^2=K*|wp'|^4>0",
+    "radial_alpha": "0",
+    "scale_separation": "a=M+2 gives a^2-M=M^2+3M+4>0 for M>=0"
+  },
+  "sphere_orientation_area": {
+    "degree_of_stereographic_n": "+1",
+    "integral": "4*pi",
+    "n_dot_nu_cross_nv_finite": "4/(u**4 + 2*u**2*v**2 + 2*u**2 + v**4 + 2*v**2 + 1)",
+    "n_dot_nzetap_cross_nzetaq_pole": "4/(p**4 + 2*p**2*q**2 + 2*p**2 + q**4 + 2*q**2 + 1)"
+  },
+  "status": "ALL EXACT SYMBOLIC ASSERTIONS PASSED",
+  "sympy": "1.14.0"
+}

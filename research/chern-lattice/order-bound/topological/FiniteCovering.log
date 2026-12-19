@@ -1,0 +1,25 @@
+order-bound/topological/FiniteCovering.lean:39:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+order-bound/topological/FiniteCovering.lean:43:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+order-bound/topological/FiniteCovering.lean:28:29: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OrderBound.finite_fiber_of_compact_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.isLocallyConstant_natCard_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderBound.natCard_fiber_eq_of_isPreconnected' depends on axioms: [propext, Classical.choice, Quot.sound]

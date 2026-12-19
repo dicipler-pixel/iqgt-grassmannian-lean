@@ -1,0 +1,70 @@
+PASS 01: finite: H is Hermitian
+PASS 02: finite: H^2=I
+PASS 03: finite: tr H=0
+PASS 04: finite: eigenvalues +/-1 and exact gap 2
+PASS 05: finite: P_+ idempotent
+PASS 06: finite: P_- idempotent
+PASS 07: finite: selected bands orthogonal
+PASS 08: finite: band completion
+PASS 09: finite: rank P_+=1
+PASS 10: finite: rank P_-=1
+PASS 11: pole: H is Hermitian
+PASS 12: pole: H^2=I
+PASS 13: pole: tr H=0
+PASS 14: pole: eigenvalues +/-1 and exact gap 2
+PASS 15: pole: P_+ idempotent
+PASS 16: pole: P_- idempotent
+PASS 17: pole: selected bands orthogonal
+PASS 18: pole: band completion
+PASS 19: pole: rank P_+=1
+PASS 20: pole: rank P_-=1
+PASS 21: overlap w=1/p: H chart agreement
+PASS 22: overlap w=1/p: P_+ chart agreement
+PASS 23: overlap w=1/p: P_- chart agreement
+PASS 24: finite +: normalized frame
+PASS 25: finite +: frame eigenvalue +1
+PASS 26: finite -: normalized frame
+PASS 27: finite -: frame eigenvalue -1
+PASS 28: pole +: normalized frame
+PASS 29: pole +: frame eigenvalue +1
+PASS 30: pole -: normalized frame
+PASS 31: pole -: frame eigenvalue -1
+PASS 32: finite: Dirac norm identity, with no unproved normalization
+PASS 33: pole: Dirac norm identity
+PASS 34: h_x covariance
+PASS 35: h_y covariance
+PASS 36: h_z covariance
+PASS 37: norm covariance
+PASS 38: QGT finite, s=+1: Q matrix
+PASS 39: QGT finite, s=+1: det g
+PASS 40: QGT finite, s=+1: signed curvature
+PASS 41: QGT finite, s=+1: |Omega|=2 sqrt(det g)
+PASS 42: QGT pole, s=+1: Q matrix
+PASS 43: QGT pole, s=+1: det g
+PASS 44: QGT pole, s=+1: signed curvature
+PASS 45: QGT pole, s=+1: |Omega|=2 sqrt(det g)
+PASS 46: QGT finite, s=-1: Q matrix
+PASS 47: QGT finite, s=-1: det g
+PASS 48: QGT finite, s=-1: signed curvature
+PASS 49: QGT finite, s=-1: |Omega|=2 sqrt(det g)
+PASS 50: QGT pole, s=-1: Q matrix
+PASS 51: QGT pole, s=-1: det g
+PASS 52: QGT pole, s=-1: signed curvature
+PASS 53: QGT pole, s=-1: |Omega|=2 sqrt(det g)
+PASS 54: holomorphic QGT pullback, s=+1
+PASS 55: zero derivative implies actual zero QGT, s=+1
+PASS 56: holomorphic QGT pullback, s=-1
+PASS 57: zero derivative implies actual zero QGT, s=-1
+PASS 58: round sphere chart area integral = 4*pi
+PASS 59: normalized finite-chart frame has direction-dependent pole limits
+PASS 60: real path: projector extends to south line
+PASS 61: imaginary path: same limiting projector
+PASS 62: fold: eta=1/gamma(1/p) is the claimed smooth pole chart
+PASS 63: fold: radial derivative vanishes at |w|=1
+PASS 64: fold: f(1)=8/3
+PASS 65: fold: nonzero angular metric eigenvalue per |wp'|^2
+PASS 66: lemniscatic folded witness: H matrix
+PASS 67: lemniscatic ODE: |wp'|^2 at wp=1
+PASS 68: lemniscatic folded witness: nonzero g_yy
+PASS 69: lemniscatic folded witness: direct radial derivative gives g_xx=0
+SUMMARY: 69 exact symbolic assertions passed; no finite-grid evidence used

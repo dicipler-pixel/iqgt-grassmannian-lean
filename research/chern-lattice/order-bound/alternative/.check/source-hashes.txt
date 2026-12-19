@@ -1,0 +1,3 @@
+7c2d53081df8886116d249e3f76bae8e7e6dcafde06554e9f568dc3006c9c25e  AlgebraicValency.lean
+663babec12076a2b7ccf9b3df0143c85842830ddd400edd4086684282cf91a34  verify.sh
+9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff  /opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean

@@ -1,0 +1,2 @@
+source	tool	exit
+AlgebraicValency.lean	/opt/lean/bin/lean -j1 AlgebraicValency.lean	0

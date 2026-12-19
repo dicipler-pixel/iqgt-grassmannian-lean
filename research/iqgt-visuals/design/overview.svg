@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2000" viewBox="0 0 2400 2000" role="img" aria-labelledby="atlas-title atlas-desc">
+<title id="atlas-title">IQGT renewal: a visual atlas of carriers, identities and information boundaries</title>
+<desc id="atlas-desc">Eight linked mathematical panels. Separate carrier, exact residual, spectral reweighting, moving layers, smooth sphere and singular wall contrast, higher-order information, historical method, and open work. All evidence statuses are written. The lattice is pending review, not proved.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52616A"/></marker>
+<marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#245B83"/></marker>
+<marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#963B46"/></marker>
+<marker id="arrowOchre" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9A5B00"/></marker>
+</defs>
+<rect x="0.00" y="0.00" width="2400.00" height="2000.00" rx="0" fill="#F7F5F0" stroke="none" stroke-width="1"/>
+<rect x="64.00" y="34.00" width="8.00" height="128.00" rx="4" fill="#245B83" stroke="none" stroke-width="1"/>
+<text x="92.00" y="52.00" fill="#245B83" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">IQGT RENEWAL / CHECKED-MANUSCRIPT VISUAL SYNTHESIS</text>
+<text x="90.00" y="108.00" fill="#17242D" font-size="50" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Carriers, identities &amp; information boundaries</text>
+<text x="92.00" y="146.00" fill="#52616A" font-size="23" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Eight panels · exact conventions · ordinary proofs and counterexamples kept distinct · no physical-identification claim</text>
+<rect x="1510.00" y="42.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="1524.00" y="63.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="1785.00" y="42.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="1799.00" y="63.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<rect x="2060.00" y="42.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="2074.00" y="63.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<rect x="1510.00" y="85.00" width="93.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#963B46" stroke-width="1.2"/>
+<text x="1524.00" y="106.00" fill="#963B46" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○  OPEN</text>
+<rect x="1785.00" y="85.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#9A5B00" stroke-width="1.2"/>
+<text x="1799.00" y="106.00" fill="#9A5B00" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">◇  CONDITIONAL</text>
+<rect x="2060.00" y="85.00" width="121.00" height="30.00" rx="15" fill="#FFFFFF" stroke="#9A5B00" stroke-width="1.2"/>
+<text x="2074.00" y="106.00" fill="#9A5B00" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">⋯  PENDING</text>
+<text x="1510.00" y="146.00" fill="#52616A" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">● proved here = no worldwide priority claim</text>
+<text x="1510.00" y="171.00" fill="#52616A" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Formal badge, where present: abstract Lean subset only</text>
+<line x1="64.00" y1="188.00" x2="2336.00" y2="188.00" stroke="#C7D0D3" stroke-width="1.5"/>
+<g id="p01-carriers" role="group" aria-labelledby="p01-carriers-title p01-carriers-desc">
+<title id="p01-carriers-title">Panel 1: Separate the carrier from the chart</title>
+<desc id="p01-carriers-desc">Parameters feed a Hamiltonian and selected orthogonal projector. Charts and evolution remain separate. Q equals g minus i Omega over two on real tangents.</desc>
+<rect x="64.00" y="212.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="82.00" y="229.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="106.00" y="259.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">01</text>
+<text x="146.00" y="258.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Separate the carrier from the chart</text>
+<rect x="146.00" y="274.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="160.00" y="295.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<rect x="92.00" y="342.00" width="126.00" height="64.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.4"/>
+<text x="155.00" y="374.00" fill="#245B83" font-size="28" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">x</text>
+<text x="155.00" y="396.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">base parameters</text>
+<rect x="262.00" y="342.00" width="150.00" height="64.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.4"/>
+<text x="337.00" y="374.00" fill="#245B83" font-size="25" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">H(x)</text>
+<text x="337.00" y="396.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">Hamiltonian</text>
+<rect x="462.00" y="342.00" width="142.00" height="64.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.4"/>
+<text x="533.00" y="374.00" fill="#245B83" font-size="25" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">Π(x)</text>
+<text x="533.00" y="396.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">spectral selection</text>
+<line x1="218.00" y1="374.00" x2="254.00" y2="374.00" stroke="#245B83" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+<line x1="412.00" y1="374.00" x2="454.00" y2="374.00" stroke="#245B83" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+<text x="94.00" y="437.00" fill="#52616A" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">DO NOT IDENTIFY THESE SLOTS</text>
+<rect x="92.00" y="451.00" width="244.00" height="43.00" rx="10" fill="#E3F1EF" stroke="#007377" stroke-width="1.4"/>
+<text x="214.00" y="480.50" fill="#007377" font-size="18" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">coordinates / frame</text>
+<rect x="352.00" y="451.00" width="252.00" height="43.00" rx="10" fill="#F6EEDF" stroke="#9A5B00" stroke-width="1.4"/>
+<text x="478.00" y="480.50" fill="#9A5B00" font-size="18" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">physical evolution</text>
+<text x="634.00" y="347.00" fill="#245B83" font-size="25" font-weight="500" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">QΠ(A,B) = Tr(Π A†B)</text>
+<text x="634.00" y="381.00" fill="#245B83" font-size="23" font-weight="500" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">= ⟨RAΠ, RBΠ⟩HS,  R=I−Π</text>
+<text x="634.00" y="426.00" fill="#76508E" font-size="30" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Q = g − iΩ/2</text>
+<text x="634.00" y="461.00" fill="#17242D" font-size="23" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">JΠV = i[Π,V]</text>
+<text x="634.00" y="492.00" fill="#17242D" font-size="23" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Ω(V,W) = i Tr(Π[V,W])</text>
+<text x="634.00" y="522.00" fill="#52616A" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Real tangents: V=V†, W=W†</text>
+<rect x="92.00" y="530.00" width="1068.00" height="56.00" rx="9" fill="#E7F0F6" stroke="none" stroke-width="1"/>
+<text x="112.00" y="565.00" fill="#245B83" font-size="21" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Carrier  ≠  coordinate chart / frame  ≠  physical clock or occupation law</text>
+</g>
+<g id="p02-residual" role="group" aria-labelledby="p02-residual-title p02-residual-desc">
+<title id="p02-residual-title">Panel 2: Saturation has an exact oriented residual</title>
+<desc id="p02-residual-desc">The residual measures failure of the self-adjoint partner form. The abstract real inner product identity is Lean checked; the matrix bridge is not. V zero is a separate case.</desc>
+<rect x="1212.00" y="212.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="1230.00" y="229.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="1254.00" y="259.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">02</text>
+<text x="1294.00" y="258.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Saturation has an exact oriented residual</text>
+<rect x="1294.00" y="274.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="1308.00" y="295.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="1460.20" y="274.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="1474.20" y="295.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<line x1="1298.00" y1="486.00" x2="1594.00" y2="486.00" stroke="#245B83" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<line x1="1298.00" y1="486.00" x2="1298.00" y2="336.00" stroke="#76508E" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<line x1="1298.00" y1="486.00" x2="1534.00" y2="374.00" stroke="#17242D" stroke-width="2.7" marker-end="url(#arrow)"/>
+<line x1="1480.00" y1="486.00" x2="1534.00" y2="374.00" stroke="#9A5B00" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1603.00" y="493.00" fill="#245B83" font-size="24" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">V</text>
+<text x="1276.00" y="324.00" fill="#76508E" font-size="22" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">X=JΠV</text>
+<text x="1540.00" y="366.00" fill="#17242D" font-size="24" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">W</text>
+<text x="1495.00" y="434.00" fill="#9A5B00" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">residual</text>
+<text x="1242.00" y="524.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">schematic decomposition; equations at right are exact</text>
+<rect x="1240.00" y="543.00" width="398.00" height="40.00" rx="8" fill="#E8F0EB" stroke="#2E6B57" stroke-width="1.1"/>
+<text x="1256.00" y="569.00" fill="#2E6B57" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">ABSTRACT LEAN SUBSET ONLY</text>
+<text x="1666.00" y="344.00" fill="#52616A" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">X=JΠV,  r=g(V,V),  y=g(V,W),  x=g(X,W)=Ω/2</text>
+<text x="1666.00" y="384.00" fill="#007377" font-size="26" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Z₀ = rW − yV − xX</text>
+<text x="1666.00" y="419.00" fill="#007377" font-size="24" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">‖Z₀‖² = r(r‖W‖² − y² − x²)</text>
+<text x="1666.00" y="463.00" fill="#17242D" font-size="24" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">D − Ω²/4 = r‖W−aV−bX‖² ≥ 0</text>
+<text x="1666.00" y="493.00" fill="#76508E" font-size="19" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">D=r‖W‖²−y²;  a=y/r,  b=Ω/(2r)  (orientation)</text>
+<rect x="1666.00" y="512.00" width="642.00" height="72.00" rx="10" fill="#F8EAE2" stroke="#A24A18" stroke-width="1.2"/>
+<text x="1680.00" y="537.00" fill="#A24A18" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">ZERO CASE</text>
+<text x="1680.00" y="561.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">V=0, W≠0: inequality is 0=0;</text>
+<text x="1680.00" y="583.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">partner representation is not necessary.</text>
+</g>
+<g id="p03-momentum" role="group" aria-labelledby="p03-momentum-title p03-momentum-desc">
+<title id="p03-momentum-title">Panel 3: Reweight one spectrum; never invoke a clock</title>
+<desc id="p03-momentum-desc">The exact checked fixture has dipole weights w=(1,1), gaps=(1,2), and oscillator strengths f=2 Delta w=(2,4). Energy scaling preserves QGT but changes gaps. A qutrit pair shares all scalar moments but differs in curvature.</desc>
+<rect x="64.00" y="633.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="82.00" y="650.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="106.00" y="680.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">03</text>
+<text x="146.00" y="679.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Reweight one spectrum; never invoke a clock</text>
+<rect x="146.00" y="695.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="160.00" y="716.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="312.20" y="695.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="326.20" y="716.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<rect x="506.30" y="695.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#9A5B00" stroke-width="1.2"/>
+<text x="520.30" y="716.00" fill="#9A5B00" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">◇  CONDITIONAL</text>
+<rect x="672.50" y="695.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="686.50" y="716.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<text x="94.00" y="746.00" fill="#9A5B00" font-size="15" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">EXACT CHECKED FIXTURE · NOT DATA</text>
+<text x="94.00" y="769.00" fill="#52616A" font-size="15" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">w=(1,1), Δ=(1,2), f=2Δw; S=2+2^(k+2)</text>
+<line x1="122.00" y1="897.00" x2="572.00" y2="897.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="110.00" y="903.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">1.0</text>
+<line x1="122.00" y1="842.00" x2="572.00" y2="842.00" stroke="#C7D0D3" stroke-width="1" stroke-dasharray="5 6"/>
+<text x="110.00" y="848.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">1.5</text>
+<line x1="122.00" y1="787.00" x2="572.00" y2="787.00" stroke="#C7D0D3" stroke-width="1" stroke-dasharray="5 6"/>
+<text x="110.00" y="793.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">2.0</text>
+<line x1="122.00" y1="897.00" x2="584.00" y2="897.00" stroke="#52616A" stroke-width="1.3"/>
+<line x1="122.00" y1="783.00" x2="122.00" y2="897.00" stroke="#52616A" stroke-width="1.3"/>
+<polyline points="122.00,890.53 123.13,890.42 124.25,890.32 125.38,890.21 126.50,890.09 127.62,889.98 128.75,889.87 129.88,889.75 131.00,889.63 132.12,889.51 133.25,889.39 134.38,889.27 135.50,889.14 136.62,889.01 137.75,888.88 138.88,888.75 140.00,888.62 141.12,888.48 142.25,888.35 143.37,888.21 144.50,888.07 145.63,887.92 146.75,887.78 147.88,887.63 149.00,887.48 150.12,887.33 151.25,887.18 152.38,887.02 153.50,886.86 154.62,886.70 155.75,886.54 156.88,886.37 158.00,886.20 159.12,886.03 160.25,885.86 161.38,885.69 162.50,885.51 163.62,885.33 164.75,885.15 165.88,884.96 167.00,884.78 168.12,884.59 169.25,884.40 170.38,884.20 171.50,884.00 172.62,883.80 173.75,883.60 174.88,883.40 176.00,883.19 177.12,882.98 178.25,882.76 179.38,882.55 180.50,882.33 181.62,882.11 182.75,881.88 183.88,881.66 185.00,881.43 186.12,881.19 187.25,880.96 188.38,880.72 189.50,880.48 190.62,880.23 191.75,879.98 192.88,879.73 194.00,879.48 195.12,879.22 196.25,878.96 197.38,878.70 198.50,878.43 199.62,878.16 200.75,877.89 201.88,877.62 203.00,877.34 204.12,877.06 205.25,876.77 206.38,876.49 207.50,876.19 208.62,875.90 209.75,875.60 210.88,875.30 212.00,875.00 213.12,874.69 214.25,874.38 215.38,874.07 216.50,873.75 217.62,873.44 218.75,873.11 219.88,872.79 221.00,872.46 222.12,872.13 223.25,871.79 224.38,871.45 225.50,871.11 226.62,870.77 227.75,870.42 228.88,870.07 230.00,869.71 231.12,869.36 232.25,869.00 233.38,868.63 234.50,868.27 235.62,867.90 236.75,867.53 237.88,867.15 239.00,866.77 240.12,866.39 241.25,866.01 242.38,865.62 243.50,865.23 244.62,864.84 245.75,864.44 246.88,864.04 248.00,863.64 249.12,863.24 250.25,862.83 251.38,862.42 252.50,862.01 253.62,861.59 254.75,861.18 255.88,860.76 257.00,860.33 258.12,859.91 259.25,859.48 260.38,859.05 261.50,858.62 262.62,858.19 263.75,857.75 264.88,857.31 266.00,856.87 267.12,856.43 268.25,855.98 269.38,855.54 270.50,855.09 271.62,854.64 272.75,854.18 273.88,853.73 275.00,853.27 276.12,852.82 277.25,852.36 278.38,851.90 279.50,851.44 280.62,850.97 281.75,850.51 282.88,850.04 284.00,849.58 285.12,849.11 286.25,848.64 287.38,848.17 288.50,847.70 289.62,847.23 290.75,846.75 291.88,846.28 293.00,845.81 294.12,845.33 295.25,844.86 296.38,844.38 297.50,843.91 298.62,843.43 299.75,842.95 300.88,842.48 302.00,842.00 303.12,841.52 304.25,841.05 305.38,840.57 306.50,840.09 307.62,839.62 308.75,839.14 309.88,838.67 311.00,838.19 312.12,837.72 313.25,837.25 314.38,836.77 315.50,836.30 316.62,835.83 317.75,835.36 318.88,834.89 320.00,834.42 321.12,833.96 322.25,833.49 323.38,833.03 324.50,832.56 325.62,832.10 326.75,831.64 327.88,831.18 329.00,830.73 330.12,830.27 331.25,829.82 332.38,829.36 333.50,828.91 334.62,828.46 335.75,828.02 336.88,827.57 338.00,827.13 339.12,826.69 340.25,826.25 341.38,825.81 342.50,825.38 343.62,824.95 344.75,824.52 345.88,824.09 347.00,823.67 348.12,823.24 349.25,822.82 350.38,822.41 351.50,821.99 352.62,821.58 353.75,821.17 354.88,820.76 356.00,820.36 357.12,819.96 358.25,819.56 359.38,819.16 360.50,818.77 361.62,818.38 362.75,817.99 363.88,817.61 365.00,817.23 366.12,816.85 367.25,816.47 368.38,816.10 369.50,815.73 370.62,815.37 371.75,815.00 372.88,814.64 374.00,814.29 375.12,813.93 376.25,813.58 377.38,813.23 378.50,812.89 379.62,812.55 380.75,812.21 381.88,811.87 383.00,811.54 384.12,811.21 385.25,810.89 386.38,810.56 387.50,810.25 388.62,809.93 389.75,809.62 390.88,809.31 392.00,809.00 393.12,808.70 394.25,808.40 395.38,808.10 396.50,807.81 397.62,807.51 398.75,807.23 399.88,806.94 401.00,806.66 402.12,806.38 403.25,806.11 404.38,805.84 405.50,805.57 406.62,805.30 407.75,805.04 408.88,804.78 410.00,804.52 411.12,804.27 412.25,804.02 413.38,803.77 414.50,803.52 415.62,803.28 416.75,803.04 417.88,802.81 419.00,802.57 420.12,802.34 421.25,802.12 422.38,801.89 423.50,801.67 424.62,801.45 425.75,801.24 426.88,801.02 428.00,800.81 429.12,800.60 430.25,800.40 431.38,800.20 432.50,800.00 433.62,799.80 434.75,799.60 435.88,799.41 437.00,799.22 438.12,799.04 439.25,798.85 440.38,798.67 441.50,798.49 442.62,798.31 443.75,798.14 444.88,797.97 446.00,797.80 447.12,797.63 448.25,797.46 449.38,797.30 450.50,797.14 451.62,796.98 452.75,796.82 453.88,796.67 455.00,796.52 456.12,796.37 457.25,796.22 458.38,796.08 459.50,795.93 460.62,795.79 461.75,795.65 462.88,795.52 464.00,795.38 465.12,795.25 466.25,795.12 467.38,794.99 468.50,794.86 469.62,794.73 470.75,794.61 471.88,794.49 473.00,794.37 474.12,794.25 475.25,794.13 476.38,794.02 477.50,793.91 478.62,793.79 479.75,793.68 480.88,793.58 482.00,793.47 483.12,793.37 484.25,793.26 485.37,793.16 486.50,793.06 487.62,792.96 488.75,792.87 489.88,792.77 491.00,792.68 492.12,792.58 493.25,792.49 494.38,792.40 495.50,792.31 496.62,792.23 497.75,792.14 498.88,792.06 500.00,791.97 501.13,791.89 502.25,791.81 503.38,791.73 504.50,791.66 505.62,791.58 506.75,791.50 507.87,791.43 509.00,791.36 510.12,791.28 511.25,791.21 512.38,791.14 513.50,791.08 514.62,791.01 515.75,790.94 516.88,790.88 518.00,790.81 519.12,790.75 520.25,790.69 521.38,790.63 522.50,790.56 523.62,790.51 524.75,790.45 525.88,790.39 527.00,790.33 528.12,790.28 529.25,790.22 530.38,790.17 531.50,790.12 532.62,790.06 533.75,790.01 534.88,789.96 536.00,789.91 537.12,789.86 538.25,789.82 539.38,789.77 540.50,789.72 541.62,789.68 542.75,789.63 543.88,789.59 545.00,789.54 546.12,789.50 547.25,789.46 548.38,789.42 549.50,789.38 550.62,789.34 551.75,789.30 552.88,789.26 554.00,789.22 555.12,789.18 556.25,789.15 557.38,789.11 558.50,789.08 559.62,789.04 560.75,789.01 561.88,788.97 563.00,788.94 564.12,788.91 565.25,788.87 566.38,788.84 567.50,788.81 568.62,788.78 569.75,788.75 570.88,788.72 572.00,788.69" fill="none" stroke="#9A5B00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="122.00" cy="890.53" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="167.00" cy="884.78" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="212.00" cy="875.00" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="257.00" cy="860.33" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="302.00" cy="842.00" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="347.00" cy="823.67" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="392.00" cy="809.00" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="437.00" cy="799.22" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="482.00" cy="793.47" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="527.00" cy="790.33" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="572.00" cy="788.69" r="4.40" fill="#9A5B00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="122.00" y="920.00" fill="#52616A" font-size="15" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">-5</text>
+<text x="347.00" y="920.00" fill="#52616A" font-size="15" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">0</text>
+<text x="572.00" y="920.00" fill="#52616A" font-size="15" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">5</text>
+<text x="347.00" y="945.00" fill="#52616A" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">real weight index k (not time)</text>
+<text x="572.00" y="778.00" fill="#9A5B00" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="end">ρk</text>
+<text x="94.00" y="970.00" fill="#17242D" font-size="19" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Conditional rung: gDD=M(−2)=S(−3)/2=β₀</text>
+<text x="94.00" y="996.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">declared response + fixed polarization only</text>
+<text x="604.00" y="765.00" fill="#9A5B00" font-size="24" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">ρk = S(k+1)/S(k) = Eνk[Δ]</text>
+<text x="604.00" y="802.00" fill="#17242D" font-size="23" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">ρk+1 − ρk = Varνk(Δ)/ρk ≥ 0</text>
+<text x="604.00" y="832.00" fill="#52616A" font-size="19" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">k→−∞: Δmin     k→+∞: Δmax</text>
+<rect x="604.00" y="849.00" width="556.00" height="76.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.2"/>
+<text x="618.00" y="874.00" fill="#245B83" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">SAME QGT ≠ SAME GAP</text>
+<text x="618.00" y="898.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">c&gt;0; Hc=c(qσx+σz)/2: Π,Q fixed;</text>
+<text x="618.00" y="920.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Δ=c√(q²+1); fixed amplitudes: M(p)↦c^pM(p).</text>
+<rect x="604.00" y="931.00" width="556.00" height="75.00" rx="10" fill="#F8EAE2" stroke="#A24A18" stroke-width="1.2"/>
+<text x="618.00" y="956.00" fill="#A24A18" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">ALL SCALAR RUNGS CAN BE BLIND</text>
+<text x="618.00" y="980.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">qutrits: S_A(k)=S_B(k) for every real k;</text>
+<text x="618.00" y="1002.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Ωxy^A=−4,  Ωxy^B=0.</text>
+</g>
+<g id="p04-layers" role="group" aria-labelledby="p04-layers-title p04-layers-desc">
+<title id="p04-layers-title">Panel 4: Moving layers: metric cost, curvature cancellation</title>
+<desc id="p04-layers-desc">Actual own-layer jets split into external and internal parts. Internal metric costs subtract and signed internal curvature cancels in total.</desc>
+<rect x="1212.00" y="633.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="1230.00" y="650.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="1254.00" y="680.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">04</text>
+<text x="1294.00" y="679.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Moving layers: metric cost, curvature cancellation</text>
+<rect x="1294.00" y="695.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="1308.00" y="716.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="1460.20" y="695.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="1474.20" y="716.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<rect x="1635.70" y="695.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="1649.70" y="716.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<rect x="1246.00" y="762.00" width="142.00" height="59.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.4"/>
+<text x="1317.00" y="794.00" fill="#245B83" font-size="24" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">Pα</text>
+<text x="1317.00" y="816.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">actual layer</text>
+<rect x="1550.00" y="762.00" width="142.00" height="59.00" rx="10" fill="#E3F1EF" stroke="#007377" stroke-width="1.4"/>
+<text x="1621.00" y="794.00" fill="#007377" font-size="24" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">R</text>
+<text x="1621.00" y="816.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">total complement</text>
+<rect x="1246.00" y="879.00" width="142.00" height="59.00" rx="10" fill="#EFE9F3" stroke="#76508E" stroke-width="1.4"/>
+<text x="1317.00" y="911.00" fill="#76508E" font-size="24" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">Pβ</text>
+<text x="1317.00" y="933.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">sibling layer</text>
+<line x1="1392.00" y1="790.00" x2="1540.00" y2="790.00" stroke="#007377" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<text x="1436.00" y="777.00" fill="#007377" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">external Eα</text>
+<path d="M 1292.00 825.00 C 1252.00 848.00, 1252.00 864.00, 1292.00 875.00" fill="none" stroke="#76508E" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<path d="M 1342.00 875.00 C 1392.00 858.00, 1392.00 840.00, 1342.00 825.00" fill="none" stroke="#76508E" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<text x="1399.00" y="862.00" fill="#76508E" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">internal Iα</text>
+<text x="1462.00" y="894.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">ΣEα=V</text>
+<text x="1462.00" y="922.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">ΣIα=0</text>
+<text x="1246.00" y="972.00" fill="#52616A" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">external ≠ actual own-layer derivative</text>
+<text x="1246.00" y="996.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">induced Parseval rows are a separate identity</text>
+<text x="1732.00" y="769.00" fill="#007377" font-size="28" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">QΠ = Σα Qown,α − 𝓘</text>
+<text x="1732.00" y="807.00" fill="#17242D" font-size="22" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">𝓘=Σα&lt;β 2 Re Tr(Aαβ†Bαβ)</text>
+<text x="1732.00" y="840.00" fill="#76508E" font-size="20" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Im 𝓘=0 — internal curvatures cancel IN TOTAL</text>
+<text x="1732.00" y="875.00" fill="#17242D" font-size="22" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">gΠ=Σg_own−𝓘     ΩΠ=ΣΩ_own</text>
+<rect x="1732.00" y="901.00" width="576.00" height="38.00" rx="8" fill="#F8EAE2" stroke="#A24A18" stroke-width="1.1"/>
+<text x="1746.00" y="926.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">PURE INTERNAL</text>
+<text x="1950.00" y="926.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">0 = BΠ &lt; Bown = 1</text>
+<rect x="1732.00" y="954.00" width="576.00" height="38.00" rx="8" fill="#F8EAE2" stroke="#A24A18" stroke-width="1.1"/>
+<text x="1746.00" y="979.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">CROSSING PATHS</text>
+<text x="1950.00" y="979.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">0 = Bown &lt; BΠ = 4</text>
+</g>
+<g id="p05-topology" role="group" aria-labelledby="p05-topology-title p05-topology-desc">
+<title id="p05-topology-title">Panel 5: A Gram-null circle is not a continuation wall</title>
+<desc id="p05-topology-desc">Two different models. The radial sphere has an interior metric-null circle, fixed gap and nonzero charge. The translated monopole has genuine gap closing walls and charge exchange.</desc>
+<rect x="64.00" y="1054.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="82.00" y="1071.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="106.00" y="1101.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">05</text>
+<text x="146.00" y="1100.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">A Gram-null circle is not a continuation wall</text>
+<rect x="146.00" y="1116.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="160.00" y="1137.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="312.20" y="1116.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="326.20" y="1137.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<rect x="506.30" y="1116.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="520.30" y="1137.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<text x="92.00" y="1171.00" fill="#007377" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">SMOOTH RADIAL S² CONSTRUCTION</text>
+<text x="684.00" y="1171.00" fill="#963B46" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">DIFFERENT MODEL · GENUINE WALL</text>
+<line x1="654.00" y1="1160.00" x2="654.00" y2="1428.00" stroke="#C7D0D3" stroke-width="1.3"/>
+<line x1="126.00" y1="1305.00" x2="574.00" y2="1305.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="116.00" y="1310.00" fill="#52616A" font-size="14" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">0</text>
+<line x1="126.00" y1="1259.80" x2="574.00" y2="1259.80" stroke="#C7D0D3" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="116.00" y="1264.80" fill="#52616A" font-size="14" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">5</text>
+<line x1="126.00" y1="1214.60" x2="574.00" y2="1214.60" stroke="#C7D0D3" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="116.00" y="1219.60" fill="#52616A" font-size="14" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end">10</text>
+<polyline points="126.00,1259.80 131.60,1259.84 137.20,1259.94 142.80,1260.12 148.40,1260.38 154.00,1260.70 159.60,1261.09 165.20,1261.55 170.80,1262.08 176.40,1262.68 182.00,1263.34 187.60,1264.07 193.20,1264.86 198.80,1265.70 204.40,1266.61 210.00,1267.57 215.60,1268.58 221.20,1269.65 226.80,1270.76 232.40,1271.91 238.00,1273.11 243.60,1274.34 249.20,1275.61 254.80,1276.90 260.40,1278.23 266.00,1279.57 271.60,1280.94 277.20,1282.32 282.80,1283.70 288.40,1285.10 294.00,1286.49 299.60,1287.87 305.20,1289.24 310.80,1290.60 316.40,1291.94 322.00,1293.24 327.60,1294.52 333.20,1295.75 338.80,1296.94 344.40,1298.07 350.00,1299.14 355.60,1300.15 361.20,1301.08 366.80,1301.94 372.40,1302.70 378.00,1303.37 383.60,1303.93 389.20,1304.39 394.80,1304.72 400.40,1304.93 406.00,1305.00 411.60,1304.93 417.20,1304.70 422.80,1304.31 428.40,1303.75 434.00,1303.01 439.60,1302.07 445.20,1300.94 450.80,1299.60 456.40,1298.04 462.00,1296.25 467.60,1294.22 473.20,1291.94 478.80,1289.39 484.40,1286.58 490.00,1283.48 495.60,1280.09 501.20,1276.39 506.80,1272.37 512.40,1268.03 518.00,1263.34 523.60,1258.30 529.20,1252.90 534.80,1247.12 540.40,1240.95 546.00,1234.37 551.60,1227.38 557.20,1219.96 562.80,1212.10 568.40,1203.79 574.00,1195.00" fill="none" stroke="#007377" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="406.00" y1="1193.00" x2="406.00" y2="1305.00" stroke="#9A5B00" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="406.00" cy="1305.00" r="6.00" fill="#F7F5F0" stroke="#9A5B00" stroke-width="3"/>
+<text x="414.00" y="1212.00" fill="#9A5B00" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">r=1: f′=0</text>
+<line x1="126.00" y1="1305.00" x2="582.00" y2="1305.00" stroke="#52616A" stroke-width="1.2"/>
+<line x1="126.00" y1="1195.00" x2="126.00" y2="1305.00" stroke="#52616A" stroke-width="1.2"/>
+<text x="574.00" y="1327.00" fill="#52616A" font-size="18" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="end">r</text>
+<text x="574.00" y="1188.00" fill="#007377" font-size="17" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="end">f′(r)</text>
+<text x="94.00" y="1337.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">f=r^5−10r^3/3+5r;  f′=5(r²−1)²</text>
+<text x="94.00" y="1366.00" fill="#007377" font-size="22" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">at r=1:  g=diag(0, 576/5329)</text>
+<text x="94.00" y="1394.00" fill="#76508E" font-size="21" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Ωrφ^s=0  ·  gap=2  ·  Cs=−s≠0 (s=±1)</text>
+<text x="94.00" y="1419.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">smooth S² bundle; a full interior circle; not a lattice</text>
+<text x="706.00" y="1200.00" fill="#17242D" font-size="21" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Hμ(q)=(q−μez)·σ</text>
+<line x1="721.00" y1="1272.00" x2="1124.00" y2="1272.00" stroke="#52616A" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="851.00" y1="1245.00" x2="851.00" y2="1309.00" stroke="#963B46" stroke-width="4"/>
+<circle cx="851.00" cy="1272.00" r="8.00" fill="#963B46" stroke="#FFFFFF" stroke-width="2"/>
+<text x="851.00" y="1332.00" fill="#963B46" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">μ=-1</text>
+<line x1="1001.00" y1="1245.00" x2="1001.00" y2="1309.00" stroke="#963B46" stroke-width="4"/>
+<circle cx="1001.00" cy="1272.00" r="8.00" fill="#963B46" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1001.00" y="1332.00" fill="#963B46" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">μ=1</text>
+<text x="746.00" y="1263.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">(0,0)</text>
+<text x="879.00" y="1263.00" fill="#76508E" font-size="20" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">(−1,+1)</text>
+<text x="1035.00" y="1263.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">(0,0)</text>
+<text x="911.00" y="1361.00" fill="#52616A" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">(C+,C−) by regular chamber</text>
+<rect x="706.00" y="1368.00" width="444.00" height="78.00" rx="10" fill="#F6E8EA" stroke="#963B46" stroke-width="1.2"/>
+<text x="720.00" y="1393.00" fill="#963B46" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">GAP CLOSES AT μ=±1</text>
+<text x="720.00" y="1417.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">no QGT assigned on singular wall;</text>
+<text x="720.00" y="1439.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">direct-sum charge stays zero.</text>
+</g>
+<g id="p06-higher-information" role="group" aria-labelledby="p06-higher-information-title p06-higher-information-desc">
+<title id="p06-higher-information-title">Panel 6: Third order needs a connection; trace loses frames</title>
+<desc id="p06-higher-information-desc">General base coordinates add a Hessian term. A declared base connection repairs covariance. Stiefel examples show identical scalar QGT hiding different matrix and frame data.</desc>
+<rect x="1212.00" y="1054.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="1230.00" y="1071.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="1254.00" y="1101.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">06</text>
+<text x="1294.00" y="1100.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Third order needs a connection; trace loses frames</text>
+<rect x="1294.00" y="1116.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="1308.00" y="1137.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<rect x="1469.50" y="1116.00" width="158.20" height="30.00" rx="15" fill="#FFFFFF" stroke="#2E6B57" stroke-width="1.2"/>
+<text x="1483.50" y="1137.00" fill="#2E6B57" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">●  PROVED HERE</text>
+<rect x="1635.70" y="1116.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="1649.70" y="1137.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<rect x="1829.80" y="1116.00" width="93.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#963B46" stroke-width="1.2"/>
+<text x="1843.80" y="1137.00" fill="#963B46" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○  OPEN</text>
+<text x="1240.00" y="1171.00" fill="#9A5B00" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">RAW ARRAY UNDER A GENERAL CHART</text>
+<text x="1240.00" y="1202.00" fill="#17242D" font-size="21" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Q(y)a;bc = J^αa J^βb J^γc Q(x)α;βγ + J^αa H^δbc Q(x)αδ</text>
+<text x="1240.00" y="1230.00" fill="#A24A18" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">the Hessian term blocks unrestricted (0,3) covariance</text>
+<rect x="1240.00" y="1247.00" width="513.00" height="111.00" rx="10" fill="#E3F1EF" stroke="#007377" stroke-width="1.2"/>
+<text x="1256.00" y="1273.00" fill="#007377" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">AFFINE CHART — or declare base Γ</text>
+<text x="1256.00" y="1305.00" fill="#17242D" font-size="20" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Q^∇α;βγ = Tr[P Dα(Dβγ−Γ^δβγDδ)]</text>
+<text x="1256.00" y="1337.00" fill="#007377" font-size="19" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">Levi–Civita: Re Q^LC=0; Q^LC=−iE/2</text>
+<text x="1792.00" y="1261.00" fill="#76508E" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">MATRIX / FRAME INFORMATION</text>
+<rect x="1792.00" y="1273.00" width="178.00" height="47.00" rx="10" fill="#EFE9F3" stroke="#76508E" stroke-width="1.4"/>
+<text x="1881.00" y="1304.50" fill="#76508E" font-size="21" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">𝓠, F, G, A</text>
+<line x1="1978.00" y1="1296.00" x2="2038.00" y2="1296.00" stroke="#76508E" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<text x="1993.00" y="1282.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">trace</text>
+<rect x="2048.00" y="1273.00" width="238.00" height="47.00" rx="10" fill="#E7F0F6" stroke="#245B83" stroke-width="1.4"/>
+<text x="2167.00" y="1304.50" fill="#245B83" font-size="21" font-weight="600" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="middle">scalar g, Ω</text>
+<text x="1792.00" y="1345.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">R/S patches: scalar QGT=diag(2,1), Ω=0</text>
+<text x="1792.00" y="1371.00" fill="#A24A18" font-size="18" font-weight="400" font-family="DejaVu Serif, Times New Roman, serif" text-anchor="start">but F^R≠0, F^S=0;  Qyy^R≠Qyy^S</text>
+<text x="1792.00" y="1394.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">symmetric G and connection A also need scope</text>
+<rect x="1240.00" y="1375.00" width="513.00" height="51.00" rx="9" fill="#F6E8EA" stroke="#963B46" stroke-width="1.2" stroke-dasharray="7 5"/>
+<text x="1256.00" y="1396.00" fill="#963B46" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○ OPEN: global same-g,Ω / different-E map pair</text>
+<text x="1256.00" y="1417.00" fill="#17242D" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">local qutrit witness does not close this scope</text>
+</g>
+<g id="p07-method" role="group" aria-labelledby="p07-method-title p07-method-desc">
+<title id="p07-method-title">Panel 7: Shared method is not physical identification</title>
+<desc id="p07-method-desc">A source-bounded historical timeline is kept separate from IQGT. Five methodological checks are shared; no QGT to gravity, Chern to Bianchi, or curvature to entropy implication follows.</desc>
+<rect x="64.00" y="1475.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="82.00" y="1492.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="106.00" y="1522.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">07</text>
+<text x="146.00" y="1521.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Shared method is not physical identification</text>
+<rect x="146.00" y="1537.00" width="167.50" height="30.00" rx="15" fill="#FFFFFF" stroke="#52616A" stroke-width="1.2"/>
+<text x="160.00" y="1558.00" fill="#52616A" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">■  REUSED KNOWN</text>
+<rect x="321.50" y="1537.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#A24A18" stroke-width="1.2"/>
+<text x="335.50" y="1558.00" fill="#A24A18" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  COUNTEREXAMPLE</text>
+<text x="92.00" y="1591.00" fill="#52616A" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">SOURCE-BOUNDED HISTORY · COMPARISON ONLY</text>
+<line x1="164.00" y1="1630.00" x2="1064.00" y2="1630.00" stroke="#C7D0D3" stroke-width="2"/>
+<circle cx="164.00" cy="1630.00" r="7.00" fill="#52616A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="164.00" y="1614.00" fill="#17242D" font-size="19" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">1905</text>
+<text x="164.00" y="1656.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">operational</text>
+<text x="164.00" y="1676.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">transformations</text>
+<circle cx="584.00" cy="1630.00" r="7.00" fill="#52616A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="584.00" y="1614.00" fill="#17242D" font-size="19" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">1909</text>
+<text x="584.00" y="1656.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">Minkowski explicit</text>
+<text x="584.00" y="1676.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">indefinite geometry</text>
+<circle cx="1064.00" cy="1630.00" r="7.00" fill="#52616A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1064.00" y="1614.00" fill="#17242D" font-size="19" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">1913–1916</text>
+<text x="1064.00" y="1656.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">revisions; covariant</text>
+<text x="1064.00" y="1676.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">field equations</text>
+<text x="92.00" y="1708.00" fill="#245B83" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">THE METHODOLOGICAL CHAIN</text>
+<rect x="92.00" y="1721.00" width="186.00" height="66.00" rx="9" fill="#E7F0F6" stroke="#245B83" stroke-width="1"/>
+<text x="104.00" y="1740.00" fill="#245B83" font-size="14" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="start">01</text>
+<text x="185.00" y="1758.00" fill="#17242D" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">object</text>
+<text x="185.00" y="1778.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">before chart</text>
+<line x1="281.00" y1="1754.00" x2="300.00" y2="1754.00" stroke="#245B83" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+<rect x="307.00" y="1721.00" width="186.00" height="66.00" rx="9" fill="#E7F0F6" stroke="#245B83" stroke-width="1"/>
+<text x="319.00" y="1740.00" fill="#245B83" font-size="14" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="start">02</text>
+<text x="400.00" y="1758.00" fill="#17242D" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">inverse / frame</text>
+<text x="400.00" y="1778.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">+ regularity</text>
+<line x1="496.00" y1="1754.00" x2="515.00" y2="1754.00" stroke="#245B83" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+<rect x="522.00" y="1721.00" width="186.00" height="66.00" rx="9" fill="#E7F0F6" stroke="#245B83" stroke-width="1"/>
+<text x="534.00" y="1740.00" fill="#245B83" font-size="14" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="start">03</text>
+<text x="615.00" y="1758.00" fill="#17242D" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">signed</text>
+<text x="615.00" y="1778.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">normalization</text>
+<line x1="711.00" y1="1754.00" x2="730.00" y2="1754.00" stroke="#245B83" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+<rect x="737.00" y="1721.00" width="186.00" height="66.00" rx="9" fill="#E7F0F6" stroke="#245B83" stroke-width="1"/>
+<text x="749.00" y="1740.00" fill="#245B83" font-size="14" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="start">04</text>
+<text x="830.00" y="1758.00" fill="#17242D" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">local identity</text>
+<text x="830.00" y="1778.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">≠ global class</text>
+<line x1="926.00" y1="1754.00" x2="945.00" y2="1754.00" stroke="#245B83" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+<rect x="952.00" y="1721.00" width="186.00" height="66.00" rx="9" fill="#E7F0F6" stroke="#245B83" stroke-width="1"/>
+<text x="964.00" y="1740.00" fill="#245B83" font-size="14" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="start">05</text>
+<text x="1045.00" y="1758.00" fill="#17242D" font-size="17" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">declared model</text>
+<text x="1045.00" y="1778.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">earns hypotheses</text>
+<rect x="92.00" y="1802.00" width="1068.00" height="46.00" rx="9" fill="#F8EAE2" stroke="#A24A18" stroke-width="1.1"/>
+<text x="108.00" y="1822.00" fill="#A24A18" font-size="18" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">×  Bianchi/tensor divergence  ≠  Chern integral c₁∈ℤ;  QGT  ≠  spacetime metric</text>
+<text x="108.00" y="1842.00" fill="#17242D" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">No Einstein-anticipation, gravity-replacement, entropy or bath implication.</text>
+</g>
+<g id="p08-boundary" role="group" aria-labelledby="p08-boundary-title p08-boundary-desc">
+<title id="p08-boundary-title">Panel 8: Open ledger: each gap needs a new certificate</title>
+<desc id="p08-boundary-desc">Open matrix bridge, global remainder, layer frame and mixed support tasks each require new certificates. The lattice is only pending mathematical review; no result is imported.</desc>
+<rect x="1212.00" y="1475.00" width="1124.00" height="397.00" rx="16" fill="#FFFFFF" stroke="#C7D0D3" stroke-width="1.2"/>
+<rect x="1230.00" y="1492.00" width="48.00" height="42.00" rx="8" fill="#17242D" stroke="#17242D" stroke-width="0"/>
+<text x="1254.00" y="1522.00" fill="#FFFFFF" font-size="23" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="middle">08</text>
+<text x="1294.00" y="1521.00" fill="#17242D" font-size="28" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Open ledger: each gap needs a new certificate</text>
+<rect x="1294.00" y="1537.00" width="93.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#963B46" stroke-width="1.2"/>
+<text x="1308.00" y="1558.00" fill="#963B46" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○  OPEN</text>
+<rect x="1395.10" y="1537.00" width="186.10" height="30.00" rx="15" fill="#FFFFFF" stroke="#9A5B00" stroke-width="1.2"/>
+<text x="1409.10" y="1558.00" fill="#9A5B00" font-size="16" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">⋯  PENDING REVIEW</text>
+<text x="1242.00" y="1593.00" fill="#963B46" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">OPEN ITEM</text>
+<text x="1642.00" y="1593.00" fill="#52616A" font-size="17" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" letter-spacing="1.2">NEXT DECISIVE CERTIFICATE</text>
+<line x1="1240.00" y1="1632.00" x2="2308.00" y2="1632.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="1242.00" y="1619.00" fill="#963B46" font-size="18" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○ Matrix / JΠ bridge</text>
+<text x="1642.00" y="1619.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Frobenius instantiation; retain V=0,W≠0</text>
+<line x1="1240.00" y1="1671.00" x2="2308.00" y2="1671.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="1242.00" y="1658.00" fill="#963B46" font-size="18" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○ Global E independence</text>
+<text x="1642.00" y="1658.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">two complete maps: same g,Ω; E differs</text>
+<line x1="1240.00" y1="1710.00" x2="2308.00" y2="1710.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="1242.00" y="1697.00" fill="#963B46" font-size="18" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○ ∞ layers / non-Abelian</text>
+<text x="1642.00" y="1697.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">tail convergence; report 𝓠,F,G,A separately</text>
+<line x1="1240.00" y1="1749.00" x2="2308.00" y2="1749.00" stroke="#C7D0D3" stroke-width="1"/>
+<text x="1242.00" y="1736.00" fill="#963B46" font-size="18" font-weight="600" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">○ Mixed rank boundary</text>
+<text x="1642.00" y="1736.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">support-compatible SLD; never assign 0⁻¹</text>
+<rect x="1240.00" y="1771.00" width="1068.00" height="77.00" rx="10" fill="#F6EEDF" stroke="#9A5B00" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1256.00" y="1795.00" fill="#9A5B00" font-size="19" font-weight="800" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">⋯  LATTICE — PENDING MATHEMATICAL REVIEW</text>
+<text x="1256.00" y="1819.00" fill="#17242D" font-size="17" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">located det g=0 is insufficient: independent gap/rank + degree/Chern certificates</text>
+<text x="1256.00" y="1840.00" fill="#52616A" font-size="16" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">research/chern-lattice · swarm smxt45yqa · no candidate result or completion imported</text>
+</g>
+<line x1="64.00" y1="1900.00" x2="2336.00" y2="1900.00" stroke="#C7D0D3" stroke-width="1.5"/>
+<text x="64.00" y="1934.00" fill="#52616A" font-size="19" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">IQGT visual atlas · snapshot 2026-12-18 · visual synthesis of accepted manuscript, not a new proof or fidelity certificate</text>
+<text x="64.00" y="1965.00" fill="#17242D" font-size="18" font-weight="400" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start">Sign convention throughout: Q=g−iΩ/2; Ω=iTr(Π[V,W]); radial sphere Cs=−s.  Detailed panel captions retain hypotheses and formal-scope limits.</text>
+<text x="2336.00" y="1965.00" fill="#52616A" font-size="18" font-weight="700" font-family="DejaVu Sans Mono, Consolas, monospace" text-anchor="end">01 / 01</text>
+</svg>

@@ -1,0 +1,2 @@
+'ChernLattice.Global.natCard_torusEllipticMap_good_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.goodFiberEquivFinTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

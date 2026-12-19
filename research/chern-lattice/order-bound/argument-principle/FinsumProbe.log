@@ -1,0 +1,31 @@
+tsum_eq_finsum.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {f : β → α}
+  {L : SummationFilter β} [L.LeAtTop] (hf : Function.HasFiniteSupport f) : ∑'[L] (b : β), f b = ∑ᶠ (b : β), f b
+finsum_eq_sum_of_support_subset.{u_1, u_5} {α : Type u_1} {M : Type u_5} [AddCommMonoid M] (f : α → M) {s : Finset α}
+  (h : Function.support f ⊆ ↑s) : ∑ᶠ (i : α), f i = ∑ i ∈ s, f i
+dev/FinsumProbe.lean:4:7: error(lean.unknownIdentifier): Unknown identifier `tsum_eq_sum_of_support_subset`
+dev/FinsumProbe.lean:5:7: error(lean.unknownIdentifier): Unknown identifier `tsum_eq_sum_of_ne_zero`
+tsum_eq_sum.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {f : β → α}
+  {L : SummationFilter β} [L.LeAtTop] {s : Finset β} (hf : ∀ b ∉ s, f b = 0) : ∑'[L] (b : β), f b = ∑ b ∈ s, f b
+dev/FinsumProbe.lean:7:7: error(lean.unknownIdentifier): Unknown identifier `tsum_of_support_subset`
+Function.support_subset_iff.{u_1, u_3} {ι : Type u_1} {M : Type u_3} [Zero M] {f : ι → M} {s : Set ι} :
+  Function.support f ⊆ s ↔ ∀ (x : ι), f x ≠ 0 → x ∈ s
+Summable.mul_left.{u_1, u_3} {ι : Type u_1} {α : Type u_3} {L : SummationFilter ι} [NonUnitalNonAssocSemiring α]
+  [TopologicalSpace α] [IsTopologicalSemiring α] {f : ι → α} (a : α) (hf : Summable f L) : Summable (fun i => a * f i) L
+Summable.mul_right.{u_1, u_3} {ι : Type u_1} {α : Type u_3} {L : SummationFilter ι} [NonUnitalNonAssocSemiring α]
+  [TopologicalSpace α] [IsTopologicalSemiring α] {f : ι → α} (a : α) (hf : Summable f L) : Summable (fun i => f i * a) L
+Summable.const_smul.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [TopologicalSpace α] [AddCommMonoid α]
+  [DistribSMul γ α] [ContinuousConstSMul γ α] {f : β → α} {L : SummationFilter β} (b : γ) (hf : Summable f L) :
+  Summable (fun i => b • f i) L
+dev/FinsumProbe.lean:12:7: error(lean.unknownIdentifier): Unknown constant `Summable.smul`
+Summable.tsum_prod'.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommMonoid α] [TopologicalSpace α]
+  [ContinuousAdd α] [T3Space α] {f : β × γ → α} (h : Summable f) (h₁ : ∀ (b : β), Summable fun c => f (b, c)) :
+  ∑' (p : β × γ), f p = ∑' (b : β) (c : γ), f (b, c)
+tsum_subtype.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (s : Set β) (f : β → α) :
+  ∑' (x : ↑s), f ↑x = ∑' (x : β), s.indicator f x
+Finset.tsum_subtype.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (s : Finset β)
+  (f : β → α) : ∑' (x : ↥s), f ↑x = ∑ x ∈ s, f x
+Set.Finite.summable.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {s : Set β}
+  (hs : s.Finite) (f : β → α) : Summable (f ∘ Subtype.val)
+dev/FinsumProbe.lean:17:7: error(lean.unknownIdentifier): Unknown constant `Set.Finite.tsum_subtype`
+tsum_zero.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {L : SummationFilter β} :
+  ∑'[L] (x : β), 0 = 0

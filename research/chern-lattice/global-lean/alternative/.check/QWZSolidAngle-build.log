@@ -1,0 +1,62 @@
+QWZSolidAngle.lean:79:38: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawU, rawV, cross_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:113:21: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:138:21: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:151:30: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:151:34: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:151:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QWZSolidAngle.lean:161:30: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:161:34: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:161:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_raw_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_raw_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalizedTripleProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.raw_oriented_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radiusSq_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radiusSq_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radius_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radius_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_normalized_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_normalized_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area_eq_mass_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_eq_mass_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_pi_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]

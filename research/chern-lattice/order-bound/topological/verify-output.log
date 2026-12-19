@@ -1,0 +1,12 @@
+BUILD LocalNormalForm
+PASS LocalNormalForm
+BUILD FiniteCovering
+PASS FiniteCovering
+BUILD TorusRegular
+PASS TorusRegular
+BUILD BaseTwo
+PASS BaseTwo
+BUILD GoodValency
+PASS GoodValency
+TOPOLOGICAL_REGULAR_CERTIFICATE_STATUS=PASS
+SCOPE=goodComplex_regular_values_only; no branch-root or manifold-degree theorem

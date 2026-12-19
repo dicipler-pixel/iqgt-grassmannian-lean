@@ -1,0 +1,18 @@
+command=(cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/differential/../../../../research/chern-lattice/lean && lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/differential/.check/ChernProjector.olean ChernProjector.lean)
+'ChernLattice.proj_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.compl_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_chart_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineComplProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+status=PASS

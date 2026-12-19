@@ -1,0 +1,16 @@
+[p05-topology]
+05. A GRAM-NULL CIRCLE IS NOT A BUNDLE WALL
+===========================================
+Status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN
+Visual: Smooth radial sphere profile with an interior metric-null circle contrasted against a genuinely singular translated-monopole continuation wall.
+On a smooth degree-one S² construction, nonzero Chern charge survives an entire interior circle with a zero radial metric row. A separate translated-monopole model supplies the genuinely singular continuation contrast.
+Equations:
+  • γ(z) = z(5 − (10/3)|z|² + |z|⁴);  f(r) = r⁵ − (10/3)r³ + 5r;  f′(r) = 5(r²−1)²
+  • grr = f′²/(1+f²)²;  gφφ = f²/(1+f²)²;  Ωˢrφ = −2sff′/(1+f²)²
+  • At r=1: f=8/3, grr=0, gφφ=576/5329, Ωˢrφ=0;  spectral gap = 2
+  • Cs = (1/2π)∫Ωˢ = s[1/(1+f²)]₀^∞ = −s,  s=±1
+Scope boundary: This is a smooth S² map, not a torus or lattice. Rank, bundle and gap remain smooth at the interior r=1 circle, although the pullback metric degenerates. At the translated-monopole gap closings μ=±1, selected projectors cannot be continued and no wall QGT is assigned. That wall-exchange result is REUSED KNOWN; the radial construction does not make singular continuations harmless.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §3.3, Eqs. (26)–(28): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Layers report §§5–6, only for the sphere/wall contrast: ../iqgt-ladder/layers/REPORT.md
+Artifacts: figures/panel-05-topology.svg and figures/panel-05-topology.png

@@ -1,0 +1,361 @@
+{
+  "generated_utc": "2026-12-18T15:24:03.365729+00:00",
+  "script": "research/iqgt-visuals/audit/check_artifacts.py",
+  "script_sha256": "670f83e643de989dff753459b3b45c8fe10d9dd9a8f13bb6ef4b0e04f83ea425",
+  "status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "scope": "Structural/accessibility/hash/displayed-text checks; mathematical prose status still requires human/source review.",
+  "facts": {
+    "svg": {
+      "design/overview.svg": {
+        "bytes": 61343,
+        "sha256": "88444d7f189e2cd62e1f405f7065362037c29a642be321b6f599825d8a45b08a",
+        "width": "2400",
+        "height": "2000",
+        "viewBox": "0 0 2400 2000",
+        "role": "img",
+        "title": "IQGT renewal: a visual atlas of carriers, identities and information boundaries",
+        "description_length": 284,
+        "text_element_count": 200,
+        "references": []
+      },
+      "figures/overview.svg": {
+        "bytes": 65892,
+        "sha256": "7cc1fc1f1e62b415bef7e990ab757b63648de9f1d95f4ee27b45985611a8b06d",
+        "width": "1152pt",
+        "height": "720pt",
+        "viewBox": "0 0 1152 720",
+        "role": "img",
+        "title": "IQGT renewal — one-page visual atlas",
+        "description_length": 494,
+        "text_element_count": 407,
+        "references": []
+      },
+      "figures/panel-01-carriers.svg": {
+        "bytes": 37545,
+        "sha256": "a4d58dc574e54b5db7a7c17865bcac81be6c3af720c8b914c3cd23544228c2cc",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Separate carriers",
+        "description_length": 402,
+        "text_element_count": 230,
+        "references": []
+      },
+      "figures/panel-02-residual.svg": {
+        "bytes": 51826,
+        "sha256": "529b5136a826ae7ec338328042a7558abb4baecc7d7e1994512651fdd9cac714",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Residual: the deficit has a direction",
+        "description_length": 465,
+        "text_element_count": 349,
+        "references": []
+      },
+      "figures/panel-03-momentum.svg": {
+        "bytes": 93045,
+        "sha256": "5ecbdf9e8e10871333191ddb45910a0604e5850a3f7df307b696562cd7737b10",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Spectral ladder: reweight, do not animate",
+        "description_length": 608,
+        "text_element_count": 620,
+        "references": [
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#m1415115838",
+          "#m1415115838",
+          "#m1415115838",
+          "#m1415115838",
+          "#m1415115838",
+          "#m1415115838",
+          "#m1415115838"
+        ]
+      },
+      "figures/panel-04-layers.svg": {
+        "bytes": 60299,
+        "sha256": "acbb6c8866ba54aef4b18c719dae86a6ffec0574fefcf4b67c57a13a65e713a3",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Motion and layers: two kinds of jet",
+        "description_length": 547,
+        "text_element_count": 392,
+        "references": []
+      },
+      "figures/panel-05-topology.svg": {
+        "bytes": 90650,
+        "sha256": "0f2c203f3ce50e1ad44ccd466d5f2e66ced18fef990d418fbc918b09aa6d5519",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Topology: a Gram-null circle is not a wall",
+        "description_length": 524,
+        "text_element_count": 521,
+        "references": [
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#ma2b86f2534",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#m2c055ed8c9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#me86501c2a9",
+          "#mb5cf78cf69"
+        ]
+      },
+      "figures/panel-06-higher-information.svg": {
+        "bytes": 63020,
+        "sha256": "127d828f712695de36983699f05080060ba2ddc60a6b24e9651f1c2df2f3429b",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Higher order: the trace is not the whole frame",
+        "description_length": 630,
+        "text_element_count": 417,
+        "references": []
+      },
+      "figures/panel-07-method.svg": {
+        "bytes": 15363,
+        "sha256": "3e9f6315ca1a3fab318269c26df15f833165852b8a67042f4cce72f3b67553f7",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Method, not identification",
+        "description_length": 678,
+        "text_element_count": 31,
+        "references": []
+      },
+      "figures/panel-08-open-work.svg": {
+        "bytes": 82233,
+        "sha256": "fa8d4fff91fb3def45897b4b0a6b50529e0c1f56699a86077baa65c3938c175c",
+        "width": "864pt",
+        "height": "547.2pt",
+        "viewBox": "0 0 864 547.2",
+        "role": "img",
+        "title": "Boundary: what would change the ledger",
+        "description_length": 652,
+        "text_element_count": 600,
+        "references": []
+      }
+    },
+    "png": {
+      "design/overview.png": {
+        "bytes": 209951,
+        "sha256": "15e98aa34d877ef6dbaab4de299932604eb4ccf43c90d0cc344922da774e0171",
+        "dimensions_px": [
+          1800,
+          1500
+        ],
+        "mode": "P",
+        "title": "",
+        "description_length": 0
+      },
+      "figures/overview.png": {
+        "bytes": 76784,
+        "sha256": "88bae487d2992c51533aba71a84099c9b8d5c0002b545f664411102a143e984d",
+        "dimensions_px": [
+          1920,
+          1200
+        ],
+        "mode": "P",
+        "title": "IQGT renewal — one-page visual atlas",
+        "description_length": 494
+      },
+      "figures/panel-01-carriers.png": {
+        "bytes": 34268,
+        "sha256": "b855a7039bb910794ad7d6e7df274ede14a91317872110261c260a4407c8932c",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Separate carriers",
+        "description_length": 402
+      },
+      "figures/panel-02-residual.png": {
+        "bytes": 33600,
+        "sha256": "de1dbd18a611932bf679bf88e7d366a9983c1d24b35d15f3da3bf8c2a5b1feb4",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Residual: the deficit has a direction",
+        "description_length": 465
+      },
+      "figures/panel-03-momentum.png": {
+        "bytes": 42528,
+        "sha256": "9fa010c0dc42115cbc1d40f3ed7c6c6ce6a36f50fe9813fe5797aa17cbef800a",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Spectral ladder: reweight, do not animate",
+        "description_length": 608
+      },
+      "figures/panel-04-layers.png": {
+        "bytes": 33511,
+        "sha256": "1e0867a7830b5534c7c10abbd728f821e0aaebe3ce3457e6f8f8d2d6f684dc56",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Motion and layers: two kinds of jet",
+        "description_length": 547
+      },
+      "figures/panel-05-topology.png": {
+        "bytes": 44618,
+        "sha256": "31f4be65229f12bd384f9493619310fc38ea417e3ed10944d99eefedf1a9c280",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Topology: a Gram-null circle is not a wall",
+        "description_length": 524
+      },
+      "figures/panel-06-higher-information.png": {
+        "bytes": 37213,
+        "sha256": "ce0d7d7af4751510862eed79f64aab12ba9bd03151395ef749092c355c87294c",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Higher order: the trace is not the whole frame",
+        "description_length": 630
+      },
+      "figures/panel-07-method.png": {
+        "bytes": 29459,
+        "sha256": "69cd95b83673f072d236cc0dacf946c229954834ef321c56c027d69ed265d5e6",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Method, not identification",
+        "description_length": 678
+      },
+      "figures/panel-08-open-work.png": {
+        "bytes": 48894,
+        "sha256": "87555f4cb592ba3a60a5aa85fad3a433e64e655a577a45b15e2718572ba6d365",
+        "dimensions_px": [
+          1200,
+          760
+        ],
+        "mode": "P",
+        "title": "Boundary: what would change the ledger",
+        "description_length": 652
+      }
+    },
+    "pdf": {
+      "design/overview.pdf": {
+        "bytes": 100373,
+        "sha256": "72b88dbac247a8ac591047c4aeedf7e26aedee8a1e268a49707b0a986fb29c20",
+        "pdfinfo_exit": 0,
+        "pdffonts_exit": 0,
+        "pdftotext_exit": 0,
+        "Tagged": "no",
+        "Pages": "1",
+        "Page size": "1800 x 1500 pts",
+        "font_rows": 11,
+        "all_fonts_embedded": true,
+        "extracted_text_characters": 4857
+      },
+      "figures/atlas.pdf": {
+        "bytes": 132476,
+        "sha256": "327b03d012542c462a3ba6a99029435b05252bdb78279b0c435c9bb435236fac",
+        "pdfinfo_exit": 0,
+        "pdffonts_exit": 0,
+        "pdftotext_exit": 0,
+        "Tagged": "no",
+        "Pages": "9",
+        "Page size": "1152 x 720 pts",
+        "font_rows": 10,
+        "all_fonts_embedded": true,
+        "extracted_text_characters": 10161,
+        "page_sizes": {
+          "1": "1152 x 720 pts",
+          "2": "864 x 547.2 pts",
+          "3": "864 x 547.2 pts",
+          "4": "864 x 547.2 pts",
+          "5": "864 x 547.2 pts",
+          "6": "864 x 547.2 pts",
+          "7": "864 x 547.2 pts",
+          "8": "864 x 547.2 pts",
+          "9": "864 x 547.2 pts"
+        }
+      },
+      "figures/overview.pdf": {
+        "bytes": 61249,
+        "sha256": "2e145a4d6638d3c857f04e2bf92791a2191916b90ee805078094c533540ec55c",
+        "pdfinfo_exit": 0,
+        "pdffonts_exit": 0,
+        "pdftotext_exit": 0,
+        "Tagged": "no",
+        "Pages": "1",
+        "Page size": "1152 x 720 pts",
+        "font_rows": 7,
+        "all_fonts_embedded": true,
+        "extracted_text_characters": 1878
+      }
+    },
+    "manifest_artifact_count": 24,
+    "manifest_generated_utc": "2026-12-18T15:23:15.483129+00:00",
+    "manifest_source_count": 9,
+    "atlas_manifest_artifact_count": 59,
+    "atlas_manifest_source_count": 7,
+    "html": {
+      "bytes": 38832,
+      "sha256": "4b1e70b8a8704f146cffc0a77039538b19c38866b38490e9b7ff37ba8206c995",
+      "h1": 1,
+      "language": "en",
+      "image_count": 9,
+      "link_count": 90,
+      "text_characters": 20902
+    }
+  }
+}

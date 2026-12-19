@@ -1,0 +1,22 @@
+ChernLattice.GlobalDegree.dot_N_fderiv (p v : ℝ × ℝ) :
+  ChernLattice.GlobalDegree.dot (ChernLattice.GlobalDegree.N p) ((fderiv ℝ ChernLattice.GlobalDegree.N p) v) = 0
+ChernLattice.GlobalDegree.hasFDerivAt_raw (p : ℝ × ℝ) :
+  HasFDerivAt ChernLattice.Global.raw (ChernLattice.GlobalDegree.rawTangent p) p
+ChernLattice.GlobalDegree.fderiv_N_x_decomp (p : ℝ × ℝ) :
+  (fderiv ℝ ChernLattice.GlobalDegree.N p) (1, 0) =
+    (ChernLattice.Global.radius p)⁻¹ • ChernLattice.GlobalDegree.rawDX p +
+      (fderiv ℝ (fun q => (ChernLattice.Global.radius q)⁻¹) p) (1, 0) • ChernLattice.Global.raw p
+ChernLattice.GlobalDegree.fderiv_N_y_decomp (p : ℝ × ℝ) :
+  (fderiv ℝ ChernLattice.GlobalDegree.N p) (0, 1) =
+    (ChernLattice.Global.radius p)⁻¹ • ChernLattice.GlobalDegree.rawDY p +
+      (fderiv ℝ (fun q => (ChernLattice.Global.radius q)⁻¹) p) (0, 1) • ChernLattice.Global.raw p
+ChernLattice.GlobalDegree.normTriple_eq_inv_cube_rawDelta (p : ℝ × ℝ) :
+  ChernLattice.GlobalDegree.normTriple p = (ChernLattice.Global.radius p)⁻¹ ^ 3 * ChernLattice.GlobalDegree.rawDelta p
+ChernLattice.GlobalDegree.normTriple_ne_zero {p : ℝ × ℝ} (hp : ChernLattice.GlobalDegree.rawDelta p ≠ 0) :
+  ChernLattice.GlobalDegree.normTriple p ≠ 0
+'ChernLattice.GlobalDegree.dot_N_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.hasFDerivAt_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.fderiv_N_x_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.fderiv_N_y_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.normTriple_eq_inv_cube_rawDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.normTriple_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

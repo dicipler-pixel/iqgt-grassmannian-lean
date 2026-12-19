@@ -1,0 +1,176 @@
+{
+  "symbolic_qubit_residual": {
+    "r": "v_x**2 + v_y**2",
+    "curvature_coordinate_x": "-v_x*w_y + v_y*w_x",
+    "deficit": "0",
+    "identity": "g(Z,Z) = r*(r*g(W,W)-g(V,W)^2-g(JV,W)^2)"
+  },
+  "saturation_and_zero_case": {
+    "Omega(V,aV+bJV)": "2*b*(v_x**2 + v_y**2)",
+    "residual_for_every_a_b": "zero matrix",
+    "V=0": "0=0 for every real W; W=aV+bJV is not a necessary representation"
+  },
+  "seeded_exact_residual_fixtures": {
+    "seed": 20261218,
+    "shapes": [
+      [
+        3,
+        1,
+        8
+      ],
+      [
+        4,
+        2,
+        8
+      ]
+    ],
+    "pairs_tested": 16,
+    "nonzero_deficit": 16,
+    "zero_deficit_with_nonzero_V": 0
+  },
+  "rank_scope_counterexample": {
+    "projector": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "V": [
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "W": [
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "Omega": 0,
+    "det_metric_Gram": "1",
+    "conclusion": "rank Pi = 1 in dimension 3 does not force every pair to saturate"
+  },
+  "complexification_counterexample": {
+    "A": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "B": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "S_A=R*A*P": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "Q(A,B)": "0",
+    "i*Tr(P*[A,B])": "I",
+    "-2*Im(Q(A,B))": 0,
+    "Q(A,A)": 0
+  },
+  "layer_zero_boundaries": {
+    "real": {
+      "q1": "0",
+      "L1_zero": true,
+      "total_V_zero": false
+    },
+    "complexified": {
+      "A": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "L1": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "q1": "0",
+      "L1_zero": false,
+      "total_Q(A,A)": "1"
+    }
+  },
+  "equal_norm_negative_control": {
+    "lhs": "9",
+    "rhs": "-3",
+    "difference": "12"
+  },
+  "status": "PASS: all exact assertions; no floating-point proof claim"
+}
+ALL CORE RESIDUAL CHECKS PASSED

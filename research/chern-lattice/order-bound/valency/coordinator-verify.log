@@ -1,0 +1,146 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_expected=56a005855ea17e0b0958f73ec801ae140b0a1679
+mathlib_actual=56a005855ea17e0b0958f73ec801ae140b0a1679
+project_root=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo
+elliptic_dependencies_readonly=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic
+d85d2626391f7f3a380fb411f47bee9d27705f7c7da3ad359c89a68b28378aa3  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticGlobal.lean
+c9b8557646b8696ba7cbbe5441a1bbc4b72875200a8bc052559a6d425477da4f  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticTopology.lean
+7d89a4d3f59d36df9566d8e2f81a2753e9bcc7189b4605c5b98bdf82bf012cea  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/RiemannSphere.lean
+883d4f7c3074bec815f69900935ede34eb34892b4d60d37844f6314e1fdb001f  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticOpen.lean
+6a14fcc2c0e6ba3fdf02744eb655c21fcd7000ff659199f053c05d7752a122b8  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticFibers.lean
+9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff  /opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean
+command=lean -j1 -o .check/AnalyticSecondOrder.olean AnalyticSecondOrder.lean 
+'ChernLattice.OrderBound.eventuallyEq_of_secondOrder_of_analyticAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+AnalyticSecondOrder	lean_exit=0
+AnalyticSecondOrder_status=PASS
+command=lean -j1 -o .check/WeierstrassSecondOrder.olean WeierstrassSecondOrder.lean 
+'ChernLattice.OrderBound.derivWeierstrassP_secondOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeierstrassSecondOrder	lean_exit=0
+WeierstrassSecondOrder_status=PASS
+command=lean -j1 -o .check/WeierstrassFiberClassification.olean WeierstrassFiberClassification.lean 
+WeierstrassFiberClassification.lean:30:58: warning: This simp argument is unused:
+  iteratedDeriv_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show 2 = 1 + 1 by omega, iteratedDeriv_succ, iteratedDeriv_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WeierstrassFiberClassification.lean:53:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WeierstrassFiberClassification.lean:65:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassFiberClassification.lean:66:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassFiberClassification.lean:171:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WeierstrassFiberClassification.lean:171:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ChernLattice.OrderBound.deriv_weierstrassP_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.iteratedDeriv_two_weierstrassP_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeierstrassFiberClassification	lean_exit=0
+WeierstrassFiberClassification_status=PASS
+command=lean -j1 -o .check/WeierstrassMultiplicity.olean WeierstrassMultiplicity.lean 
+WeierstrassMultiplicity.lean:71:10: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [F, deriv_weierstrassP_translate, hd]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassMultiplicity.lean:36:63: warning: This simp argument is unused:
+  iteratedDeriv_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show 2 = 1 + 1 by norm_num, iteratedDeriv_succ, iteratedDeriv_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WeierstrassMultiplicity.lean:152:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassMultiplicity.lean:153:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ChernLattice.OrderBound.not_three_le_analyticOrderAt_weierstrassP_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_of_deriv_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+WeierstrassMultiplicity	lean_exit=0
+WeierstrassMultiplicity_status=PASS
+command=lean -j1 -o .check/WeierstrassOrderCount.olean WeierstrassOrderCount.lean 
+WeierstrassOrderCount.lean:81:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WeierstrassOrderCount.lean:107:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WeierstrassOrderCount.lean:81:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+WeierstrassOrderCount.lean:107:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ChernLattice.OrderBound.zeroMultiplicity_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.zeroMultiplicity_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.sum_zeroMultiplicity_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeierstrassOrderCount	lean_exit=0
+WeierstrassOrderCount_status=PASS
+command=lean -j1 -o .check/WeierstrassExactCount.olean WeierstrassExactCount.lean 
+WeierstrassExactCount.lean:23:29: warning: Variable name `hzero` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hzero
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ChernLattice.OrderBound.exists_exact_zeroMultiplicity_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeierstrassExactCount	lean_exit=0
+WeierstrassExactCount_status=PASS
+prohibited_hole_or_custom_axiom_scan=PASS
+build_axiom_scan=PASS
+16aea8625594df35984b44794cfbff44a53d104568ae3b91128a315e50bbd260  AnalyticSecondOrder.lean
+908a00fa428e978a103258ad96a38f43eb12551396f81764a9544274d599794c  WeierstrassSecondOrder.lean
+c849240d06d903cf776993821daafc24a5c65bb3a2f1b32acc866325b77ebccb  WeierstrassFiberClassification.lean
+4904a0fb2ddde804fac96c0811a36e7fa322893b455ba1f127f6a74ab080f97c  WeierstrassMultiplicity.lean
+15b1f76a72f86d0ee68e9d27a3716e93db8bec5cdb6dee354542b7a279e304d6  WeierstrassOrderCount.lean
+e64f9de1db3a3f65fd3564c7635d0c0482a9e63157a17cb118a317998feccda5  WeierstrassExactCount.lean
+fcca89bdafb6cdec24861ee139a83b681501211cbc373753233c5b31b1f85bc0  verify.sh
+valency_order_count_status=PASS

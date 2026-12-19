@@ -1,0 +1,20 @@
+import WeierstrassOrderCount
+
+#check PeriodPair.weierstrassP
+#check @ChernLattice.OrderBound.eventuallyEq_of_secondOrder_of_analyticAt
+#check @ChernLattice.OrderBound.derivWeierstrassP_secondOrder
+#check @ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq
+#check @ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem
+#check @ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two
+#check @ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two
+#check @ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero
+#check @ChernLattice.OrderBound.sum_zeroMultiplicity_le_two
+
+#print axioms ChernLattice.OrderBound.eventuallyEq_of_secondOrder_of_analyticAt
+#print axioms ChernLattice.OrderBound.derivWeierstrassP_secondOrder
+#print axioms ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq
+#print axioms ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem
+#print axioms ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two
+#print axioms ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two
+#print axioms ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero
+#print axioms ChernLattice.OrderBound.sum_zeroMultiplicity_le_two

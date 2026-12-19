@@ -1,0 +1,8 @@
+AnalyticSecondOrder.lean: OK
+WeierstrassExactCount.lean: OK
+WeierstrassFiberClassification.lean: OK
+WeierstrassMultiplicity.lean: OK
+WeierstrassOrderCount.lean: OK
+WeierstrassSecondOrder.lean: OK
+REPORT.md: OK
+verify.sh: OK

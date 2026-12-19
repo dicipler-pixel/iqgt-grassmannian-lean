@@ -1,0 +1,9 @@
+PASS index shift S(k)=2M(k+1), k=-8,...,8 (including S(-3))
+PASS reported hydrogen rungs: adjacent log-convexity, strict rho_k, Q=43/8
+  reported-rung rho_k: 116076/297541, 3828/9673, 129/319, 18/43, 4/9, 1/2, 2/3, 2
+PASS pairSum/S defect identities, zero-weight cases, ratio bounds/monotonicity
+PASS independently integrated cutoff formulas: S_delta(-2)->2; S_delta(-3)=-2 log(delta)->+infinity
+PASS response sign: H0+lambda D gives -sigma_x/Delta; H0-lambda D gives +sigma_x/Delta
+PASS scalar-ladder blindness: same g and S_e(k), but Omega_A=-4, Omega_B=0
+  active weights for arbitrary real c,s: {'A': 2*c**2 + 2*s**2, 'B': 2*c**2 + 2*s**2}
+ALL EXACT CONTROLS PASSED

@@ -1,0 +1,21 @@
+Complex.finrank_real_complex : Module.finrank ℝ ℂ = 2
+dev/FinrankProbe.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Complex.finrank`
+Real.rpow_neg_one (x : ℝ) : x ^ (-1) = x⁻¹
+Real.rpow_neg {x : ℝ} (hx : 0 ≤ x) (y : ℝ) : x ^ (-y) = (x ^ y)⁻¹
+MeasureTheory.locallyIntegrable_iff.{u_1, u_3} {X : Type u_1} {ε : Type u_3} [MeasurableSpace X] [TopologicalSpace X]
+  [TopologicalSpace ε] [ContinuousENorm ε] {f : X → ε} {μ : Measure X} [TopologicalSpace.PseudoMetrizableSpace ε]
+  [LocallyCompactSpace X] : LocallyIntegrable f μ ↔ ∀ (k : Set X), IsCompact k → IntegrableOn f k μ
+MeasureTheory.LocallyIntegrable.integrableOn_isCompact.{u_1, u_3} {X : Type u_1} {ε : Type u_3} [MeasurableSpace X]
+  [TopologicalSpace X] [TopologicalSpace ε] [ContinuousENorm ε] {f : X → ε} {μ : Measure X}
+  [TopologicalSpace.PseudoMetrizableSpace ε] {k : Set X} (hf : LocallyIntegrable f μ) (hk : IsCompact k) :
+  IntegrableOn f k μ
+MeasureTheory.MeasurePreserving.integrableOn_comp_preimage.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {ε : Type u_3}
+  {mα : MeasurableSpace α} {μ : Measure α} [TopologicalSpace ε] [ContinuousENorm ε] [MeasurableSpace β] {e : α → β}
+  {ν : Measure β} (h₁ : MeasurePreserving e μ ν) (h₂ : MeasurableEmbedding e) {f : β → ε} {s : Set β} :
+  IntegrableOn (f ∘ e) (e ⁻¹' s) μ ↔ IntegrableOn f s ν
+dev/FinrankProbe.lean:10:7: error(lean.unknownIdentifier): Unknown identifier `Metric.isCompact_closedBall`
+dev/FinrankProbe.lean:11:7: error(lean.unknownIdentifier): Unknown constant `IsCompact.vsub`
+dev/FinrankProbe.lean:12:7: error(lean.unknownIdentifier): Unknown constant `IsCompact.sub`
+dev/FinrankProbe.lean:13:7: error(lean.unknownIdentifier): Unknown constant `IsCompact.translate`
+IsCompact.image.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] {s : Set X} {f : X → Y}
+  (hs : IsCompact s) (hf : Continuous f) : IsCompact (f '' s)

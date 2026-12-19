@@ -1,0 +1,39 @@
+TorusRegular.lean:17:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TorusRegular.lean:159:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ChernLattice.Global.complexTorusT2Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.branchPoly_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isConnected_goodComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isLocalHomeomorphOn_ellipticMap_regularPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.isLocalHomeomorphOn_torusEllipticMap_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.isCoveringMapOn_torusEllipticMap_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.natCard_torusEllipticMap_fiber_eq_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.branchPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.eval_branchPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.goodComplex_eq_rootSet_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpen_goodComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpen_goodValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isPreconnected_goodValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpen_regularPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.regularPlane_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.regularPlane_eval_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.regularPlane_deriv_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isLocalHomeomorphOn_congr_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isLocalHomeomorph_quotientMk' depends on axioms: [propext, Classical.choice, Quot.sound]

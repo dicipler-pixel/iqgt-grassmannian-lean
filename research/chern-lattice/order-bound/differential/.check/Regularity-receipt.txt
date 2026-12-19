@@ -1,0 +1,7 @@
+utc_start=2026-12-18T20:50:33Z
+command=LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/order-bound/differential/.check:$LEAN_PATH lean -j1 -o .check/Regularity.olean Regularity.lean
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_revision=56a005855ea17e0b0958f73ec801ae140b0a1679
+34f9df3282ddf4af9fb6acbb72bba6fff5a0198985b5988b674f074a76676f37  Regularity.lean
+exit_status=0
+utc_end=2026-12-18T20:50:37Z

@@ -1,0 +1,3 @@
+import WeierstrassExactCount
+#check @ChernLattice.OrderBound.exists_exact_zeroMultiplicity_count
+#print axioms ChernLattice.OrderBound.exists_exact_zeroMultiplicity_count

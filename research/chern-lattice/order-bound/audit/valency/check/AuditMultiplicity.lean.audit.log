@@ -1,0 +1,26 @@
+ChernLattice.OrderBound.not_three_le_analyticOrderAt_weierstrassP_sub : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → ∀ (a : ℂ), ¬3 ≤ analyticOrderAt (fun w => L.weierstrassP w - a) z
+ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → ∀ (a : ℂ), meromorphicOrderAt (fun w => L.weierstrassP w - a) z ≤ 2
+ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_of_deriv_ne_zero : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice →
+    ∀ {a : ℂ},
+      L.weierstrassP z - a = 0 → L.derivWeierstrassP z ≠ 0 → meromorphicOrderAt (fun w => L.weierstrassP w - a) z = 1
+ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice →
+    ∀ {a : ℂ},
+      L.weierstrassP z - a = 0 →
+        meromorphicOrderAt (fun w => L.weierstrassP w - a) z = 1 ∨
+          meromorphicOrderAt (fun w => L.weierstrassP w - a) z = 2
+'ChernLattice.OrderBound.not_three_le_analyticOrderAt_weierstrassP_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_of_deriv_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

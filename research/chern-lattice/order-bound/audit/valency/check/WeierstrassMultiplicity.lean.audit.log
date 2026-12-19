@@ -1,0 +1,37 @@
+WeierstrassMultiplicity.lean:71:10: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [F, deriv_weierstrassP_translate, hd]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassMultiplicity.lean:36:63: warning: This simp argument is unused:
+  iteratedDeriv_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show 2 = 1 + 1 by norm_num, iteratedDeriv_succ, iteratedDeriv_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WeierstrassMultiplicity.lean:152:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassMultiplicity.lean:153:25: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ChernLattice.OrderBound.not_three_le_analyticOrderAt_weierstrassP_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_of_deriv_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_or_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

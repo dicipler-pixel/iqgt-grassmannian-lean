@@ -1,0 +1,20 @@
+support/SignedFiber.lean:74:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+support/SignedFiber.lean:78:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'SignedFiber.finite_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedFiber.signedFiber_eq_trivialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedFiber.isLocallyConstant_signedFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedFiber.apply_eq_of_isPreconnected' depends on axioms: [propext, Classical.choice, Quot.sound]

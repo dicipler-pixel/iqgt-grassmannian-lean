@@ -1,0 +1,8 @@
+dev/CellDecomposition.lean:33:15: warning: This simp argument is unused:
+  NegMemClass.coe_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.OrderBound.cellEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

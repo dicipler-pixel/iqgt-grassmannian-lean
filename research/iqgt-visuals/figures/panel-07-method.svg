@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="547.2pt" viewBox="0 0 864 547.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="panel-07-method-title panel-07-method-desc">
+ <title id="panel-07-method-title">Method, not identification</title>
+ <desc id="panel-07-method-desc">Historical comparison is methodological, not identification. A five-step chain: define the intrinsic object before a chart; declare inverse metric frame and regularity hypotheses; calibrate signed normalization; distinguish local differential identities from global topological constancy; replace or validate a physical carrier only with model hypotheses and decisive tests. Source-reported timeline separates 1905 operational transformations, Minkowski 1909 explicit indefinite geometry, and 1916 covariant field equations. There is no QGT-to-gravity, Chern-to-Bianchi, or curvature-to-entropy implication. Existing finite local Palomar work is source-reported here, not rerun.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Method, not identification</dc:title>
+    <dc:description>Historical comparison is methodological, not identification. A five-step chain: define the intrinsic object before a chart; declare inverse metric frame and regularity hypotheses; calibrate signed normalization; distinguish local differential identities from global topological constancy; replace or validate a physical carrier only with model hypotheses and decisive tests. Source-reported timeline separates 1905 operational transformations, Minkowski 1909 explicit indefinite geometry, and 1916 covariant field equations. There is no QGT-to-gravity, Chern-to-Bianchi, or curvature-to-entropy implication. Existing finite local Palomar work is source-reported here, not rerun.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 547.2 
+L 864 547.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f7f5f0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 547.344 
+L 864 547.344 
+Q 864.144 547.344 864.144 547.2 
+L 864.144 0 
+Q 864.144 -0.144 864 -0.144 
+L 0 -0.144 
+Q -0.144 -0.144 -0.144 0 
+L -0.144 547.2 
+Q -0.144 547.344 0 547.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #f7f5f0; stroke: #f7f5f0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 58.896 295.344 
+L 182.304 295.344 
+Q 190.944 295.344 190.944 286.704 
+L 190.944 166.896 
+Q 190.944 158.256 182.304 158.256 
+L 58.896 158.256 
+Q 50.256 158.256 50.256 166.896 
+L 50.256 286.704 
+Q 50.256 295.344 58.896 295.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #e7f0f6; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 212.976 295.344 
+L 336.384 295.344 
+Q 345.024 295.344 345.024 286.704 
+L 345.024 166.896 
+Q 345.024 158.256 336.384 158.256 
+L 212.976 158.256 
+Q 204.336 158.256 204.336 166.896 
+L 204.336 286.704 
+Q 204.336 295.344 212.976 295.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #e8f0eb; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 367.056 295.344 
+L 490.464 295.344 
+Q 499.104 295.344 499.104 286.704 
+L 499.104 166.896 
+Q 499.104 158.256 490.464 158.256 
+L 367.056 158.256 
+Q 358.416 158.256 358.416 166.896 
+L 358.416 286.704 
+Q 358.416 295.344 367.056 295.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #e7f0f6; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 521.136 295.344 
+L 644.544 295.344 
+Q 653.184 295.344 653.184 286.704 
+L 653.184 166.896 
+Q 653.184 158.256 644.544 158.256 
+L 521.136 158.256 
+Q 512.496 158.256 512.496 166.896 
+L 512.496 286.704 
+Q 512.496 295.344 521.136 295.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #e8f0eb; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 675.216 295.344 
+L 798.624 295.344 
+Q 807.264 295.344 807.264 286.704 
+L 807.264 166.896 
+Q 807.264 158.256 798.624 158.256 
+L 675.216 158.256 
+Q 666.576 158.256 666.576 166.896 
+L 666.576 286.704 
+Q 666.576 295.344 675.216 295.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #e7f0f6; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 58.896 410.544 
+L 805.104 410.544 
+Q 813.744 410.544 813.744 401.904 
+L 813.744 339.696 
+Q 813.744 331.056 805.104 331.056 
+L 58.896 331.056 
+Q 50.256 331.056 50.256 339.696 
+L 50.256 401.904 
+Q 50.256 410.544 58.896 410.544 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #ffffff; stroke: #c7d0d3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 58.896 493.344 
+L 805.104 493.344 
+Q 813.744 493.344 813.744 484.704 
+L 813.744 440.496 
+Q 813.744 431.856 805.104 431.856 
+L 58.896 431.856 
+Q 50.256 431.856 50.256 440.496 
+L 50.256 484.704 
+Q 50.256 493.344 58.896 493.344 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #f8eae2; stroke: #a24a18; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 49.536 112.824 
+L 111.312 112.824 
+Q 121.392 112.824 121.392 102.744 
+L 121.392 98.856 
+Q 121.392 88.776 111.312 88.776 
+L 49.536 88.776 
+Q 39.456 88.776 39.456 98.856 
+L 39.456 102.744 
+Q 39.456 112.824 49.536 112.824 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #eef2f5"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 194.963906 226.8 
+Q 197.282327 226.8 198.37091 226.8 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 193.17091 224.2 
+L 198.37091 226.8 
+L 193.17091 229.4 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 349.043906 226.8 
+Q 351.362327 226.8 352.45091 226.8 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 347.25091 224.2 
+L 352.45091 226.8 
+L 347.25091 229.4 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 503.123906 226.8 
+Q 505.442327 226.8 506.53091 226.8 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 501.33091 224.2 
+L 506.53091 226.8 
+L 501.33091 229.4 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 657.203906 226.8 
+Q 659.522327 226.8 660.61091 226.8 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 655.41091 224.2 
+L 660.61091 226.8 
+L 655.41091 229.4 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 275.599512 387.36 
+Q 291.601573 387.36 305.814779 387.36 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.614779 384.76 
+L 305.814779 387.36 
+L 300.614779 389.96 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 592.40127 387.36 
+Q 601.202994 387.36 608.215865 387.36 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #52616a; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 603.015865 384.76 
+L 608.215865 387.36 
+L 603.015865 389.96 
+z
+" clip-path="url(#pd4b72684c1)" style="fill: #52616a; stroke: #52616a; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 39.6 126 
+L 824.4 126 
+" clip-path="url(#pd4b72684c1)" style="fill: none; stroke: #c7d0d3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="39.6" y="46.879688" transform="rotate(-0 39.6 46.879688)">07</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17242d" x="93.6" y="44.338125" transform="rotate(-0 93.6 44.338125)">Method, not identification</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="93.6" y="70.494563" transform="rotate(-0 93.6 70.494563)">Historical comparison supplies discipline for checking carriers — not a unified physical theory.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="49.68" y="103.400062" transform="rotate(-0 49.68 103.400062)">■ REUSED KNOWN</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="39.6" y="531.90675" transform="rotate(-0 39.6 531.90675)">Source: renewed manuscript §5.1–§5.3; notes/FRAMING.md part V; paper/SOURCES.md §1  ·  Evidence synthesis; not a new proof or physical/experimental claim.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="64.8" y="186.907969" transform="rotate(-0 64.8 186.907969)">1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17242d" x="120.6" y="215.607875" transform="rotate(-0 120.6 215.607875)">DEFINE</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(93.466328 255.927687)">object before</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(86.770516 267.792062)">coordinate chart</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="218.88" y="187.006406" transform="rotate(-0 218.88 187.006406)">2</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17242d" x="274.68" y="215.603063" transform="rotate(-0 274.68 215.603063)">DECLARE</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(226.470406 256.722062)">inverse · metric · frame</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(229.888141 266.997687)">regularity hypotheses</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="372.96" y="186.899766" transform="rotate(-0 372.96 186.899766)">3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17242d" x="428.76" y="215.603063" transform="rotate(-0 428.76 215.603063)">CALIBRATE</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(385.832359 255.927687)">signed normalization</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(382.545953 266.997687)">with explicit witnesses</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="527.04" y="186.907969" transform="rotate(-0 527.04 186.907969)">4</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17242d" x="582.84" y="215.603063" transform="rotate(-0 582.84 215.603063)">SEPARATE</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(532.833453 255.927687)">local differential identity</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(521.625078 266.997687)">global / topological constancy</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="681.12" y="186.801328" transform="rotate(-0 681.12 186.801328)">5</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17242d" x="736.92" y="215.603063" transform="rotate(-0 736.92 215.603063)">TEST</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(699.190391 255.927687)">model hypotheses</text>
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; fill: #52616a" transform="translate(684.072281 267.792062)">and decisive countertests</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52616a" x="72" y="361.763062" transform="rotate(-0 72 361.763062)">SOURCE-BOUNDED HISTORICAL MAP</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17242d" x="72" y="389.981406" transform="rotate(-0 72 389.981406)">1905 operational transformations</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17242d" x="324" y="389.981406" transform="rotate(-0 324 389.981406)">1909 Minkowski: explicit indefinite geometry</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17242d" x="626.4" y="389.981406" transform="rotate(-0 626.4 389.981406)">1916 covariant equations</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a24a18" x="432" y="457.814719" transform="rotate(-0 432 457.814719)">NO IMPLIED ARROWS:  QGT ⇏ spacetime metric   ·   Chern ⇏ Bianchi   ·   curvature ⇏ entropy</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52616a" x="432" y="481.837875" transform="rotate(-0 432 481.837875)">Finite/local Palomar status is source-reported, not freshly rerun for this atlas; no whole-GR or physical validation claim.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd4b72684c1">
+   <rect x="0" y="0" width="864" height="547.2"/>
+  </clipPath>
+ </defs>
+</svg>

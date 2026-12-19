@@ -1,0 +1,41 @@
+WeierstrassFiberClassification.lean:30:58: warning: This simp argument is unused:
+  iteratedDeriv_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show 2 = 1 + 1 by omega, iteratedDeriv_succ, iteratedDeriv_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WeierstrassFiberClassification.lean:53:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WeierstrassFiberClassification.lean:65:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassFiberClassification.lean:66:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+WeierstrassFiberClassification.lean:171:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WeierstrassFiberClassification.lean:171:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ChernLattice.OrderBound.deriv_weierstrassP_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.iteratedDeriv_two_weierstrassP_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_sub_mem_of_eq_of_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassP_eq_iff_sub_or_add_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,118 @@
+{
+  "core": {
+    "J(sx)": "[[0, I], [-I, 0]]",
+    "Omega(sx,-J sx)": "-2",
+    "Omega(sx,J sx)": "2",
+    "Omega(sx,sy)": "-2",
+    "Q(sx,sy)": "I",
+    "bilinear_metric_on_i_sx": "-1",
+    "complexified_null_Q(E12,E12)": "0",
+    "zero_first_argument_slack": "0=0 for every real W"
+  },
+  "induced_layers": {
+    "Q_1": "2 + I",
+    "Q_2": "2 + 7*I/2",
+    "Q_total": "4 + 9*I/2",
+    "compressed_layers": "both identically zero"
+  },
+  "internal_flag_motion": {
+    "metric_cancellation_gxx": "1+1-2=0",
+    "own_Omega_sum": "0",
+    "own_Q1": "I",
+    "own_Q2": "-I",
+    "total_Q": "0"
+  },
+  "layer_slack_counterexample": {
+    "layer_(Omega,bound)": [
+      [
+        "2",
+        "2"
+      ],
+      [
+        "4",
+        "4"
+      ]
+    ],
+    "total_(gvv,gww,gvw,Omega,determinant)": [
+      "2",
+      "5",
+      "0",
+      "6",
+      "10"
+    ],
+    "total_bound_minus_abs_Omega": "-6 + 2*sqrt(10)",
+    "zero_layer_with_nonzero_total_tangent": true
+  },
+  "mixed_sld": {
+    "Q,F,C,Omega": [
+      "I/8",
+      "0",
+      "I",
+      "-1/4"
+    ],
+    "rank_2_Fisher_VV": "2",
+    "rank_2_Qmix(V,V)": "1/2",
+    "rank_k_scope": "rho=P/k, off-support tangent PV+VP=V, L=2V; Q_mix=Q_P/k and F_Q=4g/k",
+    "wrong_F/4-iC/8": "1/8"
+  },
+  "moments": {
+    "S(-3)": "2 pairSum(-2), by reindexing k+1=-2",
+    "example_pairSum(-2)": "5",
+    "same_M_-2_different_M_0": [
+      "5",
+      "5",
+      "20"
+    ],
+    "signed_gap_failure": "M0^2 - M_-1 M1 = 9/2 > 0",
+    "zero_gap_negative_power": "undefined/infinite, outside the positive-gap theorem"
+  },
+  "nonabelian_trace_loss": {
+    "F_xy": "[[0, I], [-I, 0]]",
+    "Q_cov_xy": "[[0, 1], [0, 0]]",
+    "scalar_Q_and_Omega": "0 and 0",
+    "tr_F": "0",
+    "tr_F_squared": "2"
+  },
+  "oblique_counterexample": {
+    "K": "[[0, 1], [0, 1]]",
+    "conclusion": "raw positivity fails; repaired range geometry is a different statement",
+    "genuine_tangent_V": "[[-2, 1], [-2, 2]]",
+    "orthogonal_range_h_P(V,V)": "1/2",
+    "raw_h_K(V,V)": "-1"
+  },
+  "saturation_scope": {
+    "qubit_Omega(aV+bJV)": "2*b*(vx**2 + vy**2)",
+    "qubit_determinant": "b**2*(vx**2 + vy**2)**2",
+    "three_level_strict_example": "Omega=0, bound=2"
+  },
+  "status": "PASS: all exact algebraic assertions",
+  "third_array_covariance": {
+    "C_x_at_0": "0",
+    "C_y_at_0_for_x=y+a*y^2": "2*a",
+    "C_y_covariant_at_0": "0",
+    "Gamma_yyy_at_0": "2*a",
+    "affine_scope": "constant Jacobian transforms by J^3; no general diffeomorphism covariance"
+  },
+  "third_array_derivative_identities": {
+    "Q_beta_alpha_gamma_at_(1,0)": {
+      "000": "-1/16",
+      "001": "-sqrt(2)*I/32",
+      "010": "sqrt(2)*I/16",
+      "011": "-1/16",
+      "100": "-sqrt(2)*I/32",
+      "101": "0",
+      "110": "-1/16",
+      "111": "0"
+    },
+    "all_8_metric_and_curvature_residuals": "0",
+    "point": "(X,Y)=(1,0), P=(I+n(X,Y).sigma)/2, n=(X,Y,1)/sqrt(1+X^2+Y^2)"
+  },
+  "wall_controls": {
+    "Dirac_wall_exchange": "inside C_s=-s, outside 0; jumps -s at mu=-1 and +s at mu=+1",
+    "gap_closing_constant_projector": "H(t)=diag(t^2,0), selected=diag(0,1), Q=0, C=0",
+    "ignored_third_coordinate": "P_sparam=0; Gram singular without a wall",
+    "sphere_C_algebra": "-s**3",
+    "sphere_C_for_s=plus_or_minus_1": "-s (because s^3=s)",
+    "sphere_Omega_theta_phi": "-s**3*sin(theta)/2"
+  }
+}

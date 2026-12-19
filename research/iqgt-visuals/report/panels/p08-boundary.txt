@@ -1,0 +1,19 @@
+[p08-boundary]
+08. THE BOUNDARY IS A TEST PROGRAMME
+====================================
+Status: OPEN; PENDING REVIEW
+Visual: Concise open ledger pairing each unresolved mathematical bridge with a decisive next test, plus a dashed pending-review lattice box with no result claimed.
+Every open item is paired with a falsifiable next certificate. The lattice entry is a review marker only: it contributes no proved value, geometry or success badge to this atlas.
+Details:
+  • ○ MATRIX BRIDGE — instantiate the residual on Frobenius space with JΠ; retain V=0,W≠0 and check the exact source hash and axiom scope
+  • ○ LAYERS / FRAME — evaluate both sides in a three-layer exact example; formulate infinite-layer topology; name the retained 𝓠,F,G,A target
+  • ○ GLOBAL REMAINDER — construct and independently verify two complete maps with identical g,Ω everywhere but different E; otherwise locate the obstruction
+  • ○ MIXED BOUNDARY — test support-compatible SLD identities through rank change without assigning 0⁻¹ terms
+  • ○ SPECTRAL DATA — provide complete positive-gap weighted data including any continuum and run both scalar-blind countertests
+  • ⋯ LATTICE — PENDING MATHEMATICAL REVIEW by independent swarm smxt45yqa. Acceptance would require a gapped nonzero-Chern lattice with located det g=0 and independent gap/rank plus degree/Chern certificates; research/chern-lattice is not accepted evidence here
+Scope boundary: This panel is a work list, not a result summary. The smooth S² example is not a lattice substitute. No candidate file, verdict or anticipated outcome from the independent lattice review is imported or visually promoted.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §6.4, Open programme: ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, exact decisive next tests: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+  • Renewal README, deliberate non-closures: ../iqgt-ladder/README.md
+Artifacts: figures/panel-08-open-work.svg and figures/panel-08-open-work.png

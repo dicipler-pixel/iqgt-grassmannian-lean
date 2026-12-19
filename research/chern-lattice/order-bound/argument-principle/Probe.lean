@@ -1,0 +1,24 @@
+import Mathlib
+open Filter Function Set Topology MeasureTheory Metric Complex
+open scoped Interval Real ENNReal Topology Pointwise
+#check MeromorphicOn.extract_zeros_poles
+#check MeromorphicOn.logDeriv_mul_eventuallyEq
+#check MeromorphicOn.logDeriv_finprod_zpow_eventuallyEq
+#check Complex.circleIntegral.integral_sub_inv_of_mem_ball
+#check Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable
+#check DiffContOnCl.circleIntegral_eq_zero
+#check ZLattice.isAddFundamentalDomain
+#check ZSpan.exist_unique_vadd_mem_fundamentalDomain
+#check MeasureTheory.IsAddFundamentalDomain.integral_eq_tsum''
+#check MeasureTheory.IsAddFundamentalDomain.vadd_of_comm
+#check MeasureTheory.IsAddFundamentalDomain.setIntegral_eq
+#check MeasureTheory.MeasurePreserving.setIntegral_image_emb
+#check MeasureTheory.integral_prod
+#check MeasureTheory.integral_integral
+#check Complex.integral_comp_polarCoord_symm
+#check Complex.integrableOn_log_norm
+#check MeromorphicOn.circleAverage_log_norm
+#check Complex.circleIntegrable_sub_inv_iff
+#check Set.Countable.ae_notMem
+#check MeasureTheory.Measure.addHaar_sphere
+#check Complex.volume_sphere

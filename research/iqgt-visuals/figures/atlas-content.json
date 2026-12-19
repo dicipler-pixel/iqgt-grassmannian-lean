@@ -1,0 +1,147 @@
+{
+  "generated_from": "research/iqgt-ladder/paper/iqgt-renewed.md",
+  "overview": {
+    "description": "Eight exact mathematical scopes with direct labels and status symbols.",
+    "pdf": "overview.pdf",
+    "png": "overview.png",
+    "svg": "overview.svg"
+  },
+  "panels": [
+    {
+      "description": "Four separate slots: base parameters x, Hamiltonian H(x), orthogonal projector Pi(x), and an independent physical evolution law. Coordinates and eigenframes are calculation choices, not extra carriers. For off-diagonal complexified tangents and real self-adjoint tangents, Q_Pi(A,B)=Trace(Pi A-dagger B), Q=g-i Omega/2, and J_Pi V=i[Pi,V]. The real-tangent and self-adjointness hypotheses are explicit.",
+      "files": {
+        "png": "panel-01-carriers.png",
+        "svg": "panel-01-carriers.svg"
+      },
+      "id": "panel-01",
+      "number": 1,
+      "source_section": "§1–§1.1, Eqs. (1)–(5)",
+      "statuses": [
+        "REUSED KNOWN"
+      ],
+      "subtitle": "The geometry is specified before a frame, chart or evolution law is chosen.",
+      "title": "Separate carriers"
+    },
+    {
+      "description": "Residual panel. With X=J_Pi V, r=g(V,V), y=g(V,W), x=g(X,W)=Omega/2, Z0=rW-yV-xX and norm(Z0)^2=r(r norm(W)^2-y^2-x^2). For V nonzero, D-Omega^2/4=r norm(W-aV-bJ_Pi V)^2 with a=y/r and b=Omega/(2r). Saturation is the self-adjoint partner W=aV+bJ_Pi V; b fixes orientation. If V=0 and W nonzero, the bound is 0=0 but the partner formula is not necessary. Only the abstract real-inner-product residual is Lean checked here; the full matrix Frobenius J bridge is open.",
+      "files": {
+        "png": "panel-02-residual.png",
+        "svg": "panel-02-residual.svg"
+      },
+      "id": "panel-02",
+      "number": 2,
+      "source_section": "§1.2, Eqs. (6)–(8); audit/FINAL_SYNTHESIS.md tier 1",
+      "statuses": [
+        "PROVED HERE",
+        "REUSED KNOWN",
+        "OPEN"
+      ],
+      "subtitle": "An exact identity, not merely a determinant inequality.",
+      "title": "Residual: the deficit has a direction"
+    },
+    {
+      "description": "The real index k reweights one fixed spectrum. nu_k(m)=f_m Delta_m^k/S(k), rho_k=S(k+1)/S(k)=E_nu_k(Delta), and rho_(k+1)-rho_k=Var_nu_k(Delta)/rho_k. Plotted exact checked fixture: weights 1,1 and gaps 1,2, with rho points 6/5, 4/3, 3/2, 5/3, 9/5, 17/9, 33/17. This is a weighting staircase, not time or chemistry. Exact same-QGT/different-gap witness for c>0: H_c(q)=c(q sigma_x+sigma_z)/2 keeps Pi and Q fixed, has gap c sqrt(q^2+1), and with fixed amplitudes scales M(p) by c^p. Separate qutrit counterexample: both models have identical scalar metric and every scalar S(k), but Omega_A=-4 and Omega_B=0.",
+      "files": {
+        "png": "panel-03-momentum.png",
+        "svg": "panel-03-momentum.svg"
+      },
+      "id": "panel-03",
+      "number": 3,
+      "source_section": "§2.1–§2.4, Eqs. (9)–(20); moments/checks.py",
+      "statuses": [
+        "PROVED HERE",
+        "REUSED KNOWN",
+        "COUNTEREXAMPLE",
+        "CONDITIONAL"
+      ],
+      "subtitle": "One fixed gap spectrum; the real index $k$ changes only the weights.",
+      "title": "Spectral ladder: reweight, do not animate"
+    },
+    {
+      "description": "Moving layers. Each actual layer derivative V_alpha splits into external induced E_alpha and internal flag I_alpha; similarly W splits into F and J. Internal derivatives sum to zero. Q_total(V,W)=sum own Q_P_alpha(V_alpha,W_alpha)-mathcal I(V,W), where mathcal I is real. Own-layer signed curvatures add, internal curvature cancels in total, and internal metric costs subtract. Exact negative controls: pure internal sphere rotation has B_Pi=0 and B_own=1; separately crossing paths have B_own=0 and B_Pi=4. No universal own-versus-total ordering.",
+      "files": {
+        "png": "panel-04-layers.png",
+        "svg": "panel-04-layers.svg"
+      },
+      "id": "panel-04",
+      "number": 4,
+      "source_section": "§3.1–§3.2, Eqs. (21)–(25)",
+      "statuses": [
+        "PROVED HERE",
+        "COUNTEREXAMPLE",
+        "REUSED KNOWN"
+      ],
+      "subtitle": "An actual layer path is external induced motion plus internal flag motion.",
+      "title": "Motion and layers: two kinds of jet"
+    },
+    {
+      "description": "Topology separation using the actual smooth radial two-band sphere model gamma(z)=z(5-10|z|^2/3+|z|^4), f(r)=r^5-10r^3/3+5r. At r=1, f=8/3, f'=0, g_rr=0 and g_phiphi=576/5329. The spectral gap is 2 everywhere and C_s=-s. The left graphs plot g_rr and g_phiphi separately versus r and mark the interior Gram-null circle at r=1. This is S^2, not a torus lattice. Contrast: a translated monopole has genuine gap-closing continuation walls at mu=plus/minus1 and layer charge exchange; no QGT is assigned at those singular walls.",
+      "files": {
+        "png": "panel-05-topology.png",
+        "svg": "panel-05-topology.svg"
+      },
+      "id": "panel-05",
+      "number": 5,
+      "source_section": "§3.3, Eqs. (26)–(28); layers/REPORT.md §5–§6",
+      "statuses": [
+        "PROVED HERE",
+        "COUNTEREXAMPLE",
+        "REUSED KNOWN"
+      ],
+      "subtitle": "A smooth $S^2$ construction separates pullback rank from bundle continuation.",
+      "title": "Topology: a Gram-null circle is not a wall"
+    },
+    {
+      "description": "Higher-order information. Raw third projector arrays transform with a Hessian term under general base coordinates; a declared connection correction is required. Q_nabla uses D_beta_gamma minus Gamma D_delta. Levi-Civita correction can leave an imaginary extrinsic remainder E; local qutrit values are E_x;xy=E_x;yx=1/9 and E_y;yy=2/9. The scalar trace loses full matrix Q, F, G and frame connection A. Exact rank-two Stiefel patches R and S share scalar g=diag(2,1) and zero scalar Omega, but F_R is nonzero and F_S=0, and matrix Q_yy differs. A pair of globally distinct maps with identical g, Omega but different E remains open.",
+      "files": {
+        "png": "panel-06-higher-information.png",
+        "svg": "panel-06-higher-information.svg"
+      },
+      "id": "panel-06",
+      "number": 6,
+      "source_section": "§4.1–§4.3, Eqs. (29)–(36); CLAIM_LEDGER.md item 4",
+      "statuses": [
+        "PROVED HERE",
+        "REUSED KNOWN",
+        "COUNTEREXAMPLE",
+        "OPEN",
+        "CONDITIONAL"
+      ],
+      "subtitle": "Connection repair and matrix information are separate additions.",
+      "title": "Higher order: the trace is not the whole frame"
+    },
+    {
+      "description": "Historical comparison is methodological, not identification. A five-step chain: define the intrinsic object before a chart; declare inverse metric frame and regularity hypotheses; calibrate signed normalization; distinguish local differential identities from global topological constancy; replace or validate a physical carrier only with model hypotheses and decisive tests. Source-reported timeline separates 1905 operational transformations, Minkowski 1909 explicit indefinite geometry, and 1916 covariant field equations. There is no QGT-to-gravity, Chern-to-Bianchi, or curvature-to-entropy implication. Existing finite local Palomar work is source-reported here, not rerun.",
+      "files": {
+        "png": "panel-07-method.png",
+        "svg": "panel-07-method.svg"
+      },
+      "id": "panel-07",
+      "number": 7,
+      "source_section": "§5.1–§5.3; notes/FRAMING.md part V; paper/SOURCES.md §1",
+      "statuses": [
+        "REUSED KNOWN"
+      ],
+      "subtitle": "Historical comparison supplies discipline for checking carriers — not a unified physical theory.",
+      "title": "Method, not identification"
+    },
+    {
+      "description": "Open ledger and next tests. PENDING mathematical review: the independent lattice work in swarm smxt45yqa; it is not proved or accepted by this atlas. Required test: an explicit gapped nonzero-Chern torus or lattice with located det-g null point, independent gap and rank continuation, and degree or Chern certificate. Other open items: full matrix Frobenius J Lean bridge; infinite-layer and non-Abelian flag lift with Q F G A retained; two globally distinct maps with identical g and Omega but different E; mixed support across rank change; independent complete spectral data and model-specific physical tests. No visual element certifies these items.",
+      "files": {
+        "png": "panel-08-open-work.png",
+        "svg": "panel-08-open-work.svg"
+      },
+      "id": "panel-08",
+      "number": 8,
+      "source_section": "§6.4 and §7; audit/CLAIM_LEDGER.md decisive next tests; README deliberate non-closures",
+      "statuses": [
+        "OPEN",
+        "PENDING REVIEW"
+      ],
+      "subtitle": "Open work stays open; each item has a concrete falsifiable next test.",
+      "title": "Boundary: what would change the ledger"
+    }
+  ],
+  "scope_note": "Evidence synthesis only; lattice PENDING mathematical review; no physical/experimental or completed-lattice claim.",
+  "title": "IQGT renewal — visual atlas"
+}

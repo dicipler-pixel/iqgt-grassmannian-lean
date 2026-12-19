@@ -1,0 +1,18 @@
+[p04-layers]
+04. MOVING LAYERS: WHICH JET IS MOVING?
+=======================================
+Status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN
+Visual: Total, external induced and internal layer jets feed an exact QGT defect formula, with internal metric cost and cancelling signed internal curvature labelled separately.
+Actual own-layer derivatives differ from external induced tangents. Their exact decomposition makes the internal QGT sum real: metric costs subtract, while signed internal curvature cancels in the total.
+Equations:
+  • Eα = Lα(V),  Iα = Vα−Eα;  Σα Eα = ∂xΠ,  Σα Iα = 0
+  • Qtotal(V,W) = Σα Qown,α(V,W) − 𝓘(V,W),    Im 𝓘 = 0
+  • 𝓘(V,W) = Σα<β 2 Re Tr(Aαβ†Bαβ)
+  • Own signed curvatures add; internal metric Gram costs subtract from the total
+Details:
+  • Aligned saturation can still fail in total: (D₁,Ω₁)=(1,2), (D₂,Ω₂)=(4,4), B_ind=6, but det G=10 and BΠ=2√10>6.
+Scope boundary: Induced tangents and actual layer paths must not be interchanged. There is no universal ordering of total and own-layer scalar bounds. The induced fixed-total decomposition is REUSED KNOWN; the actual moving-jet derivation and countercontrols are PROVED HERE.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§3.1–3.2, Eqs. (21)–(25): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D2 and aligned-saturation counterexample: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-04-layers.svg and figures/panel-04-layers.png

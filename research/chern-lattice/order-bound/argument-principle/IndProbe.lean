@@ -1,0 +1,24 @@
+import Mathlib
+open Set Metric MeasureTheory Complex
+#check MeasureTheory.Integrable.indicator
+#check MeasureTheory.IntegrableOn.indicator
+#check MeasureTheory.Integrable.integrableOn
+#check MeasureTheory.IntegrableOn.const_mul
+#check MeasureTheory.integral_const_mul
+#check Metric.finite_isBounded_inter_isClosed
+#check Set.Finite.of_finite_image
+#check Set.Finite.image
+#check Set.mem_sub
+#check Set.mem_add
+#check dist_eq_norm
+#check dist_add_right
+#check dist_add_left
+#check dist_sub_left
+#check dist_sub_right
+#check dist_eq_norm_sub
+#check norm_sub_rev
+#check ENNReal.toReal_ofReal
+#check MeasureTheory.Measure.real
+#check Complex.volume_closedBall
+#check MeasureTheory.integral_indicator_one
+#check MeasureTheory.integral_indicator_const

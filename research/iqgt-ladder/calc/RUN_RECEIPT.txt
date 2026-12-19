@@ -1,0 +1,49 @@
+D5 EXACT-MODEL RUN RECEIPT
+Date (UTC): 2026-12-18T14:24:31Z
+Workspace: research/iqgt-ladder/calc/
+Interpreter: Python 3.12.14
+SymPy: 1.14.0
+Network used by computation: no
+Random or floating-point tests: no
+Lean invoked: no (there is no Lean/formal artifact in this lane)
+
+CANONICAL COMMAND
+  python3 exact_models.py > exact_models.out.json
+Exit status: 0
+Result JSON: status="PASS", exact_assertions_passed=109
+
+COLD-COPY REPLAY
+The source and expected JSON were copied into member-owned
+.scratch/replay-d5/, then:
+  python3 exact_models.py > actual.json
+  cmp actual.json exact_models.out.json
+Python exit status: 0
+Byte-for-byte cmp exit status: 0
+The temporary replay directory was deleted after the check.
+
+REPRODUCE FROM PROJECT ROOT
+  cd research/iqgt-ladder/calc
+  python3 exact_models.py > actual.json
+  cmp actual.json exact_models.out.json
+Expected: both commands exit 0; actual.json is byte-identical to the expected JSON.
+
+SOURCE SHA-256
+c82e3d84bd09f83b546fcef87bae2f6f44c630023d274a0eaeaaba4f28538e36  exact_models.py
+4a3d5edf0217a6e00a486aac051d874796c73503338e7272e17551ef1f18a38e  exact_models.out.json
+e51d1b3d41923a8b9ab1f29f6cb54fd267848b621d074a73e83e136ac521edc0  REPORT.md
+
+READ-ONLY ANCHOR HASHES OBSERVED (not modified)
+b02e1b94f9479ec0f457c703d842e9a4bb184727882755998a5e2e61fe99abe0  research/layered-intrinsic-qgt/PROPOSITION.md
+0db1112b3b731a1cd5cc540ef44803a2a076e6d1459b4df694f0ff8e790668b5  research/trajectory/iqgt-einstein-map.md
+07c0058534414504a94d0e5e04b0afd2910a49f305e2417d11891442c62c47b4  research/palomar-einstein/REPORT.md
+
+CROSS-LANE COMPATIBILITY READ (2026-12-18)
+Read research/iqgt-ladder/layers/REPORT.md and sources/LEDGER.md after their
+findings appeared. No normalization conflict was found. The report explicitly
+scopes its non-Abelian example to traceless-F loss (not complete rank-m data)
+and its one-parameter moving-layer example away from internal Berry claims.
+
+BOUNDARY
+The exact finite assertions support the displayed algebraic fixtures and
+counterexamples only. They are not Lean proofs, literature-priority evidence,
+numerical replication of an experiment, or general smooth-manifold theorems.

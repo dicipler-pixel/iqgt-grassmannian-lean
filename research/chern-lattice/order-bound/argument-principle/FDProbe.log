@@ -1,0 +1,44 @@
+dev/FDProbe.lean:3:7: error(lean.unknownIdentifier): Unknown constant `PeriodPair.latticeBasis_ofZLatticeBasis`
+Module.Basis.ofZLatticeBasis.{u_1, u_2, u_3} (K : Type u_1) [NormedField K] [LinearOrder K] [IsStrictOrderedRing K]
+  [HasSolidNorm K] [FloorRing K] {E : Type u_2} [NormedAddCommGroup E] [NormedSpace K E] [FiniteDimensional K E]
+  [ProperSpace E] (L : Submodule ℤ E) [DiscreteTopology ↥L] {ι : Type u_3} [hs : IsZLattice K L]
+  (b : Module.Basis ι ℤ ↥L) : Module.Basis ι K E
+PeriodPair.latticeBasis (L : PeriodPair) : Module.Basis (Fin 2) ℤ ↥L.lattice
+dev/FDProbe.lean:6:7: error(lean.unknownIdentifier): Unknown identifier `ZSpan.integral_eq_tsum`
+ZSpan.fundamentalDomain_isBounded.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Finite ι] [HasSolidNorm K] : Bornology.IsBounded (ZSpan.fundamentalDomain b)
+ZSpan.fract.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K] [NormedAddCommGroup E]
+  [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K] [FloorRing K] [Fintype ι] (m : E) :
+  E
+ZSpan.floor.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K] [NormedAddCommGroup E]
+  [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K] [FloorRing K] [Fintype ι] (m : E) :
+  ↥(Submodule.span ℤ (range ⇑b))
+ZSpan.fract_zSpan_add.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Fintype ι] (m : E) {v : E} (h : v ∈ Submodule.span ℤ (range ⇑b)) :
+  ZSpan.fract b (v + m) = ZSpan.fract b m
+ZSpan.fract_add_ZSpan.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Fintype ι] (m : E) {v : E} (h : v ∈ Submodule.span ℤ (range ⇑b)) :
+  ZSpan.fract b (m + v) = ZSpan.fract b m
+ZSpan.fract_mem_fundamentalDomain.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Fintype ι] (x : E) : ZSpan.fract b x ∈ ZSpan.fundamentalDomain b
+ZSpan.repr_floor_apply.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Fintype ι] (m : E) (i : ι) : (b.repr ↑(ZSpan.floor b m)) i = ↑⌊(b.repr m) i⌋
+dev/FDProbe.lean:14:7: error(lean.unknownIdentifier): Unknown identifier `ZSpan.coe_floor`
+dev/FDProbe.lean:15:7: error(lean.unknownIdentifier): Unknown identifier `summable_of_finite_support`
+summable_of_ne_finset_zero.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α]
+  {L : SummationFilter β} {f : β → α} {s : Finset β} (hf : ∀ b ∉ s, f b = 0) [L.HasSupport] : Summable f L
+dev/FDProbe.lean:17:7: error(lean.unknownIdentifier): Unknown identifier `summable_of_support_subset`
+Set.Finite.summable.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {s : Set β}
+  (hs : s.Finite) (f : β → α) : Summable (f ∘ Subtype.val)
+dev/FDProbe.lean:19:7: error(lean.unknownIdentifier): Unknown identifier `finsum_eq_tsum`
+tsum_eq_finsum.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {f : β → α}
+  {L : SummationFilter β} [L.LeAtTop] (hf : HasFiniteSupport f) : ∑'[L] (b : β), f b = ∑ᶠ (b : β), f b
+finsum_comp_equiv.{u_1, u_2, u_5} {α : Type u_1} {β : Type u_2} {M : Type u_5} [AddCommMonoid M] (e : α ≃ β)
+  {f : β → M} : ∑ᶠ (i : α), f (e i) = ∑ᶠ (i' : β), f i'
+Equiv.tsum_eq.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommMonoid α] [TopologicalSpace α]
+  (e : γ ≃ β) (f : β → α) : ∑' (c : γ), f (e c) = ∑' (b : β), f b

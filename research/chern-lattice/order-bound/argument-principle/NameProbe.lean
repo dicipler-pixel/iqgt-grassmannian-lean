@@ -1,0 +1,17 @@
+import Mathlib
+#check Complex.circleIntegral_congr_codiscreteWithin
+#check circleIntegral_congr_codiscreteWithin
+#check Complex.circleIntegral.integral_sub_inv_of_mem_ball
+#check circleIntegral.integral_sub_inv_of_mem_ball
+#check AnalyticAt.meromorphicOrderAt_eq_zero
+#check AnalyticAt.analyticOrderAt_eq_zero
+#check MeromorphicOn.divisor_def
+#check Metric.mem_closedBall_eq_union_sphere
+#check Metric.closedBall_eq_union_sphere
+#check Metric.mem_closedBall
+#check circleIntegral.circleIntegral_congr_codiscreteWithin
+#check Metric.mem_closedBall_iff
+#check Metric.mem_closedBall'
+#check Metric.ball_union_sphere
+#check Metric.closedBall_diff_ball
+#check Metric.closedBall_eq

@@ -1,0 +1,72 @@
+{
+  "schema": "iqgt-design-overview-manifest-1",
+  "rendered_utc": "2026-12-18T15:27:31Z",
+  "source_snapshot_utc": "2026-12-18T15:00:28Z",
+  "source_date_epoch": "1797606028",
+  "command": "python3 research/iqgt-visuals/design/render_overview.py",
+  "requirements": "existing Python 3 + Pillow, rsvg-convert, pdfinfo; no network or installation",
+  "source_hashes": {
+    "research/iqgt-ladder/README.md": "ac5512d61c1c04a8a3600ededa9641e44dfc5af7fffd2303768f7bedca3b7d89",
+    "research/iqgt-ladder/paper/iqgt-renewed.md": "4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862",
+    "research/iqgt-ladder/paper/SOURCES.md": "93110f9363d358858e3b04732f4a0db45adc34f64f9b938e1abcb0d95e76deef",
+    "research/iqgt-ladder/audit/FINAL_SYNTHESIS.md": "601461e4ce3e6b9b250d3addfbde93238e9ffda027e513704d5f13c905e2bcb8",
+    "research/iqgt-ladder/audit/CLAIM_LEDGER.md": "a9df52fc220cdf80fc2818c4a58b53195f5a2be93f482b221ad16db0174d9df5",
+    "research/iqgt-ladder/notes/FRAMING.md": "81e4fbe30c1251dce02c423328bf8d8d07afd15a7bd62339388d4d3913fe238d",
+    "research/iqgt-ladder/layers/REPORT.md": "35b424559a2a7497d40c527940fee022d0293dd98f6b9762648c7f541f842b88",
+    "research/iqgt-ladder/moments/checks.py": "5ac79e2580018c18fdbf092b59b5b22aa63c8cba9ba52d5df295322c453124c8"
+  },
+  "design_input_hashes": {
+    "build_overview.py": "e94b6b960afa8473589699e5ef967ac61c0f5264d965ac57ed4b1411bb02beca",
+    "render_overview.py": "1ac77e2484ea7c3706e88b6d4c04c2f85a94737be4d32cf86c6490574eeec534",
+    "check_layout.py": "1f42468d74db896c6063a3a98d25805cbf41763b74d2b4a6ceff3dfec837eb8a",
+    "tokens.json": "e0e4e8e24f53bba5f00760028d9ccda5039480632abc625615ee973001a99167",
+    "panels.json": "2099d0461a3450eede6d8362ece2c07a132c07379818b3b1e5955ce0203dec27",
+    "source-hashes.json": "164f6b24036ffd59b22ade0e9b3bcdcbe4acde8b5bf32b63a94adef5a4e1fe46",
+    "README.md": "61a3c821f746644b45897a9e63f51f6a69aeb000637fb40558068ba2957ab9c5"
+  },
+  "artifacts": {
+    "overview.svg": {
+      "sha256": "88444d7f189e2cd62e1f405f7065362037c29a642be321b6f599825d8a45b08a",
+      "bytes": 61343,
+      "dimensions": [
+        2400,
+        2000
+      ],
+      "units": "SVG user units / viewBox pixels",
+      "accessible_titles": 9,
+      "accessible_descriptions": 9,
+      "panel_groups": 8
+    },
+    "overview.png": {
+      "sha256": "15e98aa34d877ef6dbaab4de299932604eb4ccf43c90d0cc344922da774e0171",
+      "bytes": 209951,
+      "dimensions": [
+        1800,
+        1500
+      ],
+      "units": "pixels",
+      "mode": "P",
+      "palette_colours_requested": 128,
+      "under_256_KiB": true
+    },
+    "overview.pdf": {
+      "sha256": "72b88dbac247a8ac591047c4aeedf7e26aedee8a1e268a49707b0a986fb29c20",
+      "bytes": 100373,
+      "pages": 1,
+      "page_size": "1800 x 1500 pts",
+      "tagged": false
+    }
+  },
+  "checks": {
+    "source_hashes_verified": 8,
+    "accessible_panel_groups": 8,
+    "required_math_status_tokens": 11,
+    "forbidden_tokens_absent": 3,
+    "one_pdf_page": true,
+    "png_below_256_KiB": true,
+    "font_metric_text_elements": 186,
+    "font_metric_outside": 0,
+    "font_metric_overlaps": 0
+  },
+  "access_limit": "Cairo PDF is untagged. Use the accessible SVG or HTML text alternatives; PNG alone does not expose equations to assistive technology."
+}

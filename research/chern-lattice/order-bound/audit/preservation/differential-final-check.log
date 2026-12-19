@@ -1,0 +1,5 @@
+research/chern-lattice/global-lean/differential/GlobalDifferential.lean: OK
+research/chern-lattice/global-lean/differential/ProjectorBridge.lean: OK
+research/chern-lattice/global-lean/differential/REPORT.md: OK
+research/chern-lattice/global-lean/differential/verify-output.log: OK
+research/chern-lattice/global-lean/differential/verify.sh: OK

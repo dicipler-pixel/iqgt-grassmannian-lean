@@ -1,0 +1,8 @@
+ChernLattice.OrderBound.exists_exact_zeroMultiplicity_count : ∀ (L : PeriodPair) (a : ℂ),
+  ∃ s,
+    (∀ z ∈ s, z ∉ L.lattice) ∧
+      (∀ z ∈ s, L.weierstrassP z = a) ∧
+        (∀ z ∈ s, ∀ w ∈ s, ↑z = ↑w → z = w) ∧
+          ∑ z ∈ s, ChernLattice.OrderBound.zeroMultiplicity L a z = 2 ∧
+            ∀ w ∉ L.lattice, L.weierstrassP w = a → ∃ z ∈ s, ↑w = ↑z
+'ChernLattice.OrderBound.exists_exact_zeroMultiplicity_count' depends on axioms: [propext, Classical.choice, Quot.sound]

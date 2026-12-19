@@ -1,0 +1,1 @@
+first_stage_differential_verify.sh: original hash differs; current bytes separately matched differential-final.sha256 (documented replay-path correction)

@@ -1,0 +1,2 @@
+command=PYTHONDONTWRITEBYTECODE=1 python3 weierstrass_adversary.py
+exit_status=0

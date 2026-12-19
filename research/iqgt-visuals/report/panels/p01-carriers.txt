@@ -1,0 +1,16 @@
+[p01-carriers]
+01. SEPARATE CARRIERS, ONE FIXED CONVENTION
+===========================================
+Status: REUSED KNOWN
+Visual: Flow from base parameters to Hamiltonian to selected orthogonal projector, with frame, coordinates and evolution kept in separate labelled slots.
+The orthogonal spectral projector is the geometric carrier. Coordinates, eigenframes and any evolution law are separate inputs; the diagram does not infer one from another.
+Equations:
+  • x ⟶ H(x) ⟶ Π(x),    Π = Π† = Π²
+  • QΠ(A,B) = Tr(Π A†B) = ⟨RAΠ,RBΠ⟩HS,    R = I−Π
+  • Real self-adjoint V,W:  QΠ(V,W) = gΠ(V,W) − (i/2)ΩΠ(V,W)
+  • gΠ(V,W) = ½Tr(VW);  ΩΠ(V,W) = i Tr(Π[V,W]);  JΠV = i[Π,V]
+Scope boundary: The sign convention is fixed throughout the atlas. The real-tangent curvature formula is not exported to arbitrary complexified or oblique tangents. This projector geometry is reused known mathematics, not a new-priority claim.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§1–1.1, Eqs. (1)–(5): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Framing, Part I: ../iqgt-ladder/notes/FRAMING.md
+Artifacts: figures/panel-01-carriers.svg and figures/panel-01-carriers.png

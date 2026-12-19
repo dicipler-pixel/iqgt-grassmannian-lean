@@ -1,0 +1,17 @@
+research/chern-lattice/global-lean/periodic-model/PeriodicModel.lean: OK
+research/chern-lattice/global-lean/periodic-model/REPORT.md: OK
+research/chern-lattice/global-lean/periodic-model/verify.sh: OK
+research/chern-lattice/global-lean/differential/GlobalDifferential.lean: OK
+research/chern-lattice/global-lean/differential/ProjectorBridge.lean: OK
+research/chern-lattice/global-lean/differential/REPORT.md: OK
+research/chern-lattice/global-lean/differential/verify.sh: FAILED
+research/chern-lattice/global-lean/elliptic/DegreeLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/LIBRARY_REPORT.md: OK
+research/chern-lattice/global-lean/elliptic/OnePointEllipticProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/verify_library.sh: OK
+research/chern-lattice/global-lean/computation/REPORT.md: OK
+research/chern-lattice/global-lean/computation/exact_global_adversary-output.json: OK
+research/chern-lattice/global-lean/computation/exact_global_adversary.py: OK
+research/chern-lattice/global-lean/computation/verify.sh: OK
+sha256sum: WARNING: 1 computed checksum did NOT match

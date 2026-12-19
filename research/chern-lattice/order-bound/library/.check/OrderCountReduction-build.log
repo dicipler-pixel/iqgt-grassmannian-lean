@@ -1,0 +1,3 @@
+'ChernLattice.OrderBound.Library.positive_divisor_sum_eq_two_of_divisor_sum_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

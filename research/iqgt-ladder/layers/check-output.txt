@@ -1,0 +1,63 @@
+{
+  "exact_external": {
+    "B_ind": "0",
+    "B_own": "0",
+    "B_total": "4",
+    "q_layers": [
+      "1",
+      "-1"
+    ]
+  },
+  "exact_internal": {
+    "B_own": "1",
+    "B_total": "0",
+    "Q1": "I/4",
+    "Q2": "-I/4"
+  },
+  "exact_radial": {
+    "C_s": "-s",
+    "degree_integral": "1",
+    "f(1)": "8/3",
+    "f_prime": "5*(r - 1)**2*(r + 1)**2",
+    "g(r=1,phi=0)": [
+      "0",
+      "576/5329"
+    ],
+    "trivial_nonconstant_C_s": "0 (degree zero; target cap omits hemisphere)",
+    "trivial_nonconstant_g(r=1/2)": [
+      "144/841",
+      "0",
+      "100/841"
+    ]
+  },
+  "monopole_quadrature": {
+    "mu=-0.5,s=-1": 1.0000000000000182,
+    "mu=-0.5,s=1": -1.0000000000000182,
+    "mu=-2.0,s=-1": 2.941573610399459e-15,
+    "mu=-2.0,s=1": -2.941573610399459e-15,
+    "mu=0.5,s=-1": 0.9999999999999807,
+    "mu=0.5,s=1": -0.9999999999999807,
+    "mu=2.0,s=-1": 2.95715367601659e-15,
+    "mu=2.0,s=1": -2.95715367601659e-15
+  },
+  "numeric_radial_matrices": {
+    "direct_matrix_vs_formula_max_error": 2.7755575615628914e-17
+  },
+  "random_jets": {
+    "curvature_additivity": 3.1086244689504383e-15,
+    "defect": 1.012983452169639e-15,
+    "det_monotonicity_violation": 0.0,
+    "external_sum": 0.0,
+    "internal_reality": 5.551115123125783e-16,
+    "internal_sum": 0.0,
+    "pair_block_formula": 9.485749680535094e-16,
+    "seed": 20261218,
+    "split": 8.95090418262362e-16,
+    "trials": 80
+  },
+  "status": "ALL EXACT ASSERTIONS AND NUMERICAL CONTROLS PASSED",
+  "versions": {
+    "numpy": "2.5.3",
+    "sympy": "1.14.0"
+  }
+}

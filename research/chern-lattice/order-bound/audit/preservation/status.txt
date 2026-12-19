@@ -1,0 +1,3 @@
+accepted-first-stage=1
+differential-final=0
+elliptic-alternative-final=0

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="An offline, scope-labelled visual synthesis of the accepted IQGT renewal manuscript: eight mathematical panels, exact counterexamples and open tests.">
+<title>IQGT renewal — visual evidence atlas</title>
+<style>
+/* IQGT atlas: local system fonts only. Colours mirror design/tokens.json. */
+:root {
+  color-scheme: light;
+  --paper: #F7F5F0; --surface: #FFFFFF; --ink: #17242D;
+  --muted: #52616A; --rule: #C7D0D3; --blue: #245B83;
+  --teal: #007377; --purple: #76508E; --ochre: #9A5B00;
+  --orange: #A24A18; --red: #963B46; --green: #2E6B57;
+  --pale-blue: #E7F0F6; --pale-teal: #E3F1EF;
+  --pale-purple: #EFE9F3; --pale-ochre: #F6EEDF;
+  --pale-orange: #F8EAE2; --pale-red: #F6E8EA;
+  --pale-green: #E8F0EB;
+  --sans: "DejaVu Sans", Arial, sans-serif;
+  --serif: "DejaVu Serif", "Times New Roman", serif;
+  --mono: "DejaVu Sans Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.58; }
+a { color: var(--blue); text-decoration-thickness: .09em; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .16em; }
+a:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--ochre); outline-offset: 4px; border-radius: 3px;
+}
+.skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 10; padding: .75rem 1rem; background: var(--surface); }
+.skip-link:focus { top: 1rem; }
+.wrap { width: min(1320px, calc(100% - 2rem)); margin-inline: auto; }
+.masthead { padding: 3.3rem 0 1.8rem; border-bottom: 1px solid var(--rule); }
+.eyebrow { margin: 0 0 .5rem; color: var(--teal); font-size: .78rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 20ch; font: 650 clamp(2rem, 5vw, 4rem)/1.06 var(--serif); letter-spacing: -.025em; }
+.subtitle { max-width: 67ch; margin: 1.2rem 0 .5rem; font-size: 1.12rem; }
+.scope-note { max-width: 78ch; padding: .85rem 1rem; border-left: 4px solid var(--teal); background: var(--pale-teal); }
+.meta { margin: .7rem 0 0; color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+.topic-nav { margin: 1.5rem 0; padding: 1rem; background: var(--surface); border: 1px solid var(--rule); }
+.topic-nav h2 { margin: 0 0 .5rem; font-size: .86rem; letter-spacing: .08em; text-transform: uppercase; }
+.topic-nav ol { list-style: none; display: flex; flex-wrap: wrap; gap: .45rem .65rem; margin: 0; padding: 0; }
+.topic-nav a { display: block; padding: .35rem .55rem; text-decoration: none; border: 1px solid var(--rule); }
+.topic-nav a:hover { background: var(--pale-blue); }
+.legend { margin: 1.2rem 0 2rem; border: 1px solid var(--rule); background: var(--surface); }
+.legend summary { padding: .85rem 1rem; cursor: pointer; font-weight: 700; }
+.legend dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1.5rem; margin: 0; padding: 0 1rem 1rem; }
+.legend dt { font-weight: 700; }
+.legend dd { margin: .1rem 0 0; color: var(--muted); font-size: .9rem; }
+.status-list { display: flex; flex-wrap: wrap; gap: .4rem; margin: .65rem 0 .85rem; }
+.status { display: inline-flex; align-items: center; gap: .35rem; width: fit-content; margin: 0; padding: .18rem .45rem; border: 1px solid currentColor; border-radius: 3px; font-size: .78rem; font-weight: 800; line-height: 1.4; letter-spacing: .045em; }
+.status .mark { font-size: 1rem; line-height: 1; }
+.proved { color: var(--green); background: var(--pale-green); }
+.reused { color: var(--muted); background: #F0F2F2; }
+.counterexample { color: var(--orange); background: var(--pale-orange); }
+.open { color: var(--red); background: var(--pale-red); }
+.conditional { color: var(--ochre); background: var(--pale-ochre); }
+.pending { color: var(--ochre); background: var(--pale-ochre); border-style: dashed; }
+.formal { color: var(--purple); background: var(--pale-purple); }
+.overview { padding: 1rem 0 2.5rem; }
+.overview h2, .panel h2 { font-family: var(--serif); }
+figure { margin: 0; }
+.art-link { display: block; background: var(--surface); border: 1px solid var(--rule); }
+.art-link:hover { border-color: var(--blue); }
+.art { display: block; width: 100%; height: auto; background: var(--surface); }
+.file-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin: .65rem 0; font-size: .9rem; }
+.panel { margin: 0 0 2.4rem; padding: 1.25rem; scroll-margin-top: 1rem; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--blue); }
+.panel-head { display: flex; align-items: baseline; gap: .75rem; margin: .1rem 0 .8rem; }
+.panel-number { flex: none; color: var(--teal); font: 700 1rem/1 var(--mono); }
+.panel h2 { margin: 0; font-size: clamp(1.35rem, 2.8vw, 2rem); line-height: 1.18; }
+figcaption { padding-top: .9rem; }
+.lead { max-width: 94ch; margin: .45rem 0 .8rem; font-size: 1.02rem; }
+details.math-scope { margin-top: .8rem; border-top: 1px solid var(--rule); }
+details.math-scope > summary { padding: .7rem 0 .25rem; cursor: pointer; color: var(--blue); font-weight: 700; }
+.equations { margin: .6rem 0; padding: 0; list-style: none; display: grid; gap: .5rem; }
+.equations li { max-width: 100%; padding: .65rem .8rem; overflow-x: auto; background: var(--pale-blue); border-left: 3px solid var(--teal); font: 1rem/1.6 var(--serif); white-space: normal; overflow-wrap: anywhere; }
+.equations li:focus-visible { outline-offset: 1px; }
+.facts { margin: .55rem 0; padding-left: 1.4rem; }
+.facts li { margin: .3rem 0; }
+.scope { margin: .8rem 0; padding: .7rem .85rem; background: var(--pale-ochre); border-left: 3px solid var(--ochre); }
+.sources { margin: .55rem 0 0; color: var(--muted); font-size: .88rem; }
+.sources p { margin: .25rem 0; }
+.back { font-size: .86rem; }
+.composition { margin: 2rem 0 3rem; padding: 1.2rem; border-top: 1px solid var(--rule); }
+.composition h2 { font: 650 1.65rem/1.2 var(--serif); }
+pre { max-width: 100%; overflow-x: auto; padding: 1rem; color: var(--ink); background: #EDF0F1; border: 1px solid var(--rule); font: .88rem/1.6 var(--mono); white-space: pre; }
+code { font-family: var(--mono); }
+.limitations { padding-left: 1.3rem; }
+.limitations li { margin: .4rem 0; }
+footer { padding: 1rem 0 2.5rem; color: var(--muted); border-top: 1px solid var(--rule); font-size: .88rem; }
+.text-only { font-weight: 700; }
+@media (max-width: 680px) {
+  .wrap { width: min(100% - 1rem, 1320px); }
+  .masthead { padding-top: 2rem; }
+  .panel { padding: .65rem; margin-bottom: 1.2rem; }
+  .panel-head { gap: .5rem; }
+  .legend dl { grid-template-columns: 1fr; }
+  .status { font-size: .72rem; }
+  .equations li { font-size: .92rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  @page { margin: 14mm; }
+  body { background: white; font-size: 10pt; }
+  .wrap { width: 100%; }
+  .skip-link, .topic-nav, .back, .composition pre { display: none; }
+  .masthead { padding-top: 0; }
+  .overview { break-after: page; }
+  .panel { break-before: page; border: 0; padding: 0; margin: 0; }
+  details.math-scope > * { display: block !important; }
+  details.math-scope > summary { display: none !important; }
+  a { color: var(--ink); }
+  .art-link { border-color: #777; }
+}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#atlas">Skip to atlas panels</a>
+<header class="masthead"><div class="wrap">
+<p class="eyebrow">Mathematical synthesis · not a new proof campaign</p>
+<h1>IQGT renewal:<br>visual evidence atlas</h1>
+<p class="subtitle">Eight linked views of separate carriers, exact local identities, spectral weighting, moving layers, higher information and the boundary between metric, topology and unfinished work.</p>
+<p class="scope-note"><strong>Reading rule:</strong> this atlas organizes evidence already scoped in the accepted manuscript. It is not a novelty or fidelity certificate. <strong>PROVED HERE</strong> means proved in this workspace, not first in literature. The smooth sphere model is not a completed lattice construction.</p>
+<p class="meta">Source snapshot: <time datetime="2026-12-18T15:00:25+00:00">2026-12-18T15:00:25+00:00</time><br>Accepted manuscript SHA-256: <code>4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862</code></p>
+</div></header>
+<main id="atlas" class="wrap">
+<nav class="topic-nav" aria-labelledby="topic-heading"><h2 id="topic-heading">Eight panels</h2><ol>
+<li><a href="#p01-carriers"><span aria-hidden="true">01 · </span>Separate carriers, one fixed convention</a></li>
+<li><a href="#p02-residual"><span aria-hidden="true">02 · </span>The residual makes saturation exact</a></li>
+<li><a href="#p03-momentum"><span aria-hidden="true">03 · </span>One spectrum, reweighted—not a new spectrum</a></li>
+<li><a href="#p04-layers"><span aria-hidden="true">04 · </span>Moving layers: which jet is moving?</a></li>
+<li><a href="#p05-topology"><span aria-hidden="true">05 · </span>A Gram-null circle is not a bundle wall</a></li>
+<li><a href="#p06-information"><span aria-hidden="true">06 · </span>Higher order needs a connection; trace loses data</a></li>
+<li><a href="#p07-method"><span aria-hidden="true">07 · </span>Historical method, not identification</a></li>
+<li><a href="#p08-boundary"><span aria-hidden="true">08 · </span>The boundary is a test programme</a></li>
+</ol></nav>
+<details class="legend"><summary>Proof and scope labels — read before interpreting colours or marks</summary><dl>
+<div><dt><span aria-hidden="true">●</span> PROVED HERE</dt><dd>Ordinary exact proof organized in this synthesis; no worldwide-priority claim.</dd></div>
+<div><dt><span aria-hidden="true">■</span> REUSED KNOWN</dt><dd>Established or source-reported mathematics, deliberately not renamed as a new result.</dd></div>
+<div><dt><span aria-hidden="true">×</span> COUNTEREXAMPLE</dt><dd>An exact mathematical witness against an inference, not an experimental claim.</dd></div>
+<div><dt><span aria-hidden="true">○</span> OPEN</dt><dd>Not established by the accepted manuscript.</dd></div>
+<div><dt><span aria-hidden="true">◇</span> CONDITIONAL</dt><dd>Valid only with the stated carrier, convention, support or connection hypotheses.</dd></div>
+<div><dt><span aria-hidden="true">⋯</span> PENDING REVIEW</dt><dd>Under separate mathematical review; no conclusion or candidate result is imported.</dd></div>
+<div><dt>▣ ABSTRACT LEAN SUBSET ONLY</dt><dd>A scope badge for the five abstract residual declarations; it does not extend formal checking to matrix, Frobenius, JΠ, trace, topology or physical interpretations.</dd></div>
+<div><dt>Exact computation</dt><dd>Symbolic fixtures and scripts are falsification support, not a substitute for the stated ordinary proof or a restricted formal artifact.</dd></div>
+</dl></details>
+<section class="overview" aria-labelledby="overview-title">
+<p class="eyebrow">One-page overview</p><h2 id="overview-title">Object → identity → weighting → motion → topology → information → method → boundary</h2>
+<p>The overview is a map, not a compressed proof. Open any detailed SVG below for the full equation and hypothesis path.</p>
+<figure><a class="art-link" href="figures/overview.svg" aria-label="Open the full-resolution one-page overview SVG">
+<img class="art" src="figures/overview.png" width="1920" height="1200" fetchpriority="high" decoding="async" alt="One-page map of the eight-panel IQGT atlas, with written proof-status labels and a dashed pending-review lattice entry." aria-describedby="overview-caption"></a>
+<figcaption id="overview-caption"><div class="file-links"><strong>Overview formats:</strong><a href="figures/overview.svg">accessible SVG</a><a href="figures/overview.png">PNG preview</a><a href="figures/overview.pdf">one-page overview PDF</a><a href="figures/atlas.pdf">complete 9-page reading-copy PDF</a></div>
+<div class="file-links"><strong>Large-text two-column alternative:</strong><a href="design/overview.svg">accessible SVG</a><a href="design/overview.png">PNG preview</a><a href="design/overview.pdf">one-page PDF</a></div>
+<p class="meta">The alternative covers the same eight topics with larger text and no additional evidence claim.</p></figcaption></figure></section>
+<section class="panel" id="p01-carriers" aria-labelledby="p01-carriers-title">
+<div class="panel-head"><span class="panel-number">01</span><h2 id="p01-carriers-title">Separate carriers, one fixed convention</h2></div>
+<div class="status-list" aria-label="Evidence status: REUSED KNOWN">
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-01-carriers.svg" aria-label="Open full-resolution SVG for panel 01: Separate carriers, one fixed convention">
+<img class="art" src="figures/panel-01-carriers.png" width="1200" height="760" loading="lazy" decoding="async" alt="Flow from base parameters to Hamiltonian to selected orthogonal projector, with frame, coordinates and evolution kept in separate labelled slots." aria-describedby="p01-carriers-caption"></a>
+<figcaption id="p01-carriers-caption"><p class="lead">The orthogonal spectral projector is the geometric carrier. Coordinates, eigenframes and any evolution law are separate inputs; the diagram does not infer one from another.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-01-carriers.svg">accessible SVG</a><a href="figures/panel-01-carriers.png">PNG preview</a><a class="text-only" href="report/panels/p01-carriers.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">x ⟶ H(x) ⟶ Π(x),    Π = Π† = Π²</li>
+<li tabindex="0">QΠ(A,B) = Tr(Π A†B) = ⟨RAΠ,RBΠ⟩HS,    R = I−Π</li>
+<li tabindex="0">Real self-adjoint V,W:  QΠ(V,W) = gΠ(V,W) − (i/2)ΩΠ(V,W)</li>
+<li tabindex="0">gΠ(V,W) = ½Tr(VW);  ΩΠ(V,W) = i Tr(Π[V,W]);  JΠV = i[Π,V]</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> The sign convention is fixed throughout the atlas. The real-tangent curvature formula is not exported to arbitrary complexified or oblique tangents. This projector geometry is reused known mathematics, not a new-priority claim.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §§1–1.1, Eqs. (1)–(5)</a></li>
+<li><a href="../iqgt-ladder/notes/FRAMING.md">Framing, Part I</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p02-residual" aria-labelledby="p02-residual-title">
+<div class="panel-head"><span class="panel-number">02</span><h2 id="p02-residual-title">The residual makes saturation exact</h2></div>
+<div class="status-list" aria-label="Evidence status: PROVED HERE; REUSED KNOWN; OPEN; ABSTRACT LEAN SUBSET ONLY">
+<p class="status proved"><span class="mark" aria-hidden="true">●</span>PROVED HERE</p>
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+<p class="status open"><span class="mark" aria-hidden="true">○</span>OPEN</p>
+<p class="status formal"><span class="mark" aria-hidden="true">▣</span>ABSTRACT LEAN SUBSET ONLY</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-02-residual.svg" aria-label="Open full-resolution SVG for panel 02: The residual makes saturation exact">
+<img class="art" src="figures/panel-02-residual.png" width="1200" height="760" loading="lazy" decoding="async" alt="Exact residual decomposition against V and J-projector V, with oriented saturation, the V equals zero boundary and a separate abstract Lean scope badge." aria-describedby="p02-residual-caption"></a>
+<figcaption id="p02-residual-caption"><p class="lead">The unscaled residual turns the determinant deficit into a squared distance. Saturation becomes an explicit self-adjoint partner condition, including its orientation and zero cases.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-02-residual.svg">accessible SVG</a><a href="figures/panel-02-residual.png">PNG preview</a><a class="text-only" href="report/panels/p02-residual.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">X = JΠV;  r = g(V,V), y = g(V,W), x = g(X,W) = Ω(V,W)/2</li>
+<li tabindex="0">Z₀ = rW − yV − xX;  ‖Z₀‖² = r(rg(W,W) − y² − x²)</li>
+<li tabindex="0">D = g(V,V)g(W,W) − g(V,W)² = r g(W,W) − y²</li>
+<li tabindex="0">D − Ω²/4 = r‖W − aV − bJΠV‖² ≥ 0,  a = y/r, b = Ω/(2r)</li>
+<li tabindex="0">Unscaled saturation ⇔ Z₀ = 0;  sign(b) records orientation</li>
+<li tabindex="0">V = 0: the inequality is 0 = 0 for every W; W need not vanish, and the normalized partner formula is not necessary</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> ABSTRACT LEAN SUBSET ONLY: five declarations check the identity and residual criterion in an abstract real inner-product space. The matrix/Frobenius/JΠ/trace instantiation remains OPEN. The determinant bound itself is REUSED KNOWN; the exact residual organization is PROVED HERE without a novelty-priority claim.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §1.2, Eqs. (6)–(8)</a></li>
+<li><a href="../iqgt-ladder/audit/CLAIM_LEDGER.md">Claim ledger, D1 residual scope</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p03-momentum" aria-labelledby="p03-momentum-title">
+<div class="panel-head"><span class="panel-number">03</span><h2 id="p03-momentum-title">One spectrum, reweighted—not a new spectrum</h2></div>
+<div class="status-list" aria-label="Evidence status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL">
+<p class="status proved"><span class="mark" aria-hidden="true">●</span>PROVED HERE</p>
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+<p class="status counterexample"><span class="mark" aria-hidden="true">×</span>COUNTEREXAMPLE</p>
+<p class="status conditional"><span class="mark" aria-hidden="true">◇</span>CONDITIONAL</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-03-momentum.svg" aria-label="Open full-resolution SVG for panel 03: One spectrum, reweighted—not a new spectrum">
+<img class="art" src="figures/panel-03-momentum.png" width="1200" height="760" loading="lazy" decoding="async" alt="Effective-gap staircase for one fixed two-gap spectrum, beside fixed-projector energy scaling and two scalar-indistinguishable couplings with different signed curvature." aria-describedby="p03-momentum-caption"></a>
+<figcaption id="p03-momentum-caption"><p class="lead">Changing k tilts weights on one fixed positive-gap spectrum. Two distinct separations follow: equal QGT does not fix the gap, and complete scalar ladder data do not fix signed curvature.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-03-momentum.svg">accessible SVG</a><a href="figures/panel-03-momentum.png">PNG preview</a><a class="text-only" href="report/panels/p03-momentum.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">fₘ = 2Δₘ|aₘ|²;  S(k) = Σₘ fₘΔₘᵏ;  νₖ(m) = fₘΔₘᵏ/S(k)</li>
+<li tabindex="0">ρₖ = S(k+1)/S(k) = Eνₖ[Δ];  ρₖ₊₁ − ρₖ = Varνₖ(Δ)/ρₖ ≥ 0</li>
+<li tabindex="0">ρₖ → Δmin as k → −∞;  ρₖ → Δmax as k → +∞</li>
+<li tabindex="0">For c&gt;0: Hc(q) = c(qσx+σz)/2 ⇒ same projector and QGT, Δc = c√(q²+1); fixed amplitudes give Mc(p) = c^pM(p)</li>
+<li tabindex="0">Qutrit pair: identical scalar metric g and every real-direction oscillator rung, but Qxyᴬ = 2i, Qxyᴮ = 0 and Ωxyᴬ = −4, Ωxyᴮ = 0</li>
+<li tabindex="0">CONDITIONAL: gDD = M(−2) = S(−3)/2 = β₀ for H₀+λD, fixed selected state and matching positive-gap conventions</li>
+</ul>
+<ul class="facts">
+<li>The plotted fixture has equal dipole weights w₀=w₁=1 and gaps Δ=(1,2), hence oscillator strengths f=(2,4), S(k)=2+2^(k+2), and ρₖ=(1+2^(k+2))/(1+2^(k+1)). It is an exact algebraic example, not measured data.</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> The staircase is monotone because the increment is normalized variance. Neither reweighting nor energy scaling supplies an evolution interpretation. The polarizability identity is conditional cross-terminology; a single rung cannot reconstruct the spectral measure.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §§2.1–2.4, Eqs. (9)–(20)</a></li>
+<li><a href="../iqgt-ladder/audit/CLAIM_LEDGER.md">Claim ledger, D3, D6 and rung nonuniqueness</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p04-layers" aria-labelledby="p04-layers-title">
+<div class="panel-head"><span class="panel-number">04</span><h2 id="p04-layers-title">Moving layers: which jet is moving?</h2></div>
+<div class="status-list" aria-label="Evidence status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN">
+<p class="status proved"><span class="mark" aria-hidden="true">●</span>PROVED HERE</p>
+<p class="status counterexample"><span class="mark" aria-hidden="true">×</span>COUNTEREXAMPLE</p>
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-04-layers.svg" aria-label="Open full-resolution SVG for panel 04: Moving layers: which jet is moving?">
+<img class="art" src="figures/panel-04-layers.png" width="1200" height="760" loading="lazy" decoding="async" alt="Total, external induced and internal layer jets feed an exact QGT defect formula, with internal metric cost and cancelling signed internal curvature labelled separately." aria-describedby="p04-layers-caption"></a>
+<figcaption id="p04-layers-caption"><p class="lead">Actual own-layer derivatives differ from external induced tangents. Their exact decomposition makes the internal QGT sum real: metric costs subtract, while signed internal curvature cancels in the total.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-04-layers.svg">accessible SVG</a><a href="figures/panel-04-layers.png">PNG preview</a><a class="text-only" href="report/panels/p04-layers.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">Eα = Lα(V),  Iα = Vα−Eα;  Σα Eα = ∂xΠ,  Σα Iα = 0</li>
+<li tabindex="0">Qtotal(V,W) = Σα Qown,α(V,W) − 𝓘(V,W),    Im 𝓘 = 0</li>
+<li tabindex="0">𝓘(V,W) = Σα&lt;β 2 Re Tr(Aαβ†Bαβ)</li>
+<li tabindex="0">Own signed curvatures add; internal metric Gram costs subtract from the total</li>
+</ul>
+<ul class="facts">
+<li>Aligned saturation can still fail in total: (D₁,Ω₁)=(1,2), (D₂,Ω₂)=(4,4), B_ind=6, but det G=10 and BΠ=2√10&gt;6.</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> Induced tangents and actual layer paths must not be interchanged. There is no universal ordering of total and own-layer scalar bounds. The induced fixed-total decomposition is REUSED KNOWN; the actual moving-jet derivation and countercontrols are PROVED HERE.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §§3.1–3.2, Eqs. (21)–(25)</a></li>
+<li><a href="../iqgt-ladder/audit/CLAIM_LEDGER.md">Claim ledger, D2 and aligned-saturation counterexample</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p05-topology" aria-labelledby="p05-topology-title">
+<div class="panel-head"><span class="panel-number">05</span><h2 id="p05-topology-title">A Gram-null circle is not a bundle wall</h2></div>
+<div class="status-list" aria-label="Evidence status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN">
+<p class="status proved"><span class="mark" aria-hidden="true">●</span>PROVED HERE</p>
+<p class="status counterexample"><span class="mark" aria-hidden="true">×</span>COUNTEREXAMPLE</p>
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-05-topology.svg" aria-label="Open full-resolution SVG for panel 05: A Gram-null circle is not a bundle wall">
+<img class="art" src="figures/panel-05-topology.png" width="1200" height="760" loading="lazy" decoding="async" alt="Smooth radial sphere profile with an interior metric-null circle contrasted against a genuinely singular translated-monopole continuation wall." aria-describedby="p05-topology-caption"></a>
+<figcaption id="p05-topology-caption"><p class="lead">On a smooth degree-one S² construction, nonzero Chern charge survives an entire interior circle with a zero radial metric row. A separate translated-monopole model supplies the genuinely singular continuation contrast.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-05-topology.svg">accessible SVG</a><a href="figures/panel-05-topology.png">PNG preview</a><a class="text-only" href="report/panels/p05-topology.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">γ(z) = z(5 − (10/3)|z|² + |z|⁴);  f(r) = r⁵ − (10/3)r³ + 5r;  f′(r) = 5(r²−1)²</li>
+<li tabindex="0">grr = f′²/(1+f²)²;  gφφ = f²/(1+f²)²;  Ωˢrφ = −2sff′/(1+f²)²</li>
+<li tabindex="0">At r=1: f=8/3, grr=0, gφφ=576/5329, Ωˢrφ=0;  spectral gap = 2</li>
+<li tabindex="0">Cs = (1/2π)∫Ωˢ = s[1/(1+f²)]₀^∞ = −s,  s=±1</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> This is a smooth S² map, not a torus or lattice. Rank, bundle and gap remain smooth at the interior r=1 circle, although the pullback metric degenerates. At the translated-monopole gap closings μ=±1, selected projectors cannot be continued and no wall QGT is assigned. That wall-exchange result is REUSED KNOWN; the radial construction does not make singular continuations harmless.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §3.3, Eqs. (26)–(28)</a></li>
+<li><a href="../iqgt-ladder/layers/REPORT.md">Layers report §§5–6, only for the sphere/wall contrast</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p06-information" aria-labelledby="p06-information-title">
+<div class="panel-head"><span class="panel-number">06</span><h2 id="p06-information-title">Higher order needs a connection; trace loses data</h2></div>
+<div class="status-list" aria-label="Evidence status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL; OPEN">
+<p class="status proved"><span class="mark" aria-hidden="true">●</span>PROVED HERE</p>
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+<p class="status counterexample"><span class="mark" aria-hidden="true">×</span>COUNTEREXAMPLE</p>
+<p class="status conditional"><span class="mark" aria-hidden="true">◇</span>CONDITIONAL</p>
+<p class="status open"><span class="mark" aria-hidden="true">○</span>OPEN</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-06-higher-information.svg" aria-label="Open full-resolution SVG for panel 06: Higher order needs a connection; trace loses data">
+<img class="art" src="figures/panel-06-higher-information.png" width="1200" height="760" loading="lazy" decoding="async" alt="Raw rank-three coordinate Hessian corrected by a declared base connection, followed by a filter from full frame data to scalar metric and curvature with an exact Stiefel counterexample." aria-describedby="p06-information-caption"></a>
+<figcaption id="p06-information-caption"><p class="lead">Two independent information repairs are needed: a declared base connection for rank-three covariance, and full frame data where scalar traces discard matrix and connection content.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-06-higher-information.svg">accessible SVG</a><a href="figures/panel-06-higher-information.png">PNG preview</a><a class="text-only" href="report/panels/p06-information.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="equations" aria-label="Self-contained text equations">
+<li tabindex="0">Qα;βγ = Tr(P DαDβγ);  the raw coordinate change has an extra term J^α_a H^δ_bc Q^(x)_αδ</li>
+<li tabindex="0">Q∇α;βγ = Tr[P Dα(Dβγ − Γᵟβγ Dδ)]</li>
+<li tabindex="0">Re Qᴸᶜ = 0;  Qᴸᶜα;βγ = −(i/2)Eα;βγ</li>
+<li tabindex="0">Local qutrit at (1,0): Eₓ;ₓᵧ = Eₓ;ᵧₓ = 1/9 and Eᵧ;ᵧᵧ = 2/9</li>
+<li tabindex="0">Stiefel patches R,S share scalar g=diag(2,1) and Ω=0, but Fᴿ≠0, Fˢ=0 and the symmetric matrix G differs</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> The raw hierarchy and derivative identities are REUSED KNOWN. Gauge invariance is not base-coordinate covariance, and the connection must be declared. Scalar Q=tr 𝓠 does not recover all 𝓠,F,G,A data. A local nonzero E witness does not close the OPEN request for two complete maps with identical g,Ω everywhere but different E.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §§4.1–4.3, Eqs. (29)–(36)</a></li>
+<li><a href="../iqgt-ladder/paper/SOURCES.md">Source register §§2 and 4</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p07-method" aria-labelledby="p07-method-title">
+<div class="panel-head"><span class="panel-number">07</span><h2 id="p07-method-title">Historical method, not identification</h2></div>
+<div class="status-list" aria-label="Evidence status: REUSED KNOWN">
+<p class="status reused"><span class="mark" aria-hidden="true">■</span>REUSED KNOWN</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-07-method.svg" aria-label="Open full-resolution SVG for panel 07: Historical method, not identification">
+<img class="art" src="figures/panel-07-method.png" width="1200" height="760" loading="lazy" decoding="async" alt="Five-step chain of carrier, inverse hypotheses, continuation class, signed normalization and explicit countertests, separated from a source-bounded historical strip." aria-describedby="p07-method-caption"></a>
+<figcaption id="p07-method-caption"><p class="lead">The historical comparison is a checklist for mathematical discipline, not a derivation of one geometry from another. Source-bounded episodes stay distinct from the IQGT carrier.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-07-method.svg">accessible SVG</a><a href="figures/panel-07-method.png">PNG preview</a><a class="text-only" href="report/panels/p07-method.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="facts">
+<li>CARRIER — define the intrinsic object before choosing a chart</li>
+<li>INVERSE — state metric, rank and invertibility hypotheses</li>
+<li>CONTINUATION — separate local identities from global bundle regularity</li>
+<li>SIGN — calibrate conventions with normalized, signed witnesses</li>
+<li>FALSIFY — retain exact counterexamples and source-access boundaries</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> The 1905 operational transformations, Minkowski’s separate 1909 indefinite geometry and the 1913–1916 revisions do not supply an IQGT derivation. No Chern-from-Bianchi, QGT-to-gravity, curvature-to-entropy or intrinsic-bath implication is drawn. Finite/local historical integrations remain source-bounded REUSED KNOWN work, not whole-theory validation.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §§5.1–5.3</a></li>
+<li><a href="../iqgt-ladder/notes/FRAMING.md">Framing, Part V</a></li>
+<li><a href="../iqgt-ladder/paper/SOURCES.md">Source register §§1 and 5</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="panel" id="p08-boundary" aria-labelledby="p08-boundary-title">
+<div class="panel-head"><span class="panel-number">08</span><h2 id="p08-boundary-title">The boundary is a test programme</h2></div>
+<div class="status-list" aria-label="Evidence status: OPEN; PENDING REVIEW">
+<p class="status open"><span class="mark" aria-hidden="true">○</span>OPEN</p>
+<p class="status pending"><span class="mark" aria-hidden="true">⋯</span>PENDING REVIEW</p>
+</div>
+<figure>
+<a class="art-link" href="figures/panel-08-open-work.svg" aria-label="Open full-resolution SVG for panel 08: The boundary is a test programme">
+<img class="art" src="figures/panel-08-open-work.png" width="1200" height="760" loading="lazy" decoding="async" alt="Concise open ledger pairing each unresolved mathematical bridge with a decisive next test, plus a dashed pending-review lattice box with no result claimed." aria-describedby="p08-boundary-caption"></a>
+<figcaption id="p08-boundary-caption"><p class="lead">Every open item is paired with a falsifiable next certificate. The lattice entry is a review marker only: it contributes no proved value, geometry or success badge to this atlas.</p>
+<div class="file-links"><strong>Panel formats:</strong><a href="figures/panel-08-open-work.svg">accessible SVG</a><a href="figures/panel-08-open-work.png">PNG preview</a><a class="text-only" href="report/panels/p08-boundary.txt">text-only panel</a></div>
+<details class="math-scope"><summary>Equations, scope and source locators</summary>
+<ul class="facts">
+<li>○ MATRIX BRIDGE — instantiate the residual on Frobenius space with JΠ; retain V=0,W≠0 and check the exact source hash and axiom scope</li>
+<li>○ LAYERS / FRAME — evaluate both sides in a three-layer exact example; formulate infinite-layer topology; name the retained 𝓠,F,G,A target</li>
+<li>○ GLOBAL REMAINDER — construct and independently verify two complete maps with identical g,Ω everywhere but different E; otherwise locate the obstruction</li>
+<li>○ MIXED BOUNDARY — test support-compatible SLD identities through rank change without assigning 0⁻¹ terms</li>
+<li>○ SPECTRAL DATA — provide complete positive-gap weighted data including any continuum and run both scalar-blind countertests</li>
+<li>⋯ LATTICE — PENDING MATHEMATICAL REVIEW by independent swarm smxt45yqa. Acceptance would require a gapped nonzero-Chern lattice with located det g=0 and independent gap/rank plus degree/Chern certificates; research/chern-lattice is not accepted evidence here</li>
+</ul>
+<p class="scope"><strong>Scope boundary.</strong> This panel is a work list, not a result summary. The smooth S² example is not a lattice substitute. No candidate file, verdict or anticipated outcome from the independent lattice review is imported or visually promoted.</p>
+<div class="sources"><p><strong>Accepted-source locators:</strong></p><ul>
+<li><a href="../iqgt-ladder/paper/iqgt-renewed.md">Manuscript §6.4, Open programme</a></li>
+<li><a href="../iqgt-ladder/audit/CLAIM_LEDGER.md">Claim ledger, exact decisive next tests</a></li>
+<li><a href="../iqgt-ladder/README.md">Renewal README, deliberate non-closures</a></li>
+</ul></div></details>
+<p class="back"><a href="#atlas">Back to panel navigation</a></p>
+</figcaption></figure></section>
+<section class="composition" aria-labelledby="composition-title"><h2 id="composition-title">Reproduction, provenance and limits</h2>
+<p><a href="manifest.json">Complete atlas manifest</a> · <a href="figures/manifest.json">Figure-lane manifest</a> · <a href="report/caption-ledger.json">Structured caption ledger</a> · <a href="report/text-alternative.txt">Complete text-only edition</a> · <a href="report/README.md">Composition notes</a> · <a href="audit/REPORT.md">Independent visual audit</a></p>
+<p>From the project root, using the existing offline Python environment:</p>
+<pre><code>python3 research/iqgt-visuals/design/render_overview.py
+python3 research/iqgt-visuals/figures/generate_atlas.py
+python3 research/iqgt-visuals/report/build_index.py
+python3 research/iqgt-visuals/report/build_manifest.py
+python3 research/iqgt-visuals/report/validate.py</code></pre>
+<p>The figure generator uses Agg and exact scripted values. The composition builder uses only the Python standard library. No Lean run, network access, font download, TeX renderer, package installation or mutation of the accepted reports is part of this atlas build.</p>
+<ul class="limitations"><li>Equations are rendered as selectable SVG text/geometry and repeated as self-contained Unicode text in the expandable captions; no KaTeX or JavaScript dependency is used.</li><li>Native SVG title/description and HTML alternatives improve access, but browser and screen-reader support varies. The PNGs are previews; use SVG or the text-only edition for close reading.</li><li>Color is never the sole status cue. Captions and direct labels carry written statuses and symbols. Print rules expose collapsed equation/scope details.</li><li>Composition checks verify links, dimensions, file budgets and accessibility metadata, not mathematical proof. The independent visual audit records mathematical/caption review.</li></ul></section>
+</main>
+<footer><div class="wrap">Visual synthesis of the accepted IQGT renewal · preserve the source reports’ mathematical scope · no completed-lattice, priority, physical-validation or whole-theory claim.</div></footer>
+</body></html>

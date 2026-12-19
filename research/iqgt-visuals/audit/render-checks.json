@@ -1,0 +1,442 @@
+{
+  "generated_utc": "2026-12-18T15:24:22.139494+00:00",
+  "script": "research/iqgt-visuals/audit/check_render.py",
+  "script_sha256": "3b36e7538736830615a90917917d95395f4724aaa9df3c783e64d0a86cb9f340",
+  "status": "PASS",
+  "comparison_count": 11,
+  "correlation_floor": 0.0,
+  "mae_ceiling": 12.0,
+  "errors": [],
+  "records": [
+    {
+      "name": "design/overview",
+      "pdf": "design/overview.pdf",
+      "png": "design/overview.png",
+      "dpi": 72,
+      "pdftoppm_exit": 0,
+      "dimensions_match": true,
+      "one_pixel_rounding_compatible": false,
+      "dimensions_px": [
+        1800,
+        1500
+      ],
+      "mean_absolute_channel_error_0_255": 3.9328,
+      "pixel_pearson_correlation": 0.916266,
+      "background_subtracted_ink_correlation": 0.923826,
+      "rendered_ink_bbox": [
+        47,
+        25,
+        1753,
+        1476
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.744273,
+        0.748833,
+        0.786723,
+        0.77479
+      ]
+    },
+    {
+      "name": "figures/overview",
+      "pdf": "figures/overview.pdf",
+      "png": "figures/overview.png",
+      "dpi": 120,
+      "pdftoppm_exit": 0,
+      "dimensions_match": true,
+      "one_pixel_rounding_compatible": false,
+      "dimensions_px": [
+        1920,
+        1200
+      ],
+      "mean_absolute_channel_error_0_255": 3.9336,
+      "pixel_pearson_correlation": 0.644355,
+      "background_subtracted_ink_correlation": 0.664867,
+      "rendered_ink_bbox": [
+        71,
+        48,
+        1909,
+        1164
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.5573,
+        0.56179,
+        0.686122,
+        0.697248
+      ]
+    },
+    {
+      "name": "figures/atlas-page-01",
+      "pdf": "figures/atlas.pdf",
+      "page": 1,
+      "png": "figures/overview.png",
+      "dpi": 120,
+      "pdftoppm_exit": 0,
+      "dimensions_match": true,
+      "one_pixel_rounding_compatible": false,
+      "dimensions_px": [
+        1920,
+        1200
+      ],
+      "mean_absolute_channel_error_0_255": 3.9336,
+      "pixel_pearson_correlation": 0.644355,
+      "background_subtracted_ink_correlation": 0.664867,
+      "rendered_ink_bbox": [
+        71,
+        48,
+        1909,
+        1164
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.5573,
+        0.56179,
+        0.686122,
+        0.697248
+      ]
+    },
+    {
+      "name": "figures/atlas-page-02",
+      "pdf": "figures/atlas.pdf",
+      "page": 2,
+      "png": "figures/panel-01-carriers.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.2682,
+      "pixel_pearson_correlation": 0.716352,
+      "background_subtracted_ink_correlation": 0.737761,
+      "rendered_ink_bbox": [
+        54,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.261759,
+        0.138268,
+        0.382338,
+        0.482754
+      ]
+    },
+    {
+      "name": "figures/atlas-page-03",
+      "pdf": "figures/atlas.pdf",
+      "page": 3,
+      "png": "figures/panel-02-residual.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.3122,
+      "pixel_pearson_correlation": 0.753469,
+      "background_subtracted_ink_correlation": 0.759613,
+      "rendered_ink_bbox": [
+        54,
+        41,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.446947,
+        0.365329,
+        0.529583,
+        0.475456
+      ]
+    },
+    {
+      "name": "figures/atlas-page-04",
+      "pdf": "figures/atlas.pdf",
+      "page": 4,
+      "png": "figures/panel-03-momentum.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 4.1222,
+      "pixel_pearson_correlation": 0.730648,
+      "background_subtracted_ink_correlation": 0.739744,
+      "rendered_ink_bbox": [
+        41,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.246684,
+        0.391711,
+        0.59957,
+        0.295048
+      ]
+    },
+    {
+      "name": "figures/atlas-page-05",
+      "pdf": "figures/atlas.pdf",
+      "page": 5,
+      "png": "figures/panel-04-layers.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.4217,
+      "pixel_pearson_correlation": 0.706364,
+      "background_subtracted_ink_correlation": 0.715466,
+      "rendered_ink_bbox": [
+        54,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.435991,
+        0.386439,
+        0.30161,
+        0.333877
+      ]
+    },
+    {
+      "name": "figures/atlas-page-06",
+      "pdf": "figures/atlas.pdf",
+      "page": 6,
+      "png": "figures/panel-05-topology.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.9193,
+      "pixel_pearson_correlation": 0.775662,
+      "background_subtracted_ink_correlation": 0.785101,
+      "rendered_ink_bbox": [
+        40,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.235439,
+        0.411259,
+        0.436684,
+        0.575171
+      ]
+    },
+    {
+      "name": "figures/atlas-page-07",
+      "pdf": "figures/atlas.pdf",
+      "page": 7,
+      "png": "figures/panel-06-higher-information.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.9036,
+      "pixel_pearson_correlation": 0.731656,
+      "background_subtracted_ink_correlation": 0.750956,
+      "rendered_ink_bbox": [
+        54,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.486202,
+        0.395289,
+        0.572684,
+        0.57043
+      ]
+    },
+    {
+      "name": "figures/atlas-page-08",
+      "pdf": "figures/atlas.pdf",
+      "page": 8,
+      "png": "figures/panel-07-method.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 3.5334,
+      "pixel_pearson_correlation": 0.694264,
+      "background_subtracted_ink_correlation": 0.714201,
+      "rendered_ink_bbox": [
+        54,
+        39,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.390789,
+        0.353526,
+        0.538658,
+        0.533079
+      ]
+    },
+    {
+      "name": "figures/atlas-page-09",
+      "pdf": "figures/atlas.pdf",
+      "page": 9,
+      "png": "figures/panel-08-open-work.png",
+      "dpi": 100,
+      "pdftoppm_exit": 0,
+      "dimensions_match": false,
+      "one_pixel_rounding_compatible": true,
+      "original_shape": [
+        760,
+        1200,
+        3
+      ],
+      "rendered_shape": [
+        761,
+        1200,
+        3
+      ],
+      "comparison_crop_to_common_px": [
+        1200,
+        760
+      ],
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "mean_absolute_channel_error_0_255": 5.8485,
+      "pixel_pearson_correlation": 0.66497,
+      "background_subtracted_ink_correlation": 0.687177,
+      "rendered_ink_bbox": [
+        54,
+        38,
+        1146,
+        741
+      ],
+      "rendered_quadrant_nonbackground_fraction": [
+        0.472504,
+        0.413434,
+        0.194811,
+        0.178632
+      ]
+    }
+  ],
+  "scope": "PDF raster/PNG geometry and pixel-comparison checks, not assistive-technology or manual print inspection. Correlation is diagnostic only when floor=0; flat palette regions make it calibration-sensitive."
+}

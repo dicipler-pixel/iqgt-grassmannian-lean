@@ -1,0 +1,61 @@
+{
+  "schema": "iqgt-ladder-source-manifest-v1",
+  "retrieved_utc_date": "2026-12-18",
+  "retrieval": "read-only HTTPS GET from official arXiv hosts; no search-derived equation evidence",
+  "pdftotext_command": "pdftotext -layout INPUT.pdf OUTPUT.txt",
+  "sources": [
+    {
+      "key": "avdoshkin_popov",
+      "citation": "A. Avdoshkin and F. K. Popov, Beyond the Berry Phase: Extrinsic Geometry of Quantum States, arXiv:2205.15353v1 (30 May 2022)",
+      "url": "https://arxiv.org/html/2205.15353v1",
+      "file": "avdoshkin_2205.15353v1.html",
+      "format": "html",
+      "sha256": "06a7c508b24295da4f12e0da647ad5be4f376be81540d975fedc0e7f6941c4bb",
+      "access": "full text",
+      "sections_read": ["abstract", "V Local geometric objects", "surrounding projector/setup sections"]
+    },
+    {
+      "key": "mitscherling_avdoshkin_moore",
+      "citation": "J. Mitscherling, A. Avdoshkin, and J. E. Moore, Gauge-invariant projector calculus for quantum state geometry and applications to observables in crystals, arXiv:2412.03637v2 (22 May 2025)",
+      "url": "https://arxiv.org/html/2412.03637v2",
+      "file": "mitscherling_2412.03637v2.html",
+      "format": "html",
+      "sha256": "65184fb9f0d3e50166e82e34e7f003d28ecda6bb0defeeda0b497f454fe85c8d",
+      "access": "full text",
+      "sections_read": ["II.1-II.7", "abstract", "conclusion"]
+    },
+    {
+      "key": "mera_mitscherling",
+      "citation": "B. Mera and J. Mitscherling, Nontrivial quantum geometry of degenerate flat bands, arXiv:2205.07900v2 (8 November 2022)",
+      "url": "https://arxiv.org/pdf/2205.07900v2",
+      "file": "mera_mitscherling_2205.07900v2.pdf",
+      "text_file": "mera_mitscherling_2205.07900v2.txt",
+      "format": "pdf",
+      "sha256": "9e9ee49a7168abe60c63c6dd403a53b30d0f0c23f7390ed73382d4d067e538b1",
+      "access": "full text including supplemental material",
+      "sections_read": ["main text through Eq. (12)", "Appendix D.1", "Appendix D.2 geometry discussion"]
+    },
+    {
+      "key": "mera_ozawa",
+      "citation": "B. Mera and T. Ozawa, Kähler geometry and Chern insulators: Relations between topology and the quantum metric, arXiv:2103.11583v3 (5 July 2021)",
+      "url": "https://arxiv.org/pdf/2103.11583v3",
+      "file": "mera_ozawa_2103.11583v3.pdf",
+      "text_file": "mera_ozawa_2103.11583v3.txt",
+      "format": "pdf",
+      "sha256": "cb5082f4f911b859a83138d85e031d77833590b9374390474c160dc7a8041b63",
+      "access": "full text",
+      "sections_read": ["II Geometry of Chern insulators", "III Main results", "Appendix A Propositions 2-3 and proofs"]
+    },
+    {
+      "key": "roy",
+      "citation": "R. Roy, Band geometry of fractional topological insulators, arXiv:1208.2055v1 (9 August 2012)",
+      "url": "https://arxiv.org/pdf/1208.2055v1",
+      "file": "roy_1208.2055v1.pdf",
+      "text_file": "roy_1208.2055v1.txt",
+      "format": "pdf",
+      "sha256": "4732684b7a623931bb6d98b5fd248a6df14b8f4f135b263ef17c2583cd6e4215",
+      "access": "full text",
+      "sections_read": ["definitions in Eqs. (1)-(7)", "Eqs. (8)-(15) and their stated hypotheses"]
+    }
+  ]
+}

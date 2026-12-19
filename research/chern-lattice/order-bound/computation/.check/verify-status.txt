@@ -1,0 +1,2 @@
+command=bash verify.sh
+exit_status=0

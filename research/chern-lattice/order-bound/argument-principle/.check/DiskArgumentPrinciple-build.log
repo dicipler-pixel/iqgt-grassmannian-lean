@@ -1,0 +1,49 @@
+DiskArgumentPrinciple.lean:31:26: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [logDeriv_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DiskArgumentPrinciple.lean:131:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+DiskArgumentPrinciple.lean:136:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+DiskArgumentPrinciple.lean:170:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+DiskArgumentPrinciple.lean:103:28: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [logDeriv_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DiskArgumentPrinciple.lean:105:46: warning: This simp argument is unused:
+  Finite.mem_toFinset
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.mem_support, ne_eq] at hu ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DiskArgumentPrinciple.lean:155:46: warning: This simp argument is unused:
+  Finite.mem_toFinset
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.mem_support, ne_eq] at hu ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DiskArgumentPrinciple.lean:159:16: warning: This simp argument is unused:
+  MeromorphicOn.divisor_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.OrderBound.circleIntegral_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.normalized_circleIntegral_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]

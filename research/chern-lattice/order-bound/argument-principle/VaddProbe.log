@@ -1,0 +1,6 @@
+dev/VaddProbe.lean:8:2: error: Type mismatch: After simplification, term
+  integral_indicator_const 1 measurableSet_closedBall
+ has type
+  @Eq ℂ (∫ (x : ℂ), (closedBall r R).indicator (fun x => 1) x) ↑(volume.real (closedBall r R))
+but is expected to have type
+  @Eq ℂ (∫ (w : ℂ), (closedBall r R).indicator 1 w) ↑(volume.real (closedBall r R))

@@ -1,0 +1,20 @@
+{
+  "observed_utc": "2026-12-18T15:00:28Z",
+  "algorithm": "sha256",
+  "project_root": "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo",
+  "sources": {
+    "research/iqgt-ladder/README.md": "ac5512d61c1c04a8a3600ededa9641e44dfc5af7fffd2303768f7bedca3b7d89",
+    "research/iqgt-ladder/paper/iqgt-renewed.md": "4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862",
+    "research/iqgt-ladder/paper/SOURCES.md": "93110f9363d358858e3b04732f4a0db45adc34f64f9b938e1abcb0d95e76deef",
+    "research/iqgt-ladder/audit/FINAL_SYNTHESIS.md": "601461e4ce3e6b9b250d3addfbde93238e9ffda027e513704d5f13c905e2bcb8",
+    "research/iqgt-ladder/audit/CLAIM_LEDGER.md": "a9df52fc220cdf80fc2818c4a58b53195f5a2be93f482b221ad16db0174d9df5",
+    "research/iqgt-ladder/notes/FRAMING.md": "81e4fbe30c1251dce02c423328bf8d8d07afd15a7bd62339388d4d3913fe238d",
+    "research/iqgt-ladder/layers/REPORT.md": "35b424559a2a7497d40c527940fee022d0293dd98f6b9762648c7f541f842b88",
+    "research/iqgt-ladder/moments/checks.py": "5ac79e2580018c18fdbf092b59b5b22aa63c8cba9ba52d5df295322c453124c8"
+  },
+  "note": "Read-only snapshots. A hash match authenticates inputs, not visual or mathematical fidelity. The full matrix Lean bridge and lattice realization are not supplied.",
+  "additional_observations": {
+    "research/iqgt-ladder/moments/checks.py": "2026-12-18T15:12:53Z",
+    "reason": "Aligned panel 3 to the existing exact checked w=|a|^2 fixture after interface reconciliation."
+  }
+}

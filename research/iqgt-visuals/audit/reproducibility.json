@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-18T15:24:49.216621+00:00",
+  "command": "PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg python3 research/iqgt-visuals/figures/generate_atlas.py",
+  "status": "PASS",
+  "non_manifest_artifacts_compared": 24,
+  "changed": [],
+  "note": "figures/manifest.json is excluded because generated_utc intentionally changes; its own --verify passed after generation.",
+  "nonfatal_generator_diagnostics": [
+    "'created' timestamp seems very low; regarding as unix timestamp",
+    "'modified' timestamp seems very low; regarding as unix timestamp"
+  ],
+  "diagnostic_disposition": "Nonfatal Matplotlib metadata warnings; generation exit 0, figure --verify PASS, all 24 non-manifest hashes unchanged.",
+  "after_rebuild_figure_verify": "PASS: 24 artifact hashes, 9 source hashes; lattice remains PENDING mathematical review."
+}

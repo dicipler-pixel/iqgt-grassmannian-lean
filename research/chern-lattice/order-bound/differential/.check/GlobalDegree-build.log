@@ -1,0 +1,44 @@
+support/GlobalDegree.lean:35:6: warning: This simp argument is unused:
+  GlobalPeriodic.planeRadius
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N, GlobalPeriodic.planeNormalized, GlobalPeriodic.normalized, GlobalPeriodic.radius,
+    GlobalPeriodic.radiusSq, GlobalPeriodic.normSq, GlobalPeriodic.planeD, GlobalPeriodic.d, GlobalPeriodic.vec,
+    ChernLattice.Global.normalized, ChernLattice.Global.radius, ChernLattice.Global.radiusSq, ChernLattice.Global.raw,
+    div_eq_inv_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+support/GlobalDegree.lean:37:6: warning: This simp argument is unused:
+  GlobalPeriodic.planeD
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N, GlobalPeriodic.planeNormalized, GlobalPeriodic.normalized, GlobalPeriodic.planeRadius,
+    GlobalPeriodic.radius, GlobalPeriodic.radiusSq, GlobalPeriodic.normSq, GlobalPeriodic.d, GlobalPeriodic.vec,
+    ChernLattice.Global.normalized, ChernLattice.Global.radius, ChernLattice.Global.radiusSq, ChernLattice.Global.raw,
+    div_eq_inv_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+support/GlobalDegree.lean:77:25: warning: This simp argument is unused:
+  OpenPartialHomeomorph.prod_source
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [planeChart, AddCircle.openPartialHomeomorphCoe_source, Set.mem_prod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+support/GlobalDegree.lean:78:4: warning: This simp argument is unused:
+  AddCircle.openPartialHomeomorphCoe_source
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [planeChart, OpenPartialHomeomorph.prod_source, Set.mem_prod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+support/GlobalDegree.lean:78:47: warning: This simp argument is unused:
+  Set.mem_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [planeChart, OpenPartialHomeomorph.prod_source, AddCircle.openPartialHomeomorphCoe_source]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.GlobalDegree.contDiff_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.planeLocal_to_sphereLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalDegree.planeLocal_of_drop_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]

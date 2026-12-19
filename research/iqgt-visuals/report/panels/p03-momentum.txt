@@ -1,0 +1,20 @@
+[p03-momentum]
+03. ONE SPECTRUM, REWEIGHTED—NOT A NEW SPECTRUM
+===============================================
+Status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL
+Visual: Effective-gap staircase for one fixed two-gap spectrum, beside fixed-projector energy scaling and two scalar-indistinguishable couplings with different signed curvature.
+Changing k tilts weights on one fixed positive-gap spectrum. Two distinct separations follow: equal QGT does not fix the gap, and complete scalar ladder data do not fix signed curvature.
+Equations:
+  • fₘ = 2Δₘ|aₘ|²;  S(k) = Σₘ fₘΔₘᵏ;  νₖ(m) = fₘΔₘᵏ/S(k)
+  • ρₖ = S(k+1)/S(k) = Eνₖ[Δ];  ρₖ₊₁ − ρₖ = Varνₖ(Δ)/ρₖ ≥ 0
+  • ρₖ → Δmin as k → −∞;  ρₖ → Δmax as k → +∞
+  • For c>0: Hc(q) = c(qσx+σz)/2 ⇒ same projector and QGT, Δc = c√(q²+1); fixed amplitudes give Mc(p) = c^pM(p)
+  • Qutrit pair: identical scalar metric g and every real-direction oscillator rung, but Qxyᴬ = 2i, Qxyᴮ = 0 and Ωxyᴬ = −4, Ωxyᴮ = 0
+  • CONDITIONAL: gDD = M(−2) = S(−3)/2 = β₀ for H₀+λD, fixed selected state and matching positive-gap conventions
+Details:
+  • The plotted fixture has equal dipole weights w₀=w₁=1 and gaps Δ=(1,2), hence oscillator strengths f=(2,4), S(k)=2+2^(k+2), and ρₖ=(1+2^(k+2))/(1+2^(k+1)). It is an exact algebraic example, not measured data.
+Scope boundary: The staircase is monotone because the increment is normalized variance. Neither reweighting nor energy scaling supplies an evolution interpretation. The polarizability identity is conditional cross-terminology; a single rung cannot reconstruct the spectral measure.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§2.1–2.4, Eqs. (9)–(20): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D3, D6 and rung nonuniqueness: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-03-momentum.svg and figures/panel-03-momentum.png

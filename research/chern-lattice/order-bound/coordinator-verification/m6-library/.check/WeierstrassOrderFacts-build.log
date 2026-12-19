@@ -1,0 +1,24 @@
+'ChernLattice.OrderBound.Library.meromorphic_weierstrassP_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.meromorphicOrderAt_weierstrassP_sub_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.meromorphicOrderAt_weierstrassP_sub_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.meromorphicOrderAt_weierstrassP_sub_eq_zero_iff_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.meromorphicOrderAt_weierstrassP_sub_pos_of_zero_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.divisor_weierstrassP_sub_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.divisor_weierstrassP_sub_eq_zero_of_notMem_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.divisor_weierstrassP_sub_support_finite_of_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

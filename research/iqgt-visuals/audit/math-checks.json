@@ -1,0 +1,176 @@
+{
+  "generated_utc": "2026-12-18T15:31:37.492649+00:00",
+  "script": "research/iqgt-visuals/audit/check_math.py",
+  "script_sha256": "43d546a3f4125b912a498de45badb8f5c8065134e0dcaf2b5598d0deb424addf",
+  "status": "PASS",
+  "checks_passed": 13,
+  "checks_total": 13,
+  "scope": "Independent exact displayed-arithmetic controls; not a general or machine-formal proof.",
+  "checks": [
+    {
+      "name": "accepted source hashes unchanged",
+      "pass": true,
+      "values": {
+        "README.md": "ac5512d61c1c04a8a3600ededa9641e44dfc5af7fffd2303768f7bedca3b7d89",
+        "paper/iqgt-renewed.md": "4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862",
+        "paper/SOURCES.md": "93110f9363d358858e3b04732f4a0db45adc34f64f9b938e1abcb0d95e76deef",
+        "audit/FINAL_SYNTHESIS.md": "601461e4ce3e6b9b250d3addfbde93238e9ffda027e513704d5f13c905e2bcb8",
+        "audit/CLAIM_LEDGER.md": "a9df52fc220cdf80fc2818c4a58b53195f5a2be93f482b221ad16db0174d9df5",
+        "notes/FRAMING.md": "81e4fbe30c1251dce02c423328bf8d8d07afd15a7bd62339388d4d3913fe238d",
+        "layers/REPORT.md": "35b424559a2a7497d40c527940fee022d0293dd98f6b9762648c7f541f842b88"
+      }
+    },
+    {
+      "name": "qubit real-tangent sign convention",
+      "pass": true,
+      "values": {
+        "J_P sigma_x": "Matrix([[0, I], [-I, 0]])",
+        "Q(sigma_x,sigma_y)": "I",
+        "Omega": "-2"
+      }
+    },
+    {
+      "name": "same scalar ladder, different curvature",
+      "pass": true,
+      "values": {
+        "g_xx": "2",
+        "g_yy_A": "2",
+        "g_yy_B": "2",
+        "g_xy_A": "0",
+        "g_xy_B": "0",
+        "Q_xy_A": "2*I",
+        "Q_xy_B": "0",
+        "Omega_xy_A": "-4",
+        "Omega_xy_B": "0",
+        "amplitude_norm_sum_A": "2*c**2 + 2*s**2",
+        "S(k)_A": "4*c**2 + 4*s**2",
+        "amplitude_norm_sum_B": "2*c**2 + 2*s**2",
+        "S(k)_B": "4*c**2 + 4*s**2"
+      }
+    },
+    {
+      "name": "unscaled residual and normalized factor r",
+      "pass": true,
+      "values": {
+        "r": "2",
+        "x_Omega_over_2": "-2",
+        "||Z0||^2": "0",
+        "r(r*gWW-y^2-x^2)": "0",
+        "D-Omega^2/4": "0",
+        "||Z0||^2/r": "0"
+      }
+    },
+    {
+      "name": "radial sphere: metric, saturation integrand and Chern charge",
+      "pass": true,
+      "values": {
+        "f(1)": "8/3",
+        "f'(r)": "5*(r - 1)**2*(r + 1)**2",
+        "g_rr(1)": "0",
+        "g_phiphi(1)": "576/5329",
+        "det_g(1)": "0",
+        "Omega^s_rphi(1)": "0",
+        "d[1/(1+f^2)]/dr + 2ff'/(1+f^2)^2": "0",
+        "C_s,s=+1": "-1",
+        "C_s,s=-1": "1",
+        "spectral gap": "2"
+      }
+    },
+    {
+      "name": "radial two-band saturation identity",
+      "pass": true,
+      "values": {
+        "Omega^2-4 det(g), s=1": "0",
+        "Omega^2-4 det(g), s=-1": "0"
+      }
+    },
+    {
+      "name": "gap-cutoff boundary values",
+      "pass": true,
+      "values": {
+        "S_delta(-2)": "2 - 2*delta",
+        "S_delta(-3)": "-2*log(delta)",
+        "limit S(-2)": "2",
+        "limit S(-3)": "oo"
+      }
+    },
+    {
+      "name": "Stiefel pair: scalar blindness; trace-F-squared is 2 for R",
+      "pass": true,
+      "values": {
+        "scalar_QGT_R": "Matrix([[2, 0], [0, 1]])",
+        "tr_F_R": "0",
+        "tr_F_squared_R": "2",
+        "Qyy_R": "Matrix([[0, 0], [0, 1]])",
+        "scalar_QGT_S": "Matrix([[2, 0], [0, 1]])",
+        "tr_F_S": "0",
+        "tr_F_squared_S": "0",
+        "Qyy_S": "Matrix([[1/2, 0], [0, 1/2]])"
+      }
+    },
+    {
+      "name": "effective-gap variance identity (two positive active gaps)",
+      "pass": true,
+      "values": {
+        "rho_k": "(a**(k + 1)*u + b**(k + 1)*v)/(a**k*u + b**k*v)",
+        "rho_(k+1)-rho_k-Var/rho_k": "0"
+      }
+    },
+    {
+      "name": "canonical staircase fixture gaps=(1,2), dipole weights w=(1,1)",
+      "pass": true,
+      "values": {
+        "convention": "f=2*Delta*w; f=(2,4)",
+        "S(k)": "2+2^(k+2)",
+        "rho_k": "(1+2^(k+2))/(1+2^(k+1))",
+        "rho_-3": "6/5",
+        "rho_-2": "4/3",
+        "rho_-1": "3/2",
+        "rho_0": "5/3",
+        "rho_1": "9/5",
+        "rho_2": "17/9",
+        "rho_3": "33/17"
+      }
+    },
+    {
+      "name": "energy scaling fixes eigenprojectors while fixed-amplitude moments scale",
+      "pass": true,
+      "values": {
+        "H_c": "c*(q*sigma_x+sigma_z)/2",
+        "H_c/c": "Matrix([[1/2, q/2], [q/2, -1/2]])",
+        "eigenvalues": "[-c*sqrt(q**2/4 + 1/4), c*sqrt(q**2/4 + 1/4)]",
+        "gap": "c*sqrt(q**2 + 1)",
+        "M_c(p)/M_1(p) at fixed amplitudes": "c^p"
+      }
+    },
+    {
+      "name": "moving-layer pure-internal and crossing-path bound controls",
+      "pass": true,
+      "values": {
+        "pure_internal_layer_determinants": "[1/16, 1/16]",
+        "pure_internal_layer_curvatures": "[-1/2, 1/2]",
+        "pure_internal_B_Pi": "0",
+        "pure_internal_B_own": "1",
+        "crossing_own_determinants": "[0, 0]",
+        "crossing_total": "{'gVV': 2, 'gWW': 2, 'gVW': 0, 'Omega': 0}",
+        "crossing_B_own": "0",
+        "crossing_B_Pi": "4"
+      }
+    },
+    {
+      "name": "local qutrit covariant remainder at (1,0)",
+      "pass": true,
+      "values": {
+        "g": "Matrix([[2/9, 0], [0, 2/9]])",
+        "Omega_xy": "-2/9",
+        "raw_Q3_matches_eight_source_values": "True",
+        "E_x;xy": "1/9",
+        "E_x;yx": "1/9",
+        "E_y;yy": "2/9",
+        "all_other_E_components_zero": "True",
+        "all_Re_QLC_zero": "True",
+        "global_same_g_Omega_different_E_pair": "OPEN"
+      }
+    }
+  ]
+}

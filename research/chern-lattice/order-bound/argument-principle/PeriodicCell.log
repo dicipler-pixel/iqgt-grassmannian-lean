@@ -1,0 +1,20 @@
+dev/PeriodicCell.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+dev/PeriodicCell.lean:63:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ChernLattice.OrderBound.integral_indicator_translate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.summable_integral_indicator_translate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,33 @@
+D5 Chern-lattice certificate: clean rebuild
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_expected=56a005855ea17e0b0958f73ec801ae140b0a1679
+'ChernLattice.proj_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.compl_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_chart_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineComplProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+core_status=PASS
+'ChernLattice.hasDerivAt_realH_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineH_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineProj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineComplProj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_proj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.deriv_proj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.ramification_metric_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ramification_status=PASS
+prohibited_hole_or_custom_axiom_scan=PASS
+98623b38a6dc45af6fde00e437876f6079ffc710af0cf4f8ac80f5387f3f3546  ChernProjector.lean
+60a54a970725e9d73e8b97d4b04901a178830b1a62e25bce5b694b39aee84bd5  Ramification.lean
+13006a5fe481e2436da8f4208e32e58f3b931cefee9ad919fb0cec3da366a309  verify.sh
+D5 certificate fixture status=PASS
