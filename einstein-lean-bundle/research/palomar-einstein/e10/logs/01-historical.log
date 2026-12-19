@@ -1,0 +1,22 @@
+command=lean -j1 -o .scratch/olean/PalomarEinstein/E10/Historical/Conservation.olean PalomarEinstein/E10/Historical/Conservation.lean
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53  PalomarEinstein/E10/Historical/Conservation.lean
+'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=5.79 maxrss_kb=1944724 exit=0
+exit_status=0

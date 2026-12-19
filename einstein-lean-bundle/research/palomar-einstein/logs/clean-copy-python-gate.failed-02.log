@@ -1,0 +1,3 @@
+command: python3 scripts/clean_copy.py <m1/.scratch/cold-python-repo>
+copy hash mismatch: logs/package-files-initial.log
+exit_status=1

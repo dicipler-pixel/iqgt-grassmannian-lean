@@ -1,0 +1,16 @@
+PASS environment: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS mathlib: /opt/mathlib.4.35.0-56a005855ea1 HEAD 56a005855ea17e0b0958f73ec801ae140b0a1679
+PASS retained input hashes: 14
+PASS normalization-core-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS off-diagonal-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS convention-controls-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS historical-seed-dependency-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS historical-seed-wrapper-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS regression-controls-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS aggregate-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS forbidden-construct scan: 5 member-owned Lean files
+PASS exact symbolic controls and source hash
+PASS final axiom coverage: 62 printed declarations
+WROTE /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/manifests/AXIOMS.tsv
+WROTE /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/manifests/RESOURCES.tsv
+ALL E12 RECEIPTS PASSED

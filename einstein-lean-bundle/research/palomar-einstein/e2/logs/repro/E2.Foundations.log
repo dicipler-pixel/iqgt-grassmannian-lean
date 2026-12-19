@@ -1,0 +1,7 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256=8ca1c3cd33dc10837a78f212456f3d2ac4523db60021cccd2ab0d6b2801f7579
+command=/usr/bin/time -f resource_wrapper -- lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m3/.scratch/e2-final/lib/lean/E2/Foundations.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/E2/Foundations.lean
+elapsed_s=22.96
+maxrss_kb=1751800
+exit_status=0

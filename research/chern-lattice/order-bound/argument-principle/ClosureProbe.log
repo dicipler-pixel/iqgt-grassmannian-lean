@@ -1,0 +1,30 @@
+Function.locallyFinsuppWithin.finiteSupport.{u_1, u_2} {X : Type u_1} [TopologicalSpace X] {U : Set X} {Y : Type u_2}
+  [T2Space X] [Zero Y] (D : Function.locallyFinsuppWithin U Y) (hU : IsCompact U) : D.support.Finite
+Function.locallyFinsuppWithin.supportWithinDomain.{u_1, u_2} {X : Type u_1} [TopologicalSpace X] {U : Set X}
+  {Y : Type u_2} [Zero Y] (D : Function.locallyFinsuppWithin U Y) : D.support ⊆ U
+ZSpan.isAddFundamentalDomain.{u_1, u_2} {E : Type u_1} {ι : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  (b : Module.Basis ι ℝ E) [Finite ι] [MeasurableSpace E] [OpensMeasurableSpace E] (μ : Measure E) :
+  IsAddFundamentalDomain (↥(Submodule.span ℤ (range ⇑b))) (ZSpan.fundamentalDomain b) μ
+ZSpan.fundamentalDomain_measurableSet.{u_1, u_2} {E : Type u_1} {ι : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  (b : Module.Basis ι ℝ E) [MeasurableSpace E] [OpensMeasurableSpace E] [Finite ι] :
+  MeasurableSet (ZSpan.fundamentalDomain b)
+ZSpan.fundamentalDomain_isBounded.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3} [NormedField K]
+  [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K] [IsStrictOrderedRing K]
+  [FloorRing K] [Finite ι] [HasSolidNorm K] : Bornology.IsBounded (ZSpan.fundamentalDomain b)
+Bornology.IsBounded.closure.{u} {α : Type u} {s : Set α} [PseudoMetricSpace α] (h : Bornology.IsBounded s) :
+  Bornology.IsBounded (closure s)
+Bornology.IsBounded.add.{u_1} {E : Type u_1} [SeminormedAddGroup E] {s t : Set E} (hs : Bornology.IsBounded s)
+  (ht : Bornology.IsBounded t) : Bornology.IsBounded (s + t)
+dev/ClosureProbe.lean:10:7: error(lean.unknownIdentifier): Unknown identifier `isCompact_closure`
+IsCompact.closure.{u_1} {X : Type u_1} [TopologicalSpace X] [R1Space X] {K : Set X} (hK : IsCompact K) :
+  IsCompact (closure K)
+Bornology.IsBounded.isCompact_closure.{u} {α : Type u} {s : Set α} [PseudoMetricSpace α] [ProperSpace α]
+  (h : Bornology.IsBounded s) : IsCompact (closure s)
+Set.Finite.toFinset.{u} {α : Type u} {s : Set α} (h : s.Finite) : Finset α
+Set.indicator_of_notMem.{u_1, u_3} {α : Type u_1} {M : Type u_3} [Zero M] {s : Set α} {a : α} (h : a ∉ s) (f : α → M) :
+  s.indicator f a = 0
+Set.indicator_of_mem.{u_1, u_3} {α : Type u_1} {M : Type u_3} [Zero M] {s : Set α} {a : α} (h : a ∈ s) (f : α → M) :
+  s.indicator f a = f a
+dev/ClosureProbe.lean:16:7: error(lean.unknownIdentifier): Unknown constant `Set.mem_closedBall`
+Metric.mem_closedBall.{u} {α : Type u} [PseudoMetricSpace α] {x y : α} {ε : ℝ} : y ∈ closedBall x ε ↔ dist y x ≤ ε
+dist_comm.{u} {α : Type u} [PseudoMetricSpace α] (x y : α) : dist x y = dist y x

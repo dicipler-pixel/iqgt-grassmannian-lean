@@ -1,0 +1,49 @@
+source_id	anchor	declaration	kind	layer	status	hypotheses_or_scope
+Shared	scalar normalization	PalomarEinstein.E2.quantumEnergy	definition	finite scalar	defined	h ν real
+Shared	scalar normalization	PalomarEinstein.E2.stoppingEnergy	definition	finite scalar	defined	quantum energy minus work
+ME1905	normalized coefficient	PalomarEinstein.E2.lorentzFactor	definition	finite scalar	defined	formal real square root; sublight hypotheses are theorem-local
+LQ1905	§8 p146; German line 1076	PalomarEinstein.E2.perElectronStoppingEnergy	definition	source coefficient	defined	(R/N)β normalization; division is total on ℝ
+LQ1905	§8 p146; German line 1088	PalomarEinstein.E2.gramEquivalentStoppingEnergy	definition	source coefficient	defined	Rβ normalization; no extra N
+LQ1905	§8 p146	PalomarEinstein.E2.perElectronStoppingEnergy_eq	theorem	finite algebra	proved	unconditional unfolding
+LQ1905	§8 p146	PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq	theorem	finite algebra	proved	unconditional unfolding
+LQ1905	§7 p144; German line 963	PalomarEinstein.E2.stokes_frequency_le	theorem	finite algebra	proved	0<h and emitted quantum energy≤absorbed quantum energy
+LQ1905	§8 ideal stopping line	PalomarEinstein.E2.stoppingEnergy_sub	theorem	finite algebra	proved	unconditional affine-line subtraction
+LQ1905	§8 per-electron line	PalomarEinstein.E2.perElectronStoppingEnergy_sub	theorem	finite algebra	proved	unconditional affine-line subtraction
+LQ1905	§8 gram-equivalent line	PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub	theorem	finite algebra	proved	unconditional affine-line subtraction
+LQ1905	§8 algebraic threshold corollary	PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero	theorem	finite algebra	proved	0<h and stoppingEnergy=0
+LQ1905	§8 algebraic threshold corollary	PalomarEinstein.E2.stoppingEnergy_pos_iff	theorem	finite algebra	proved	0<h; no physical yield assertion
+ModernMathlib	BrownianMotion.Basic	PalomarEinstein.E2.displacement	definition	modern process coefficient	defined	√(2D) times real pre-Brownian coordinate
+ModernMathlib	BrownianMotion.Basic Gaussian law	PalomarEinstein.E2.preBrownian_variance	theorem	modern pre-Brownian	proved	IsPreBrownianReal B μ; t:NNReal
+ModernMathlib	modern one-coordinate mean	PalomarEinstein.E2.mean_displacement	theorem	modern pre-Brownian	proved	IsPreBrownianReal; D arbitrary real
+ModernMathlib	modern one-coordinate second moment	PalomarEinstein.E2.meanSquare_displacement	theorem	modern pre-Brownian	proved	IsPreBrownianReal and 0≤D; t:NNReal
+ModernMathlib	Gaussian MemLp two	PalomarEinstein.E2.integrable_displacement_sq	theorem	modern pre-Brownian	proved	IsPreBrownianReal; D arbitrary real
+ModernMathlib	three-coordinate squared-radius moment	PalomarEinstein.E2.meanSquare_radius3	theorem	modern pre-Brownian	proved	three IsPreBrownianReal coordinates and 0≤D; no independence premise used
+BM1905	§3 pp554-556	PalomarEinstein.E2.stokesDenominator_ne_zero	theorem	finite algebra	proved	0<viscosity and 0<particle radius
+BM1905	§3 German lines 480 558 577	PalomarEinstein.E2.diffusionCoefficient_of_equilibria	theorem	finite coefficient algebra	proved	6πkPᵣ≠0; νx≠0; force and flux equations
+BM1905	§3 positive physical case	PalomarEinstein.E2.diffusionCoefficient_pos	theorem	finite coefficient algebra	proved	R T N k Pᵣ all positive
+BM1905	§5 German lines 857 905 914	PalomarEinstein.E2.rms_displacement_elimination	theorem	finite square-root algebra	proved	diffusion formula and 0≤t; one-coordinate RMS
+ME1905	p641 truncation; German lines 263-264	PalomarEinstein.E2.lorentzFactor_sub_second_order	theorem	exact finite algebra	proved	|β|<1; exact fourth-order-factor residual
+ME1905	p641 truncation control	PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos	theorem	exact finite algebra	proved	|β|<1 and β≠0; residual strictly positive
+ME1905	p639 imported pulse law	PalomarEinstein.E2.opposite_pulse_transformedEnergy	theorem	finite algebra	proved	formal angle cancellation; physical transformation law remains input
+ME1905	pp640-641 German line 182	PalomarEinstein.E2.emission_energy_difference	theorem	finite algebra	proved	rest and moving energy-account premises
+ME1905	pp640-641 additive offset	PalomarEinstein.E2.kineticEnergy_drop_of_same_offset	theorem	finite algebra	proved	same arbitrary C before and after plus both energy accounts
+ME1905	p641 conditional mass loss	PalomarEinstein.E2.mass_loss_of_truncated_drop	theorem	finite algebra	proved	v≠0; truncated drop and Newtonian K=mv²/2 premises; V need not be nonzero for real-algebra truth
+Integrated	BM1905 §3+§5	PalomarEinstein.E2.rms_displacement_of_equilibria	theorem	integrated coefficient	proved	nondegenerate mobility and gradient; both equilibria; 0≤t
+Integrated	modern one-coordinate RMS	PalomarEinstein.E2.rms_preBrownian_displacement_of_equilibria	theorem	integrated process coefficient	proved	IsPreBrownianReal; 0≤D; nondegenerate mobility and gradient; both equilibria; t:NNReal
+Integrated	positive physical data	PalomarEinstein.E2.rms_preBrownian_displacement_of_positive_equilibria	theorem	integrated process coefficient	proved	IsPreBrownianReal; R T N k Pᵣ positive; νx≠0; both equilibria; t:NNReal
+Control	zero-scale Stokes	PalomarEinstein.E2.Controls.stokes_zero_scale_counterexample	theorem	negative control	proved	h=0 prevents cancellation of frequency order
+Control	wrong work sign	PalomarEinstein.E2.Controls.wrong_work_sign_counterexample	theorem	negative control	proved	numerical distinction between minus and plus work
+Control	dropped per-electron N	PalomarEinstein.E2.Controls.missing_perElectron_N_counterexample	theorem	negative control	proved	numerical distinction of the two source normalizations
+Control	zero-gradient degeneracy	PalomarEinstein.E2.Controls.diffusionCoefficient_underdetermined_at_zero_gradient	theorem	negative control	proved	every D permitted by K=νx=0 with nonzero mobility
+Control	negative-time RMS fixture	PalomarEinstein.E2.Controls.badRmsD	definition	negative fixture	defined	-1/(6p)
+Control	negative-time RMS fixture	PalomarEinstein.E2.Controls.badRmsD_matches_diffusion_formula	theorem	negative control	proved	formal parameter substitution
+Control	negative-time RMS fixture	PalomarEinstein.E2.Controls.badRmsD_ne_zero	theorem	negative control	proved	p>0 implies nonzero D
+Control	unrestricted RMS refuted	PalomarEinstein.E2.Controls.rms_displacement_negative_time_counterexample	theorem	negative control	proved	p>0 and t=-1; use p=π for source coefficient fixture
+Control	zero-speed mass-loss refuted	PalomarEinstein.E2.Controls.mass_loss_zero_speed_counterexample	theorem	negative control	proved	v=0 satisfies all other premises while conclusion fails
+LQ1905	§§1-6 thermodynamics and variational steps		gap	historical source	unproved	no new formal proof of blackbody spectrum entropy variational and probability derivations
+LQ1905	§2 and §8 printed numerical discrepancies		checked	plain Python	checked	printed versus candidate-repair values are computed; not hidden inside Lean algebra
+BM1905	§§1-2 osmotic pressure free energy		gap	historical source	unproved	imported thermodynamic foundation is not rederived
+BM1905	§4 jump-kernel balance to diffusion PDE		gap	analytic approximation	unproved	missing moment localization temporal-scale differentiability hypotheses and Taylor remainder bound
+BM1905	§4 point-source Gaussian		gap	analytic PDE and integration	unproved	direct PDE verification and ∫f=n remain unformalized in this lane
+ME1905	p639 energy transformation		input	imported physical premise	input	the earlier electrodynamics derivation is not a theorem of this module
+ME1905	strong rest-energy statement		nonclaim	historical scope	nonclaim	no unrestricted E₀=mc² or relativistic total-energy theorem is asserted

@@ -1,0 +1,7 @@
+Lorentz (3)-(5) interval residual = 0
+Minkowski boost residual = (-u + x)*(u + x)*(beta**2*gamma**2 - gamma**2 + 1)
+... after gamma^2(1-beta^2)=1 = 0
+Riemann conformal-metric Gaussian curvature = alpha
+Direct R_1212 / det(g) = alpha
+Direct R_1212 = 256*alpha/(alpha*xx**2 + alpha*yy**2 + 4)**4
+Independent Riemann components at n=1,2,3,4 = [0, 1, 6, 20]

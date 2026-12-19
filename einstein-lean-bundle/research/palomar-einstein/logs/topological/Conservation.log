@@ -1,0 +1,32 @@
+module=Conservation
+source=provenance/smxs5s3ep/m15/retained/E10/Conservation.lean
+source_sha256=a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53
+command=lake build +Conservation
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +Conservation
+ℹ [2/2] Replayed Conservation
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:502:0: 'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:503:0: 'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:504:0: 'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:505:0: 'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:506:0: 'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:507:0: 'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:508:0: 'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: provenance/smxs5s3ep/m15/retained/E10/Conservation.lean:509:0: 'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=104076 exit=0
+
+elapsed_seconds=0.132
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean/Conservation.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

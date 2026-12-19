@@ -1,0 +1,2 @@
+command=lean -j1 -o .check/OrderGuards.olean OrderGuards.lean
+exit_status=0

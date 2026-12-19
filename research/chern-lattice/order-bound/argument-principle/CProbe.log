@@ -1,0 +1,15 @@
+dev/CProbe.lean:3:7: error(lean.unknownIdentifier): Unknown constant `CircleIntegrable.congr`
+dev/CProbe.lean:4:7: error(lean.unknownIdentifier): Unknown constant `CircleIntegrable.congr_fun`
+circleIntegrable_congr.{u_1} {E : Type u_1} [NormedAddCommGroup E] {c : ℂ} {R : ℝ} {f₁ f₂ : ℂ → E}
+  (hf : Set.EqOn f₁ f₂ (Metric.sphere c |R|)) : CircleIntegrable f₁ c R ↔ CircleIntegrable f₂ c R
+IntervalIntegrable.congr.{u_3} {ε : Type u_3} [TopologicalSpace ε] [ENormedAddMonoid ε]
+  [TopologicalSpace.PseudoMetrizableSpace ε] {f : ℝ → ε} {a b : ℝ} {μ : Measure ℝ} {g : ℝ → ε}
+  (h : Set.EqOn f g (Set.uIoc a b)) : IntervalIntegrable f μ a b → IntervalIntegrable g μ a b
+dev/CProbe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `IntervalIntegrable.congr_fun`
+IntervalIntegrable.congr_ae.{u_3} {ε : Type u_3} [TopologicalSpace ε] [ENormedAddMonoid ε]
+  [TopologicalSpace.PseudoMetrizableSpace ε] {f : ℝ → ε} {a b : ℝ} {μ : Measure ℝ} {g : ℝ → ε}
+  (hf : IntervalIntegrable f μ a b) (h : f =ᵐ[μ.restrict (Set.uIoc a b)] g) : IntervalIntegrable g μ a b
+Finset.sum_apply.{u_1, u_7, u_8} {ι : Type u_1} {α : Type u_7} {M : α → Type u_8} [(a : α) → AddCommMonoid (M a)]
+  (a : α) (s : Finset ι) (g : ι → (a : α) → M a) : (∑ c ∈ s, g c) a = ∑ c ∈ s, g c a
+Pi.smul_apply.{u_1, u_2, u_5} {ι : Type u_1} {α : Type u_2} {M : ι → Type u_5} [(i : ι) → SMul α (M i)] (a : α)
+  (f : (i : ι) → M i) (i : ι) : (a • f) i = a • f i

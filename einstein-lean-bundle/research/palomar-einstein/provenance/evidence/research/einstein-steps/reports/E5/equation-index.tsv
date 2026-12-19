@@ -1,0 +1,226 @@
+section	image	title
+ch2	images/inline-f1.svg	left-parenthesis x comma y comma z right-parenthesis
+ch5	images/inline-f17.svg	upper K 0
+ch5	images/inline-f17.svg	upper K 0
+ch5	images/inline-f17.svg	upper K 0
+ch5	images/inline-f17.svg	upper K 0
+ch5	images/inline-f17.svg	upper K 0
+ch6	images/inline-f31.svg	upper W equals v plus w
+ch7	images/inline-f32.svg	c equals 300 comma 000
+ch7	images/display-f38.svg	w equals c minus v period
+ch8	images/inline-f41.svg	90 Superscript ring
+ch8	images/inline-f42.svg	upper A long right-arrow upper M
+ch8	images/inline-f43.svg	upper B long right-arrow upper M
+ch8	images/inline-f42.svg	upper A long right-arrow upper M
+ch8	images/inline-f43.svg	upper B long right-arrow upper M
+ch8	images/inline-f677.svg	upper A comma upper C
+ch9	images/inline-f49.svg	upper A long right-arrow upper B
+ch9	images/inline-f49.svg	upper A long right-arrow upper B
+ch11	images/inline-f78.svg	x comma y comma z
+ch11	images/inline-f81.svg	x prime comma y prime comma z prime comma t prime
+ch11	images/inline-f82.svg	x comma y comma z comma t
+ch11	images/inline-f81.svg	x prime comma y prime comma z prime comma t prime
+ch11	images/inline-f82.svg	x comma y comma z comma t
+ch11	images/display-f89.svg	StartLayout 1st Row 1st Column x prime 2nd Column equals 3rd Column StartFraction x minus v t Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction 2nd Row 1st Column y prime 2nd Column equals 3rd Column y 3rd Row 1st Column z prime 2nd Column equals 3rd Column z 4th Row 1st Column t prime 2nd Column equals 3rd Column StartStartFraction t minus StartFraction v Over c squared EndFraction dot x OverOver StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndEndFraction EndLayout
+ch11	images/display-f90.svg	StartLayout 1st Row 1st Column x prime 2nd Column equals 3rd Column x minus v t 2nd Row 1st Column y prime 2nd Column equals 3rd Column y 3rd Row 1st Column z prime 2nd Column equals 3rd Column z 4th Row 1st Column t prime 2nd Column equals 3rd Column t EndLayout
+ch11	images/display-f95.svg	x equals c t comma
+ch11	images/display-f103.svg	StartLayout 1st Row 1st Column x prime 2nd Column equals 3rd Column StartFraction left-parenthesis c minus v right-parenthesis t Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction 2nd Row 1st Column t prime 2nd Column equals 3rd Column StartStartFraction left-parenthesis 1 minus StartFraction v Over c EndFraction right-parenthesis t OverOver StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndEndFraction EndLayout
+ch11	images/display-f104.svg	x prime equals c t prime
+ch12	images/inline-f110.svg	x prime equals 0
+ch12	images/inline-f111.svg	x prime equals 1
+ch12	images/inline-f116.svg	t equals 0
+ch12	images/display-f117.svg	StartLayout 1st Row 1st Column x Subscript left-parenthesis beginning of rod right-parenthesis 2nd Column equals 3rd Column 0 dot StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot 2nd Row 1st Column x Subscript left-parenthesis end of rod right-parenthesis 2nd Column equals 3rd Column 1 dot StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndLayout
+ch12	images/inline-f118.svg	StartRoot 1 minus v squared slash c squared EndRoot
+ch12	images/inline-f118.svg	StartRoot 1 minus v squared slash c squared EndRoot
+ch12	images/inline-f121.svg	v equals c
+ch12	images/inline-f122.svg	StartRoot 1 minus v squared slash c squared EndRoot equals 0
+ch12	images/inline-f118.svg	StartRoot 1 minus v squared slash c squared EndRoot
+ch12	images/inline-f131.svg	z comma y comma x comma t
+ch12	images/inline-f110.svg	x prime equals 0
+ch12	images/inline-f134.svg	t prime equals 0
+ch12	images/inline-f135.svg	t prime equals 1
+ch12	images/display-f136.svg	t equals 0
+ch12	images/display-f137.svg	t prime equals StartFraction 1 Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction period
+ch12	images/inline-f140.svg	StartFraction 1 Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction
+ch13	images/display-f143.svg	x prime equals w t Superscript prime Baseline period
+ch13	images/display-f148.svg	x equals left-parenthesis v plus w right-parenthesis t period
+ch13	images/display-eqna.svg	upper W equals v plus w
+ch13	images/display-f157.svg	x prime equals w t prime
+ch13	images/display-eqnb.svg	upper W equals StartStartFraction v plus w OverOver 1 plus StartFraction v w Over c squared EndFraction EndEndFraction
+ch13	images/inline-f164.svg	upper W equals w plus v left-parenthesis 1 minus StartFraction 1 Over n squared EndFraction right-parenthesis
+ch13	images/inline-f165.svg	n equals StartFraction c Over w EndFraction
+ch13	images/inline-f166.svg	StartFraction v w Over c squared EndFraction
+ch13	images/inline-f168.svg	upper W equals left-parenthesis w plus v right-parenthesis left-parenthesis 1 minus StartFraction v w Over c squared EndFraction right-parenthesis
+ch13	images/inline-f169.svg	w plus v left-parenthesis 1 minus StartFraction 1 Over n squared EndFraction right-parenthesis
+ch14	images/inline-f78.svg	x comma y comma z
+ch14	images/inline-f82.svg	x comma y comma z comma t
+ch14	images/inline-f81.svg	x prime comma y prime comma z prime comma t prime
+ch15	images/display-f179.svg	m StartFraction v squared Over 2 EndFraction
+ch15	images/display-f180.svg	StartFraction m c squared Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction period
+ch15	images/display-f184.svg	m c squared plus m StartFraction v squared Over 2 EndFraction plus three-eighths m StartFraction v Superscript 4 Baseline Over c squared EndFraction plus midline-horizontal-ellipsis
+ch15	images/inline-f185.svg	StartFraction v squared Over c squared EndFraction
+ch15	images/inline-f186.svg	m c squared
+ch15	images/inline-f191.svg	upper E 0
+ch15	images/display-f193.svg	StartFraction upper E 0 Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction
+ch15	images/display-f194.svg	StartStartFraction left-parenthesis m plus StartFraction upper E 0 Over c squared EndFraction right-parenthesis c squared OverOver StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndEndFraction period
+ch15	images/inline-f195.svg	left-parenthesis m plus StartFraction upper E 0 Over c squared EndFraction right-parenthesis
+ch15	images/inline-f191.svg	upper E 0
+ch15	images/inline-f198.svg	StartFraction upper E 0 Over c squared EndFraction
+ch15	images/display-f199.svg	StartFraction m c squared plus upper E 0 Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction comma
+ch15	images/inline-f186.svg	m c squared
+ch15	images/inline-f191.svg	upper E 0
+ch15	images/inline-f191.svg	upper E 0
+ch15	images/inline-f198.svg	StartFraction upper E 0 Over c squared EndFraction
+ch15	images/inline-f191.svg	upper E 0
+ch15	images/inline-f202.svg	upper E equals m c squared
+ch16	images/inline-f206.svg	beta
+ch16	images/inline-f207.svg	StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot period
+ch17	images/inline-f78.svg	x comma y comma z
+ch17	images/inline-f223.svg	x 1 comma y 1 comma z 1
+ch17	images/inline-f78.svg	x comma y comma z
+ch17	images/inline-f78.svg	x comma y comma z
+ch17	images/inline-f227.svg	x 1 comma y 1 comma z 1 comma t 1
+ch17	images/inline-f82.svg	x comma y comma z comma t
+ch17	images/inline-f229.svg	t prime equals t
+ch17	images/display-f230.svg	t prime equals StartStartFraction t minus StartFraction v Over c squared EndFraction x OverOver StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndEndFraction period
+ch17	images/inline-f231.svg	normal upper Delta t prime
+ch17	images/inline-f231.svg	normal upper Delta t prime
+ch17	images/inline-f238.svg	StartRoot negative 1 EndRoot dot c t
+ch19	images/inline-f250.svg	times
+ch19	images/inline-f250.svg	times
+ch19	images/display-f252.svg	left-parenthesis acceleration right-parenthesis equals StartFraction gravitational mass Over inertial mass EndFraction times intensity of the gravitational field period
+ch23	images/inline-f285.svg	pi equals 3.14 period period period
+ch23	images/inline-f290.svg	pi
+ch23	images/inline-f78.svg	x comma y comma z
+ch25	images/inline-f299.svg	u equals 1
+ch25	images/inline-f300.svg	u equals 2
+ch25	images/inline-f301.svg	u equals 3
+ch25	images/inline-f299.svg	u equals 1
+ch25	images/inline-f300.svg	u equals 2
+ch25	images/inline-f301.svg	u equals 3
+ch25	images/inline-f306.svg	v equals 1
+ch25	images/inline-f308.svg	upper P 1
+ch25	images/display-f309.svg	StartLayout 1st Row 1st Column upper P colon 2nd Column u comma v 2nd Row 1st Column upper P prime colon 2nd Column u plus d u comma v plus d v EndLayout
+ch25	images/display-f315.svg	d s squared equals g 11 d u squared plus 2 g 12 d u d v equals g 22 d v squared
+ch25	images/inline-f316.svg	g 11 comma g 12 comma g 22
+ch25	images/inline-f319.svg	g 11
+ch25	images/inline-f320.svg	g 12
+ch25	images/inline-f321.svg	g 22
+ch25	images/display-f326.svg	d s squared equals d u squared plus d v squared
+ch25	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch25	images/inline-f308.svg	upper P 1
+ch25	images/display-f333.svg	d s squared equals g 11 d x 1 squared plus 2 g 12 d x 1 d x 2 ellipsis g 44 d x 4 squared comma
+ch25	images/inline-f319.svg	g 11
+ch25	images/inline-f334.svg	x 1 ellipsis x 4
+ch25	images/display-f335.svg	d s Baseline 2 equals d x 1 squared plus d x 2 squared plus d x 3 squared plus d x 4 squared period
+ch25	images/inline-f336.svg	d s squared
+ch26	images/inline-f82.svg	x comma y comma z comma t
+ch26	images/inline-f339.svg	d x comma d y comma d z
+ch26	images/inline-f341.svg	d x Superscript prime Baseline comma d y Superscript prime Baseline comma d z Superscript prime Baseline comma d t prime
+ch26	images/display-f342.svg	d x squared plus d y squared plus d z squared minus c squared d t squared equals d x Superscript prime 2 Baseline plus d y Superscript prime 2 Baseline plus d z Superscript prime 2 Baseline minus c squared d t Superscript prime 2 Baseline period
+ch26	images/display-f343.svg	d s squared equals d x squared plus d y squared plus d z squared minus c squared d t squared comma
+ch26	images/inline-f78.svg	x comma y comma z
+ch26	images/inline-f345.svg	StartRoot negative 1 EndRoot c t
+ch26	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch26	images/display-f347.svg	d s squared equals d x 1 squared plus d x 2 squared plus d x 3 squared plus d x 4 squared
+ch26	images/inline-f345.svg	StartRoot negative 1 EndRoot c t
+ch27	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch27	images/inline-f351.svg	x 1 comma x 2 comma x 3
+ch27	images/inline-f352.svg	x 4
+ch27	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch27	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch27	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch27	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch28	images/inline-f357.svg	upper K comma upper K prime comma
+ch28	images/inline-f82.svg	x comma y comma z comma t
+ch28	images/inline-f81.svg	x prime comma y prime comma z prime comma t prime
+ch28	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+ch30	images/inline-f372.svg	rho 0
+ch30	images/inline-f374.svg	rho 0 upper V
+ch30	images/inline-f374.svg	rho 0 upper V
+ch30	images/inline-f377.svg	rho 0 StartFraction v Over upper F EndFraction
+ch30	images/inline-f378.svg	rho 0 upper R
+ch31	images/inline-f290.svg	pi
+ch31	images/display-f381.svg	pi StartStartFraction sine left-parenthesis StartFraction r Over upper R EndFraction right-parenthesis OverOver left-parenthesis StartFraction r Over upper R EndFraction right-parenthesis EndEndFraction comma
+ch31	images/inline-f290.svg	pi
+ch31	images/inline-f388.svg	2 pi squared upper R cubed
+ch31	images/inline-f390.svg	upper F equals 4 pi r squared
+ch31	images/inline-f392.svg	4 pi r squared
+ch32	images/display-f396.svg	upper R squared equals StartFraction 2 Over kappa rho EndFraction
+ch32	images/inline-f397.svg	2 slash kappa equals 1.08 dot 10 Superscript 27
+ch32	images/inline-f398.svg	rho
+ch32	images/inline-f399.svg	kappa
+app1	images/display-f412.svg	x equals c t
+app1	images/display-eqn.a1.svg	x minus c t equals 0
+app1	images/display-eqn.a2.svg	x prime minus c t Superscript prime Baseline equals 0
+app1	images/display-eqn.a3.svg	left-parenthesis x prime minus c t prime right-parenthesis equals lamda left-parenthesis x minus c t right-parenthesis
+app1	images/inline-f419.svg	lamda
+app1	images/inline-f420.svg	left-parenthesis x minus c t right-parenthesis
+app1	images/inline-f421.svg	left-parenthesis x prime minus c t prime right-parenthesis
+app1	images/display-eqn.a4.svg	left-parenthesis x prime plus c t Superscript prime Baseline right-parenthesis equals mu left-parenthesis x plus c t right-parenthesis period
+app1	images/inline-f419.svg	lamda
+app1	images/inline-f426.svg	mu
+app1	images/display-f427.svg	a equals StartFraction lamda plus mu Over 2 EndFraction
+app1	images/display-f428.svg	a equals StartFraction lamda minus mu Over 2 EndFraction comma
+app1	images/display-eqn.a5.svg	StartLayout 1st Row 1st Column x Superscript prime Baseline 2nd Column equals 3rd Column a x minus b c t 2nd Row 1st Column c t Superscript prime Baseline 2nd Column equals 3rd Column a c t minus b x EndLayout right-brace period
+app1	images/inline-f433.svg	x prime equals 0
+app1	images/display-f434.svg	x equals StartFraction b c Over a EndFraction t
+app1	images/display-eqn.a6.svg	v equals StartFraction b c Over a EndFraction
+app1	images/inline-f116.svg	t equals 0
+app1	images/display-f458.svg	x prime equals a x period
+app1	images/inline-f460.svg	normal upper Delta x Superscript prime Baseline equals upper I
+app1	images/display-eqn.a7.svg	normal upper Delta x equals StartFraction 1 Over a EndFraction period
+app1	images/inline-f463.svg	upper K prime left-parenthesis t prime equals 0 right-parenthesis
+app1	images/display-f465.svg	x prime equals a left-parenthesis 1 minus StartFraction v squared Over c squared EndFraction right-parenthesis x period
+app1	images/display-eqn.a7a.svg	normal upper Delta x Superscript prime Baseline equals a left-parenthesis 1 minus StartFraction v squared Over c squared EndFraction right-parenthesis period
+app1	images/inline-f470.svg	normal upper Delta x
+app1	images/inline-f471.svg	normal upper Delta x prime
+app1	images/display-eqn.a7b.svg	a squared equals StartStartFraction 1 OverOver 1 minus StartFraction v squared Over c squared EndFraction EndEndFraction
+app1	images/display-eqn.a8.svg	StartLayout 1st Row 1st Column x Superscript prime Baseline 2nd Column equals 3rd Column StartFraction x minus v t Over StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndFraction 2nd Row 1st Column 3rd Row 1st Column t Superscript prime Baseline 2nd Column equals 3rd Column StartStartFraction t minus StartFraction v Over c squared EndFraction x OverOver StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot EndEndFraction EndLayout right-brace
+app1	images/display-eqn.a8a.svg	x Superscript prime 2 Baseline minus c squared t Superscript prime 2 Baseline equals x squared minus c squared t squared
+app1	images/display-eqn.a9.svg	StartLayout 1st Row 1st Column y Superscript prime Baseline 2nd Column equals 3rd Column y 2nd Row 1st Column z Superscript prime Baseline 2nd Column equals 3rd Column z EndLayout right-brace period
+app1	images/inline-f116.svg	t equals 0
+app1	images/display-f484.svg	r equals StartRoot x squared plus y squared plus z squared EndRoot equals c t
+app1	images/display-eqn.a10.svg	x squared plus y squared plus z squared minus c squared t squared equals 0
+app1	images/display-f487.svg	r prime equals c t prime
+app1	images/display-eqn.a10a.svg	x Superscript prime 2 Baseline plus y Superscript prime 2 Baseline plus z Superscript prime 2 Baseline minus c squared t Superscript prime 2 Baseline equals 0 period
+app1	images/display-eqn.a11.svg	x Superscript prime 2 Baseline plus y Superscript prime 2 Baseline plus z Superscript prime 2 Baseline minus c squared t Superscript prime 2 Baseline equals sigma left-parenthesis x squared plus y squared plus z squared minus c squared t squared right-parenthesis
+app1	images/inline-f491.svg	sigma equals 1
+app1	images/inline-f491.svg	sigma equals 1
+app1	images/inline-f498.svg	x prime comma y prime comma x prime comma t prime
+app1	images/inline-f499.svg	x comma y comma x comma t
+app1	images/display-eqn.a11a.svg	x Superscript prime 2 Baseline plus y Superscript prime 2 Baseline plus z Superscript prime 2 Baseline minus c squared t Superscript prime 2 Baseline equals x squared plus y squared plus z squared minus c squared t squared
+app1	images/inline-f499.svg	x comma y comma x comma t
+app1	images/inline-f498.svg	x prime comma y prime comma x prime comma t prime
+app2	images/inline-f503.svg	StartRoot negative 1 EndRoot dot c t
+app2	images/display-f505.svg	StartLayout 1st Row 1st Column x 1 2nd Column equals 3rd Column x 2nd Row 1st Column x 2 2nd Column equals 3rd Column y 3rd Row 1st Column x 3 2nd Column equals 3rd Column z 4th Row 1st Column x 4 2nd Column equals 3rd Column StartRoot negative 1 EndRoot dot c t comma EndLayout
+app2	images/display-eqn.a12.svg	x prime 1 squared plus x prime 2 squared plus x prime 3 squared plus x prime 4 squared equals x 1 squared plus x 2 squared plus x 3 squared plus x 4 squared period
+app2	images/inline-f352.svg	x 4
+app2	images/inline-f351.svg	x 1 comma x 2 comma x 3
+app2	images/inline-f352.svg	x 4
+app2	images/inline-f351.svg	x 1 comma x 2 comma x 3
+app2	images/inline-f329.svg	x 1 comma x 2 comma x 3 comma x 4
+app2	images/inline-f513.svg	x prime 1 comma x prime 2 comma x prime 3
+app2	images/inline-f513.svg	x prime 1 comma x prime 2 comma x prime 3
+app2	images/inline-f351.svg	x 1 comma x 2 comma x 3
+app2	images/display-f516.svg	x prime 1 squared plus x prime 2 squared plus x prime 3 squared equals x 1 squared plus x 2 squared plus x 3 squared
+app3	images/inline-f517.svg	360 Superscript ring
+app3	images/display-f518.svg	plus StartFraction 24 pi cubed a squared Over upper T squared e squared left-parenthesis 1 minus e squared right-parenthesis EndFraction period
+app3	images/inline-f519.svg	2 pi
+app3	images/inline-f524.svg	normal upper Delta
+app3	images/display-f525.svg	a equals StartFraction 1 dot 7 seconds of arc Over normal upper Delta EndFraction period
+app3	images/inline-f530.svg	upper D 1
+app3	images/inline-f531.svg	upper D 2
+app3	images/display-f537.svg	v equals omega r
+app3	images/inline-f538.svg	omega
+app3	images/inline-f541.svg	v 0
+app3	images/display-f546.svg	v equals v 0 StartRoot 1 minus StartFraction v squared Over c squared EndFraction EndRoot comma
+app3	images/display-f547.svg	v equals v 0 left-parenthesis 1 minus one-half StartFraction v squared Over c squared EndFraction right-parenthesis period
+app3	images/display-f548.svg	v equals v 0 left-parenthesis upper I minus StartFraction 1 Over c squared EndFraction StartFraction omega squared r squared Over 2 EndFraction right-parenthesis period
+app3	images/inline-f549.svg	phi
+app3	images/display-f550.svg	phi equals StartFraction omega squared r squared Over 2 EndFraction period
+app3	images/display-f551.svg	v equals v 0 left-parenthesis 1 plus StartFraction phi Over c squared EndFraction right-parenthesis period
+app3	images/inline-f549.svg	phi
+app3	images/inline-f553.svg	phi equals minus upper K StartFraction upper M Over r EndFraction
+app3	images/display-f556.svg	StartFraction v 0 minus v Over v 0 EndFraction equals StartFraction upper K Over c squared EndFraction StartFraction upper M Over r EndFraction period
+app4	images/inline-f559.svg	10 Superscript 9

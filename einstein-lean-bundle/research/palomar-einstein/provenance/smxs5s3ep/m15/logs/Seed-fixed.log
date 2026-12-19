@@ -1,0 +1,8 @@
+independent E15 command: lean -j 1 retained/Seed/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  retained/Seed/Electrodynamics.lean
+'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=5.67 maxrss_kb=2040012 exit=0
+exit_status=0

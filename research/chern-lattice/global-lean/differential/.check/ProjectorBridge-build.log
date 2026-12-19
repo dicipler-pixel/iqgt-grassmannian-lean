@@ -1,0 +1,18 @@
+command=LEAN_PATH=$PWD/.check:$LEAN_PATH lean -j1 -o .check/ProjectorBridge.olean ProjectorBridge.lean
+'ChernLattice.Global.vectorH_north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_north_eq_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_north_eq_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_north_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.complementaryProjector_north_eq_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.complementaryProjector_north_eq_homogeneous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.vectorH_sq_of_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.normalizedH_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_plus_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.bandProjector_minus_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.contDiff_vectorH_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.contDiff_bandProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.analyticOnNhd_bandProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+status=PASS

@@ -1,0 +1,11 @@
+import Mathlib
+open MeasureTheory Set Metric Complex
+#check MeasureTheory.integrable_indicator_iff
+#check MeasureTheory.integrableOn_iff_integrable_of_support_subset
+#check MeasureTheory.IntegrableOn.integrable_of_support_subset
+#check MeasureTheory.IntegrableOn.integrable_of_ae
+#check MeasureTheory.IntegrableOn.integrable_of_support_subset
+#check MeasureTheory.integral_vadd
+#check vadd_eq_add
+#check Set.indicator_comp_of_zero
+#check Set.indicator_comp_right

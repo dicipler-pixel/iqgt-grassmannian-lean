@@ -1,0 +1,25 @@
+declaration	layer	verified_meaning
+PalomarEinstein.E6.Cosmology1917.sphericalMetric_symm	finite-explicit-metric	The rational spherical metric has symmetric covariant indices for every coordinate vector and real R
+PalomarEinstein.E6.Cosmology1917.sphericalMetricDerivative_zero	genuine-local-calculus	At zero and R!=0 the actual fderiv of every metric component applied to Pi.single d 1 is zero
+PalomarEinstein.E6.Cosmology1917.sphericalSecondMetricJet_metric_symm	finite-coefficient	The explicitly supplied second-jet array has metric-index symmetry; not claimed as an extracted fderiv second jet
+PalomarEinstein.E6.Cosmology1917.dGammaOfSecondMetricJet_spherical	finite-coefficient	All 81 component cases derive dGamma=K delta_da delta_bc from J and the exact 1/2 Christoffel formula
+PalomarEinstein.E6.Cosmology1917.standardRicciZero_of_secondMetricJet	finite-coefficient	The two contractions from the derived D give 2K delta_bd in dimension exactly three
+PalomarEinstein.E6.Cosmology1917.standardRicciZero_spherical	finite-coefficient	Retained public pole-Ricci formula under the stated standard sign
+PalomarEinstein.E6.Cosmology1917.einsteinScalar_spherical	finite-coefficient	Contraction with the negative spacetime-spatial inverse block gives source-sign scalar +6K
+PalomarEinstein.E6.Cosmology1917.fieldResiduals_zero_iff	finite-source-algebra	Both real residual components vanish iff K=lambda and lambda=kappa*rho/2; no positivity required for the equivalence
+PalomarEinstein.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust	finite-source-algebra	kappa>0 and rho>0 make the zero-lambda time residual incompatible with zero
+PalomarEinstein.E6.Cosmology1917.mass_forms	finite-source-algebra	With kappa,rho,R positive and K=1/R^2=lambda=kappa*rho/2 proves all three displayed mass/equivalent-lambda forms
+PalomarEinstein.E6.Waves1918.planeWave_vacuum	genuine-local-calculus	For f and f1 having HasDerivAt derivatives f1 and f2 everywhere, u=a*f(x-t) has u_xx=u_tt
+PalomarEinstein.E6.Waves1918.ttAmplitude_harmonic	finite-coefficient	All four plus-I harmonic residuals vanish for the two-parameter transverse Fin4 amplitude
+PalomarEinstein.E6.Waves1918.ttAmplitude_spatial_trace	finite-coefficient	The spatial 2x2 transverse block has zero trace
+PalomarEinstein.E6.Cosmology1917.ricci_factor_two_control	negative-control	The K=1 diagonal Ricci entry is exactly 2, preventing a factor-of-two regression
+PalomarEinstein.E6.Cosmology1917.einstein_source_sign_control	negative-control	The K=1 source-sign diagonal G entry is exactly -2
+PalomarEinstein.E6.Cosmology1917.positive_dust_zero_lambda_residual_control	negative-control	kappa=rho=1 and lambda=0 leave residual 1/2, not zero
+PalomarEinstein.E6.Waves1918.planeWaveSpeed_vacuum_residual	genuine-local-calculus	For u=a*f(x-c*t), the exact residual is (1-c^2)*a*f2(x-c*t) under the explicit HasDerivAt hypotheses
+PalomarEinstein.E6.Waves1918.speed_two_residual_control	negative-control	For c=2, a=1 and f=z^2, residual=-6 everywhere
+PalomarEinstein.E6.Waves1918.speed_two_residual_nonzero	negative-control	The wrong-speed residual is nonzero everywhere
+PalomarEinstein.E6.Waves1918.longitudinal_harmonic_control	negative-control	A pure longitudinal unit amplitude has harmonic residual 1
+PalomarEinstein.E6.Waves1918.gaugeSignWitness_harmonic	negative-control	A complex witness satisfies the actual plus-I gauge condition
+PalomarEinstein.E6.Waves1918.wrong_gauge_sign_control	negative-control	Changing plus-I to minus-I leaves residual 2 on the same witness
+PalomarEinstein.E6.Waves1918.untracedAmplitude_harmonic	negative-control	Equal transverse diagonal entries still satisfy harmonic gauge, so harmonic gauge alone is not tracelessness
+PalomarEinstein.E6.Waves1918.untracedAmplitude_spatial_trace_control	negative-control	That harmonic amplitude has spatial trace 2A instead of zero

@@ -1,0 +1,17 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256=b57206cb3cc2878c97438dcadf65332fb00e0bb70f0c5b6895c09886a7da6637
+command=/usr/bin/time -f resource_wrapper -- lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m3/.scratch/e2-final/lib/lean/E2/Historical/LightQuanta.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/E2/Historical/LightQuanta.lean
+'PalomarEinstein.E2.perElectronStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.stokes_frequency_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.stoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.perElectronStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.stoppingEnergy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=3.19
+maxrss_kb=1979652
+exit_status=0

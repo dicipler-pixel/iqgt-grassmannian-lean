@@ -1,0 +1,24 @@
+Command: lean research/einstein-steps/Lean/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Started (UTC): 2026-12-17T23:19:24Z
+97aa361203bb692ad8600bccf7f9053b167d9bd340c87dbe87f811d433659c4b  research/einstein-steps/Lean/Electrodynamics.lean
+research/einstein-steps/Lean/Electrodynamics.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+research/einstein-steps/Lean/Electrodynamics.lean:25:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+research/einstein-steps/Lean/Electrodynamics.lean:28:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'lorentzGamma', which is 'noncomputable'
+research/einstein-steps/Lean/Electrodynamics.lean:37:32: error: linarith failed to find a contradiction
+v : ℝ
+hv : |v| < 1
+a✝ : 1 - v ^ 2 ≤ 0
+⊢ False
+failed
+research/einstein-steps/Lean/Electrodynamics.lean:41:2: error: Type mismatch
+  Real.sq_sqrt (le_of_lt hs)
+has type
+  √(1 - v ^ 2) ^ 2 = 1 - v ^ 2
+but is expected to have type
+  1 - v ^ 2 = √(1 - v ^ 2) ^ 2
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

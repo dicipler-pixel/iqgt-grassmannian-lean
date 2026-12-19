@@ -1,0 +1,8 @@
+independent E15 command: lean -j 1 retained/E4/FoundationTextCorrections.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+31bbdf65d8eb56e748f433828a08e8d1a905a31d8316a210ee30d0986269b77b  retained/E4/FoundationTextCorrections.lean
+'EinsteinSteps.E4.nonzeroSymmetricRankFive_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E4.nonzeroSymmetricRankFive_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=0.96 maxrss_kb=1582644 exit=0
+exit_status=0

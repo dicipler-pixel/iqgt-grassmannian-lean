@@ -1,0 +1,7 @@
+COMMAND=LEAN_PATH="$PWD/build-focused:$LEAN_PATH" lean -j 1 -o build-focused/PalomarEinstein/E3/Historical/Metric.olean PalomarEinstein/E3/Historical/Metric.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SOURCE_SHA256=a2c422c44c4b938ef817a4e5f501e01ef0e6cee987ba57bdc1a5f042fab3453b
+EXIT_STATUS=0
+ELAPSED=1.40
+MAXRSS_KB=2258308
+

@@ -1,0 +1,18 @@
+[p07-method]
+07. HISTORICAL METHOD, NOT IDENTIFICATION
+=========================================
+Status: REUSED KNOWN
+Visual: Five-step chain of carrier, inverse hypotheses, continuation class, signed normalization and explicit countertests, separated from a source-bounded historical strip.
+The historical comparison is a checklist for mathematical discipline, not a derivation of one geometry from another. Source-bounded episodes stay distinct from the IQGT carrier.
+Details:
+  • CARRIER — define the intrinsic object before choosing a chart
+  • INVERSE — state metric, rank and invertibility hypotheses
+  • CONTINUATION — separate local identities from global bundle regularity
+  • SIGN — calibrate conventions with normalized, signed witnesses
+  • FALSIFY — retain exact counterexamples and source-access boundaries
+Scope boundary: The 1905 operational transformations, Minkowski’s separate 1909 indefinite geometry and the 1913–1916 revisions do not supply an IQGT derivation. No Chern-from-Bianchi, QGT-to-gravity, curvature-to-entropy or intrinsic-bath implication is drawn. Finite/local historical integrations remain source-bounded REUSED KNOWN work, not whole-theory validation.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§5.1–5.3: ../iqgt-ladder/paper/iqgt-renewed.md
+  • Framing, Part V: ../iqgt-ladder/notes/FRAMING.md
+  • Source register §§1 and 5: ../iqgt-ladder/paper/SOURCES.md
+Artifacts: figures/panel-07-method.svg and figures/panel-07-method.png

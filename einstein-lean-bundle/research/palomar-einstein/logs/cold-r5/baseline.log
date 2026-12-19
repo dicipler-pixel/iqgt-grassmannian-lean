@@ -1,0 +1,105 @@
+command: python3 scripts/check_baseline.py
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein
+PASS: accepted synthesis mirror exists
+PASS: baseline ledger schema
+PASS: baseline ledger has 23 independent entries (actual 23)
+PASS: seed: source hash f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946
+PASS: seed: accepted log exists and ledger is PASS
+PASS: seed: source hash occurs in independent build log
+PASS: seed: independent build log has a zero exit
+PASS: E1: source hash 13a27b6aafedc3752aa6a6a58594f9ce498ece44f127ea6d2630fdc0f36bbbf3
+PASS: E1: accepted log exists and ledger is PASS
+PASS: E1: source hash occurs in independent build log
+PASS: E1: independent build log has a zero exit
+PASS: E2-algebra: source hash 874266691eb64147fd23ec73008f4b144c0a9809bc141c816f9f4128c5865533
+PASS: E2-algebra: accepted log exists and ledger is PASS
+PASS: E2-algebra: source hash occurs in independent build log
+PASS: E2-algebra: independent build log has a zero exit
+PASS: E2-brownian: source hash e6a211485766300b5687e7786d2555da9c25ae3676481e97fc78bf052c469338
+PASS: E2-brownian: accepted log exists and ledger is PASS
+PASS: E2-brownian: source hash occurs in independent build log
+PASS: E2-brownian: independent build log has a zero exit
+PASS: E3: source hash 93dd46cfba8ecb8d9c6e99be33df8d2153f21e011a16d269e9647a00a0ebb618
+PASS: E3: accepted log exists and ledger is PASS
+PASS: E3: source hash occurs in independent build log
+PASS: E3: independent build log has a zero exit
+PASS: E4-november: source hash 806fc4ef3ca78cbe5c510b5326dfcdd33e03e0370d5d14c2981d44dae5c77999
+PASS: E4-november: accepted log exists and ledger is PASS
+PASS: E4-november: source hash occurs in independent build log
+PASS: E4-november: independent build log has a zero exit
+PASS: E4-perihelion: source hash baeda39b57ad7a7250ccb2c3d28c9095362d25306f4f14faa20cbba8ea170184
+PASS: E4-perihelion: accepted log exists and ledger is PASS
+PASS: E4-perihelion: source hash occurs in independent build log
+PASS: E4-perihelion: independent build log has a zero exit
+PASS: E4-text-correction: source hash 31bbdf65d8eb56e748f433828a08e8d1a905a31d8316a210ee30d0986269b77b
+PASS: E4-text-correction: accepted log exists and ledger is PASS
+PASS: E4-text-correction: source hash occurs in independent build log
+PASS: E4-text-correction: independent build log has a zero exit
+PASS: E5: source hash 2b79e91880a3f7fb7818505bfcade36fdfc637cfabdf4ff5223b9b9ebf8d4ea5
+PASS: E5: accepted log exists and ledger is PASS
+PASS: E5: source hash occurs in independent build log
+PASS: E5: independent build log has a zero exit
+PASS: E6: source hash b97c25119e8e33eec9b7ed1f7cc2ed112ba386ff2baa46b8e8dd09b4d77d9e72
+PASS: E6: accepted log exists and ledger is PASS
+PASS: E6: source hash occurs in independent build log
+PASS: E6: independent build log has a zero exit
+PASS: E7: source hash d76dd560d20dc5203697e1bf896001f18754842db5277ed9bc0d8d4235db61db
+PASS: E7: accepted log exists and ledger is PASS
+PASS: E7: source hash occurs in independent build log
+PASS: E7: independent build log has a zero exit
+PASS: E8: source hash 212999f3d8a1c3b606943cc279679b75d58c546f61dcdc06996e37f28914924a
+PASS: E8: accepted log exists and ledger is PASS
+PASS: E8: source hash occurs in independent build log
+PASS: E8: independent build log has a zero exit
+PASS: E9-core: source hash e545acf95634b0828c26cab7004be65810f4bd26385ec0c4e4150d50133a1ac1
+PASS: E9-core: accepted log exists and ledger is PASS
+PASS: E9-core: source hash occurs in independent build log
+PASS: E9-core: independent build log has a zero exit
+PASS: E9-examples: source hash feaba612ab5f5a6c47d5a24e18ad4b5f08779b38fb8a1661d71756c180b42f74
+PASS: E9-examples: accepted log exists and ledger is PASS
+PASS: E9-examples: source hash occurs in independent build log
+PASS: E9-examples: independent build log has a zero exit
+PASS: E9-axioms: source hash af8bbdabbc26cd716ff84d5919f067be199b1898e3dd987750bb496bad068a65
+PASS: E9-axioms: accepted log exists and ledger is PASS
+PASS: E9-axioms: source hash occurs in independent build log
+PASS: E9-axioms: independent build log has a zero exit
+PASS: E10: source hash a0da85b2b72eb27f1465a0899117f67128ed1927f17868994d7a4aa235763c53
+PASS: E10: accepted log exists and ledger is PASS
+PASS: E10: source hash occurs in independent build log
+PASS: E10: independent build log has a zero exit
+PASS: E11: source hash c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f
+PASS: E11: accepted log exists and ledger is PASS
+PASS: E11: source hash occurs in independent build log
+PASS: E11: independent build log has a zero exit
+PASS: E12: source hash f6c6b85aae0890767412c8ce6479c057e213324976292fc64abaf6aee20e5d78
+PASS: E12: accepted log exists and ledger is PASS
+PASS: E12: source hash occurs in independent build log
+PASS: E12: independent build log has a zero exit
+PASS: E13: source hash d2cc18f748a4126157c01d15d6e35698d7630c218abc3c0bf92f7cf649ee7dad
+PASS: E13: accepted log exists and ledger is PASS
+PASS: E13: source hash occurs in independent build log
+PASS: E13: independent build log has a zero exit
+PASS: E14: source hash 4716319af688df02c9b70f71698d77ff8d6803fd0eca58fb818ed4c0c8a15729
+PASS: E14: accepted log exists and ledger is PASS
+PASS: E14: source hash occurs in independent build log
+PASS: E14: independent build log has a zero exit
+PASS: E15-seed-counterexample: source hash 4aeb586dea2c9f1f6802abf56bc37b37e9ac32bb530f2e3b16a0e747b2ef44e8
+PASS: E15-seed-counterexample: accepted log exists and ledger is PASS
+PASS: E15-seed-counterexample: source hash occurs in independent build log
+PASS: E15-seed-counterexample: independent build log has a zero exit
+PASS: E15-frame-counterexample: source hash 2f47ce0473ddb9ee1ed97ac058746499a4db177b8ce416f74718fc00152f62a2
+PASS: E15-frame-counterexample: accepted log exists and ledger is PASS
+PASS: E15-frame-counterexample: source hash occurs in independent build log
+PASS: E15-frame-counterexample: independent build log has a zero exit
+PASS: E15-brownian-counterexample: source hash d5562930d0eef336bfa2a7056964c915e4fafc50209ae9b4e91300331cb40c52
+PASS: E15-brownian-counterexample: accepted log exists and ledger is PASS
+PASS: E15-brownian-counterexample: source hash occurs in independent build log
+PASS: E15-brownian-counterexample: independent build log has a zero exit
+PASS: all 50 files listed in baseline DELIVERABLES.sha256 match
+PASS: corrected retained E1 SHA-256 is 13a27b6aafedc3752aa6a6a58594f9ce498ece44f127ea6d2630fdc0f36bbbf3
+PASS: current retained seed SHA-256 is f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946
+PASS: byte-preserved integrated seed SHA-256 is f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946
+PASS: baseline report preserves Schilpp 112/119 correction
+PASS: baseline report preserves facsimile cosine versus transcription-only sine
+Baseline mirror verification passed without mutating its logs or manifests.
+exit_status=0

@@ -1,0 +1,27 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_sha256=4249e62ba675090518769e3a9c0821859561d37d4165fdcf518cb0c740cdc051
+command=/usr/bin/time -f resource_wrapper -- lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m3/.scratch/e2-final/lib/lean/E2/Controls.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/E2/Controls.lean
+'PalomarEinstein.E2.Controls.stokes_zero_scale_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.Controls.wrong_work_sign_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.Controls.missing_perElectron_N_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.Controls.diffusionCoefficient_underdetermined_at_zero_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.Controls.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.Controls.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E2.Controls.rms_displacement_negative_time_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E2.Controls.mass_loss_zero_speed_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed_s=1.76
+maxrss_kb=3339016
+exit_status=0

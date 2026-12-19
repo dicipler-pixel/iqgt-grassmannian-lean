@@ -1,0 +1,32 @@
+PASS: 19 explicit Lake roots exist with unique module names
+PASS: local import graph is resolved and acyclic
+PASS: no forbidden proof constructs in integrated Lean roots
+PASS: source SHA-256 manifests written
+NOTE: 27 Lean sources are present but not integrated
+  UNINTEGRATED PalomarEinstein/E11/ConservedSpeed.lean
+  UNINTEGRATED PalomarEinstein/E11/Controls.lean
+  UNINTEGRATED PalomarEinstein/E11/Historical/Geodesics.lean
+  UNINTEGRATED PalomarEinstein/E11.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Audit.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Controls.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Historical.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Kinematics.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Minkowski.lean
+  UNINTEGRATED e1/PalomarEinstein/E1/Velocity.lean
+  UNINTEGRATED e1/PalomarEinstein/E1.lean
+  UNINTEGRATED e13/Historical/E13/ParallelTransport.lean
+  UNINTEGRATED e13/Historical/E13/PriorArt.lean
+  UNINTEGRATED e13/PalomarEinstein/E13/Controls.lean
+  UNINTEGRATED e13/PalomarEinstein/E13/PriorArt.lean
+  UNINTEGRATED e13/PalomarEinstein/E13/Transport.lean
+  UNINTEGRATED e13/PalomarEinstein/E13.lean
+  UNINTEGRATED e14-corpus/PalomarEinstein/E14/CorpusInventory.lean
+  UNINTEGRATED e14-corpus/PalomarEinstein/E14.lean
+  UNINTEGRATED e2/E2/Controls.lean
+  UNINTEGRATED e2/E2/Foundations.lean
+  UNINTEGRATED e2/E2/Historical/BrownianMotion.lean
+  UNINTEGRATED e2/E2/Historical/LightQuanta.lean
+  UNINTEGRATED e2/E2/Historical/MassEnergy.lean
+  UNINTEGRATED e2/E2/Integrated.lean
+  UNINTEGRATED e2/E2.lean
+  UNINTEGRATED e6/PalomarEinstein/E6/Cosmology.lean

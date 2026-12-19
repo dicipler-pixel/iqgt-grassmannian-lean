@@ -1,0 +1,16 @@
+DiscreteTopology.isDiscrete.{u_2} {X : Type u_2} [TopologicalSpace X] {s : Set X} [DiscreteTopology ↑s] : IsDiscrete s
+Set.Finite.inter_of_left.{u} {α : Type u} {s : Set α} (hs : s.Finite) (t : Set α) : (s ∩ t).Finite
+Set.Finite.inter_of_right.{u} {α : Type u} {s : Set α} (hs : s.Finite) (t : Set α) : (t ∩ s).Finite
+Bornology.IsBounded.add.{u_1} {E : Type u_1} [SeminormedAddGroup E] {s t : Set E} (hs : IsBounded s)
+  (ht : IsBounded t) : IsBounded (s + t)
+Bornology.IsBounded.sub.{u_1} {E : Type u_1} [SeminormedAddGroup E] {s t : Set E} (hs : IsBounded s)
+  (ht : IsBounded t) : IsBounded (s - t)
+dev/DiscreteProbe.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Bornology.IsBounded.closedBall`
+Metric.isBounded_closedBall.{u} {α : Type u} {x : α} {r : ℝ} [PseudoMetricSpace α] : IsBounded (closedBall x r)
+Metric.isBounded_ball.{u} {α : Type u} {x : α} {r : ℝ} [PseudoMetricSpace α] : IsBounded (ball x r)
+Bornology.IsBounded.exists_pos_norm_lt.{u_2} {E : Type u_2} [SeminormedAddGroup E] {s : Set E} (hs : IsBounded s) :
+  ∃ R > 0, ∀ x ∈ s, ‖x‖ < R
+MeasureTheory.integral_eq_zero_of_ae.{u_1, u_5} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : MeasureTheory.Measure α} {f : α → G} (hf : f =ᵐ[μ] 0) : ∫ (a : α), f a ∂μ = 0
+dev/DiscreteProbe.lean:13:7: error(lean.unknownIdentifier): Unknown identifier `MeasureTheory.integral_eq_zero_of_forall_eq_zero`
+dev/DiscreteProbe.lean:14:7: error(lean.unknownIdentifier): Unknown identifier `MeasureTheory.integral_eq_zero_of_ae_eq_zero`

@@ -1,0 +1,12 @@
+PASS: 55 explicit Lake roots exist with unique module names
+PASS: local import graph is resolved and acyclic
+PASS: no forbidden proof constructs in integrated Lean roots
+PASS: source SHA-256 manifests written
+NOTE: 7 Lean sources are present but not integrated
+  UNINTEGRATED e3/PalomarEinstein/E3/Controls.lean
+  UNINTEGRATED e3/PalomarEinstein/E3/Historical/Clock.lean
+  UNINTEGRATED e3/PalomarEinstein/E3/Historical/Dynamics.lean
+  UNINTEGRATED e3/PalomarEinstein/E3/Historical/Metric.lean
+  UNINTEGRATED e3/PalomarEinstein/E3/Integrated.lean
+  UNINTEGRATED e3/PalomarEinstein/E3.lean
+  UNINTEGRATED e3/checks/Axioms.lean

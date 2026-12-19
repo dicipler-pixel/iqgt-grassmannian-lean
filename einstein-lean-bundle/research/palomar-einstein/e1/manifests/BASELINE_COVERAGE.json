@@ -1,0 +1,261 @@
+{
+  "schema": "e1-baseline-declaration-name-coverage-v1",
+  "baseline": "research/einstein-steps/Lean/e1-m1/E1.lean",
+  "baselineSha256": "13a27b6aafedc3752aa6a6a58594f9ce498ece44f127ea6d2630fdc0f36bbbf3",
+  "integratedNamespacePrefix": "PalomarEinstein.E1",
+  "note": "Name coverage only; statement preservation is separately documented in REPORT.md.",
+  "declarations": [
+    {
+      "baselineName": "Vec4",
+      "kind": "structure",
+      "integratedName": "PalomarEinstein.E1.Vec4",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "minkowski",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.minkowski",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "lorentzGamma",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.lorentzGamma",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "Admissible",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.Admissible",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "one_sub_sq_pos",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.one_sub_sq_pos",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "sqrt_one_sub_sq_ne_zero",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.sqrt_one_sub_sq_ne_zero",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "lorentzGamma_ne_zero",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.lorentzGamma_ne_zero",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "gamma_sq_mul",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.gamma_sq_mul",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "seed_gamma_identity_refuted",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.seed_gamma_identity_refuted",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "lorentzGamma_neg",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.lorentzGamma_neg",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostWith",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.boostWith",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostX",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.boostX",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostWith_minkowski",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boostWith_minkowski",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostX_minkowski",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boostX_minkowski",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostX_interval",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boostX_interval",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostX_lightCone_iff",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boostX_lightCone_iff",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boost_time_difference",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boost_time_difference",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boost_changes_simultaneity",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boost_changes_simultaneity",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boost_inverse_t",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.boost_inverse_t",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boost_inverse_x",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.boost_inverse_x",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boostX_inverse",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boostX_inverse",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "boost_moving_clock_time",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.boost_moving_clock_time",
+      "module": "PalomarEinstein/E1/Kinematics.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.addVelocity",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "admissible_mul_bounds",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.admissible_mul_bounds",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity_denom_pos",
+      "kind": "lemma",
+      "integratedName": "PalomarEinstein.E1.addVelocity_denom_pos",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity_comm",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.addVelocity_comm",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity_admissible",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.addVelocity_admissible",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity_light_left",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.addVelocity_light_left",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "addVelocity_zero_left",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.addVelocity_zero_left",
+      "module": "PalomarEinstein/E1/Velocity.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transformedVx",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.transformedVx",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transformedVy",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.transformedVy",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transformedVx_collinear",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.transformedVx_collinear",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transformedVy_collinear",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.transformedVy_collinear",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transformed_speed_sq",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.transformed_speed_sq",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transcriptionGeneralSpeedSq",
+      "kind": "def",
+      "integratedName": "PalomarEinstein.E1.transcriptionGeneralSpeedSq",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    },
+    {
+      "baselineName": "transcription_p906_counterexample",
+      "kind": "theorem",
+      "integratedName": "PalomarEinstein.E1.transcription_p906_counterexample",
+      "module": "PalomarEinstein/E1/Historical.lean",
+      "status": "present"
+    }
+  ]
+}

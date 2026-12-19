@@ -1,0 +1,12 @@
+light section 2 printed alpha: N=6.17048625006e+22, inverse=1.62061782406e-23 g
+light section 2 candidate alpha repair: N=6.17048625006e+23
+light section 8 Pi*10^-8=4.3384951875 V
+light section 8 literal printed Pi*10^7=4.3384951875e+15 (not 4.3 V)
+photoelectric slope checks: per-electron and gram-equivalent normalizations PASS
+Brownian section 5 radius=5e-05 cm
+Brownian section 5 lambda(1 s)=0.794783283342 micron; lambda(60 s)=6.15636484045 micron
+three-coordinate second-moment arithmetic: 3*(2Dt)=6Dt PASS
+mass-energy beta=1/2 residual=0.0297005383793, factored=0.0297005383793
+mass-energy exact residual positivity/formula checks: PASS
+negative control: zero-speed mass-loss cancellation rejected PASS
+ALL E2 INTEGRATED NUMERICAL CHECKS PASSED

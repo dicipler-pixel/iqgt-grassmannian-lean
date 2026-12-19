@@ -1,0 +1,83 @@
+COMMAND: lean --version; lean -j 1 research/einstein-steps/Lean/E11/Geodesics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:180:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.sum_three_rotate`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:211:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.metric_compatibility`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:318:36: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cubic, Finset.sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:333:53: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:334:31: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:333:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:334:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:425:15: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:444:55: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/einstein-steps/Lean/E11/Geodesics.lean:528:24: warning: This simp argument is unused:
+  hα
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [weakInverse4, Ne.symm hα]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EinsteinSteps.Geodesics.covariantEL_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.sourceResidual_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.weakInverse4_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.newtonian_four_dimensional_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.affineResidual_zero_iff_einstein_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.newtonian_truncated_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.affineResidual_constant_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.speedDerivative_eq_two_covariantEL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.speedDerivative_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_flatAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.integral_actionCross_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_flatAction_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_EXIT=0 ELAPSED=0:14.75 MAXRSS=2490856KB

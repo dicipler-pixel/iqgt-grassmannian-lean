@@ -1,0 +1,33 @@
+<noinclude><pagequality level="4" user="Ath" />{{Seitenstatus2|[[Albert Einstein]]|[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921|Einstein-Elektrodynamik.djvu|}}</noinclude>und es ist klar, daß die Transformation von <math>K</math> auf <math>K'</math>  die identische Transformation sein muß. Es ist also:
+
+{{center|<math>\varphi(v)\varphi(-v)=1</math>.}}
+
+Wir fragen nun nach der Bedeutung von <math>\varphi(v)</math>. Wir fassen das Stück der <math>H</math>-Achse des Systems <math>k</math>  ins Auge, das zwischen <math>\xi=0,\eta=0,\zeta=0</math> und <math>\xi=0,\eta=l,\zeta=0</math> gelegen ist. Dieses Stück der <math>H</math>-Achse ist ein relativ zum System <math>K</math>  mit der Geschwindigkeit <math>v</math> senkrecht zu seiner Achse bewegter Stab, dessen Enden in <math>K</math> die Koordinaten besitzen:
+
+<center><math>x_{1}=vt,\ y_{1}=\frac{l}{\varphi(v)},\ z_{1}=0</math></center>
+
+und
+
+<center><math>x_{2}=vt,\ y_{2}=0,\ z_{2}=0.</math></center>
+
+Die Länge des Stabes, in <math>K</math> gemessen, ist also <math>l/\varphi(v)</math>; damit ist die Bedeutung der Funktion <math>\varphi </math> gegeben. Aus Symmetriegründen ist nun einleuchtend, daß die im ruhenden System gemessene Länge eines bestimmten Stabes, welcher senkrecht zu seiner Achse bewegt ist, nur von der Geschwindigkeit, nicht aber von der Richtung und dem Sinne der Bewegung abhängig sein kann. Es ändert sich also die im ruhenden System gemessene Länge des bewegten Stabes nicht, wenn <math>v</math> mit <math>-v</math> vertauscht wird. Hieraus folgt:
+
+<center><math>\frac{l}{\varphi(v)}=\frac{l}{\varphi(-v)},</math></center>
+
+oder
+
+{{center|<math>\varphi(v)=\varphi(-v)</math>.}}
+
+Aus dieser und der vorhin gefundenen Relation folgt, daß <math>\varphi(v)=1</math> sein muß, so daß die gefundenen Transformationsgleichungen übergehen in:
+
+{{center|<math>\begin{align}\tau & =\beta(t-\frac{v}{V^{2}}x),\\
+\xi & =\beta(x-vt),\\
+\eta & =y,\\
+\zeta & =z,
+\end{align}
+</math>}}
+
+wobei
+
+<div style="text-align: center;"><math>\beta=\frac{1}{\sqrt{1-\left(\frac{v}{V}\right)^{2}}}.</math></div><noinclude>
+{{Zitierempfehlung|Projekt=[[Albert Einstein]]: ''[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921''. Johann Ambrosius Barth, Leipzig 1905|Seite=902}}</noinclude>

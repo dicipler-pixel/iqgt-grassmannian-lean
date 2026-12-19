@@ -1,0 +1,7 @@
+COMMAND=LEAN_PATH="$PWD/build-focused:$LEAN_PATH" lean -j 1 -o build-focused/E3-Axioms.olean checks/Axioms.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SOURCE_SHA256=2fdeea87a60e231a6d99513c9bfe566225ee15f7d70f281f098f5c9fcace99ea
+EXIT_STATUS=0
+ELAPSED=1.23
+MAXRSS_KB=2714112
+

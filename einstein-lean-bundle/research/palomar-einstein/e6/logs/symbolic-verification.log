@@ -1,0 +1,8 @@
+Python 3.12.14
+COMMAND python3 scripts/verify.py
+cfadebbd6fc3aa1f7ad504e21d611120092eafea9f78e4bdd8fd22dbfc07c0df  scripts/verify.py
+PASS: all 81 second metric-jet component identities
+PASS: all 81 Christoffel-derivative component identities
+PASS: standard Ricci R_bd = 2 K delta_bd; Einstein G=-R has scalar +6K for spatial inverse -delta
+TIME 0:00.63 MEM 57256KB
+EXIT 0

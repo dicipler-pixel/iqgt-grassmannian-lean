@@ -1,0 +1,136 @@
+{
+  "dependencies": {
+    "beautifulsoup4": "4.15.0",
+    "python": "3",
+    "sympy": "1.14.0"
+  },
+  "hashes": {
+    "avdoshkin_popov": {
+      "actual": "06a7c508b24295da4f12e0da647ad5be4f376be81540d975fedc0e7f6941c4bb",
+      "expected": "06a7c508b24295da4f12e0da647ad5be4f376be81540d975fedc0e7f6941c4bb"
+    },
+    "mera_mitscherling": {
+      "actual": "9e9ee49a7168abe60c63c6dd403a53b30d0f0c23f7390ed73382d4d067e538b1",
+      "expected": "9e9ee49a7168abe60c63c6dd403a53b30d0f0c23f7390ed73382d4d067e538b1"
+    },
+    "mera_ozawa": {
+      "actual": "cb5082f4f911b859a83138d85e031d77833590b9374390474c160dc7a8041b63",
+      "expected": "cb5082f4f911b859a83138d85e031d77833590b9374390474c160dc7a8041b63"
+    },
+    "mitscherling_avdoshkin_moore": {
+      "actual": "65184fb9f0d3e50166e82e34e7f003d28ecda6bb0defeeda0b497f454fe85c8d",
+      "expected": "65184fb9f0d3e50166e82e34e7f003d28ecda6bb0defeeda0b497f454fe85c8d"
+    },
+    "roy": {
+      "actual": "4732684b7a623931bb6d98b5fd248a6df14b8f4f135b263ef17c2583cd6e4215",
+      "expected": "4732684b7a623931bb6d98b5fd248a6df14b8f4f135b263ef17c2583cd6e4215"
+    }
+  },
+  "html_equation_alttext": {
+    "avdoshkin_popov": {
+      "S5.E30": [
+        "\\displaystyle={\\mbox{tr~}}[P(x)\\partial_{\\alpha_{1}}\\dots\\partial_{\\alpha_{n}}P(x)\\partial_{\\beta_{1}}\\dots\\partial_{\\beta_{m}}P(x)],"
+      ],
+      "S5.E32": [
+        "\\displaystyle Q^{(2)}_{\\alpha\\beta\\gamma}={\\mbox{tr~}}\\left[P(x)\\partial_{\\alpha}P(x)\\partial_{\\beta}\\partial_{\\gamma}P(x)\\right]"
+      ],
+      "S5.E33": [
+        "\\displaystyle Q^{(2)}_{\\alpha\\beta\\gamma}=\\Gamma_{\\alpha,\\beta\\gamma}(x)-\\frac{i}{2}\\tilde{\\Gamma}_{\\alpha,\\beta\\gamma}(x),"
+      ],
+      "S5.E34": [
+        "\\displaystyle\\partial_{\\alpha}\\omega_{\\beta\\gamma}=-\\tilde{\\Gamma}_{\\gamma,\\beta\\alpha}+\\tilde{\\Gamma}_{\\beta,\\gamma\\alpha}."
+      ],
+      "S5.E35": [
+        "\\displaystyle\\tilde{\\nabla}_{\\alpha}\\omega_{\\beta\\gamma}=0."
+      ],
+      "S5.E36": [
+        "\\displaystyle\\tilde{\\Gamma}_{\\gamma,\\alpha\\beta}=\\omega_{\\gamma\\delta}\\tilde{\\Gamma}^{\\delta}_{\\alpha\\beta}=\\frac{1}{3}(\\partial_{\\beta}\\omega_{\\gamma\\alpha}+\\partial_{\\alpha}\\omega_{\\gamma\\beta})+T_{\\alpha\\beta\\gamma},"
+      ]
+    },
+    "mitscherling_avdoshkin_moore": {
+      "S2.E15": [
+        "\\displaystyle Q_{\\alpha;\\beta_{1}...\\beta_{n}}\\!(\\mathbf{k})\\equiv\\text{tr}\\Big[\\hat{P}(\\mathbf{k})\\big(\\partial_{\\alpha}\\hat{P}(\\mathbf{k})\\big)\\big(\\partial_{\\beta_{1}}...\\,\\partial_{\\beta_{n}}\\!\\hat{P}(\\mathbf{k})\\big)\\!\\Big],"
+      ],
+      "S2.E16": [
+        "\\displaystyle Q_{\\alpha\\beta}\\equiv\\text{tr}\\big[\\hat{P}\\,(\\partial_{\\alpha}\\hat{P})\\,(\\partial_{\\beta}\\hat{P})\\big]\\,,"
+      ],
+      "S2.E17": [
+        "\\displaystyle Q_{\\alpha\\beta}=g_{\\alpha\\beta}-\\frac{i}{2}\\Omega_{\\alpha\\beta}"
+      ],
+      "S2.E19": [
+        "\\displaystyle\\Omega_{\\alpha\\beta}({\\bf k})\\equiv i\\,\\text{tr}\\Big[\\hat{P}\\big(\\partial_{\\alpha}\\hat{P}\\big)\\big(\\partial_{\\beta}\\hat{P}\\big)-\\hat{P}\\big(\\partial_{\\beta}\\hat{P}\\big)\\big(\\partial_{\\alpha}\\hat{P}\\big)\\Big]\\,."
+      ],
+      "S2.E27": [
+        "\\displaystyle Q_{\\alpha;\\beta\\gamma}\\equiv\\text{tr}\\Big[\\hat{P}\\,\\big(\\partial_{\\alpha}\\hat{P}\\big)\\big(\\partial_{\\beta}\\partial_{\\gamma}\\hat{P}\\big)\\Big]\\,,"
+      ],
+      "S2.E29": [
+        "\\displaystyle\\partial_{\\alpha}\\,g_{\\beta\\gamma}=\\text{Re}\\Big[Q_{\\beta;\\alpha\\gamma}+Q_{\\gamma;\\alpha\\beta}\\Big]\\,,"
+      ],
+      "S2.E30": [
+        "\\displaystyle\\partial_{\\alpha}\\,\\Omega_{\\beta\\gamma}=-2\\,\\text{Im}\\Big[Q_{\\beta;\\alpha\\gamma}-Q_{\\gamma;\\alpha\\beta}\\Big]\\,,"
+      ],
+      "S2.E31": [
+        "\\displaystyle C^{mn}_{\\alpha;\\beta\\gamma}\\!\\equiv\\!\\text{tr}\\bigg[\\hat{P}_{n}\\!\\big(\\partial_{\\beta}\\hat{P}_{m}\\big)\\!\\Big[\\!\\big(\\partial_{\\alpha}\\partial_{\\gamma}\\hat{P}_{n}\\big)\\!+\\!\\big(\\partial_{\\alpha}\\hat{P}_{m}\\big)\\!\\big(\\partial_{\\gamma}\\hat{P}_{n}\\big)\\!\\Big]\\!\\bigg],"
+      ],
+      "S2.E42": [
+        "\\displaystyle\\mathcal{Q}^{ab}_{\\alpha\\beta}=\\langle u_{a}|\\big(\\partial_{\\alpha}\\hat{P}\\big)\\big(\\partial_{\\beta}\\hat{P})|u_{b}\\rangle\\,"
+      ],
+      "S2.E43": [
+        "\\displaystyle F_{\\alpha\\beta}",
+        "\\displaystyle=i\\left(\\mathcal{Q}_{\\alpha\\beta}-\\mathcal{Q}_{\\beta\\alpha}\\right)"
+      ],
+      "S2.E44": [
+        "\\displaystyle=\\partial_{\\alpha}A_{\\beta}-\\partial_{\\beta}A_{\\alpha}-[A_{\\alpha},A_{\\beta}]\\,,"
+      ],
+      "S2.E45": [
+        "\\displaystyle G_{\\alpha\\beta}=\\frac{1}{2}\\left(\\mathcal{Q}_{\\alpha\\beta}+\\mathcal{Q}_{\\beta\\alpha}\\right)\\,,"
+      ],
+      "S2.E46": [
+        "\\displaystyle g^{(n)}_{\\alpha_{1}\\beta_{1}\\cdots\\alpha_{n}\\beta_{n}}=\\text{tr}\\big[G_{(\\alpha_{1}\\beta_{1}}\\cdots G_{\\alpha_{n}\\beta_{n})}\\big]\\,,"
+      ],
+      "S2.E8": [
+        "\\displaystyle\\partial_{\\alpha}\\hat{P}_{n}({\\bf k})\\equiv\\lim_{\\delta\\rightarrow 0}\\frac{1}{\\delta}\\big[\\hat{P}_{n}({\\bf k}+\\delta\\,{\\bf e}_{\\alpha})-\\hat{P}_{n}({\\bf k})\\big]\\,,"
+      ]
+    }
+  },
+  "limits": [
+    "Equation extraction and hashes do not replace the source-scope reading in LEDGER.md.",
+    "The sign control is exact algebra at one point, not a numerical proof of a general theorem.",
+    "No novelty or exhaustive-priority conclusion is generated by this script."
+  ],
+  "normalization_control": {
+    "IQGT Omega_xy = i(Q_xy-conjugate(Q_xy))": "-2",
+    "P": "Matrix([\n[1, 0],\n[0, 0]])",
+    "P_x": "Matrix([\n[0, 1],\n[1, 0]])",
+    "P_y": "Matrix([\n[0, -I],\n[I,  0]])",
+    "Q_xy = Tr(P P_x P_y)": "I",
+    "Roy B = -i(<u_x|u_y>-conjugate(<u_x|u_y>))": "2",
+    "Roy_B + IQGT_Omega": "0",
+    "Roy_B^2/4": "1",
+    "det_g": "1",
+    "meaning": "The absolute-value determinant bound is saturated while the two curvature signs are opposite.",
+    "model": "u(x,y)=(1,x+i*y)/sqrt(1+x^2+y^2), evaluated at x=y=0"
+  },
+  "pdf_text_markers": {
+    "mera_mitscherling": {
+      "In contrast, the Abelian Berry curvature Fn": true,
+      "Provided P1 + P2 is a constant projector": true,
+      "Tr (dP1 dP2 ) = −2": true,
+      "arXiv:2205.07900v2": true,
+      "gn = g1 + g2 + Tr (dP1 dP2 )": true
+    },
+    "mera_ozawa": {
+      "Proposition 1. For two-dimensional two-band": true,
+      "Proposition 3 (Cauchy-Schwarz-type inequality": true,
+      "Theorem 3. For two-dimensional two-band models,": true,
+      "arXiv:2103.11583v3": true
+    },
+    "roy": {
+      "arXiv:1208.2055v1": true,
+      "coordinate transformation with det(t) = 1": true,
+      "det(g α (k)) ≥": true
+    }
+  },
+  "source_dir": ".ultramath/smxt2jomq/m7/.scratch/sources",
+  "status": "PASS"
+}

@@ -1,0 +1,19 @@
+independent E15 command: lean -j 1 retained/E3/EquivalenceEntwurf.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+93dd46cfba8ecb8d9c6e99be33df8d2153f21e011a16d269e9647a00a0ebb618  retained/E3/EquivalenceEntwurf.lean
+'EinsteinSteps.E3.localTime_of_firstOrder_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.gravitationalLocalTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.localTime_rate_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.exponential_minus_firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.exponential_firstOrder_gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.hasDerivAt_acceleratedLocalTime_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.effectiveLightSpeed_eq_add_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.entwurfMetric_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.entwurfMetric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.entwurfInverse_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.entwurfMetric_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.entwurfMetric_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.staticForce_at_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E3.hasDerivAt_staticHamiltonian_c_at_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=4.68 maxrss_kb=2455404 exit=0
+exit_status=0

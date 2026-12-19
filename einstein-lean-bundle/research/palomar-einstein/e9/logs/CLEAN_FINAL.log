@@ -1,0 +1,154 @@
+lane=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean
+project_root=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo
+working_standard=local provisional Palomar-style; no external certification
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_path=/opt/mathlib.4.35.0-56a005855ea1
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+configured LEAN_PATH preserved after project entries
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused:/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean:/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+active_lean_compilers_before_lane=1
+$ sha256sum accepted E9 inputs
+e545acf95634b0828c26cab7004be65810f4bd26385ec0c4e4150d50133a1ac1  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/Curvature.lean
+feaba612ab5f5a6c47d5a24e18ad4b5f08779b38fb8a1661d71756c180b42f74  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/CurvatureExamples.lean
+af8bbdabbc26cd716ff84d5919f067be199b1898e3dd987750bb496bad068a65  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/Axioms.lean
+$ sha256sum controlling primary facsimile
+a5e4c818602cfb73414abf33b1d6ce8dc77147202854f6be2c3ce587e65fe58d  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxs5s3ep/m9/sources/einstein-1916-original.pdf
+$ python3 scripts/check_sources.py
+source/declaration/import audit: PASS (96 theorems, 8 modules)
+source_sha256: 5ce3c05773e417ac08bb5c4ea08fe84815b4597773aeac23f85c9b22b67032e4  PalomarEinstein/E9/Historical/Curvature.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/Historical/Curvature.olean PalomarEinstein/E9/Historical/Curvature.lean
+elapsed_s=1.29 maxrss_kb=1848512 exit=0
+command_exit=0
+source_sha256: 34ed029e209b48ec6952890b69cc33a48850310352e8cf4bc8a7fc93b64ddc60  PalomarEinstein/E9/Historical/CurvatureExamples.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/Historical/CurvatureExamples.olean PalomarEinstein/E9/Historical/CurvatureExamples.lean
+elapsed_s=2.20 maxrss_kb=1883792 exit=0
+command_exit=0
+source_sha256: c2abdd3882350741877072dd6236ba61708b24d38c74cf3c47ba1e2cb1255309  PalomarEinstein/E9/Geometry.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/Geometry.olean PalomarEinstein/E9/Geometry.lean
+elapsed_s=1.05 maxrss_kb=1870836 exit=0
+command_exit=0
+source_sha256: 70add506f4714a69d6d46e7fa066c2c353360ea5d8c2489f07ff399f3c154baa  PalomarEinstein/E9/MetricJet.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/MetricJet.olean PalomarEinstein/E9/MetricJet.lean
+elapsed_s=2.00 maxrss_kb=2672492 exit=0
+command_exit=0
+source_sha256: 269fdf65af9d7ef77a978391dce9ab0fb38ad260717c475461ca2b72414c1af3  PalomarEinstein/E9/DeterminantJet.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/DeterminantJet.olean PalomarEinstein/E9/DeterminantJet.lean
+elapsed_s=1.90 maxrss_kb=2757556 exit=0
+command_exit=0
+source_sha256: f9037b6306eda2c89e02f807f72cc8660a348ee6baa83e37524d1384f7d075b6  PalomarEinstein/E9.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9.olean PalomarEinstein/E9.lean
+elapsed_s=1.34 maxrss_kb=2725520 exit=0
+command_exit=0
+source_sha256: b260fc7756101f48374b43fa9bfcda8fc2fe366dcbb4e055c0231b1e87a18225  PalomarEinstein/E9/Controls.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/Controls.olean PalomarEinstein/E9/Controls.lean
+elapsed_s=1.52 maxrss_kb=1881408 exit=0
+command_exit=0
+source_sha256: afec1120d5fae493209d36877d9187db2e0e2d75b50d782bfb1bc00ec0e6b51c  PalomarEinstein/E9/Axioms.lean
++ lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m9/.scratch/e9-clean/build-focused/PalomarEinstein/E9/Axioms.olean PalomarEinstein/E9/Axioms.lean
+'PalomarEinstein.E9.toy_einsteinR_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_einsteinS_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_contract_ne_einsteinR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_eq43_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_normalRiemann_wrong_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_scalar_delta_two_dim_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.nonsymmetricH_not_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_ricci_nonsymmetricH_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_ricci_nonsymmetricH_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.ricci_symm_requires_inverse_symmetry_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E9.nonsymGamma_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.nonsymGamma_not_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.nonsymGamma_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.zeroQ2_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.nonsymGamma_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.oneGamma_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.oneGamma_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.zeroQ1_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.oneGamma_trace_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.oneGamma_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.badDG_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.badQ_not_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.badQ_eq44_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyScalar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.hasFDerivAt_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.coordDeriv_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.hasFDerivAt_toyScalar_inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.hasFDerivAt_toyLogRatio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyLogSqrtDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyL_eq_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyQ_eq_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.analytic_toy_eq44_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.analytic_toy_einsteinS_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.lower_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.lower_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.scalar_delta_two_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.delta_mul_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.eq43_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.eq43_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.normalRiemann_eq_secondChristoffel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E9.Historical.eq44_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.einsteinS_eq_zero_of_unimodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E9.Historical.lower_dGamma_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.lower_eq43_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.normalRiemann_antisymm_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.normalRiemann_antisymm_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.normalRiemann_first_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.normalRiemann_pair_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.ricci_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.ricci_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.curvature_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.ricci_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.ricci_normalRiemann_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toyH_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toyH_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.delta_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_eq43_B0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_contract43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_ricci_lower_eq43_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_contract43_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_contract43_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_normalRiemann_0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_ricci_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_ricci_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_Qcomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_Gamma_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_eq44_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_eq44_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.Historical.toy_lower_eq43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_zero_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.hasFDerivAt_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.coordDeriv_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.coordDeriv_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.coordDeriv_toyMetric_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyMetric_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyMetric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyMetric_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.secondCoordDeriv_toyMetric_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyMetric_christoffelFirst_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyGamma_eq_metric_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toyDGamma_eq_analytic_secondJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.toy_lower_eq43_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.analytic_normalRiemann_0101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E9.analytic_toy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=1.33 maxrss_kb=2728064 exit=0
+command_exit=0
+final axiom/warning audit: PASS (96 reports, permitted axioms only)
+E9_VERIFICATION_PASS

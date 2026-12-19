@@ -1,0 +1,723 @@
+{
+  "all_mass_fibre_controls": {
+    "-1": {
+      "north_local_signs": [
+        1
+      ],
+      "north_preimages": [
+        "(0,0)"
+      ],
+      "signed_degree_from_north": 1,
+      "signed_degree_from_south": 1,
+      "south_local_signs": [
+        1,
+        1,
+        -1
+      ],
+      "south_preimages": [
+        "(pi,0)",
+        "(0,pi)",
+        "(pi,pi)"
+      ],
+      "trim_rows": [
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1",
+            "0"
+          ],
+          "outward_area_density": "1",
+          "point": [
+            "0",
+            "0"
+          ],
+          "pole": "north",
+          "q": "1"
+        },
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "-1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1",
+            "0"
+          ],
+          "outward_area_density": "1",
+          "point": [
+            "pi",
+            "0"
+          ],
+          "pole": "south",
+          "q": "-1"
+        },
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1",
+            "0"
+          ],
+          "outward_area_density": "1",
+          "point": [
+            "0",
+            "pi"
+          ],
+          "pole": "south",
+          "q": "-1"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1/3",
+            "0"
+          ],
+          "outward_area_density": "-1/9",
+          "point": [
+            "pi",
+            "pi"
+          ],
+          "pole": "south",
+          "q": "-3"
+        }
+      ],
+      "unsigned_south_count_is_not_degree": 3
+    },
+    "-3": {
+      "north_local_signs": [],
+      "north_preimages": [],
+      "signed_degree_from_north": 0,
+      "signed_degree_from_south": 0,
+      "south_local_signs": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "south_preimages": [
+        "(0,0)",
+        "(pi,0)",
+        "(0,pi)",
+        "(pi,pi)"
+      ],
+      "trim_rows": [
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1",
+            "0"
+          ],
+          "outward_area_density": "-1",
+          "point": [
+            "0",
+            "0"
+          ],
+          "pole": "south",
+          "q": "-1"
+        },
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1/3",
+            "0"
+          ],
+          "outward_area_density": "1/9",
+          "point": [
+            "pi",
+            "0"
+          ],
+          "pole": "south",
+          "q": "-3"
+        },
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1/3",
+            "0"
+          ],
+          "outward_area_density": "1/9",
+          "point": [
+            "0",
+            "pi"
+          ],
+          "pole": "south",
+          "q": "-3"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "-1/5",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1/5",
+            "0"
+          ],
+          "outward_area_density": "-1/25",
+          "point": [
+            "pi",
+            "pi"
+          ],
+          "pole": "south",
+          "q": "-5"
+        }
+      ],
+      "unsigned_south_count_is_not_degree": 4
+    },
+    "1": {
+      "north_local_signs": [
+        1,
+        -1,
+        -1
+      ],
+      "north_preimages": [
+        "(0,0)",
+        "(pi,0)",
+        "(0,pi)"
+      ],
+      "signed_degree_from_north": -1,
+      "signed_degree_from_south": -1,
+      "south_local_signs": [
+        -1
+      ],
+      "south_preimages": [
+        "(pi,pi)"
+      ],
+      "trim_rows": [
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1/3",
+            "0"
+          ],
+          "outward_area_density": "1/9",
+          "point": [
+            "0",
+            "0"
+          ],
+          "pole": "north",
+          "q": "3"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "-1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1",
+            "0"
+          ],
+          "outward_area_density": "-1",
+          "point": [
+            "pi",
+            "0"
+          ],
+          "pole": "north",
+          "q": "1"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1",
+            "0"
+          ],
+          "outward_area_density": "-1",
+          "point": [
+            "0",
+            "pi"
+          ],
+          "pole": "north",
+          "q": "1"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "-1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1",
+            "0"
+          ],
+          "outward_area_density": "-1",
+          "point": [
+            "pi",
+            "pi"
+          ],
+          "pole": "south",
+          "q": "-1"
+        }
+      ],
+      "unsigned_south_count_is_not_degree": 1
+    },
+    "3": {
+      "north_local_signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "north_preimages": [
+        "(0,0)",
+        "(pi,0)",
+        "(0,pi)",
+        "(pi,pi)"
+      ],
+      "signed_degree_from_north": 0,
+      "signed_degree_from_south": 0,
+      "south_local_signs": [],
+      "south_preimages": [],
+      "trim_rows": [
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "1/5",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1/5",
+            "0"
+          ],
+          "outward_area_density": "1/25",
+          "point": [
+            "0",
+            "0"
+          ],
+          "pole": "north",
+          "q": "5"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "1/3",
+            "0"
+          ],
+          "outward_area_density": "-1/9",
+          "point": [
+            "pi",
+            "0"
+          ],
+          "pole": "north",
+          "q": "3"
+        },
+        {
+          "local_sign": -1,
+          "normalized_nx": [
+            "1/3",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1/3",
+            "0"
+          ],
+          "outward_area_density": "-1/9",
+          "point": [
+            "0",
+            "pi"
+          ],
+          "pole": "north",
+          "q": "3"
+        },
+        {
+          "local_sign": 1,
+          "normalized_nx": [
+            "-1",
+            "0",
+            "0"
+          ],
+          "normalized_ny": [
+            "0",
+            "-1",
+            "0"
+          ],
+          "outward_area_density": "1",
+          "point": [
+            "pi",
+            "pi"
+          ],
+          "pole": "north",
+          "q": "1"
+        }
+      ],
+      "unsigned_south_count_is_not_degree": 0
+    }
+  },
+  "chart_controls": {
+    "finite_scaled_frame_vanishes_at_south": [
+      "(pi,0)",
+      "(0,pi)",
+      "(pi,pi)"
+    ],
+    "inverse_scaled_frame_vanishes_at_north": [
+      "(0,0)"
+    ],
+    "scope": "chart defects only; not a complete topological no-global-frame proof"
+  },
+  "checks": [
+    "general mass norm-squared formula",
+    "general mass oriented-area numerator",
+    "requested model R=1+2(1-cosx)(1-cosy)",
+    "requested model Delta=cosx+cosy-cosx cosy",
+    "normalized vector has unit length",
+    "physical Hamiltonian H^2=R I",
+    "normalized companion K^2=I",
+    "n(x+2pi,y)=n(x,y) identically",
+    "n(x,y+2pi)=n(x,y) identically",
+    "H(x+2pi,y)=H(x,y) identically",
+    "H(x,y+2pi)=H(x,y) identically",
+    "K(x+2pi,y)=K(x,y) identically",
+    "K(x,y+2pi)=K(x,y) identically",
+    "P_-1 x-periodicity identically",
+    "P_-1 y-periodicity identically",
+    "physical selected eigenvalue (-1)r",
+    "normalized selected eigenvalue -1",
+    "P_+1 x-periodicity identically",
+    "P_+1 y-periodicity identically",
+    "physical selected eigenvalue (+1)r",
+    "normalized selected eigenvalue +1",
+    "bilinear corner extrema give 0<=(1-a)(1-b)<=4",
+    "exact corner extrema give 1<=R<=9",
+    "direct normalized x derivative mass=-3 at (0,0)",
+    "direct normalized y derivative mass=-3 at (0,0)",
+    "nonzero outward local sign mass=-3 at (0,0)",
+    "TRIM target pole mass=-3 at (0,0)",
+    "direct normalized x derivative mass=-3 at (pi,0)",
+    "direct normalized y derivative mass=-3 at (pi,0)",
+    "nonzero outward local sign mass=-3 at (pi,0)",
+    "TRIM target pole mass=-3 at (pi,0)",
+    "direct normalized x derivative mass=-3 at (0,pi)",
+    "direct normalized y derivative mass=-3 at (0,pi)",
+    "nonzero outward local sign mass=-3 at (0,pi)",
+    "TRIM target pole mass=-3 at (0,pi)",
+    "direct normalized x derivative mass=-3 at (pi,pi)",
+    "direct normalized y derivative mass=-3 at (pi,pi)",
+    "nonzero outward local sign mass=-3 at (pi,pi)",
+    "TRIM target pole mass=-3 at (pi,pi)",
+    "independent north/south signed sums agree for mass=-3",
+    "direct normalized x derivative mass=-1 at (0,0)",
+    "direct normalized y derivative mass=-1 at (0,0)",
+    "nonzero outward local sign mass=-1 at (0,0)",
+    "TRIM target pole mass=-1 at (0,0)",
+    "direct normalized x derivative mass=-1 at (pi,0)",
+    "direct normalized y derivative mass=-1 at (pi,0)",
+    "nonzero outward local sign mass=-1 at (pi,0)",
+    "TRIM target pole mass=-1 at (pi,0)",
+    "direct normalized x derivative mass=-1 at (0,pi)",
+    "direct normalized y derivative mass=-1 at (0,pi)",
+    "nonzero outward local sign mass=-1 at (0,pi)",
+    "TRIM target pole mass=-1 at (0,pi)",
+    "direct normalized x derivative mass=-1 at (pi,pi)",
+    "direct normalized y derivative mass=-1 at (pi,pi)",
+    "nonzero outward local sign mass=-1 at (pi,pi)",
+    "TRIM target pole mass=-1 at (pi,pi)",
+    "independent north/south signed sums agree for mass=-1",
+    "direct normalized x derivative mass=1 at (0,0)",
+    "direct normalized y derivative mass=1 at (0,0)",
+    "nonzero outward local sign mass=1 at (0,0)",
+    "TRIM target pole mass=1 at (0,0)",
+    "direct normalized x derivative mass=1 at (pi,0)",
+    "direct normalized y derivative mass=1 at (pi,0)",
+    "nonzero outward local sign mass=1 at (pi,0)",
+    "TRIM target pole mass=1 at (pi,0)",
+    "direct normalized x derivative mass=1 at (0,pi)",
+    "direct normalized y derivative mass=1 at (0,pi)",
+    "nonzero outward local sign mass=1 at (0,pi)",
+    "TRIM target pole mass=1 at (0,pi)",
+    "direct normalized x derivative mass=1 at (pi,pi)",
+    "direct normalized y derivative mass=1 at (pi,pi)",
+    "nonzero outward local sign mass=1 at (pi,pi)",
+    "TRIM target pole mass=1 at (pi,pi)",
+    "independent north/south signed sums agree for mass=1",
+    "direct normalized x derivative mass=3 at (0,0)",
+    "direct normalized y derivative mass=3 at (0,0)",
+    "nonzero outward local sign mass=3 at (0,0)",
+    "TRIM target pole mass=3 at (0,0)",
+    "direct normalized x derivative mass=3 at (pi,0)",
+    "direct normalized y derivative mass=3 at (pi,0)",
+    "nonzero outward local sign mass=3 at (pi,0)",
+    "TRIM target pole mass=3 at (pi,0)",
+    "direct normalized x derivative mass=3 at (0,pi)",
+    "direct normalized y derivative mass=3 at (0,pi)",
+    "nonzero outward local sign mass=3 at (0,pi)",
+    "TRIM target pole mass=3 at (0,pi)",
+    "direct normalized x derivative mass=3 at (pi,pi)",
+    "direct normalized y derivative mass=3 at (pi,pi)",
+    "nonzero outward local sign mass=3 at (pi,pi)",
+    "TRIM target pole mass=3 at (pi,pi)",
+    "independent north/south signed sums agree for mass=3",
+    "mass negative controls reject a universal degree-one claim",
+    "requested mass has unique north preimage",
+    "requested north local degree is +1",
+    "requested south signs are +1,+1,-1 in TRIM order",
+    "unsigned south cardinality three is not the degree",
+    "mass=-2 has an exact gap-closing TRIM",
+    "mass=0 has an exact gap-closing TRIM",
+    "mass=2 has an exact gap-closing TRIM",
+    "gap-closing negative controls are exactly located",
+    "physical H(p*)^2=3I",
+    "normalized K(p*)^2=I",
+    "R(p*)=3 and physical gap is 2sqrt(3)",
+    "p* normalized null direction nx-ny",
+    "p* retained normalized tangent has squared norm 2/9",
+    "direct matrix Omega sign for band -1",
+    "direct matrix Omega sign for band +1",
+    "pole-chart scaled frame vanishes at north (0,0)",
+    "finite-chart scaled frame nonvanishing at north (0,0)",
+    "finite-chart scaled frame vanishes at south (pi,0)",
+    "pole-chart scaled frame nonvanishing at south (pi,0)",
+    "finite-chart scaled frame vanishes at south (0,pi)",
+    "pole-chart scaled frame nonvanishing at south (0,pi)",
+    "finite-chart scaled frame vanishes at south (pi,pi)",
+    "pole-chart scaled frame nonvanishing at south (pi,pi)",
+    "exact half-angle rational chart formula",
+    "half-angle chart is not a global chart at x=pi",
+    "counterexample cap map is globally normalized",
+    "counterexample cap companion has exact gap two",
+    "counterexample cap x-periodicity identically",
+    "counterexample cap y-periodicity identically",
+    "counterexample cap has identically zero oriented area density",
+    "counterexample cap has north value at (0,0)",
+    "counterexample cap north x derivative is zero",
+    "counterexample cap north y derivative is zero",
+    "affine corner extrema give cap parameter range [0,1]",
+    "numerical area diagnostic agrees with independent exact fibre sum"
+  ],
+  "computed_degree_by_regular_pole_sums": {
+    "-3": 0,
+    "-1": 1,
+    "1": -1,
+    "3": 0
+  },
+  "direct_matrix_curvature_at_regular_point": {
+    "-1": "sqrt(2)*(sqrt(2) + 2)/(4*(4 - sqrt(2))**(3/2))",
+    "1": "sqrt(2)*(-2 - sqrt(2))/(4*(4 - sqrt(2))**(3/2))"
+  },
+  "elliptic_scope": "No wp, elliptic periodicity, pole, valency, or degree-2 claim is tested or established by this elementary-model script.",
+  "exact_assertions_passed": 127,
+  "formal_scope": "These are exact symbolic and numerical Python checks, not Lean theorems. Fibre sums assume the ordinary regular-value degree theorem; they do not supply its missing Lean bridge.",
+  "gap_at_pstar": {
+    "normalized": "2",
+    "physical": "2 sqrt(3)"
+  },
+  "half_angle_scope": "u=tan(x/2),v=tan(y/2) excludes x=pi and y=pi modulo 2pi; not a global torus chart",
+  "nonregular_unique_north_counterexample": {
+    "conclusion": "unique finite north fibre without regularity does not imply degree one",
+    "map": "cap_n(x,y)=(sin f,0,cos f), f=(2-cosx-cosy)/4",
+    "north_differential": "zero in both coordinate directions; north is not a regular value",
+    "ordinary_degree": 0,
+    "oriented_area_density": "0 identically; image lies on a great-circle arc",
+    "periodic_normalized_and_gap_two": true,
+    "unique_north_preimage_mod_2pi": "(0,0), because 0<=f<=1 and f=0 iff cosx=cosy=1"
+  },
+  "normalized_companion_gap": "2",
+  "numerical_diagnostic_not_proof": {
+    "24": {
+      "divided_by_4pi": 1.0000000002949192,
+      "minus_exact_signed_fibre_sum": 2.9491920017221673e-10,
+      "solid_angle_integral": 12.566370618065237
+    },
+    "48": {
+      "divided_by_4pi": 1.0000000000000147,
+      "minus_exact_signed_fibre_sum": 1.4654943925052066e-14,
+      "solid_angle_integral": 12.566370614359355
+    },
+    "72": {
+      "divided_by_4pi": 1.000000000000011,
+      "minus_exact_signed_fibre_sum": 1.1102230246251565e-14,
+      "solid_angle_integral": 12.566370614359311
+    }
+  },
+  "numpy": "2.5.3",
+  "physical_gap": "2 sqrt(R), with R=1+2(1-cosx)(1-cosy); global range [2,6]",
+  "project_chern_sign_from_degree": {
+    "C_minus": 1,
+    "C_plus": -1,
+    "degree": 1
+  },
+  "python": "3.12.14",
+  "requested_model": "d=(sin x,sin y,-1+cos x+cos y), outward sphere orientation",
+  "requested_north_and_south": {
+    "north_local_signs": [
+      1
+    ],
+    "north_preimages": [
+      "(0,0)"
+    ],
+    "signed_degree_from_north": 1,
+    "signed_degree_from_south": 1,
+    "south_local_signs": [
+      1,
+      1,
+      -1
+    ],
+    "south_preimages": [
+      "(pi,0)",
+      "(0,pi)",
+      "(pi,pi)"
+    ],
+    "trim_rows": [
+      {
+        "local_sign": 1,
+        "normalized_nx": [
+          "1",
+          "0",
+          "0"
+        ],
+        "normalized_ny": [
+          "0",
+          "1",
+          "0"
+        ],
+        "outward_area_density": "1",
+        "point": [
+          "0",
+          "0"
+        ],
+        "pole": "north",
+        "q": "1"
+      },
+      {
+        "local_sign": 1,
+        "normalized_nx": [
+          "-1",
+          "0",
+          "0"
+        ],
+        "normalized_ny": [
+          "0",
+          "1",
+          "0"
+        ],
+        "outward_area_density": "1",
+        "point": [
+          "pi",
+          "0"
+        ],
+        "pole": "south",
+        "q": "-1"
+      },
+      {
+        "local_sign": 1,
+        "normalized_nx": [
+          "1",
+          "0",
+          "0"
+        ],
+        "normalized_ny": [
+          "0",
+          "-1",
+          "0"
+        ],
+        "outward_area_density": "1",
+        "point": [
+          "0",
+          "pi"
+        ],
+        "pole": "south",
+        "q": "-1"
+      },
+      {
+        "local_sign": -1,
+        "normalized_nx": [
+          "-1/3",
+          "0",
+          "0"
+        ],
+        "normalized_ny": [
+          "0",
+          "-1/3",
+          "0"
+        ],
+        "outward_area_density": "-1/9",
+        "point": [
+          "pi",
+          "pi"
+        ],
+        "pole": "south",
+        "q": "-3"
+      }
+    ],
+    "unsigned_south_count_is_not_degree": 3
+  },
+  "singular_mass_controls": {
+    "-2": [
+      "(0,0)"
+    ],
+    "0": [
+      "(pi,0)",
+      "(0,pi)"
+    ],
+    "2": [
+      "(pi,pi)"
+    ]
+  },
+  "status": "PASS",
+  "sympy": "1.14.0"
+}

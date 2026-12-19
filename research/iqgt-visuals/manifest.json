@@ -1,0 +1,453 @@
+{
+  "artifacts": {
+    "audit/REPORT.md": {
+      "bytes": 16381,
+      "sha256": "7f02464e36a050cb5d3ae6b8b42d19f703c2cbaafdc50b82bc61e764b0b857db"
+    },
+    "audit/artifact-checks.json": {
+      "bytes": 11421,
+      "sha256": "c1affd19ead5ded7aa4d048153784a5153c7bb7f7a2c46c67fc33c0062835ba8"
+    },
+    "audit/check_artifacts.py": {
+      "bytes": 20026,
+      "sha256": "670f83e643de989dff753459b3b45c8fe10d9dd9a8f13bb6ef4b0e04f83ea425"
+    },
+    "audit/check_math.py": {
+      "bytes": 15779,
+      "sha256": "43d546a3f4125b912a498de45badb8f5c8065134e0dcaf2b5598d0deb424addf"
+    },
+    "audit/check_render.py": {
+      "bytes": 8278,
+      "sha256": "3b36e7538736830615a90917917d95395f4724aaa9df3c783e64d0a86cb9f340"
+    },
+    "audit/math-checks.json": {
+      "bytes": 5536,
+      "sha256": "a95d5b28bec2f7af854a0fda2d502a2f28159d8c9a1308eeb7579fb8964b55ac"
+    },
+    "audit/render-checks.json": {
+      "bytes": 9971,
+      "sha256": "d82c90e601b8613ae4df3bb4cf2fcd83d949506286274e7a79fb859fc28c5215"
+    },
+    "audit/reproducibility.json": {
+      "bytes": 831,
+      "sha256": "ec6f1e0d2849733fe1013a06c1ebc5552f8c5756ce4dac3890b8a7deefc11a25"
+    },
+    "design/README.md": {
+      "bytes": 6483,
+      "sha256": "61a3c821f746644b45897a9e63f51f6a69aeb000637fb40558068ba2957ab9c5"
+    },
+    "design/build_overview.py": {
+      "bytes": 23906,
+      "sha256": "e94b6b960afa8473589699e5ef967ac61c0f5264d965ac57ed4b1411bb02beca"
+    },
+    "design/check_layout.py": {
+      "bytes": 2914,
+      "sha256": "1f42468d74db896c6063a3a98d25805cbf41763b74d2b4a6ceff3dfec837eb8a"
+    },
+    "design/manifest.json": {
+      "bytes": 3295,
+      "sha256": "da6eefa26950a7875257533f6d94de43cc32f7f49ea92c7cf4d4b5e3b5002a7a"
+    },
+    "design/overview.pdf": {
+      "all_page_sizes_recorded": true,
+      "bytes": 100373,
+      "page_sizes_pt": [
+        [
+          1800.0,
+          1500.0
+        ]
+      ],
+      "pages": 1,
+      "sha256": "72b88dbac247a8ac591047c4aeedf7e26aedee8a1e268a49707b0a986fb29c20",
+      "tagged": false,
+      "tagged_reading_order_certified": false
+    },
+    "design/overview.png": {
+      "bytes": 209951,
+      "dimensions_px": [
+        1800,
+        1500
+      ],
+      "sha256": "15e98aa34d877ef6dbaab4de299932604eb4ccf43c90d0cc344922da774e0171",
+      "under_256_KiB": true
+    },
+    "design/overview.svg": {
+      "accessible_name_description": true,
+      "bytes": 61343,
+      "role": "img",
+      "sha256": "88444d7f189e2cd62e1f405f7065362037c29a642be321b6f599825d8a45b08a",
+      "svg_height": "2000",
+      "svg_width": "2400",
+      "viewBox": "0 0 2400 2000"
+    },
+    "design/panels.json": {
+      "bytes": 11785,
+      "sha256": "2099d0461a3450eede6d8362ece2c07a132c07379818b3b1e5955ce0203dec27"
+    },
+    "design/render_overview.py": {
+      "bytes": 6169,
+      "sha256": "1ac77e2484ea7c3706e88b6d4c04c2f85a94737be4d32cf86c6490574eeec534"
+    },
+    "design/source-hashes.json": {
+      "bytes": 1491,
+      "sha256": "164f6b24036ffd59b22ade0e9b3bcdcbe4acde8b5bf32b63a94adef5a4e1fe46"
+    },
+    "design/tokens.json": {
+      "bytes": 3347,
+      "sha256": "e0e4e8e24f53bba5f00760028d9ccda5039480632abc625615ee973001a99167"
+    },
+    "figures/README.md": {
+      "bytes": 3187,
+      "sha256": "80190080746431ef07d03d62e06b0784ecabdb8968d2acd6505212c33faa1429"
+    },
+    "figures/atlas-content.json": {
+      "bytes": 9019,
+      "sha256": "68382d3d8662de5c2aa791a229076a1ed884273f3edff9c2dde656a17d8f317d"
+    },
+    "figures/atlas.pdf": {
+      "all_page_sizes_recorded": true,
+      "bytes": 132476,
+      "page_sizes_pt": [
+        [
+          1152.0,
+          720.0
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ],
+        [
+          864.0,
+          547.2
+        ]
+      ],
+      "pages": 9,
+      "sha256": "327b03d012542c462a3ba6a99029435b05252bdb78279b0c435c9bb435236fac",
+      "tagged": false,
+      "tagged_reading_order_certified": false
+    },
+    "figures/data/exact-values.json": {
+      "bytes": 2403,
+      "sha256": "a23b9898d3db2e0c22bd882326bc3d04869d5e8c0c265d34e2271e18c6d030d6"
+    },
+    "figures/generate_atlas.py": {
+      "bytes": 51025,
+      "sha256": "b1f722022dab5eabf2c417f63dff1d4632fcfd6a26470bd741ab2aa79298fbca"
+    },
+    "figures/manifest.json": {
+      "bytes": 9530,
+      "sha256": "b4e263363733aaf56683decc0d38b4b7617c79cf8eb92b523b1e3166a6371fb9"
+    },
+    "figures/overview.pdf": {
+      "all_page_sizes_recorded": true,
+      "bytes": 61249,
+      "page_sizes_pt": [
+        [
+          1152.0,
+          720.0
+        ]
+      ],
+      "pages": 1,
+      "sha256": "2e145a4d6638d3c857f04e2bf92791a2191916b90ee805078094c533540ec55c",
+      "tagged": false,
+      "tagged_reading_order_certified": false
+    },
+    "figures/overview.png": {
+      "bytes": 76784,
+      "dimensions_px": [
+        1920,
+        1200
+      ],
+      "sha256": "88bae487d2992c51533aba71a84099c9b8d5c0002b545f664411102a143e984d",
+      "under_256_KiB": true
+    },
+    "figures/overview.svg": {
+      "accessible_name_description": true,
+      "bytes": 65892,
+      "role": "img",
+      "sha256": "7cc1fc1f1e62b415bef7e990ab757b63648de9f1d95f4ee27b45985611a8b06d",
+      "svg_height": "720pt",
+      "svg_width": "1152pt",
+      "viewBox": "0 0 1152 720"
+    },
+    "figures/panel-01-carriers.png": {
+      "bytes": 34268,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "b855a7039bb910794ad7d6e7df274ede14a91317872110261c260a4407c8932c",
+      "under_256_KiB": true
+    },
+    "figures/panel-01-carriers.svg": {
+      "accessible_name_description": true,
+      "bytes": 37545,
+      "role": "img",
+      "sha256": "a4d58dc574e54b5db7a7c17865bcac81be6c3af720c8b914c3cd23544228c2cc",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-02-residual.png": {
+      "bytes": 33600,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "de1dbd18a611932bf679bf88e7d366a9983c1d24b35d15f3da3bf8c2a5b1feb4",
+      "under_256_KiB": true
+    },
+    "figures/panel-02-residual.svg": {
+      "accessible_name_description": true,
+      "bytes": 51826,
+      "role": "img",
+      "sha256": "529b5136a826ae7ec338328042a7558abb4baecc7d7e1994512651fdd9cac714",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-03-momentum.png": {
+      "bytes": 42528,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "9fa010c0dc42115cbc1d40f3ed7c6c6ce6a36f50fe9813fe5797aa17cbef800a",
+      "under_256_KiB": true
+    },
+    "figures/panel-03-momentum.svg": {
+      "accessible_name_description": true,
+      "bytes": 93045,
+      "role": "img",
+      "sha256": "5ecbdf9e8e10871333191ddb45910a0604e5850a3f7df307b696562cd7737b10",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-04-layers.png": {
+      "bytes": 33511,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "1e0867a7830b5534c7c10abbd728f821e0aaebe3ce3457e6f8f8d2d6f684dc56",
+      "under_256_KiB": true
+    },
+    "figures/panel-04-layers.svg": {
+      "accessible_name_description": true,
+      "bytes": 60299,
+      "role": "img",
+      "sha256": "acbb6c8866ba54aef4b18c719dae86a6ffec0574fefcf4b67c57a13a65e713a3",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-05-topology.png": {
+      "bytes": 44618,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "31f4be65229f12bd384f9493619310fc38ea417e3ed10944d99eefedf1a9c280",
+      "under_256_KiB": true
+    },
+    "figures/panel-05-topology.svg": {
+      "accessible_name_description": true,
+      "bytes": 90650,
+      "role": "img",
+      "sha256": "0f2c203f3ce50e1ad44ccd466d5f2e66ced18fef990d418fbc918b09aa6d5519",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-06-higher-information.png": {
+      "bytes": 37213,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "ce0d7d7af4751510862eed79f64aab12ba9bd03151395ef749092c355c87294c",
+      "under_256_KiB": true
+    },
+    "figures/panel-06-higher-information.svg": {
+      "accessible_name_description": true,
+      "bytes": 63020,
+      "role": "img",
+      "sha256": "127d828f712695de36983699f05080060ba2ddc60a6b24e9651f1c2df2f3429b",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-07-method.png": {
+      "bytes": 29459,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "69cd95b83673f072d236cc0dacf946c229954834ef321c56c027d69ed265d5e6",
+      "under_256_KiB": true
+    },
+    "figures/panel-07-method.svg": {
+      "accessible_name_description": true,
+      "bytes": 15363,
+      "role": "img",
+      "sha256": "3e9f6315ca1a3fab318269c26df15f833165852b8a67042f4cce72f3b67553f7",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "figures/panel-08-open-work.png": {
+      "bytes": 48894,
+      "dimensions_px": [
+        1200,
+        760
+      ],
+      "sha256": "87555f4cb592ba3a60a5aa85fad3a433e64e655a577a45b15e2718572ba6d365",
+      "under_256_KiB": true
+    },
+    "figures/panel-08-open-work.svg": {
+      "accessible_name_description": true,
+      "bytes": 82233,
+      "role": "img",
+      "sha256": "fa8d4fff91fb3def45897b4b0a6b50529e0c1f56699a86077baa65c3938c175c",
+      "svg_height": "547.2pt",
+      "svg_width": "864pt",
+      "viewBox": "0 0 864 547.2"
+    },
+    "index.html": {
+      "bytes": 38903,
+      "sha256": "609f7f7533d5fe8e1cc65eda3736387321fdfe3dfa7feab5ff69ad9109c952d2"
+    },
+    "report/README.md": {
+      "bytes": 7043,
+      "sha256": "837869660fd1dbd4c4c44587147329e2efb70caafc74df8110de1a3cf28ec5d7"
+    },
+    "report/atlas.css": {
+      "bytes": 7013,
+      "sha256": "b994c4be35022b1ef61ad805e84b4b7a70683e7619caf2ac3f52d1218bc702ca"
+    },
+    "report/build_index.py": {
+      "bytes": 27927,
+      "sha256": "7b582e0d6f8575acbe4d9849f27ae8230557daaecbd6f5fe19ba2dbf09e4779c"
+    },
+    "report/build_manifest.py": {
+      "bytes": 5300,
+      "sha256": "f30c2741fe68ed7d1a86bea3c486ad2773582a61ada025e4c1dbd7c5c3ec4951"
+    },
+    "report/caption-ledger.json": {
+      "bytes": 15745,
+      "sha256": "210f542996b0f880902fb011e1228984f38869c78526ed7e194d6fc7e7b61e4c"
+    },
+    "report/panels/p01-carriers.txt": {
+      "bytes": 1234,
+      "sha256": "bd11f0f58c3f37a75f876bb4bcb76bdb39178141071e355e3c6228e085302d88"
+    },
+    "report/panels/p02-residual.txt": {
+      "bytes": 1596,
+      "sha256": "835bb676c9620cbb8353b56f8f6ad99add218c53bc6a8028baee5aa4792e107d"
+    },
+    "report/panels/p03-momentum.txt": {
+      "bytes": 2017,
+      "sha256": "81d8dc10df86985134b41f232b394be483f77d0c2e703c4cb146a0f4a4a92f12"
+    },
+    "report/panels/p04-layers.txt": {
+      "bytes": 1542,
+      "sha256": "98aaba4220a1fc40d3419eb2c7b5d01695069cabd901a888a8e91949896c6a83"
+    },
+    "report/panels/p05-topology.txt": {
+      "bytes": 1575,
+      "sha256": "5930617ce4e69bd54a3585a04698763ab4d8a80ebf5fa7f606ca1930ab765710"
+    },
+    "report/panels/p06-information.txt": {
+      "bytes": 1656,
+      "sha256": "077bd85bdedc0436189bf5f351e6ee227b45b08afcf807dd0f9d04c53e914179"
+    },
+    "report/panels/p07-method.txt": {
+      "bytes": 1537,
+      "sha256": "c36bf28dadd57b09a3393606800ab5c7c60acd0cff4230e7dd287c84404e2fc5"
+    },
+    "report/panels/p08-boundary.txt": {
+      "bytes": 2065,
+      "sha256": "a9c9fa15a94260e2ca0c2b73e226c63a5037b400270b6d63dc95ebc8abe23854"
+    },
+    "report/text-alternative.txt": {
+      "bytes": 14775,
+      "sha256": "46c70753d8b0b676b8c0892adaaed2eb99e37b558ce58c53a3600331d7e30a3a"
+    },
+    "report/validate.py": {
+      "bytes": 17103,
+      "sha256": "a2e54f1baa0d3993ed8285145541056af6e7e0035cbd88f37b3cc897822991a6"
+    }
+  },
+  "notes": [
+    "Hashes cover the entry HTML, report/caption/text files, design exports, computational artifacts and independent audit; this manifest excludes itself and Python caches.",
+    "PDF page geometry is read with pdfinfo; tagged PDF reading order is not certified. Use SVG or the text-only edition for accessible close reading.",
+    "Exact scripts and composition checks do not replace the ordinary proofs or the restricted abstract Lean artifact in the accepted source reports.",
+    "research/chern-lattice remains PENDING mathematical review and no candidate artifact is included."
+  ],
+  "preview_limit_bytes": 262144,
+  "rebuild_from_project_root": [
+    "python3 research/iqgt-visuals/design/render_overview.py",
+    "python3 research/iqgt-visuals/figures/generate_atlas.py",
+    "python3 research/iqgt-visuals/report/build_index.py",
+    "python3 research/iqgt-visuals/report/build_manifest.py",
+    "python3 research/iqgt-visuals/report/validate.py"
+  ],
+  "schema": "iqgt-visual-atlas-manifest-1",
+  "scope": "Visual synthesis of the accepted IQGT renewal only. No new proof, priority/fidelity certificate, physical-validation or completed-lattice claim.",
+  "source_hashes": {
+    "research/iqgt-ladder/README.md": {
+      "bytes": 5510,
+      "sha256": "ac5512d61c1c04a8a3600ededa9641e44dfc5af7fffd2303768f7bedca3b7d89"
+    },
+    "research/iqgt-ladder/audit/CLAIM_LEDGER.md": {
+      "bytes": 8524,
+      "sha256": "a9df52fc220cdf80fc2818c4a58b53195f5a2be93f482b221ad16db0174d9df5"
+    },
+    "research/iqgt-ladder/audit/FINAL_SYNTHESIS.md": {
+      "bytes": 4445,
+      "sha256": "601461e4ce3e6b9b250d3addfbde93238e9ffda027e513704d5f13c905e2bcb8"
+    },
+    "research/iqgt-ladder/layers/REPORT.md": {
+      "bytes": 22010,
+      "sha256": "35b424559a2a7497d40c527940fee022d0293dd98f6b9762648c7f541f842b88"
+    },
+    "research/iqgt-ladder/notes/FRAMING.md": {
+      "bytes": 7142,
+      "sha256": "81e4fbe30c1251dce02c423328bf8d8d07afd15a7bd62339388d4d3913fe238d"
+    },
+    "research/iqgt-ladder/paper/SOURCES.md": {
+      "bytes": 10807,
+      "sha256": "93110f9363d358858e3b04732f4a0db45adc34f64f9b938e1abcb0d95e76deef"
+    },
+    "research/iqgt-ladder/paper/iqgt-renewed.md": {
+      "bytes": 40179,
+      "sha256": "4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862"
+    }
+  },
+  "source_snapshot_utc": "2026-12-18T15:00:25+00:00"
+}

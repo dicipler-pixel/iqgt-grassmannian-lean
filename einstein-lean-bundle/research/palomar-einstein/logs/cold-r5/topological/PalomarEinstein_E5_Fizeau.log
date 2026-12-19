@@ -1,0 +1,27 @@
+module=PalomarEinstein.E5.Fizeau
+source=e4-e5-historical/PalomarEinstein/E5/Fizeau.lean
+source_sha256=fb58a5cde254989ba5639b2680ea9d21960dccb85394976ce324261a3ff61132
+command=lake build +PalomarEinstein.E5.Fizeau
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E5.Fizeau
+ℹ [2/3] Replayed PalomarEinstein.E5.Lorentz
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:199:0: 'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:200:0: 'PalomarEinstein.E5Lawson.sourceBoost_eq_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:201:0: 'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:202:0: 'PalomarEinstein.E5Lawson.positive_light_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Built PalomarEinstein.E5.Fizeau (2.2s)
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:78:0: 'PalomarEinstein.E5Lawson.addVelocity_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:79:0: 'PalomarEinstein.E5Lawson.addVelocity_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:80:0: 'PalomarEinstein.E5Lawson.boost_worldline_velocity_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:81:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:82:0: 'PalomarEinstein.E5Lawson.fizeau_refractive_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Fizeau.lean:83:0: 'PalomarEinstein.E5Lawson.fizeau_first_order_not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=2.34 maxrss_kb=2402192 exit=0
+
+elapsed_seconds=2.346
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E5/Fizeau.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

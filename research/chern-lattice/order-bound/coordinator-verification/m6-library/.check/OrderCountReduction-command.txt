@@ -1,0 +1,1 @@
+command=lean -j1 -o .check/OrderCountReduction.olean OrderCountReduction.lean

@@ -1,0 +1,70 @@
+lane=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_policy=no placeholders; axioms only propext/Classical.choice/Quot.sound
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1/Minkowski.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Minkowski.lean
+53f3ac7cc64fadbe5080f280e4116650c072e3e47d0a59404facc48095642c34  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Minkowski.lean
+elapsed=0:01.10 max_rss_kb=1801040
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1/Kinematics.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Kinematics.lean
+5a8c3175686956c18939398104812a026b641db41386461a413bf727fe106d40  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Kinematics.lean
+elapsed=0:01.66 max_rss_kb=2100840
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1/Velocity.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Velocity.lean
+5799617392d493ce656e75cac27633e0b88ae33cf6e6215a093afa1b228264e4  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Velocity.lean
+elapsed=0:02.87 max_rss_kb=2074952
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1/Historical.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Historical.lean
+dbd0b40de7760da117190f11b234f6c4a766d68794d0911d7caed023351b79a1  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Historical.lean
+elapsed=0:02.52 max_rss_kb=2443568
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1/Controls.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Controls.lean
+1184f176d46587df66f09d24e50e3db6108dec2d93b2db661faa625e40948037  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Controls.lean
+elapsed=0:01.82 max_rss_kb=2435572
+
+COMMAND: lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/.lake/build/lib/lean/PalomarEinstein/E1.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1.lean
+beee6e869efca7b03277afb481e2b64437947c6c8b3c36792887c4bc8915871e  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1.lean
+elapsed=0:02.68 max_rss_kb=2403064
+
+COMMAND: lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Audit.lean
+96bf5b55869c4392514c1c57cabaae2556a0d9f54c85aa0504631516b9fe5136  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/.scratch/e1-cold/PalomarEinstein/E1/Audit.lean
+'PalomarEinstein.E1.Minkowski.boostWith_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.Minkowski.boostWith_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.Minkowski.form_transverseUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.gamma_sq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.seed_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boostWith_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boostX_lightCone_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boost_changes_simultaneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boostX_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boost_moving_clock_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.addVelocity_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.sqrt_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.lorentzGamma_addVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.boostX_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.addVelocity_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.transformed_speed_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.transformed_speed_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.transformed_speed_sqrt_sublight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.transformed_speed_sqrt_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.scale_sign_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.transcription_p906_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.superluminal_gamma_normalization_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E1.unnormalized_null_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.unnormalized_boost_interval_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E1.addVelocity_zero_denominator_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E1.speed_sqrt_requires_positive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E1.signed_sublight_composition_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=0:01.20 max_rss_kb=2411084
+
+ALL_E1_FOCUSED_STEPS_PASSED
+
+exit_status: 0

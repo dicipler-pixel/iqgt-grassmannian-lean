@@ -1,0 +1,11 @@
+import Mathlib
+#check Summable.tsum_finsetSum
+#check Summable.tsum_prod
+#check Summable.tsum_prod'
+#check Summable.tsum_prod_uncurry
+#check Summable.of_finite_support
+#check summable_of_ne_finset_zero
+#check summable_of_finite
+#check tsum_fintype
+#check tsum_subtype
+#check Finset.tsum_subtype

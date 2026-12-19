@@ -1,0 +1,109 @@
+{
+  "curvature_blindness": {
+    "Omega_xy_A": "-4",
+    "Omega_xy_B": "0",
+    "Q_xy_A": "2i",
+    "Q_xy_B": "0",
+    "common_scalar_S(k)": "4(c^2+s^2) at common unit gap",
+    "common_scalar_g": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ]
+  },
+  "higher_order_local_qutrit": {
+    "E_x;xy": "1/9",
+    "E_x;yx": "1/9",
+    "E_y;yy": "2/9",
+    "Omega_xy": "-2/9",
+    "g": "2I/9",
+    "global_same_g_Omega_different_E_pair": "OPEN",
+    "point_(x,y)": [
+      1,
+      0
+    ]
+  },
+  "lattice": {
+    "candidate_path_not_read_or_modified": "research/chern-lattice",
+    "independent_swarm": "smxt45yqa",
+    "status": "PENDING mathematical review"
+  },
+  "momentum_fixture": {
+    "S(k)": "2 + 2^(k+2)",
+    "convention": "f_i=2 Delta_i w_i",
+    "limits": {
+      "k_to_minus_infinity": "1",
+      "k_to_plus_infinity": "2"
+    },
+    "origin": "research/iqgt-ladder/moments/checks.py check_defects_and_staircase, first example",
+    "plotted_rho": {
+      "-1": "3/2",
+      "-2": "4/3",
+      "-3": "6/5",
+      "0": "5/3",
+      "1": "9/5",
+      "2": "17/9",
+      "3": "33/17"
+    },
+    "positive_gaps_Delta": [
+      1,
+      2
+    ],
+    "rho_k": "(1 + 2^(k+2))/(1 + 2^(k+1))",
+    "weights_w": [
+      1,
+      1
+    ]
+  },
+  "moving_layers": {
+    "crossing_paths": {
+      "B_Pi": 4,
+      "B_own": 0
+    },
+    "pure_internal": {
+      "B_Pi": 0,
+      "B_own": 1
+    }
+  },
+  "purpose": "Exact values used in the visual atlas; symbolic receipts, not a new proof.",
+  "radial_sphere": {
+    "C_s": "-s",
+    "Omega_s_rphi": "-2*s*f(r)*f'(r)/(1+f(r)^2)^2",
+    "degree": "1",
+    "domain": "S^2 = C union infinity; not a torus lattice",
+    "f'(1)": "0",
+    "f'(r)": "5(r^2-1)^2",
+    "f(1)": "8/3",
+    "f(r)": "r^5 - (10/3)r^3 + 5r",
+    "g_phiphi": "f(r)^2/(1+f(r)^2)^2",
+    "g_phiphi(1)": "576/5329",
+    "g_rr": "f'(r)^2/(1+f(r)^2)^2",
+    "g_rr(1)": "0",
+    "gap": "2"
+  },
+  "same_QGT_different_gap": {
+    "H_c(q)": "c(q sigma_x + sigma_z)/2",
+    "M_c(p)": "c^p M(p)",
+    "amplitudes": "fixed",
+    "c": ">0",
+    "gap_c": "c sqrt(q^2+1)",
+    "projector_and_entire_QGT_hierarchy": "fixed"
+  },
+  "stiefel_trace_blindness": {
+    "common_scalar_Omega": 0,
+    "common_scalar_g": "diag(2,1)",
+    "patch_R": {
+      "F": "nonzero traceless",
+      "Q_yy": "diag(0,1)"
+    },
+    "patch_S": {
+      "F": 0,
+      "Q_yy": "I/2"
+    }
+  }
+}

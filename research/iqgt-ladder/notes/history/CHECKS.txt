@@ -1,0 +1,26 @@
+D6 final checks, 2026-12-18
+
+1. Owner replay:
+   python3 research/iqgt-ladder/notes/history/check_separation.py
+     > .ultramath/smxt2jomq/m6/.scratch/separation-check-final.json
+   exit status 0; cmp against separation-check.json: byte-identical.
+   Exact outputs: Q_VV_at_q_1=1/16; gap_at_q_1=c*sqrt(2);
+   pairSum ratio c^p for p=-3,-2,-1,0,1,2; S(-3) ratio c^(-2);
+   g_tt=lambda^2/16.
+
+2. Claim-table validation:
+   header + 25 unique claim rows; all have five nonempty tab-separated fields.
+   Key reconciliations verified present: V=0 exception, AP Eq32, own/total
+   bound non-ordering, D1 cold-copy limitation, D2 degree-one nonimmersion.
+   Validation status: PASS.
+
+3. Independent D8 replay (read from research/iqgt-ladder/audit/REPRODUCIBILITY.md):
+   final check_separation.py rerun exit 0, JSON byte-identical to D6 canonical.
+   Script SHA-256 ca6b82c829d3b772faef34f5fba815548d5ff1f14473fd24b48458b5119faad4.
+   JSON SHA-256 c430516ec56f92638810accf34939b8c07f44b2814b7ed0245a4de5685aad883.
+   D8 working claim ledger: no mathematical blocker found.
+
+4. Scope:
+   D6 ran no Lean compilation and did not replay Palomar or archived Spectral.lean.
+   Existing formal results are explicitly source-reported and scoped. The exact
+   Python checks are symbolic falsification support, not proof or empirical data.

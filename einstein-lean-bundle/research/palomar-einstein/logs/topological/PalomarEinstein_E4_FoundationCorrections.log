@@ -1,0 +1,23 @@
+module=PalomarEinstein.E4.FoundationCorrections
+source=e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean
+source_sha256=e6755c01b6d92be4ad3e7f058294a5d980946ed877ed22cc5251135f8d6378c9
+command=lake build +PalomarEinstein.E4.FoundationCorrections
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E4.FoundationCorrections
+ℹ [2/2] Replayed PalomarEinstein.E4.FoundationCorrections
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:88:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:89:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:90:0: 'PalomarEinstein.E4.symmetric_and_alternating_rankFive_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:91:0: 'PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E4/FoundationCorrections.lean:92:0: 'PalomarEinstein.E4.alternating_rankFive_dimensionFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=113888 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E4/FoundationCorrections.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

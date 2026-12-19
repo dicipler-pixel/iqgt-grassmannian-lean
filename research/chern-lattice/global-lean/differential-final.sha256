@@ -1,0 +1,5 @@
+e9306930e8782212e9931c17aa47c3b02af96a224793ba2053db6f1e2783f25b  research/chern-lattice/global-lean/differential/GlobalDifferential.lean
+a589a78bbff4123b63df876dca686c8ddf2c3270d27b57bd342300c32fc6fd32  research/chern-lattice/global-lean/differential/ProjectorBridge.lean
+2b1c6b64495447bf7b66b5232e66f75cedb513c124f42bcc3535196e6f39ea15  research/chern-lattice/global-lean/differential/REPORT.md
+af2317806c51acd2682ae6cd18ce6b3733d56ec8e50e82b7e13d74246a4cadd0  research/chern-lattice/global-lean/differential/verify-output.log
+d0fe37a7872203eece78bf3de5ce00bcef5f585f7dcfebf0e273fae391d6c57b  research/chern-lattice/global-lean/differential/verify.sh

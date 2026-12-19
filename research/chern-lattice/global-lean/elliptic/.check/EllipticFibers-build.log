@@ -1,0 +1,6 @@
+'ChernLattice.Global.ellipticMap_eq_infty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.torusEllipticMap_eq_infty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.exists_two_distinct_preimages_of_not_halfPeriod_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

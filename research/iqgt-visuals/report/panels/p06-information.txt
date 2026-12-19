@@ -1,0 +1,17 @@
+[p06-information]
+06. HIGHER ORDER NEEDS A CONNECTION; TRACE LOSES DATA
+=====================================================
+Status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL; OPEN
+Visual: Raw rank-three coordinate Hessian corrected by a declared base connection, followed by a filter from full frame data to scalar metric and curvature with an exact Stiefel counterexample.
+Two independent information repairs are needed: a declared base connection for rank-three covariance, and full frame data where scalar traces discard matrix and connection content.
+Equations:
+  • Qα;βγ = Tr(P DαDβγ);  the raw coordinate change has an extra term J^α_a H^δ_bc Q^(x)_αδ
+  • Q∇α;βγ = Tr[P Dα(Dβγ − Γᵟβγ Dδ)]
+  • Re Qᴸᶜ = 0;  Qᴸᶜα;βγ = −(i/2)Eα;βγ
+  • Local qutrit at (1,0): Eₓ;ₓᵧ = Eₓ;ᵧₓ = 1/9 and Eᵧ;ᵧᵧ = 2/9
+  • Stiefel patches R,S share scalar g=diag(2,1) and Ω=0, but Fᴿ≠0, Fˢ=0 and the symmetric matrix G differs
+Scope boundary: The raw hierarchy and derivative identities are REUSED KNOWN. Gauge invariance is not base-coordinate covariance, and the connection must be declared. Scalar Q=tr 𝓠 does not recover all 𝓠,F,G,A data. A local nonzero E witness does not close the OPEN request for two complete maps with identical g,Ω everywhere but different E.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§4.1–4.3, Eqs. (29)–(36): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Source register §§2 and 4: ../iqgt-ladder/paper/SOURCES.md
+Artifacts: figures/panel-06-higher-information.svg and figures/panel-06-higher-information.png

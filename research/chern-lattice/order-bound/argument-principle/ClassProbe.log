@@ -1,0 +1,16 @@
+class MeasureTheory.VAddInvariantMeasure.{u_1, u_2} (M : Type u_1) (α : Type u_2) [VAdd M α] {x✝ : MeasurableSpace α}
+  (μ : Measure α) : Prop
+number of parameters: 5
+fields:
+  MeasureTheory.VAddInvariantMeasure.measure_preimage_vadd : ∀ (c : M) ⦃s : Set α⦄,
+      MeasurableSet s → μ ((fun x => c +ᵥ x) ⁻¹' s) = μ s
+constructor:
+  MeasureTheory.VAddInvariantMeasure.mk.{u_1, u_2} {M : Type u_1} {α : Type u_2} [VAdd M α] {x✝ : MeasurableSpace α}
+    {μ : Measure α}
+    (measure_preimage_vadd : ∀ (c : M) ⦃s : Set α⦄, MeasurableSet s → μ ((fun x => c +ᵥ x) ⁻¹' s) = μ s) :
+    VAddInvariantMeasure M α μ
+@AddSubgroup.isClosed_of_discreteTopology : ∀ {G : Type u_1} [inst : AddGroup G] [inst_1 : TopologicalSpace G]
+  [IsTopologicalAddGroup G] [T1Space G] {U : AddSubgroup G} [DiscreteTopology ↥U], IsClosed ↑U
+dev/ClassProbe.lean:5:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.Measure.add_left`
+dev/ClassProbe.lean:6:7: error(lean.unknownIdentifier): Unknown identifier `MeasureTheory.vaddInvariantMeasure`
+ZSpan.instDiscreteTopologySubtypeMemSubmoduleIntSpanRangeCoeBasisRealOfFinite basisOneI

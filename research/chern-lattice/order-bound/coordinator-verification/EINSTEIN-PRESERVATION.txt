@@ -1,0 +1,6 @@
+Verified after the order-bound integration:
+stat: size=88619270 bytes, results/einstein-lean-bundle.zip
+SHA-256: 4575bfd464b5a10d6d2ad7a161f563e7035a4d9c1167f683b5a245b82151ca6c
+The expected-hash sha256sum -c result was OK; the ZIP was not rebuilt.
+Full differential-final and elliptic-alternative-final manifests also pass;
+their outputs are beside this file.

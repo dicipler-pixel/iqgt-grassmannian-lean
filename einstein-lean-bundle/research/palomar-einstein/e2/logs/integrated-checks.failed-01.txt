@@ -1,0 +1,9 @@
+light section 2 printed alpha: N=6.17048625006e+22, inverse=1.62061782406e-23 g
+light section 2 candidate alpha repair: N=6.17048625006e+23
+light section 8 Pi*10^-8=4.3384951875 V
+light section 8 literal printed Pi*10^7=4.3384951875e+15 (not 4.3 V)
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/scripts/integrated_checks.py", line 45, in <module>
+    assert math.isclose(s1_electron - s2_electron, h_electron, rel_tol=1e-15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

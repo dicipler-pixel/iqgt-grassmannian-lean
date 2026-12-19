@@ -1,0 +1,51 @@
+module=E2
+source=e2/E2.lean
+source_sha256=3a42f870002f4d38d28891809128ef0d1b0d5fe5482102cc6417379f2a14ff4a
+command=lake build +E2
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +E2
+ℹ [3/7] Replayed E2.Historical.LightQuanta
+info: e2/E2/Historical/LightQuanta.lean:76:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:77:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:78:0: 'PalomarEinstein.E2.stokes_frequency_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:79:0: 'PalomarEinstein.E2.stoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:80:0: 'PalomarEinstein.E2.perElectronStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:81:0: 'PalomarEinstein.E2.gramEquivalentStoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:82:0: 'PalomarEinstein.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Historical/LightQuanta.lean:83:0: 'PalomarEinstein.E2.stoppingEnergy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/7] Replayed E2.Historical.BrownianMotion
+info: e2/E2/Historical/BrownianMotion.lean:116:0: 'PalomarEinstein.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:117:0: 'PalomarEinstein.E2.mean_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:118:0: 'PalomarEinstein.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:119:0: 'PalomarEinstein.E2.integrable_displacement_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:120:0: 'PalomarEinstein.E2.meanSquare_radius3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:121:0: 'PalomarEinstein.E2.stokesDenominator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:122:0: 'PalomarEinstein.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:123:0: 'PalomarEinstein.E2.diffusionCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:124:0: 'PalomarEinstein.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/7] Replayed E2.Historical.MassEnergy
+info: e2/E2/Historical/MassEnergy.lean:102:0: 'PalomarEinstein.E2.lorentzFactor_sub_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:103:0: 'PalomarEinstein.E2.lorentzFactor_secondOrderResidual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:104:0: 'PalomarEinstein.E2.opposite_pulse_transformedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:105:0: 'PalomarEinstein.E2.emission_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:106:0: 'PalomarEinstein.E2.kineticEnergy_drop_of_same_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/MassEnergy.lean:107:0: 'PalomarEinstein.E2.mass_loss_of_truncated_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/7] Replayed E2.Integrated
+info: e2/E2/Integrated.lean:64:0: 'PalomarEinstein.E2.rms_displacement_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Integrated.lean:65:0: 'PalomarEinstein.E2.rms_preBrownian_displacement_of_equilibria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e2/E2/Integrated.lean:66:0: 'PalomarEinstein.E2.rms_preBrownian_displacement_of_positive_equilibria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (7 jobs).
+elapsed=0.12 maxrss_kb=115900 exit=0
+
+elapsed_seconds=0.130
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/E2.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

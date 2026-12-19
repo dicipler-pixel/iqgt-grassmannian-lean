@@ -1,0 +1,11 @@
+Measurable.inv.{u_2, u_3} {G : Type u_2} {α : Type u_3} [Inv G] [MeasurableSpace G] [MeasurableInv G]
+  {m : MeasurableSpace α} {f : α → G} (hf : Measurable f) : Measurable f⁻¹
+dev/IntegrableNameProbe.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Complex.measurable_inv`
+MeasurableInv.measurable_inv.{u_2} {G : Type u_2} {inst✝ : Inv G} {inst✝¹ : MeasurableSpace G}
+  [self : MeasurableInv G] : Measurable Inv.inv
+dev/IntegrableNameProbe.lean:6:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.IntegrableOn.sum`
+dev/IntegrableNameProbe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.IntegrableOn.finset_sum`
+dev/IntegrableNameProbe.lean:8:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.Integrable.finset_sum`
+dev/IntegrableNameProbe.lean:9:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.Integrable.sum`
+Real.rpow_neg_one (x : ℝ) : x ^ (-1) = x⁻¹
+Real.rpow_neg : 0 ≤ 0 → ∀ (y : ℝ), 0 ^ (-y) = (0 ^ y)⁻¹

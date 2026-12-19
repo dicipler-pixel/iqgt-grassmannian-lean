@@ -1,0 +1,17 @@
+id=E1-extended
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e1
+command=python3 scripts/verify_extended_algebra.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=7f2c82307f35326b21d57532853d1ebd678ba40f31516877e8ba6075b0df2abb  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e1/scripts/verify_extended_algebra.py
+PASS: (1-add²)D²=(1-v²)(1-w²)
+PASS: both cleared boost-composition components
+PASS: cleared velocity-associativity residual
+PASS: finite-block residuals for transverse dimensions 0,...,5
+PASS: speed numerator and D²-N=(1-v²)(1-w²)
+PASS: negative-denominator sqrt counterexample gives opposite signs
+PASS: null-control and signed-composition fixtures
+ALL EXTENDED SYMBOLIC CHECKS PASSED
+
+elapsed_seconds=0.491
+exit_status=0
+control_result=PASS

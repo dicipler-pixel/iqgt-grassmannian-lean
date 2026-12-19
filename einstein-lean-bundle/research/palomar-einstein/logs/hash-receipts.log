@@ -1,0 +1,4 @@
+command: python3 scripts/hash_receipts.py
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein
+Wrote RECEIPTS.sha256 for 306 closed receipts
+exit_status=0

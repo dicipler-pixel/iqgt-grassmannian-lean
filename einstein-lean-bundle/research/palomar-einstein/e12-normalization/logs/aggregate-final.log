@@ -1,0 +1,28 @@
+UTC: 2026-12-18T13:15:28Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12.olean PalomarEinstein/E12.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+5dce17fb7f7036f7f5d22f4f950b4a053079d75b69cb74f4324c1788d575ef49  PalomarEinstein/E12.lean
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12.olean PalomarEinstein/E12.lean"
+	User time (seconds): 1.04
+	System time (seconds): 3.92
+	Percent of CPU this job got: 24%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2031608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 38332
+	Minor (reclaiming a frame) page faults: 185561
+	Voluntary context switches: 38745
+	Involuntary context switches: 3131
+	Swaps: 0
+	File system inputs: 27819960
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0

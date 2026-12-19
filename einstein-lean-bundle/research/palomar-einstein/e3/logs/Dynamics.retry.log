@@ -1,0 +1,19 @@
+PalomarEinstein/E3/Historical/Dynamics.lean:40:4: error: Type mismatch
+  HasFDerivAtFilter.const_sub hpow (c ^ 2)
+has type
+  HasFDerivAtFilter (fun x => c ^ 2 - x ^ 2) (-ContinuousLinearMap.toSpanSingleton ℝ (2 * q)) (nhds q ×ˢ pure q)
+but is expected to have type
+  HasDerivAt (fun x => c ^ 2 - x ^ 2) (-(2 * q)) q
+PalomarEinstein/E3/Historical/Dynamics.lean:57:4: error: Type mismatch: After simplification, term
+  HasFDerivAtFilter.sub hpow (hasDerivAt_const c (q ^ 2))
+ has type
+  HasFDerivAtFilter ((fun x => x ^ 2) - fun x => q ^ 2)
+    (ContinuousLinearMap.toSpanSingleton ℝ (2 * c) - ContinuousLinearMap.toSpanSingleton ℝ 0) (nhds c ×ˢ pure c)
+but is expected to have type
+  HasDerivAt (fun x => x ^ 2 - q ^ 2) (2 * c) c
+PalomarEinstein/E3/Historical/Dynamics.lean:106:56: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E3/Historical/Dynamics.lean:106:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

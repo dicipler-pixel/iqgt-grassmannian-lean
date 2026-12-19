@@ -1,0 +1,17 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'EinsteinSteps.E2.stokes_frequency_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.stoppingEnergy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.frequency_eq_work_div_of_stoppingEnergy_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.E2.stoppingEnergy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.lorentzFactor_sub_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.opposite_pulse_transformedEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.emission_energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.kineticEnergy_drop_of_same_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E2.mass_loss_of_truncated_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.908s
+user	0m1.282s
+sys	0m0.463s
+exit_status=0

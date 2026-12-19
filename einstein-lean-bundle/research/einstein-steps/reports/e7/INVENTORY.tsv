@@ -1,0 +1,42 @@
+# Later unified-field/generalization working inventory (35 bibliographic rows plus one edition note)
+# Codes: S = Schilpp bibliography text checked in public scan; C = numbering conflict, see REPORT.md;
+# T = complete unofficial Unzicker-Case translation read; F = complete primary article read or original facsimile consulted with complete translation;
+# L = Lean-strengthened in Lean/LaterUnified.lean; M = metadata only in this lane.
+# "unverified" in CP means no CPAE document ID asserted, not nonexistence.  Full-text status is per row.
+year	schilpp	cp_doc	id_evidence	title_publication	status_coding	access_and_mathematical_scope
+1923	172	unverified	S	Beweis der Nichtexistenz ... Kaluza, Jerusalem Univ. Scripta 1(7):1-5, with Grommer	M	Not read here; original article not obtained.
+1923	173	CP14 Doc123	S+CP	Theory of the affine field, Nature 112:448-449 (Lawson translation; not Schilpp175)	M	Nature PDF redirect to institutional authorization; CP crosswalk only.
+1923	175	CP14 Doc52	S+CP	Zur affinen Feldtheorie, SPAW 1923:137-140	M	MPG metadata/DOI found; document host timed out; migrated ECHO/ADS 403.
+1923	176	unverified	S	Bietet die Feldtheorie Möglichkeiten für die Lösung des Quantenproblems?, SPAW 1923:359-364	M	Not read here; original article not obtained.
+1925	190	CP14 Doc282	S+CP	Anhang: Eddingtons Theorie und Hamiltonsches Prinzip, in Eddington, Relativitätstheorie, pp.366-371	M	CP crosswalk only.
+1925	196	CP15 Doc17	S+CP	Einheitliche Feldtheorie von Gravitation und Elektrizität, SPAW 1925:414-419	T+L	Complete translation read; nil-torsion and first-order connection (14) proved. Original ADS/ECHO holes.
+1927	212	unverified	S	Kaluzas Theorie des Zusammenhanges von Gravitation und Elektrizität, SPAW 1927:23-30	M	Not read here; original article not obtained.
+1928	217	CP16 Doc256	S+CP	Riemanngeometrie ... Fern-Parallelismus, SPAW 1928:217-221	T+L	Complete translation read; matrix frame/metric/inverse/Weitzenböck rotation identities proved.
+1928	218	CP16 Doc259	S+CP	Neue Möglichkeit für eine einheitliche Feldtheorie ..., SPAW 1928:224-227	T	Complete translation read; first-order physical claims not promoted to exact field equations.
+1929	223	unverified	S	Quotation from Daily Chronicle interview, Nature 123:175	M	Interview, not a derivation; no full text audit here.
+1929	225	CP16 Doc387	S+CP	The new field theory, Times 1929-02-04; Observatory 52:82-87,114-118	M	CP crosswalk only; not read here.
+1929	226	CP16 Doc525	S+CP	Einheitliche Feldtheorie, SPAW 1929:2-7	M	Original article not obtained; no CPAE-page-read claim.
+1929	227	unverified	S	Einheitliche Feldtheorie und Hamiltonsches Prinzip, SPAW 1929:156-159	M	Original article not obtained.
+1929	228	unverified	S	Sur la théorie synthéthique des champs, Rev. gén. électricité 25:35-39, with de Donder	M	Original article not obtained.
+1930	235	unverified	S	Théorie unitaire du champ physique, Ann. Inst. H. Poincaré 1:1-24	M	Original article not obtained.
+1930	236	CP17 doc unverified	S	Auf die Riemann-Metrik und den Fern-Parallelismus ..., Math. Annalen 102:685-697	T+F	GDZ full facsimile and complete translation read; full variational/field system not formalized.
+1930	239	unverified	S	Kompatibilität der Feldgleichungen in der einheitlichen Feldtheorie, SPAW 1930:18-23	M	Original article not obtained.
+1930	240	unverified	S	Zwei strenge statische Lösungen ..., SPAW 1930:110-120, with Mayer	M	Original article not obtained.
+1930	241	unverified	S	Theorie der Räume mit Riemannmetrik und Fernparallelismus, SPAW 1930:401-402	M	Original article not obtained.
+1931	250	unverified	S	Systematische Untersuchung ... mit Fern-Parallelismus, SPAW 1931:257-265, with Mayer	M	Original article not obtained.
+1931	251	unverified	S	Einheitliche Theorie von Gravitation und Elektrizität, SPAW 1931:541-557, with Mayer	M	Original article not obtained.
+1931	253	unverified	S	Gravitational and electromagnetic fields, Science 74:438-439	M	Preliminary Macy Foundation report; not read here.
+1932	261	unverified	S	Einheitliche Theorie ... 2. Abhandlung, SPAW 1932:130-137, with Mayer	M	Original article not obtained.
+1938	284	unverified	S	Generalization of Kaluza's theory of electricity, Ann. Math. (2)39:683-701, with Bergmann	M	JSTOR client challenge; original not read.
+1941	288	unverified	S	Five-dimensional representation ..., Karman Anniversary Volume, pp.212-225, with Bargmann/Bergmann	M	Original chapter not obtained.
+1945	299	unverified	S	Generalization of the relativistic theory of gravitation, Ann. Math. (2)46:578-584	M	JSTOR client challenge; original not read.
+1946	301	unverified	S	Generalization ... II, Ann. Math. (2)47:731-741, with Straus	M	Original not obtained in this lane.
+1948	308	unverified	S	Generalized theory of gravitation, Rev. Mod. Phys. 20:35-39	M	APS PDF HTTP 401 authorization/subscription page.
+1950	311-conflict	unverified	C	The Bianchi Identities in the Generalized Theory of Gravitation, CJM 2:120-128	F+L	Full Cambridge original read; §2 decomposition proved. Schilpp number not verified: scan jumps 309 to Part II 311.
+1950	313-conflict	unverified	C	On the Generalized Theory of Gravitation, Scientific American 182:13-17	M	Full text not obtained; numbering conflict.
+1950	312-conflict	unverified	C	Appendix II: Generalized theory of gravitation, Meaning of Relativity 3rd ed.	M	Scan's Addendum 448 names this appendix; current 312 not verified; full book not obtained.
+1953	316-conflict	unverified	C	A Comment on a Criticism of Unified Field Theory, Phys. Rev. 89:321	M	Full text not obtained; numbering conflict.
+1954	317-conflict	unverified	C	Algebraic Properties ... Asymmetric Field, Ann. Math. 59:230-244, with Kaufman	M	JSTOR client challenge; numbering conflict.
+1955	319-conflict	unverified	C	A New Form of the General Relativistic Field Equations, Ann. Math. 62:128-138, with Kaufman	M	JSTOR client challenge; numbering conflict.
+1955	320-conflict	unverified	C	Appendix II: Relativistic Theory of the Non-Symmetric Field, Meaning of Relativity 5th ed.	M	Full book not obtained; numbering conflict; edition distinct from 1950/1953.
+1953	Weil235	unverified	EDITION	Appendix II: Generalization of Gravitation Theory, Meaning of Relativity 4th ed., translator Bruria Kaufman	M	Edition note only, not a Schilpp-number assertion; full book not obtained.

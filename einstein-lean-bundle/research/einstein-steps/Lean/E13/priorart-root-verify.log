@@ -1,0 +1,8 @@
+'EinsteinSteps.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 2.38
+user 1.34
+sys 0.46

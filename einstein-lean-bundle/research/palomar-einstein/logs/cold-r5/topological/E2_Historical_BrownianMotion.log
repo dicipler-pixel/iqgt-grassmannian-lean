@@ -1,0 +1,25 @@
+module=E2.Historical.BrownianMotion
+source=e2/E2/Historical/BrownianMotion.lean
+source_sha256=487dfcfbd4183a62d4f99c179a4f5961e0dbef925001085fe91b850734610270
+command=lake build +E2.Historical.BrownianMotion
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +E2.Historical.BrownianMotion
+ℹ [2/2] Built E2.Historical.BrownianMotion (40s)
+info: e2/E2/Historical/BrownianMotion.lean:116:0: 'PalomarEinstein.E2.preBrownian_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:117:0: 'PalomarEinstein.E2.mean_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:118:0: 'PalomarEinstein.E2.meanSquare_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:119:0: 'PalomarEinstein.E2.integrable_displacement_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:120:0: 'PalomarEinstein.E2.meanSquare_radius3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:121:0: 'PalomarEinstein.E2.stokesDenominator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:122:0: 'PalomarEinstein.E2.diffusionCoefficient_of_equilibria' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:123:0: 'PalomarEinstein.E2.diffusionCoefficient_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e2/E2/Historical/BrownianMotion.lean:124:0: 'PalomarEinstein.E2.rms_displacement_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=40.27 maxrss_kb=2265156 exit=0
+
+elapsed_seconds=40.277
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/E2/Historical/BrownianMotion.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

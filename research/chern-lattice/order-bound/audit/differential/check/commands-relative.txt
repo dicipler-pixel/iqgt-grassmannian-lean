@@ -1,0 +1,7 @@
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o PeriodicModel.olean PeriodicModel.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o GlobalDifferential.olean GlobalDifferential.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o SphereGraph.olean SphereGraph.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o SignedFiber.olean SignedFiber.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o GlobalDegree.olean GlobalDegree.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o Regularity.olean Regularity.lean
+LEAN_PATH=<copied-audit-dir>:<inherited> lean -j1 -o AuditDifferential.olean AuditDifferential.lean

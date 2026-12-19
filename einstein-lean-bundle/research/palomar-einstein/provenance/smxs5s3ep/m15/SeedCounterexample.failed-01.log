@@ -1,0 +1,26 @@
+command: lean -j 1 SeedCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SeedCounterexample.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+SeedCounterexample.lean:13:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+SeedCounterexample.lean:21:12: error: Invalid projection: Projections cannot be used on functions, and
+  sq_lt_one_iff_abs_lt_one
+has function type
+  ∀ (a : ?m.90), a ^ 2 < 1 ↔ |a| < 1
+SeedCounterexample.lean:29:30: error: unsolved goals
+hq : 0 < 1 - (1 / 2) ^ 2
+hs : √(1 - (1 / 2) ^ 2) ≠ 0
+⊢ ¬(√(1 - (2 ^ 2)⁻¹) * (√(1 - (2 ^ 2)⁻¹))⁻¹) ^ 2 = 1 - (2 ^ 2)⁻¹
+SeedCounterexample.lean:33:26: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seedLorentzGamma]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EinsteinSteps.E15.sqrt_mul_seedGamma_sq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.seed_gamma_sq_mul_sub_false' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+elapsed=153.05 maxrss_kb=760580 exit=1

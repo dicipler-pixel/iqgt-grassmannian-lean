@@ -1,0 +1,22 @@
+import Mathlib
+open Filter Function Set Topology MeasureTheory Metric Complex
+#check ae_restrict_le_codiscreteWithin
+#check codiscreteWithin_ae_iff
+#check MeasureTheory.Integrable.congr
+#check MeasureTheory.IntegrableOn.congr_fun
+#check MeasureTheory.IntegrableOn.congr
+#check MeasureTheory.locallyIntegrable_of_norm_le_rpow
+#check MeasureTheory.LocallyIntegrable.integrableOn_compact
+#check MeasureTheory.LocallyIntegrable.mono_set
+#check MeasureTheory.integral_prod
+#check MeasureTheory.integral_integral_swap
+#check MeasureTheory.integral_integral
+#check MeasureTheory.Measure.addHaar_sphere
+#check measure_iUnion_null
+#check Set.Countable.measure_iUnion
+#check Set.Countable.biUnion
+#check MeasureTheory.IsAddFundamentalDomain.integral_eq_tsum''
+#check MeasureTheory.MeasurePreserving.integral_comp
+#check measurePreserving_add_right
+#check measurePreserving_add_left
+#check measurableEmbedding_addRight

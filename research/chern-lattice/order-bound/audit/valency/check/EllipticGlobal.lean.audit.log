@@ -1,0 +1,18 @@
+'ChernLattice.Global.ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_eq_of_quotient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.torusEllipticMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.weierstrassP_global_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.weierstrassP_global_pole_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_global_pole_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.invWeierstrassP_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.invWeierstrassP_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_eq_zero_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_half_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_ellipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]

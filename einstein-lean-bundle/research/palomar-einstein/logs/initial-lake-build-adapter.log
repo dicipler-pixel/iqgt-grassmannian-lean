@@ -1,0 +1,31 @@
+command: python3 scripts/prepare_oleans.py && MATHLIB_NO_CACHE_ON_UPDATE=1 HTTPS_PROXY=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 ALL_PROXY=http://127.0.0.1:9 lake build PalomarEinstein
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_HEAD: 56a005855ea17e0b0958f73ec801ae140b0a1679
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+bf2f980bd42c7bb9cc48e8491d02f777934bcfa77243ab8d67be56b07bbbe9b5  lakefile.toml
+788687b6bf326d39676d6109c0facff75b531174bcef6c81f281416f3ce08785  ENVIRONMENT.json
+a9ac8ba0006900424b896a7f53a4ec5f90afef6708d4aacb15069ef12eb4cd09  scripts/check_environment.py
+06162a426a87cf2b65153dca30e70063c6a61b07a27c3172a597397711845e06  scripts/prepare_oleans.py
+51f0fafb49065869b2fcad1c08968fd1ac8edd944d43e90653fed2246e1c808d  PalomarEinstein.lean
+b5db2f94b6547042ca45ed74c6d5e14baf7a02b95ad7c389b5676b2c4a9532fd  PalomarEinstein/HistoricalSeed.lean
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  Historical/Seed/Electrodynamics.lean
+info: palomar-einstein: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/6] Built Historical.Seed.Electrodynamics (1.0s)
+info: Historical/Seed/Electrodynamics.lean:65:0: 'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:66:0: 'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:67:0: 'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/6] Built PalomarEinstein.HistoricalSeed (921ms)
+info: PalomarEinstein/HistoricalSeed.lean:32:0: 'PalomarEinstein.HistoricalSeed.gamma_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/HistoricalSeed.lean:33:0: 'PalomarEinstein.HistoricalSeed.boost_bilinear_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4/6] Built PalomarEinstein (871ms)
+ℹ [5/6] Built Audit.Axioms (898ms)
+info: Audit/Axioms.lean:3:0: 'PalomarEinstein.HistoricalSeed.gamma_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit/Axioms.lean:4:0: 'PalomarEinstein.HistoricalSeed.boost_bilinear_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit/Axioms.lean:5:0: 'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit/Axioms.lean:6:0: 'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit/Axioms.lean:7:0: 'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6 jobs).
+elapsed=3.85 maxrss_kb=2186156 exit=0
+exit_status=0

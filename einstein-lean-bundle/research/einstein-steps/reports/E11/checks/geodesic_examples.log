@@ -1,0 +1,12 @@
+POLAR METRIC g=diag(1,r^2), coordinates (r,theta)
+nonzero upper Christoffel symbols:
+  Gamma_upper[01,1] = 1/r
+  Gamma_upper[10,1] = 1/r
+  Gamma_upper[11,0] = -r
+  covariant geodesic residuals = (0, 0)
+  d(v_r^2+r^2 v_theta^2)/ds = 0
+STATIC 4D g=diag(-1,-1,-1,1+2 phi(x0,x1,x2)), exact inverse used
+  curly44[0] = Derivative(phi(x0, x1, x2), x0); capital_Gamma44[0] = -Derivative(phi(x0, x1, x2), x0)
+  curly44[1] = Derivative(phi(x0, x1, x2), x1); capital_Gamma44[1] = -Derivative(phi(x0, x1, x2), x1)
+  curly44[2] = Derivative(phi(x0, x1, x2), x2); capital_Gamma44[2] = -Derivative(phi(x0, x1, x2), x2)
+ALL EXACT COMPONENT CHECKS PASSED

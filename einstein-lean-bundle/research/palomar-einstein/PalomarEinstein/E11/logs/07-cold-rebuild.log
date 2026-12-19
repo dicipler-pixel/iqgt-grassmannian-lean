@@ -1,0 +1,167 @@
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild
+COMMAND: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild/PalomarEinstein/E11/build/lib/lean/PalomarEinstein/E11/Historical/Geodesics.olean PalomarEinstein/E11/Historical/Geodesics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+edb72a3faf5ad82fe27293f2bfa57a9ac004a6d441f8799575c35da0042ce727  PalomarEinstein/E11.lean
+c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f  PalomarEinstein/E11/Historical/Geodesics.lean
+e97e4a394d8835a94e4b54fc7b9412a9bcc1fe59efb9e51dfa4559844fd141d8  PalomarEinstein/E11/ConservedSpeed.lean
+46d49af14e6a5ba59fc137dfa30fbb7640252dc21cd75fe49c5cc753167a1d3a  PalomarEinstein/E11/Controls.lean
+PalomarEinstein/E11/Historical/Geodesics.lean:180:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.sum_three_rotate`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PalomarEinstein/E11/Historical/Geodesics.lean:211:0: warning: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.metric_compatibility`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PalomarEinstein/E11/Historical/Geodesics.lean:318:36: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cubic, Finset.sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E11/Historical/Geodesics.lean:333:53: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E11/Historical/Geodesics.lean:334:31: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E11/Historical/Geodesics.lean:333:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PalomarEinstein/E11/Historical/Geodesics.lean:334:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PalomarEinstein/E11/Historical/Geodesics.lean:425:15: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E11/Historical/Geodesics.lean:444:55: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E11/Historical/Geodesics.lean:528:24: warning: This simp argument is unused:
+  hα
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [weakInverse4, Ne.symm hα]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EinsteinSteps.Geodesics.covariantEL_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.sourceResidual_zero_iff_affineResidual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.weakInverse4_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.newtonian_four_dimensional_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.affineResidual_zero_iff_einstein_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.newtonian_truncated_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.affineResidual_constant_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.speedDerivative_eq_two_covariantEL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.speedDerivative_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_squaredSpeed_zero_of_affineResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_flatAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.Geodesics.integral_actionCross_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.Geodesics.hasDerivAt_flatAction_zero_of_fixedEndpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=3.24 MAX_RSS_KB=3143948
+EXIT_STATUS=0
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild
+COMMAND: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild/PalomarEinstein/E11/build/lib/lean/PalomarEinstein/E11/ConservedSpeed.olean PalomarEinstein/E11/ConservedSpeed.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+edb72a3faf5ad82fe27293f2bfa57a9ac004a6d441f8799575c35da0042ce727  PalomarEinstein/E11.lean
+c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f  PalomarEinstein/E11/Historical/Geodesics.lean
+e97e4a394d8835a94e4b54fc7b9412a9bcc1fe59efb9e51dfa4559844fd141d8  PalomarEinstein/E11/ConservedSpeed.lean
+46d49af14e6a5ba59fc137dfa30fbb7640252dc21cd75fe49c5cc753167a1d3a  PalomarEinstein/E11/Controls.lean
+'PalomarEinstein.E11.eq_of_hasDerivAt_zero_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E11.squaredSpeed_constant_of_affineResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED=1.56 MAX_RSS_KB=3100680
+EXIT_STATUS=0
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild
+COMMAND: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild/PalomarEinstein/E11/build/lib/lean/PalomarEinstein/E11.olean PalomarEinstein/E11.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+edb72a3faf5ad82fe27293f2bfa57a9ac004a6d441f8799575c35da0042ce727  PalomarEinstein/E11.lean
+c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f  PalomarEinstein/E11/Historical/Geodesics.lean
+e97e4a394d8835a94e4b54fc7b9412a9bcc1fe59efb9e51dfa4559844fd141d8  PalomarEinstein/E11/ConservedSpeed.lean
+46d49af14e6a5ba59fc137dfa30fbb7640252dc21cd75fe49c5cc753167a1d3a  PalomarEinstein/E11/Controls.lean
+ELAPSED=1.52 MAX_RSS_KB=3088848
+EXIT_STATUS=0
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild
+COMMAND: lean -j 1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild/PalomarEinstein/E11/build/lib/lean/PalomarEinstein/E11/Controls.olean PalomarEinstein/E11/Controls.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+edb72a3faf5ad82fe27293f2bfa57a9ac004a6d441f8799575c35da0042ce727  PalomarEinstein/E11.lean
+c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f  PalomarEinstein/E11/Historical/Geodesics.lean
+e97e4a394d8835a94e4b54fc7b9412a9bcc1fe59efb9e51dfa4559844fd141d8  PalomarEinstein/E11/ConservedSpeed.lean
+46d49af14e6a5ba59fc137dfa30fbb7640252dc21cd75fe49c5cc753167a1d3a  PalomarEinstein/E11/Controls.lean
+'PalomarEinstein.E11.Controls.degenerate_covariant_residual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.degenerate_affine_residual_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.asymmetricMetric2_not_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.asymmetric_covariant_residual_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.asymmetric_literal_residual_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.asymmetric_speedDerivative_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.wrong_sign_truncation_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E11.Controls.wrong_factor_truncation_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E11.Controls.non_fixed_endpoint_actionCross_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=1.77 MAX_RSS_KB=3110884
+EXIT_STATUS=0
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m11/cold-rebuild
+COMMAND: python3 PalomarEinstein/E11/checks/geodesic_examples.py
+Python 3.12.14
+bf2951289ec7963592a86a767977838a7962c5e01f3f29b4264436eaa2b475db  PalomarEinstein/E11/checks/geodesic_examples.py
+POLAR METRIC g=diag(1,r^2), coordinates (r,theta)
+nonzero upper Christoffel symbols:
+  Gamma_upper[01,1] = 1/r
+  Gamma_upper[10,1] = 1/r
+  Gamma_upper[11,0] = -r
+  covariant geodesic residuals = (0, 0)
+  d(v_r^2+r^2 v_theta^2)/ds = 0
+STATIC 4D g=diag(-1,-1,-1,1+2 phi(x0,x1,x2)), exact inverse used
+  curly44[0] = Derivative(phi(x0, x1, x2), x0); capital_Gamma44[0] = -Derivative(phi(x0, x1, x2), x0)
+  curly44[1] = Derivative(phi(x0, x1, x2), x1); capital_Gamma44[1] = -Derivative(phi(x0, x1, x2), x1)
+  curly44[2] = Derivative(phi(x0, x1, x2), x2); capital_Gamma44[2] = -Derivative(phi(x0, x1, x2), x2)
+ALL EXACT COMPONENT CHECKS PASSED
+ELAPSED=0.37 MAX_RSS_KB=56724
+EXIT_STATUS=0
+
+BUILD_SCRIPT_EXIT_STATUS=0

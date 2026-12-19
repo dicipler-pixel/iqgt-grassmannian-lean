@@ -1,0 +1,361 @@
+Aus dem Obigen schließt man!), daß von der Sonnenoberfläche kom- 
+mendes Licht, welches von einem solchen Erzeuger herrührt, eine um 
+etwa zwei Millionstel größere Wellenlänge besitzt, als das von gleichen 
+Stoffen auf der Erde erzeugte Licht. 
+
+
+$ 20. Einfluß der Schwere auf die elektromagnetischen 
+Vorgänge. 
+
+Beziehen wir einen elektromagnetischen Vorgang in einem Zeit- 
+punkt auf ein beschleunigungsfreies Bezugssystem S’, das momentan 
+relativ zu dem wie oben beschleunigten Bezugssystem & ruht, so gelten 
+gemäß (5) und (6) die Gleichungen 
+
+1/,,,eX\ oN om 
+i (e ur + ar) ai a etc. 
+
+und 
+
+191 ƏY 97 
+
+Sp mr ete. 
+
+c òt 0x oy 
+Nach dem Obigen können wir die auf S’ bezogenen Größen @, w, X’, 
+L’, x ete. den entsprechenden auf &° bezogenen Größen ọ, u, X, L, 
+§ etc. ohne weiteres gleichsetzen, falls wir uns auf eine unendlich 
+kurze Zeit beschränken?), welche der Zeit der relativen Ruhe von S’ 
+und X unendlich nahe liegt. Ferner haben wir ¢’ durch die Lokal- 
+zeit 0 zu ersetzen. Dagegen dürfen wir nicht einfach 
+
+do 
+ot òo 
+
+setzen, und zwar deshalb, weil ein in bezug auf & ruhender Punkt, 
+auf den sich die auf £ transformierten Gleichungen beziehen sollen, 
+relativ zu S° während des Zeitteilchens dt’ == do seine Geschwindigkeit 
+ändert, welcher Änderung gemäß den Gleichungen (7a) und (7b) eine 
+zeitliche Änderung der auf © bezogenen Feldkomponenten entspricht. 
+Wir haben daher zu setzen: 
+
+
+1) Indem man voraussetzt, daß Gleichung (30a) auch für ein nicht- 
+homogenes Gravitationsfeld gelte. 
+
+2) Diese Beschränkung beeinträchtirt den Gültigkeitsbereich unserer 
+Resultate nicht, da die abzuleitenden Gesetze der Natur der Sache nach 
+von der Zeit nicht abhängen können. 
+
+31* 
+
+
+460 Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 
+
+
+oX’ OX òL 
+ot do dt 
+oY oY ou’ 
+var! rn 
+eZ’ of ¥ dN’ 
+T ak ot 
+
+
+Die auf © bezogenen elektromagnetischen 
+zunächst 
+
+
+1 oY oN òM 
+„(eu urn oa ee 
+1 oY òL 
+A et ” +. ree oe 
+1 : Ae 
+(eur Ga) 
+1 = ar 07 
+còs of on 
+1/8M 7 0Z 
+> c z)= Os 
+LON yy) aX _ 
+c\ 0G c en 
+
+
+Diese Gleichungen multiplizieren wir mit (1 + 
+
+
+Abkürzung 
+Y+ — x + y S` 
+j \ o2) 
+o*=o(1+ 73) 
+
+
+Wir erhalten dann, indem wir Glieder 
+nachlässigen, die Gleichungen: 
+
+
+14 EAN ON 
+.(e Kr ie) on 
+lf, ,o¥*\ dL 
+(emt yg) = az 
+Lf F ò M * 
+B u- den 
+
+AG U 0 05 
+
+1aL* _dy* 82° | 
+c èo 8 07 | 
+1 ò M* oZ” _ oN” 
+
+e òs og ar l 
+Lane A ar 
+ce òg 07 es 
+
+
+ye=Y/1 
+\ Tr 
+
+
+= 
+m 
+
+
+do 
+
+
+OL 
+eae, 
+006 C 
+—** 
+tir 
+
+
+REN lauten also 
+
+
+ò N 
+E 
+
+
+- 
+
+
+- — 
+
+
+aX 
+oc 
+oy 
+eg 
+
+
+Ta T 
+
+
+S und setzen zur 
+
+
+1% 
+£ 
+
+
+§) ete 
+
+
+zweiten Grades in y ver- 
+
+
+ty In 
+
+
+"04u7* 
+
+
+
+
+
+0." (31a) 
+
+
+oL* 
+
+
+en 
+
+
+Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 461 
+
+
+Aus diesen Gleichungen ersieht man zunächst, wie das Gravitationsfeld 
+die statischen und stationären Erscheinungen beeinflußt. Die geltenden 
+Gesetzmäßigkeiten sind dieselben wie im gravitationsfreien Felde; nur 
+
+
+sind die Feldkomponenten X etc. durch x( 1+ 3) etc. und ọ durch 
+
+
+7s 
+0 (1 + 2) ersetzt. 
+
+
+Um ferner den Verlauf nichtstationärer Zustände zu übersehen, 
+bedienen wir uns der Zeit r sowohl bei den nach der Zeit differen- 
+zierten Gliedern als auch für die Definition der Geschwindigkeit der 
+Elektrizität, d. h. wir setzen gemäß (30) 
+
+
+ò yS\ 0 
+sont Sie 
+
+
+W: = (1 +75). 
+
+
+und 
+
+
+Wir erhalten so 
+1 ; * 4 s pi d 
+
+s (o Ww: + =) = Da — pn etc. (31 b) 
+C ( 1+ > ca 
+
+
+
+
+
+und 
+
+
+* | 
+ee ee (32 b) 
+
+
+Auch diese Gleichungen sind von derselben Form wie die ent- 
+sprechenden des beschleunigungs- bzw. gravitationsfreien Raumes; hier 
+tritt aber an die Stelle von c der Wert 
+
+
+(14 )=el1+)- 
+
+
+\ 
+$ 
+` x 
+
+
+Es folgt hieraus, daß die Lichtstrahlen, welche nicht in der §-Achse 
+verlaufen, durch das Gravitationsfeld gekrümmt werden; die Richtungs- 
+änderung beträgt, wie leicht zu ersehen, pro Zentimeter Lichtweg 
+7 
+2 
+und der des Lichtstrahles bedeutet. 
+
+Mittels dieser Gleichungen und den aus der Optik ruhender Körper 
+bekannten Gleichungen zwischen Feldstirke und elektrischer Strömung 
+an einem Orte läßt sich der Einfluß des Gravitationsfeldes auf die 
+optischen Erscheinungen bei ruhenden Körpern ermitteln. Es ist hier- 
+bei zu berücksichtigen, daß jene Gleichungen aus der Optik ruhender 
+Körper für die Lokalzeit 0 gelten. Leider ist der Einfluß des irdischen 
+Schwerefeldes nach unserer Theorie ein so geringer (wegen der Klein- 
+
+
+sing, wobei @ den Winkel zwischen der Richtung der Schwerkraft 
+
+
+462 Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 
+
+
+heit von oa daB eine Aussicht auf Vergleichung der Resultate der 
+c 
+Theorie mit der Erfahrung nicht besteht. 
+Multiplizieren wir die Gleichungen (81a) und (32a) der Reihe 
+
+
+X* N* 
+nach mit EERS und integrieren über den unendlichen Raum, 
+n 
+
+
+so erhalten wir bei Benutzung unserer früheren Bezeichnungsweise: 
+
+
+7s\* © 
+/G+3) an (u X+uY-+u Z)dwo 
+
+
+r&y, 1 ò 72 2 72 = 
++ f(a+%) = zg Č + Y?.... + N?) do = 0. 
+
+
+Na (u X+ u, Y+ u Z) ist die der Materie pro Volumeneinheit 
+
+
+und Einheit der Lokalzeit 0 zugeführte Energie 77., falls diese Energie 
+mittels an der betreffenden Stelle befindlicher Meßnmittel gemessen 
+
+
+wird. Folglich ist gemäß (30) = (1 = 
+
+
+rs die der Materie pro 
+
+
+Volumeneinheit und Einheit der Zeit t zugeführte (ebenso gemessene) 
+
+Energie. er (Y¥2+ ¥2,,... + N?) ist die elektromagnetische Ener- 
+
+gie € pro Volumeneinheit — ebenso gemessen, Berticksichtigen wir 
+ò ð ; 
+
+ferner, daß gemäß (30) w= 7); zu setzen ist, so er- 
+
+
+halten wir 
+
+
+; d Š 
+Jat imio + a; ([(2+7%3)edo} =o. 
+
+
+Diese Gleichung drückt das Prinzip von der Erhaltung der Energie 
+aus und enthält ein sehr bemerkenswertes Resultat. Eine Energie bzw. 
+eine Energiezufuhr, welche — an Ort und Stelle gemessen — den 
+Wert E=:£do bezw. E=n dowdt hat, liefert zum Energieintegral 
+außer dem ihrer Größe entsprechenden Wert E noch einen ihrer Lage 
+
+
+
+
+
+J ‘ í 
+entsprechenden Wert a y = - ®. Jeglicher Energie F kommt also 
+
+
+im Gravitationsfelde eine Energie der Lage zu, die ebenso groß ist, wie 
+
+
+die Energie der Lage einer „ponderabeln“ Masse von der Größe —,. 
+c 
+
+
+Der im $ 11 abgeleitete Satz, daß einer Energiemenge E eine 
+
+
+Y 
+
+
+E : ae ee t 
+Masse von der Größe -, zukomme, gilt also, falls die im $ 17 einge- 
+c 
+
+
+führte Voraussetzung zutriftt, nicht nur für die träge, sondern auch für 
+die gravitierende Masse. 
+(Eingegangen 4. Dezember 1907.) 
+
+
+Literatur der Elektronik. 
+
+
+I. Die Ionen in Gasen, Metallen und Elektrolyten. 
+
+

@@ -1,0 +1,30 @@
+import PalomarEinstein.E1
+
+#print axioms PalomarEinstein.E1.Minkowski.boostWith_form
+#print axioms PalomarEinstein.E1.Minkowski.boostWith_inverse
+#print axioms PalomarEinstein.E1.Minkowski.form_transverseUnit
+#print axioms PalomarEinstein.E1.gamma_sq_mul
+#print axioms PalomarEinstein.E1.seed_gamma_identity_refuted
+#print axioms PalomarEinstein.E1.boostWith_minkowski
+#print axioms PalomarEinstein.E1.boostX_minkowski
+#print axioms PalomarEinstein.E1.boostX_lightCone_iff
+#print axioms PalomarEinstein.E1.boost_changes_simultaneity
+#print axioms PalomarEinstein.E1.boostX_inverse
+#print axioms PalomarEinstein.E1.boost_moving_clock_time
+#print axioms PalomarEinstein.E1.addVelocity_admissible
+#print axioms PalomarEinstein.E1.sqrt_addVelocity
+#print axioms PalomarEinstein.E1.lorentzGamma_addVelocity
+#print axioms PalomarEinstein.E1.boostX_comp
+#print axioms PalomarEinstein.E1.addVelocity_assoc
+#print axioms PalomarEinstein.E1.transformed_speed_sq
+#print axioms PalomarEinstein.E1.transformed_speed_sqrt
+#print axioms PalomarEinstein.E1.transformed_speed_sqrt_sublight
+#print axioms PalomarEinstein.E1.transformed_speed_sqrt_lt_one
+#print axioms PalomarEinstein.E1.scale_sign_disjunction
+#print axioms PalomarEinstein.E1.transcription_p906_counterexample
+#print axioms PalomarEinstein.E1.superluminal_gamma_normalization_counterexample
+#print axioms PalomarEinstein.E1.unnormalized_null_counterexample
+#print axioms PalomarEinstein.E1.unnormalized_boost_interval_counterexample
+#print axioms PalomarEinstein.E1.addVelocity_zero_denominator_counterexample
+#print axioms PalomarEinstein.E1.speed_sqrt_requires_positive_denominator
+#print axioms PalomarEinstein.E1.signed_sublight_composition_example

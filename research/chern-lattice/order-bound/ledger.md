@@ -1,0 +1,7 @@
+1. OPEN [goal]: Prove the finite-target Weierstrass upper multiplicity bound for every PeriodPair in the quotient-fiber formulation and independently certify the unchanged corrected dot_N_fderiv helper, as precisely scoped in problem.md — problem.md
+2. OPEN: Formally identify the actual elliptic normalized projector bundle with oriented mapping degree two and C_s=-2s, including finite/infinite charts and orientation signs, without treating the raw fiber count as this theorem — OPEN-DEGREE-BRIDGE.md
+3. PROVED #1: The exact requested formal finite-target upper bound and stronger exhaustive exact-two count are proved for every period pair, and the unchanged corrected normalized tangency helper is independently certified — checks/claim.md
+4. CHECK #3 [lean]: PASS: full six-module coordinator rebuild, preserved Regularity receipt, all permitted axiom reports and exact source hashes checked; supporting and earlier-phase evidence separately replayed — checks/3-lean.md
+5. CHECK #3 [model]: PASS: independent reading covered quantifier scope, both plus/minus and critical cases, exhausted exact representatives, finite-order conversion and actual tangency-derivative mechanism — checks/3-read.md
+6. CHECK #3 [model]: PASS: m8 independently reviewed source fidelity and rebuilt primary, Regularity, and preserved dependency phases with no discrepancy in the scoped claims — checks/3-model.md
+- checkpoint after #6: progress

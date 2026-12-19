@@ -1,0 +1,5 @@
+command: python3 scripts/package_files.py
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein
+Wrote 854 explicit package files
+Payload bytes: 97804821
+exit_status=0

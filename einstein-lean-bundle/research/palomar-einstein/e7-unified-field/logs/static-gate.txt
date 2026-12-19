@@ -1,0 +1,5 @@
+PASS	PalomarEinstein.E7.LaterUnified	19 declarations	standard axioms only
+PASS	PalomarEinstein.E7.Controls	15 declarations	standard axioms only
+PASS	PalomarEinstein/E7.lean	clean compile receipt
+PASS	static executable-code scan	3 Lean files
+PASS	coverage/axiom gate	34 declarations

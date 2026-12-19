@@ -1,0 +1,26 @@
+import Mathlib
+open Function Set MeasureTheory
+#check Finset.sum_tsum
+#check Finset.tsum_sum
+#check tsum_sum
+#check Finset.sum_comm
+#check Finset.sum_map
+#check Finset.sum_equiv
+#check Equiv.sum_comp
+#check tsum_mul_left
+#check tsum_mul_right
+#check tsum_const_smul
+#check MeasureTheory.integral_finset_sum
+#check MeasureTheory.integral_finsetSum
+#check MeasureTheory.integral_const_mul
+#check MeasureTheory.integral_indicator
+#check MeasureTheory.integral_indicator_const
+#check MeasureTheory.integral_indicator_one
+#check Complex.volume_closedBall
+#check Complex.volume_ball
+#check Metric.volume_closedBall
+#check Complex.volume_preserving_equiv_real_prod
+#check Complex.volume_closedBall_eq
+#check MeasureTheory.Measure.addHaar_closedBall
+#check MeasureTheory.Measure.addHaar_ball
+#check MeasureTheory.Measure.addHaar_closedBall_center

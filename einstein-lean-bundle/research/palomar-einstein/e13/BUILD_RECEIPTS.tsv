@@ -1,0 +1,6 @@
+receipt	exact_command	exit_status	log	scope
+focused	bash research/palomar-einstein/e13/scripts/build_focused.sh	0	logs/build-focused.log	six sequential direct Lean builds and 28 axiom reports
+receipt_audit	python3 research/palomar-einstein/e13/scripts/verify_receipts.py research/palomar-einstein/e13/logs/build-focused.log	0	logs/receipt-audit.log	28 declaration rows, forbidden-construct scan, permitted axioms
+evidence	bash research/palomar-einstein/e13/scripts/check_evidence.sh	0	logs/evidence-gate.log	13 primary hashes, 9 reading aids, raster evidence, historical and new symbolic checks
+lake	cd research/palomar-einstein && lake build E13PriorArt	0	logs/lake-build-e13.log	integrated Lake library, 8 jobs, current six source hashes
+cold_copy	cd <new-member-owned-copy> && python3 scripts/prepare_oleans.py && lake build E13PriorArt	0	logs/clean-copy-lake.log	source-only copy with zero initial project olean files and unchanged adapter

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "accessed": "2026-12-18",
+  "files": {
+    "mcmullen-math213b-course.pdf": {
+      "url": "https://people.math.harvard.edu/~ctm/math213b/home/course/course.pdf",
+      "sha256": "1442374a6f3a389a426d966103adb689e5947e80efb4bcee34b6018383a30406",
+      "role": "McMullen Riemann Surfaces, 2026-04-28, full 183-page author PDF"
+    },
+    "mcmullen-math213b-course.txt": {
+      "url": "local: pdftotext -layout mcmullen-math213b-course.pdf",
+      "sha256": "a91bb883e205b86ac5b406939f1fce088ecb9208675ebf16746db406126608c8",
+      "role": "layout-preserving text actually searched and read"
+    },
+    "dlmf-23.2.html": {
+      "url": "https://dlmf.nist.gov/23.2",
+      "sha256": "c466ab70a28f0e9a1c9e7b6eafe8737774d75d878b87945af6c727b7fc6b86f1",
+      "role": "DLMF definitions, poles and periodicity, Version 1.2.9"
+    },
+    "dlmf-23.3.html": {
+      "url": "https://dlmf.nist.gov/23.3",
+      "sha256": "c7bea64659520d9adb5689cd581b09dfb2721488b0fcda017fa1e5952ee264c4",
+      "role": "DLMF half-period values and differential equation, Version 1.2.9"
+    },
+    "dlmf-23.9.html": {
+      "url": "https://dlmf.nist.gov/23.9",
+      "sha256": "0e0c6ead0e88872f9abfe7ce9251f560a0c8d22d44b68a9d96f9789950363656",
+      "role": "DLMF Laurent expansion, Version 1.2.9"
+    },
+    "dlmf-23.2.E4.tex": {
+      "url": "https://dlmf.nist.gov/23.2.E4.tex",
+      "sha256": "ab7f6569c364a292e9ec1f73bcb6bb620f26235ccb589d5a79b83141eabae617",
+      "role": "definition of the Weierstrass wp series"
+    },
+    "dlmf-23.2.E9.tex": {
+      "url": "https://dlmf.nist.gov/23.2.E9.tex",
+      "sha256": "ce21ed6705e116c864721ffdb27968aea6d0b924ba90568f0e48f9d852e6b6ea",
+      "role": "two-periodicity"
+    },
+    "dlmf-23.2.E10.tex": {
+      "url": "https://dlmf.nist.gov/23.2.E10.tex",
+      "sha256": "876c5d85f26e4770bdd260729e188115f1e6b4b5e491cc2793509324c1da79e2",
+      "role": "half-period derivative zeros"
+    },
+    "dlmf-23.3.E9.tex": {
+      "url": "https://dlmf.nist.gov/23.3.E9.tex",
+      "sha256": "73f36991e13affa0a461bb8f4941f65adbed5dfa18adcdc4c4d39cb7b3cb52f7",
+      "role": "e_j equals wp(omega_j)"
+    },
+    "dlmf-23.9.E2.tex": {
+      "url": "https://dlmf.nist.gov/23.9.E2.tex",
+      "sha256": "6149e16722b5638ae5b13464df177b1980a8d0258da2e1fc927c68fdbffb279e",
+      "role": "Laurent series with no constant or z term"
+    },
+    "dlmf-23.10.E17.tex": {
+      "url": "https://dlmf.nist.gov/23.10.E17.tex",
+      "sha256": "48e25c1625b50032afd0d2f08e138888336bb727a559ee1d87610ab13b278661",
+      "role": "homogeneity wp(cz|cL)=c^-2 wp(z|L)"
+    }
+  }
+}

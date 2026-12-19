@@ -1,0 +1,9 @@
+command: python3 scripts/verify_receipts.py logs/build-focused.log
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e13
+verified Lean sources: 6
+verified declaration ledger rows: 28
+verified axiom reports in log: 28
+permitted axioms: propext, Classical.choice, Quot.sound
+forbidden construct scan: PASS
+E13 build receipt audit: PASS
+exit_status=0

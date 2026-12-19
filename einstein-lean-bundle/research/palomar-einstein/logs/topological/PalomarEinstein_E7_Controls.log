@@ -1,0 +1,69 @@
+module=PalomarEinstein.E7.Controls
+source=e7-unified-field/PalomarEinstein/E7/Controls.lean
+source_sha256=92b007c6937b74f8e9779dab0f6827948e6dd84d940fc34784d0a50041cad085
+command=lake build +PalomarEinstein.E7.Controls
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E7.Controls
+ℹ [2/3] Replayed PalomarEinstein.E7.LaterUnified
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:351:0: 'PalomarEinstein.E7.eq_zero_of_symmFirstTwo_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:352:0: 'PalomarEinstein.E7.lastSkewPart_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:353:0: 'PalomarEinstein.E7.connection_symm_last_of_nil_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:354:0: 'PalomarEinstein.E7.conjugate_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:355:0: 'PalomarEinstein.E7.symmetricPart_isSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:356:0: 'PalomarEinstein.E7.antisymmetricPart_isAntisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:357:0: 'PalomarEinstein.E7.eq_symmetricPart_add_antisymmetricPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:358:0: 'PalomarEinstein.E7.decomposition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:359:0: 'PalomarEinstein.E7.connection_of_linearized_metric_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:360:0: 'PalomarEinstein.E7.frameMetric_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:361:0: 'PalomarEinstein.E7.dual_identity_left_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:362:0: 'PalomarEinstein.E7.dual_identity_right_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:363:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:364:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:365:0: 'PalomarEinstein.E7.dual_identity_right_of_left_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:366:0: 'PalomarEinstein.E7.dual_identity_left_of_right_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:367:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_left_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:368:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_right_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:369:0: 'PalomarEinstein.E7.weitzenboeck_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Replayed PalomarEinstein.E7.Controls
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:180:0: 'PalomarEinstein.E7.Controls.wideJ_wideH_left_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:181:0: 'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:182:0: 'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:183:0: 'PalomarEinstein.E7.Controls.left_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:184:0: 'PalomarEinstein.E7.Controls.tallFrame_right_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:185:0: 'PalomarEinstein.E7.Controls.tallFrame_metric_product_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:186:0: 'PalomarEinstein.E7.Controls.tallFrame_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:187:0: 'PalomarEinstein.E7.Controls.right_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:188:0: 'PalomarEinstein.E7.Controls.nonorthogonal_rotation_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:189:0: 'PalomarEinstein.E7.Controls.characteristic_two_obstructs_elimination' depends on axioms: [propext, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:190:0: 'PalomarEinstein.E7.Controls.fixture_linearized_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:191:0: 'PalomarEinstein.E7.Controls.fixture_linearized_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:192:0: 'PalomarEinstein.E7.Controls.fixture_linearized_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:193:0: 'PalomarEinstein.E7.Controls.fixture_linearized_missing_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/Controls.lean:194:0: 'PalomarEinstein.E7.Controls.decomposition_half_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.12 maxrss_kb=113940 exit=0
+
+elapsed_seconds=0.130
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E7/Controls.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

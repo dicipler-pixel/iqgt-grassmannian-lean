@@ -1,0 +1,19 @@
+module=Historical.Seed.Electrodynamics
+source=Historical/Seed/Electrodynamics.lean
+source_sha256=f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946
+command=lake build +Historical.Seed.Electrodynamics
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +Historical.Seed.Electrodynamics
+ℹ [2/2] Built Historical.Seed.Electrodynamics (8.2s)
+info: Historical/Seed/Electrodynamics.lean:65:0: 'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:66:0: 'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Historical/Seed/Electrodynamics.lean:67:0: 'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=8.26 maxrss_kb=2030056 exit=0
+
+elapsed_seconds=8.269
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/Historical/Seed/Electrodynamics.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

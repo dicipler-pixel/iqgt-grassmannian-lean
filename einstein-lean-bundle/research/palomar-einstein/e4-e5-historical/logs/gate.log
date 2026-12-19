@@ -1,0 +1,9 @@
+BUILD PASS 12 modules, sequential zero exits, no warnings/errors
+AXIOMS PASS 69 reports use only ['Classical.choice', 'Quot.sound', 'propext']
+COVERAGE PASS 37 unique declaration/anchor/hypothesis/axiom rows
+CONTROLS PASS 7 explicit negative fixtures are covered and proved
+FORBIDDEN-CONSTRUCT PASS 12 Lean sources
+DAG PASS all 15 internal imports are earlier in the acyclic focused build
+HASH PASS 16 current lane files match manifests/sources.sha256
+P5_GATE_RESULT=PASS
+EXIT_STATUS=0

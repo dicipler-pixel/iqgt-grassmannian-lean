@@ -1,0 +1,59 @@
+AnalyticAt.analyticOrderAt_eq_natCast.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} {n : ℕ} {z₀ : 𝕜} (hf : AnalyticAt 𝕜 f z₀) :
+  analyticOrderAt f z₀ = ↑n ↔ ∃ g, AnalyticAt 𝕜 g z₀ ∧ g z₀ ≠ 0 ∧ ∀ᶠ (z : 𝕜) in 𝓝 z₀, f z = (z - z₀) ^ n • g z
+order-bound/topological/Probe.lean:7:7: error(lean.unknownIdentifier): Unknown identifier `analyticOrderAt_eq_natCast_iff_iteratedDeriv`
+Complex.exp_nat_mul (x : ℂ) (n : ℕ) : Complex.exp (↑n * x) = Complex.exp x ^ n
+Complex.exp_nsmul (x : ℂ) (n : ℕ) : Complex.exp (n • x) = Complex.exp x ^ n
+order-bound/topological/Probe.lean:10:7: error(lean.unknownIdentifier): Unknown constant `Complex.exp_mul_nat`
+Complex.exp_log {x : ℂ} (hx : x ≠ 0) : Complex.exp (Complex.log x) = x
+Complex.log_one : Complex.log 1 = 0
+Complex.one_mem_slitPlane : 1 ∈ Complex.slitPlane
+order-bound/topological/Probe.lean:14:7: error(lean.unknownIdentifier): Unknown identifier `one_mem_slitPlane`
+HasStrictDerivAt.hasStrictFDerivAt_equiv.{u} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {f : 𝕜 → 𝕜} {f' x : 𝕜}
+  (hf : HasStrictDerivAt f f' x) (hf' : f' ≠ 0) :
+  HasStrictFDerivAt f (↑((ContinuousLinearEquiv.unitsEquivAut 𝕜) (Units.mk0 f' hf'))) x
+HasStrictFDerivAt.toOpenPartialHomeomorph.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F)
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) : OpenPartialHomeomorph E F
+HasStrictFDerivAt.mem_toOpenPartialHomeomorph_source.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F]
+  {f : E → F} {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) :
+  a ∈ (HasStrictFDerivAt.toOpenPartialHomeomorph f hf).source
+HasStrictFDerivAt.eventually_left_inverse.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) :
+  ∀ᶠ (x : E) in 𝓝 a, HasStrictFDerivAt.localInverse f f' a hf (f x) = x
+HasStrictFDerivAt.eventually_right_inverse.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) :
+  ∀ᶠ (y : F) in 𝓝 (f a), f (HasStrictFDerivAt.localInverse f f' a hf y) = y
+order-bound/topological/Probe.lean:20:7: error(lean.unknownIdentifier): Unknown constant `Complex.exists_nat_pow`
+order-bound/topological/Probe.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Complex.isAlgebraicallyClosed`
+IsAlgClosed.exists_pow_nat_eq.{u} {k : Type u} [Field k] [IsAlgClosed k] (x : k) {n : ℕ} (hn : 0 < n) : ∃ z, z ^ n = x
+IsAlgClosed.exists_root.{u} {k : Type u} [Field k] [IsAlgClosed k] (p : Polynomial k) (hp : p.degree ≠ 0) :
+  ∃ x, p.IsRoot x
+Polynomial.nthRoots.{u} {R : Type u} [CommRing R] [IsDomain R] (n : ℕ) (a : R) : Multiset R
+Polynomial.card_nthRoots.{u} {R : Type u} [CommRing R] [IsDomain R] (n : ℕ) (a : R) : (Polynomial.nthRoots n a).card ≤ n
+Polynomial.nthRoots_zero.{u} {R : Type u} [CommRing R] [IsDomain R] (r : R) : Polynomial.nthRoots 0 r = 0
+Polynomial.mem_nthRoots.{u} {R : Type u} [CommRing R] [IsDomain R] {n : ℕ} (hn : 0 < n) {a x : R} :
+  x ∈ Polynomial.nthRoots n a ↔ x ^ n = a
+order-bound/topological/Probe.lean:28:7: error(lean.unknownIdentifier): Unknown constant `Complex.nthRoots`
+order-bound/topological/Probe.lean:29:7: error(lean.unknownIdentifier): Unknown constant `Complex.nthRootsFinset`
+Complex.exp_eq_one_iff {x : ℂ} : Complex.exp x = 1 ↔ ∃ n, x = ↑n * (2 * ↑Real.pi * Complex.I)
+Complex.exp_ne_zero (x : ℂ) : Complex.exp x ≠ 0
+HasUniqueRoots.pow_left_injective.{u_2} {M : Type u_2} {inst✝ : Monoid M} [self : HasUniqueRoots M] ⦃n : ℕ⦄
+  (hn : n ≠ 0) : Injective fun a => a ^ n
+order-bound/topological/Probe.lean:33:7: error(lean.unknownIdentifier): Unknown identifier `pow_right_injective`
+Set.Countable.isConnected_compl_of_one_lt_rank.{u_1} {E : Type u_1} [AddCommGroup E] [Module ℝ E] [TopologicalSpace E]
+  [ContinuousAdd E] [ContinuousSMul ℝ E] (h : 1 < Module.rank ℝ E) {s : Set E} (hs : s.Countable) : IsConnected sᶜ
+order-bound/topological/Probe.lean:35:7: error(lean.unknownIdentifier): Unknown constant `Set.Finite.isConnected_compl_of_one_lt_rank`
+IsCoveringMapOn.of_isLocalHomeomorphOn.{u_1, u_2} {E : Type u_1} {X : Type u_2} [TopologicalSpace E]
+  [TopologicalSpace X] {f : E → X} {s : Set X} [T2Space E] [T2Space X] [CompactSpace E] (hf : Continuous f)
+  (h : IsLocalHomeomorphOn f (f ⁻¹' s)) : IsCoveringMapOn f s
+IsEvenlyCovered.toTrivialization.{u_1, u_2, u_3} {E : Type u_1} {X : Type u_2} [TopologicalSpace E] [TopologicalSpace X]
+  {f : E → X} {I : Type u_3} [TopologicalSpace I] {x : X} [Nonempty I] (h : IsEvenlyCovered f x I) :
+  Bundle.Trivialization (↑(f ⁻¹' {x})) f
+Nat.card_congr.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α ≃ β) : Nat.card α = Nat.card β
+Nat.card_pos.{u_1} {α : Type u_1} [Nonempty α] [Finite α] : 0 < Nat.card α
+Nat.card_eq_two_iff.{u_1} {α : Type u_1} : Nat.card α = 2 ↔ ∃ x y, x ≠ y ∧ {x, y} = univ
+order-bound/topological/Probe.lean:41:7: error(lean.unknownIdentifier): Unknown constant `Nat.card_subtype_iff`

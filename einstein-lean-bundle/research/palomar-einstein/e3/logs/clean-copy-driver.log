@@ -1,0 +1,28 @@
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m4/.scratch/e3-clean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MATHLIB_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+Clock.final	0	2.01	2677908	PalomarEinstein/E3/Historical/Clock.lean
+Metric.final	0	1.30	2250684	PalomarEinstein/E3/Historical/Metric.lean
+Dynamics.retry4	0	1.81	2678520	PalomarEinstein/E3/Historical/Dynamics.lean
+Integrated.final	0	1.33	2731008	PalomarEinstein/E3/Integrated.lean
+E3.umbrella.retry2	0	1.25	2713216	PalomarEinstein/E3.lean
+Controls	0	1.35	2729644	PalomarEinstein/E3/Controls.lean
+Axioms	0	1.23	2714112	checks/Axioms.lean
+PASS final build Clock.final: PalomarEinstein/E3/Historical/Clock.lean
+PASS final build Metric.final: PalomarEinstein/E3/Historical/Metric.lean
+PASS final build Dynamics.retry4: PalomarEinstein/E3/Historical/Dynamics.lean
+PASS final build Integrated.final: PalomarEinstein/E3/Integrated.lean
+PASS final build E3.umbrella.retry2: PalomarEinstein/E3.lean
+PASS final build Controls: PalomarEinstein/E3/Controls.lean
+PASS final build Axioms: checks/Axioms.lean
+3f68cf313b7acbf0620dd85c0ed0bb6d75ea24715b514797fa2afce8b55300ea  PalomarEinstein/E3/Historical/Clock.lean
+a2c422c44c4b938ef817a4e5f501e01ef0e6cee987ba57bdc1a5f042fab3453b  PalomarEinstein/E3/Historical/Metric.lean
+c71a5b573ef8e823542dbb098619e0f83753370a4526cae47b82e3a20d896e08  PalomarEinstein/E3/Historical/Dynamics.lean
+09cdd56909ce071bf00eaca4ea54ff67124bd9c473fbbcdeab87d9a121ce1c65  PalomarEinstein/E3/Integrated.lean
+e2ff6b994b8a73d65d7ce79cd02c42a27392de02acc0decb28e3fdd8fa701e6b  PalomarEinstein/E3.lean
+10c9bd870a36783006a38acaf7c962c4207e794e63db5250996aeb7c9cad2910  PalomarEinstein/E3/Controls.lean
+PASS source map: all 52 declarations exactly once with anchors and scope
+PASS exhaustive axiom coverage: 52 declarations, 8 controls, permitted triple only
+PASS symbolic check derive-baseline
+PASS symbolic check derive-extended
+ALL E3 LOCAL RECEIPT CHECKS PASSED

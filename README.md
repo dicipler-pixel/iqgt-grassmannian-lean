@@ -76,6 +76,20 @@ affords"). The file is [`IqgtGrassmannian/Basic.lean`](IqgtGrassmannian/Basic.le
 proved is in [`LIMITATIONS.md`](LIMITATIONS.md). Which Lean object each statement uses, Mathlib's or the
 one already proved in upg-lean, and why, is in [`LEAN_NOTES.md`](LEAN_NOTES.md).
 
+## Related research annex
+
+The [`research/`](research/README.md) directory now contains the separate
+Chern-lattice construction, Weierstrass finite-fiber Lean certificate, corrected
+tangency helper and IQGT visual atlas. Start with the
+[**Chern-lattice status index**](research/chern-lattice/INDEX.md).
+These are separate research packages, not additional theorems in the 94-theorem
+badge above. They retain their own source scopes, reproduction records and open
+limitations. The new global/order-bound modules were built with Lean 4.35.0 and
+Mathlib `56a005855e`; the existing library and CI remain pinned to v4.34.1.
+The larger Einstein/Palomar source and evidence workstreams are indexed at
+[`research/PALOMAR-EINSTEIN.md`](research/PALOMAR-EINSTEIN.md), with their own
+preserved prefix and finite/local scope limits.
+
 ## Figures
 
 All eighteen figures of the paper, as SVG in [`paper/figures/`](paper/figures/), with the scripts that draw them.

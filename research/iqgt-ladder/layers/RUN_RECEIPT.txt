@@ -1,0 +1,45 @@
+D2 layers/walls reproduction receipt
+UTC final replay: 2026-12-18 (date command recorded during work)
+
+Commands run from research/iqgt-ladder/layers:
+  PYTHONDONTWRITEBYTECODE=1 python3 check_layers.py > check-output.txt
+  exit status 0
+  PYTHONDONTWRITEBYTECODE=1 python3 check_layers.py > <member>/.scratch/check-output.cold.txt
+  cmp check-output.txt <member>/.scratch/check-output.cold.txt
+  exit status 0; output byte-identical
+The documented relative-path invocation from the lane directory was also run directly
+and compared byte-for-byte: COLD_REPLAY_BYTE_IDENTICAL PASS.
+An additional member .scratch/cold-final source copy was executed independently;
+actual.txt matched expected.txt byte-for-byte and its source matched the lane source.
+The first post-run source-comparison path had the wrong relative depth and exited 2
+(file not found); the corrected project-relative comparison exited 0. No mathematical
+or numerical assertion failed in that correction.
+
+Observed versions:
+  numpy 2.5.3
+  sympy 1.14.0
+  lean --version: Lean 4.35.0, compiler eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+No Lean elaboration was performed; there is no Lean theorem in this lane.
+
+Exact coverage:
+  internal and external bound-order controls;
+  degree-one radial map derivative/integral and Gram values;
+  degree-zero nonconstant cap-map metric values.
+Independent support:
+  seed 20261218, 80 random jet trials for two to four layers;
+  worst residual 3.1086244689504383e-15;
+  pair-block identity residual 9.485749680535094e-16;
+  direct radial 2x2 metric/sign comparison error 2.7755575615628914e-17;
+  monopole chamber quadrature errors below 2.1e-14.
+Random tests and quadrature are not used as proof of a theorem or degree.
+
+Primary-text source read:
+  https://arxiv.org/html/2205.07900v2
+  full body fetched 2026-12-18, tool envelope included;
+  SHA-256 d8328ab0b7f70ba14ac2dc98df194c236807848bd5f3e3b63a6f2ba3e702e5f5
+Exact equation/prose scope is recorded in REPORT.md section 8.
+
+Final artifact SHA-256:
+  REPORT.md        35b424559a2a7497d40c527940fee022d0293dd98f6b9762648c7f541f842b88
+  check_layers.py  4bec501c36a3ba318424b0beedb7ca6fb027b983c4a37f38e75753b821beeacd
+  check-output.txt ab6fda528044116093953a872378dff3ce8c099bf19614a5631aebbe06b43b65

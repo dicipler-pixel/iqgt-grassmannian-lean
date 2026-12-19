@@ -1,0 +1,113 @@
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_expected=56a005855ea17e0b0958f73ec801ae140b0a1679
+mathlib_actual=56a005855ea17e0b0958f73ec801ae140b0a1679
+'ChernLattice.proj_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.compl_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_mul_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.trace_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_chart_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.affineComplProj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.proj_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hamiltonian_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+accepted_core_status=PASS
+'ChernLattice.Global.ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_eq_of_quotient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.torusEllipticMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.weierstrassP_global_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.weierstrassP_global_pole_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_global_pole_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.invWeierstrassP_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.invWeierstrassP_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_eq_zero_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.derivWeierstrassP_half_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_ellipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+EllipticGlobal_status=PASS
+'ChernLattice.Global.ellipticProjector_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticProjector_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.Global.continuousAt_ellipticProjector_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_eq_of_quotient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.torusEllipticProjector_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_eq_core_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_eq_core_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticComplement_eq_core_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticComplement_eq_core_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_pole_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_ellipticProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_ellipticComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_ellipticHamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticComplement_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_torusEllipticProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticProjector_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_mul_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticHamiltonian_mul_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProjectorGlobal_status=PASS
+'ChernLattice.Global.isConnected_compl_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.weierstrassP_not_eventually_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.invWeierstrassP_not_eventually_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.exists_analytic_local_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.complexTorusCompactSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+EllipticTopology_status=PASS
+'ChernLattice.Global.riemannInv_infty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInv_coe_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInvFinite_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInvFinite_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInv_coe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInvHomeomorph_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_riemannInvFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.continuous_riemannInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInvHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+RiemannSphere_status=PASS
+'ChernLattice.Global.nhds_le_map_ellipticMap_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.riemannInv_ellipticMap_pole_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.nhds_le_map_ellipticMap_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpenMap_ellipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.isOpenMap_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.surjective_torusEllipticMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_surjective_on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+EllipticOpen_status=PASS
+'ChernLattice.Global.ellipticMap_eq_infty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.torusEllipticMap_eq_infty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.ellipticMap_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.exists_two_distinct_preimages_of_not_halfPeriod_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EllipticFibers_status=PASS
+'ChernLattice.Global.global_elliptic_topological_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EllipticCertificate_status=PASS
+prohibited_hole_or_custom_axiom_scan=PASS
+build_axiom_scan=PASS
+d85d2626391f7f3a380fb411f47bee9d27705f7c7da3ad359c89a68b28378aa3  EllipticGlobal.lean
+d3b518fbe5da94af34dfe15a2862fe66fda9d3912c0174637b041341384d498d  ProjectorGlobal.lean
+c9b8557646b8696ba7cbbe5441a1bbc4b72875200a8bc052559a6d425477da4f  EllipticTopology.lean
+7d89a4d3f59d36df9566d8e2f81a2753e9bcc7189b4605c5b98bdf82bf012cea  RiemannSphere.lean
+883d4f7c3074bec815f69900935ede34eb34892b4d60d37844f6314e1fdb001f  EllipticOpen.lean
+6a14fcc2c0e6ba3fdf02744eb655c21fcd7000ff659199f053c05d7752a122b8  EllipticFibers.lean
+848aefa4ef99c340fa5c0f0cd1e15a253a3dac2a599f954491e5f0341b541ad6  EllipticCertificate.lean
+aaae84e4d7f1f4137b6cb5d82f7287d71c522a8e5fb375fffbfbff190566e658  verify.sh
+98623b38a6dc45af6fde00e437876f6079ffc710af0cf4f8ac80f5387f3f3546  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/lean/ChernProjector.lean
+9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff  /opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean
+global_elliptic_certificate_status=PASS

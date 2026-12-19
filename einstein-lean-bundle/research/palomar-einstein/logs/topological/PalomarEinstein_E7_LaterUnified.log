@@ -1,0 +1,41 @@
+module=PalomarEinstein.E7.LaterUnified
+source=e7-unified-field/PalomarEinstein/E7/LaterUnified.lean
+source_sha256=f179b55c0c50747ddd1a5273601c1fe77b82032369acb4166dee972bb41dd89b
+command=lake build +PalomarEinstein.E7.LaterUnified
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E7.LaterUnified
+ℹ [2/2] Replayed PalomarEinstein.E7.LaterUnified
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:351:0: 'PalomarEinstein.E7.eq_zero_of_symmFirstTwo_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:352:0: 'PalomarEinstein.E7.lastSkewPart_skewLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:353:0: 'PalomarEinstein.E7.connection_symm_last_of_nil_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:354:0: 'PalomarEinstein.E7.conjugate_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:355:0: 'PalomarEinstein.E7.symmetricPart_isSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:356:0: 'PalomarEinstein.E7.antisymmetricPart_isAntisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:357:0: 'PalomarEinstein.E7.eq_symmetricPart_add_antisymmetricPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:358:0: 'PalomarEinstein.E7.decomposition_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:359:0: 'PalomarEinstein.E7.connection_of_linearized_metric_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:360:0: 'PalomarEinstein.E7.frameMetric_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:361:0: 'PalomarEinstein.E7.dual_identity_left_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:362:0: 'PalomarEinstein.E7.dual_identity_right_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:363:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:364:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:365:0: 'PalomarEinstein.E7.dual_identity_right_of_left_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:366:0: 'PalomarEinstein.E7.dual_identity_left_of_right_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:367:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_left_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:368:0: 'PalomarEinstein.E7.frameMetric_mul_dualMetric_of_right_of_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e7-unified-field/PalomarEinstein/E7/LaterUnified.lean:369:0: 'PalomarEinstein.E7.weitzenboeck_rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=113860 exit=0
+
+elapsed_seconds=0.134
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E7/LaterUnified.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

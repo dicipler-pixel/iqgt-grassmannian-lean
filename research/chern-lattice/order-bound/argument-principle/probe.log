@@ -1,0 +1,71 @@
+MeromorphicOn.extract_zeros_poles.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {U : Set 𝕜} {f : 𝕜 → E} (h₁f : MeromorphicOn f U)
+  (h₂f : ∀ (u : ↑U), meromorphicOrderAt f ↑u ≠ ⊤) (h₃f : (MeromorphicOn.divisor f U).support.Finite) :
+  ∃ g,
+    AnalyticOnNhd 𝕜 g U ∧
+      (∀ (u : ↑U), g ↑u ≠ 0) ∧
+        f =ᶠ[codiscreteWithin U] (∏ᶠ (u : 𝕜), (fun x => x - u) ^ (MeromorphicOn.divisor f U) u) • g
+MeromorphicOn.logDeriv_mul_eventuallyEq.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {𝕜' : Type u_2}
+  [NontriviallyNormedField 𝕜'] [NormedAlgebra 𝕜 𝕜'] {f g : 𝕜 → 𝕜'} {U : Set 𝕜} (hf : MeromorphicOn f U)
+  (hg : MeromorphicOn g U) (h'f : ∀ x ∈ U, meromorphicOrderAt f x ≠ ⊤) (h'g : ∀ x ∈ U, meromorphicOrderAt g x ≠ ⊤) :
+  logDeriv (f * g) =ᶠ[codiscreteWithin U] logDeriv f + logDeriv g
+MeromorphicOn.logDeriv_finprod_zpow_eventuallyEq.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]
+  {𝕜' : Type u_2} [NontriviallyNormedField 𝕜'] [NormedAlgebra 𝕜 𝕜'] {U : Set 𝕜} {ι : Type u_3} {F : ι → 𝕜 → 𝕜'}
+  {d : ι → ℤ} (hd : (support d).Finite) (h : ∀ (i : ι), MeromorphicOn (F i) U)
+  (h' : ∀ (i : ι), ∀ x ∈ U, meromorphicOrderAt (F i) x ≠ ⊤) :
+  logDeriv (∏ᶠ (i : ι), F i ^ d i) =ᶠ[codiscreteWithin U] fun z => ∑ᶠ (i : ι), d i • logDeriv (F i) z
+dev/Probe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Complex.circleIntegral.integral_sub_inv_of_mem_ball`
+Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable.{u} {E : Type u} [NormedAddCommGroup E]
+  [NormedSpace ℂ E] {R : ℝ} (h0 : 0 ≤ R) {f : ℂ → E} {c : ℂ} {s : Set ℂ} (hs : s.Countable)
+  (hc : ContinuousOn f (closedBall c R)) (hd : ∀ z ∈ ball c R \ s, DifferentiableAt ℂ f z) :
+  ∮ (z : ℂ) in C(c, R), f z = 0
+DiffContOnCl.circleIntegral_eq_zero.{u} {E : Type u} [NormedAddCommGroup E] [NormedSpace ℂ E] {R : ℝ} (h0 : 0 ≤ R)
+  {f : ℂ → E} {c : ℂ} (hc : DiffContOnCl ℂ f (ball c R)) : ∮ (z : ℂ) in C(c, R), f z = 0
+ZLattice.isAddFundamentalDomain.{u_3, u_4} {ι : Type u_3} {E : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {L : Submodule ℤ E} [DiscreteTopology ↥L] [IsZLattice ℝ L] [Finite ι]
+  (b : Module.Basis ι ℤ ↥L) [MeasurableSpace E] [OpensMeasurableSpace E] (μ : Measure E) :
+  IsAddFundamentalDomain (↥L) (ZSpan.fundamentalDomain (Module.Basis.ofZLatticeBasis ℝ L b)) μ
+ZSpan.exist_unique_vadd_mem_fundamentalDomain.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {K : Type u_3}
+  [NormedField K] [NormedAddCommGroup E] [NormedSpace K E] (b : Module.Basis ι K E) [LinearOrder K]
+  [IsStrictOrderedRing K] [FloorRing K] [Finite ι] (x : E) : ∃! v, v +ᵥ x ∈ ZSpan.fundamentalDomain b
+MeasureTheory.IsAddFundamentalDomain.integral_eq_tsum''.{u_1, u_3, u_5} {G : Type u_1} {α : Type u_3} {E : Type u_5}
+  [AddGroup G] [AddAction G α] [MeasurableSpace α] [NormedAddCommGroup E] {s : Set α} {μ : Measure α}
+  [MeasurableConstVAdd G α] [VAddInvariantMeasure G α μ] [Countable G] [NormedSpace ℝ E]
+  (h : IsAddFundamentalDomain G s μ) (f : α → E) (hf : Integrable f μ) :
+  ∫ (x : α), f x ∂μ = ∑' (g : G), ∫ (x : α) in s, f (g +ᵥ x) ∂μ
+MeasureTheory.IsAddFundamentalDomain.vadd_of_comm.{u_1, u_3, u_6} {G : Type u_1} {α : Type u_3} [AddGroup G]
+  [AddAction G α] [MeasurableSpace α] {s : Set α} {μ : Measure α} {G' : Type u_6} [AddGroup G'] [AddAction G' α]
+  [MeasurableConstVAdd G' α] [VAddInvariantMeasure G' α μ] [VAddCommClass G' G α] (h : IsAddFundamentalDomain G s μ)
+  (g : G') : IsAddFundamentalDomain G (g +ᵥ s) μ
+MeasureTheory.IsAddFundamentalDomain.setIntegral_eq.{u_1, u_3, u_5} {G : Type u_1} {α : Type u_3} {E : Type u_5}
+  [AddGroup G] [AddAction G α] [MeasurableSpace α] [NormedAddCommGroup E] {s t : Set α} {μ : Measure α}
+  [MeasurableConstVAdd G α] [VAddInvariantMeasure G α μ] [Countable G] [NormedSpace ℝ E]
+  (hs : IsAddFundamentalDomain G s μ) (ht : IsAddFundamentalDomain G t μ) {f : α → E}
+  (hf : ∀ (g : G) (x : α), f (g +ᵥ x) = f x) : ∫ (x : α) in s, f x ∂μ = ∫ (x : α) in t, f x ∂μ
+MeasureTheory.MeasurePreserving.setIntegral_image_emb.{u_1, u_3, u_5} {X : Type u_1} {E : Type u_3}
+  {mX : MeasurableSpace X} [NormedAddCommGroup E] [NormedSpace ℝ E] {μ : Measure X} {Y : Type u_5}
+  {x✝ : MeasurableSpace Y} {f : X → Y} {ν : Measure Y} (h₁ : MeasurePreserving f μ ν) (h₂ : MeasurableEmbedding f)
+  (g : Y → E) (s : Set X) : ∫ (y : Y) in f '' s, g y ∂ν = ∫ (x : X) in s, g (f x) ∂μ
+MeasureTheory.integral_prod.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3} [MeasurableSpace α]
+  [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν] [NormedSpace ℝ E] [SFinite μ]
+  (f : α × β → E) (hf : Integrable f (μ.prod ν)) : ∫ (z : α × β), f z ∂μ.prod ν = ∫ (x : α), ∫ (y : β), f (x, y) ∂ν ∂μ
+MeasureTheory.integral_integral.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3} [MeasurableSpace α]
+  [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν] [NormedSpace ℝ E] [SFinite μ]
+  {f : α → β → E} (hf : Integrable (uncurry f) (μ.prod ν)) :
+  ∫ (x : α), ∫ (y : β), f x y ∂ν ∂μ = ∫ (z : α × β), f z.1 z.2 ∂μ.prod ν
+Complex.integral_comp_polarCoord_symm.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] (f : ℂ → E) :
+  ∫ (p : ℝ × ℝ) in polarCoord.target, p.1 • f (↑Complex.polarCoord.symm p) = ∫ (p : ℂ), f p
+dev/Probe.lean:19:7: error(lean.unknownIdentifier): Unknown constant `Complex.integrableOn_log_norm`
+MeromorphicOn.circleAverage_log_norm {c : ℂ} {R : ℝ} {f : ℂ → ℂ} (hR : R ≠ 0)
+  (h₁f : MeromorphicOn f (closedBall c |R|)) :
+  Real.circleAverage (fun x => Real.log ‖f x‖) c R =
+    ∑ᶠ (u : ℂ), ↑((MeromorphicOn.divisor f (closedBall c |R|)) u) * Real.log (R * ‖c - u‖⁻¹) +
+        ↑((MeromorphicOn.divisor f (closedBall c |R|)) c) * Real.log R +
+      Real.log ‖meromorphicTrailingCoeffAt f c‖
+dev/Probe.lean:21:7: error(lean.unknownIdentifier): Unknown constant `Complex.circleIntegrable_sub_inv_iff`
+Set.Countable.ae_notMem.{u_1} {α : Type u_1} {m0 : MeasurableSpace α} {s : Set α} (h : s.Countable) (μ : Measure α)
+  [NullSingletonClass μ] : ∀ᵐ (x : α) ∂μ, x ∉ s
+MeasureTheory.Measure.addHaar_sphere.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E]
+  [BorelSpace E] [FiniteDimensional ℝ E] (μ : Measure E) [μ.IsAddHaarMeasure] [Nontrivial E] (x : E) (r : ℝ) :
+  μ (sphere x r) = 0
+dev/Probe.lean:24:7: error(lean.unknownIdentifier): Unknown constant `Complex.volume_sphere`

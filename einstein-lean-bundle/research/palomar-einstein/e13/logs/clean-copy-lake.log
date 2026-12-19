@@ -1,0 +1,84 @@
+cold-copy: source-only e13 plus adapter configuration in member work/e13-clean-copy
+commands: python3 scripts/prepare_oleans.py && lake build E13PriorArt
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+6fff95daf312b37e0ba3ef74c14d3d61dafc890c20903516771c73873266ee7f  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy/lakefile.toml
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy/lean-toolchain
+788687b6bf326d39676d6109c0facff75b531174bcef6c81f281416f3ce08785  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy/ENVIRONMENT.json
+b934bff3108088b3520a00544e09670f326d3becf65b11e3d6e0ae8daae488c1  Historical/E13/ParallelTransport.lean
+d2cc18f748a4126157c01d15d6e35698d7630c218abc3c0bf92f7cf649ee7dad  Historical/E13/PriorArt.lean
+3b8c9967d46ed2d312757382cd427190e26a90a68cd94035fa6fd08c3f99907a  PalomarEinstein/E13/Controls.lean
+532e387e87cb86cf53208f8e732a7ce6e8972b9e2618d79d97f9a84291c2fefb  PalomarEinstein/E13/PriorArt.lean
+5533ae91be08b47dc9bf05f5d1b2514c7d77e82f78f15bf5722d17329f9c80c3  PalomarEinstein/E13/Transport.lean
+957e05032fa49e7710e3fbbe6c60bbe1c2b1e88a99c56143bf10894ce0ac148b  PalomarEinstein/E13.lean
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+exit_status=0
+PASS: Lean version command succeeds with a full commit
+PASS: Lean version is 4.35.0
+PASS: Lean commit is eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+PASS: lean-toolchain is exactly leanprover/lean4:v4.35.0
+PASS: mathlib symlink resolves to /opt/mathlib.4.35.0-56a005855ea1
+PASS: mathlib HEAD is 56a005855ea17e0b0958f73ec801ae140b0a1679 (actual: '56a005855ea17e0b0958f73ec801ae140b0a1679', exit 0)
+PASS: Cli HEAD is c24fe6078c630e89b489bffe59b3e20ac30d12c8 (actual: 'c24fe6078c630e89b489bffe59b3e20ac30d12c8', exit 0)
+PASS: batteries HEAD is 66e469188fe07963e5cf666c7d4433f45b8131c5 (actual: '66e469188fe07963e5cf666c7d4433f45b8131c5', exit 0)
+PASS: Qq HEAD is dce0ad79c486cb1fb504af04f953c3466b0c6db8 (actual: 'dce0ad79c486cb1fb504af04f953c3466b0c6db8', exit 0)
+PASS: aesop HEAD is 4a174c490d8707121c4a9290800489f105d85e07 (actual: '4a174c490d8707121c4a9290800489f105d85e07', exit 0)
+PASS: proofwidgets HEAD is df72b022e558978a1c50264cfc4d7fec86fa8e04 (actual: 'df72b022e558978a1c50264cfc4d7fec86fa8e04', exit 0)
+PASS: importGraph HEAD is a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93 (actual: 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93', exit 0)
+PASS: LeanSearchClient HEAD is d6b4c7be5be75ec4917c873ac50c756dc1436372 (actual: 'd6b4c7be5be75ec4917c873ac50c756dc1436372', exit 0)
+PASS: plausible HEAD is dfa4f38190d07c37e315953e08b90fe2d95b3c24 (actual: 'dfa4f38190d07c37e315953e08b90fe2d95b3c24', exit 0)
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Real/Sqrt.olean
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/Probability/BrownianMotion/Basic.olean
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.olean
+Environment verified for /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy
+PASS: 101 checked top-level artifact symlinks in /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy/.lake/build/lib/lean
+PASS: wrote /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m13/work/e13-clean-copy/manifests/olean-adapter.json
+NOTE: configured artifact root is absent and was skipped: /opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean
+NOTE: configured artifact root is absent and was skipped: /opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean
+info: palomar-einstein-e13-clean: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/8] Built Historical.E13.ParallelTransport (7.2s)
+info: e13/Historical/E13/ParallelTransport.lean:51:0: 'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/8] Built Historical.E13.PriorArt (8.1s)
+info: e13/Historical/E13/PriorArt.lean:83:0: 'EinsteinSteps.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:84:0: 'EinsteinSteps.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:85:0: 'EinsteinSteps.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:86:0: 'EinsteinSteps.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/Historical/E13/PriorArt.lean:87:0: 'EinsteinSteps.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/8] Built PalomarEinstein.E13.PriorArt (3.7s)
+info: e13/PalomarEinstein/E13/PriorArt.lean:41:0: 'PalomarEinstein.E13.interval_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:42:0: 'PalomarEinstein.E13.boost_normalization_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:43:0: 'PalomarEinstein.E13.curvatureComponents_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:44:0: 'PalomarEinstein.E13.minkowskiMatrix_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:45:0: 'PalomarEinstein.E13.minkowskiMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:46:0: 'PalomarEinstein.E13.ricci_component_count_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:47:0: 'PalomarEinstein.E13.ricci_component_count_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:48:0: 'PalomarEinstein.E13.ricci_component_count_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:49:0: 'PalomarEinstein.E13.ricci_component_count_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/PriorArt.lean:50:0: 'PalomarEinstein.E13.ricci_surface_case_count_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/8] Built PalomarEinstein.E13.Transport (4.8s)
+info: e13/PalomarEinstein/E13/Transport.lean:99:0: 'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:100:0: 'PalomarEinstein.E13.hasDerivAt_inner2_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:101:0: 'PalomarEinstein.E13.inner2_constant_of_parallelTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Transport.lean:102:0: 'PalomarEinstein.E13.inner2_self_constant_of_parallelTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [6/8] Built PalomarEinstein.E13.Controls (18s)
+info: e13/PalomarEinstein/E13/Controls.lean:122:0: 'PalomarEinstein.E13.wrongMetric_compatible_with_transposed_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:123:0: 'PalomarEinstein.E13.wrongMetric_not_compatible_with_correct_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:124:0: 'PalomarEinstein.E13.wrongXi_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:125:0: 'PalomarEinstein.E13.wrongEta_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:126:0: 'PalomarEinstein.E13.wrongMetric_innerDerivative_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:127:0: 'PalomarEinstein.E13.fixtureMetric_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:128:0: 'PalomarEinstein.E13.fixtureVector_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:129:0: 'PalomarEinstein.E13.fixture_inner_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e13/PalomarEinstein/E13/Controls.lean:130:0: 'PalomarEinstein.E13.fixture_inner_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7/8] Built PalomarEinstein.E13 (2.5s)
+Build completed successfully (8 jobs).
+elapsed=32.86 maxrss_kb=2591552 exit=0
+exit_status=0

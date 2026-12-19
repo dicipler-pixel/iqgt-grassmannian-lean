@@ -1,0 +1,47 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+COMMAND lean -j 1 PalomarEinstein/E6/Cosmology.lean
+b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e  PalomarEinstein/E6/Cosmology.lean
+'PalomarEinstein.E6.Cosmology1917.sphericalMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.sphericalMetricDerivative_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.sphericalSecondMetricJet_metric_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.dGammaOfSecondMetricJet_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.standardRicciZero_of_secondMetricJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.standardRicciZero_spherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.einsteinScalar_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.fieldResiduals_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.mass_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.planeWave_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.ttAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.ttAmplitude_spatial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.ricci_factor_two_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.einstein_source_sign_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Cosmology1917.positive_dust_zero_lambda_residual_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E6.Waves1918.planeWaveSpeed_vacuum_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.speed_two_residual_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.speed_two_residual_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.longitudinal_harmonic_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.gaugeSignWitness_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.wrong_gauge_sign_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.untracedAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E6.Waves1918.untracedAmplitude_spatial_trace_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TIME 0:05.07 MEM 2678576KB
+EXIT 0

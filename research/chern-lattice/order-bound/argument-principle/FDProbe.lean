@@ -1,0 +1,22 @@
+import Mathlib
+open Filter Function Set Topology MeasureTheory Metric Complex
+#check PeriodPair.latticeBasis_ofZLatticeBasis
+#check Module.Basis.ofZLatticeBasis
+#check PeriodPair.latticeBasis
+#check ZSpan.integral_eq_tsum
+#check ZSpan.fundamentalDomain_isBounded
+#check ZSpan.fract
+#check ZSpan.floor
+#check ZSpan.fract_zSpan_add
+#check ZSpan.fract_add_ZSpan
+#check ZSpan.fract_mem_fundamentalDomain
+#check ZSpan.repr_floor_apply
+#check ZSpan.coe_floor
+#check summable_of_finite_support
+#check summable_of_ne_finset_zero
+#check summable_of_support_subset
+#check Set.Finite.summable
+#check finsum_eq_tsum
+#check tsum_eq_finsum
+#check finsum_comp_equiv
+#check Equiv.tsum_eq

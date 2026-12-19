@@ -1,0 +1,7 @@
+COMMAND=LEAN_PATH="$PWD/build-focused:$LEAN_PATH" lean -j 1 -o build-focused/PalomarEinstein/E3/Controls.olean PalomarEinstein/E3/Controls.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SOURCE_SHA256=10c9bd870a36783006a38acaf7c962c4207e794e63db5250996aeb7c9cad2910
+EXIT_STATUS=0
+ELAPSED=2.02
+MAXRSS_KB=2464660
+

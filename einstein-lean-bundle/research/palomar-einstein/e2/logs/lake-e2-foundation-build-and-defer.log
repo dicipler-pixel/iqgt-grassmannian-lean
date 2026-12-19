@@ -1,0 +1,47 @@
+E2 serialized Lake gate: no all-lane or parallel cold build
+start_utc=2026-12-18T13:23:04Z
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+command=python3 scripts/prepare_oleans.py (from Palomar root)
+3a42f870002f4d38d28891809128ef0d1b0d5fe5482102cc6417379f2a14ff4a  e2/E2.lean
+8ca1c3cd33dc10837a78f212456f3d2ac4523db60021cccd2ab0d6b2801f7579  e2/E2/Foundations.lean
+487dfcfbd4183a62d4f99c179a4f5961e0dbef925001085fe91b850734610270  e2/E2/Historical/BrownianMotion.lean
+b57206cb3cc2878c97438dcadf65332fb00e0bb70f0c5b6895c09886a7da6637  e2/E2/Historical/LightQuanta.lean
+869db24c4ff8f0d062662aee63cd30fd32a79ba0462a8b6eb516077212c0d964  e2/E2/Historical/MassEnergy.lean
+5444690dfc77c5abb0208c55f4596275f6aea5fa3b4e9558d3fab6929f45e8cb  e2/E2/Integrated.lean
+4249e62ba675090518769e3a9c0821859561d37d4165fdcf518cb0c740cdc051  e2/E2/Controls.lean
+692df721e97b07ef1f083016b20b8f3be456d56b1620fc37d2e39da610459722  lakefile.toml
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+exit_status=0
+PASS: Lean version command succeeds with a full commit
+PASS: Lean version is 4.35.0
+PASS: Lean commit is eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+PASS: lean-toolchain is exactly leanprover/lean4:v4.35.0
+PASS: mathlib symlink resolves to /opt/mathlib.4.35.0-56a005855ea1
+PASS: mathlib HEAD is 56a005855ea17e0b0958f73ec801ae140b0a1679 (actual: '56a005855ea17e0b0958f73ec801ae140b0a1679', exit 0)
+PASS: Cli HEAD is c24fe6078c630e89b489bffe59b3e20ac30d12c8 (actual: 'c24fe6078c630e89b489bffe59b3e20ac30d12c8', exit 0)
+PASS: batteries HEAD is 66e469188fe07963e5cf666c7d4433f45b8131c5 (actual: '66e469188fe07963e5cf666c7d4433f45b8131c5', exit 0)
+PASS: Qq HEAD is dce0ad79c486cb1fb504af04f953c3466b0c6db8 (actual: 'dce0ad79c486cb1fb504af04f953c3466b0c6db8', exit 0)
+PASS: aesop HEAD is 4a174c490d8707121c4a9290800489f105d85e07 (actual: '4a174c490d8707121c4a9290800489f105d85e07', exit 0)
+PASS: proofwidgets HEAD is df72b022e558978a1c50264cfc4d7fec86fa8e04 (actual: 'df72b022e558978a1c50264cfc4d7fec86fa8e04', exit 0)
+PASS: importGraph HEAD is a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93 (actual: 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93', exit 0)
+PASS: LeanSearchClient HEAD is d6b4c7be5be75ec4917c873ac50c756dc1436372 (actual: 'd6b4c7be5be75ec4917c873ac50c756dc1436372', exit 0)
+PASS: plausible HEAD is dfa4f38190d07c37e315953e08b90fe2d95b3c24 (actual: 'dfa4f38190d07c37e315953e08b90fe2d95b3c24', exit 0)
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Real/Sqrt.olean
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/Probability/BrownianMotion/Basic.olean
+PASS: prebuilt dependency artifact exists: /opt/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.olean
+PASS: Lake manifest has no package requiring upstream replay (prebuilt adapter is used)
+Environment verified for /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein
+PASS: 101 checked top-level artifact symlinks in /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean
+PASS: wrote /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/manifests/olean-adapter.json
+NOTE: configured artifact root is absent and was skipped: /opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean
+NOTE: configured artifact root is absent and was skipped: /opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean
+command=/usr/bin/time -f resource_wrapper -- lake build +E2.Foundations
+✔ [2/2] Built E2.Foundations (1.1s)
+Build completed successfully (2 jobs).
+elapsed_s=1.13
+maxrss_kb=2127092
+module=E2.Foundations exit_status=0
+DEFER module=E2.Historical.LightQuanta active_lean_processes=2 (resource limit)

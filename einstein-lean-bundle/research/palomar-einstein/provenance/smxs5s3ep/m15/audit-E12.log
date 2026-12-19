@@ -1,0 +1,14 @@
+independent command: lean -j 1 ../m12/NormalizationCore.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'EinsteinSteps.E12.torsionFreeNonmetric_torsionFree' depends on axioms: [propext]
+'EinsteinSteps.E12.torsionFreeNonmetric_not_metricCompatible' depends on axioms: [propext]
+'EinsteinSteps.E12.torsionedButMetric_not_torsionFree' depends on axioms: [propext]
+'EinsteinSteps.E12.torsionedButMetric_metricCompatible' depends on axioms: [propext]
+'EinsteinSteps.E12.torsionFree_does_not_imply_metricCompatible' depends on axioms: [propext]
+'EinsteinSteps.E12.metricCompatible_does_not_imply_torsionFree' depends on axioms: [propext]
+'EinsteinSteps.E12.offDiagonal_twice_first_kind' does not depend on any axioms
+'EinsteinSteps.E12.offDiagonal_missing_half' does not depend on any axioms
+'EinsteinSteps.E12.offDiagonal_values_distinct' does not depend on any axioms
+'EinsteinSteps.E12.spacetime_delta_trace' does not depend on any axioms
+'EinsteinSteps.E12.interval1916_time' does not depend on any axioms
+elapsed=9.30 maxrss_kb=326756 exit=0

@@ -1,0 +1,16 @@
+module=PalomarEinstein.E1
+source=e1/PalomarEinstein/E1.lean
+source_sha256=beee6e869efca7b03277afb481e2b64437947c6c8b3c36792887c4bc8915871e
+command=lake build +PalomarEinstein.E1
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E1
+✔ [7/7] Built PalomarEinstein.E1 (2.6s)
+Build completed successfully (7 jobs).
+elapsed=2.64 maxrss_kb=2370736 exit=0
+
+elapsed_seconds=2.644
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E1.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

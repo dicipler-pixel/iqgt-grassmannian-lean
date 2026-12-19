@@ -1,0 +1,16 @@
+command: lean -j 1 SeedCounterexample.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SeedCounterexample.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+SeedCounterexample.lean:21:6: error: Type mismatch
+  (sq_lt_one_iff_abs_lt_one v).mpr hv
+has type
+  v ^ 2 < 1
+but is expected to have type
+  |v| ^ 2 < 1
+'EinsteinSteps.E15.sqrt_mul_seedGamma_sq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EinsteinSteps.E15.seed_gamma_sq_mul_sub_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+elapsed=108.43 maxrss_kb=943316 exit=1

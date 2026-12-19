@@ -1,0 +1,12 @@
+command=lean -j1 -o .check/AnalyticSecondOrder.olean AnalyticSecondOrder.lean 
+AnalyticSecondOrder	lean_exit=0
+command=lean -j1 -o .check/WeierstrassSecondOrder.olean WeierstrassSecondOrder.lean 
+WeierstrassSecondOrder	lean_exit=0
+command=lean -j1 -o .check/WeierstrassFiberClassification.olean WeierstrassFiberClassification.lean 
+WeierstrassFiberClassification	lean_exit=0
+command=lean -j1 -o .check/WeierstrassMultiplicity.olean WeierstrassMultiplicity.lean 
+WeierstrassMultiplicity	lean_exit=0
+command=lean -j1 -o .check/WeierstrassOrderCount.olean WeierstrassOrderCount.lean 
+WeierstrassOrderCount	lean_exit=0
+command=lean -j1 -o .check/WeierstrassExactCount.olean WeierstrassExactCount.lean 
+WeierstrassExactCount	lean_exit=0

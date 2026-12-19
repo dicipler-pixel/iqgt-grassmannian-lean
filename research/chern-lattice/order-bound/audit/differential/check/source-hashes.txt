@@ -1,0 +1,8 @@
+34f9df3282ddf4af9fb6acbb72bba6fff5a0198985b5988b674f074a76676f37  ../../../research/chern-lattice/order-bound/differential/Regularity.lean
+f0a9b73ed3199eadbf601b8d42851bb616b5c5cb3fe2de0e60324a15e1d9a398  ../../../research/chern-lattice/order-bound/differential/RegularityAudit.lean
+e0df4e793a804c65fac3d3dc210a57fa17afaffb7491365bcd5a65ccb20e76ac  ../../../research/chern-lattice/order-bound/differential/support/GlobalDegree.lean
+e9306930e8782212e9931c17aa47c3b02af96a224793ba2053db6f1e2783f25b  ../../../research/chern-lattice/order-bound/differential/support/GlobalDifferential.lean
+eb5f34581dcfb1ef719f697a5c0c3b65d96ce613be6263983ea49d704270b3df  ../../../research/chern-lattice/order-bound/differential/support/PeriodicModel.lean
+a96947a05e230ddb9af181ed91ab821a44cb46850cefe865120fb4dd9ca4270c  ../../../research/chern-lattice/order-bound/differential/support/SignedFiber.lean
+e0b867923d365f5fbf2569dd9dd253665ce0a572d1941b5fc8af824eefd5e254  ../../../research/chern-lattice/order-bound/differential/support/SphereGraph.lean
+444c95c1144028478dc186c8bf1d18563190b093953f0c879279ab4b4546022c  .scratch/differential-rebuild/AuditDifferential.lean

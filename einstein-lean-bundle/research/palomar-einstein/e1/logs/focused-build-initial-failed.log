@@ -1,0 +1,12 @@
+lane=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1
+lean_version=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_head=56a005855ea17e0b0958f73ec801ae140b0a1679
+source_policy=no placeholders; axioms only propext/Classical.choice/Quot.sound
+
+COMMAND: /usr/bin/time -f elapsed/maxrss lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/.lake/build/lib/lean/PalomarEinstein/E1/Minkowski.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/PalomarEinstein/E1/Minkowski.lean
+53f3ac7cc64fadbe5080f280e4116650c072e3e47d0a59404facc48095642c34  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/PalomarEinstein/E1/Minkowski.lean
+input file '/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/PalomarEinstein/E1/Minkowski.lean' must be contained in root directory (/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m2/)
+Command exited with non-zero status 1
+elapsed=0:00.03 max_rss_kb=86040
+
+exit_status: 1

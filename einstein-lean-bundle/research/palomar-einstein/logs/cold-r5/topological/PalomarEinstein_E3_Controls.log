@@ -1,0 +1,16 @@
+module=PalomarEinstein.E3.Controls
+source=e3/PalomarEinstein/E3/Controls.lean
+source_sha256=10c9bd870a36783006a38acaf7c962c4207e794e63db5250996aeb7c9cad2910
+command=lake build +PalomarEinstein.E3.Controls
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E3.Controls
+✔ [7/7] Built PalomarEinstein.E3.Controls (1.4s)
+Build completed successfully (7 jobs).
+elapsed=1.43 maxrss_kb=2708844 exit=0
+
+elapsed_seconds=1.437
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E3/Controls.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

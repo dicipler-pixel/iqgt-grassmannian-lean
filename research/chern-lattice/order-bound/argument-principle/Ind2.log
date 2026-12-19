@@ -1,0 +1,16 @@
+MeasureTheory.integrable_indicator_iff.{u_1, u_4} {α : Type u_1} {ε' : Type u_4} {mα : MeasurableSpace α} {s : Set α}
+  {μ : Measure α} [TopologicalSpace ε'] [ESeminormedAddMonoid ε'] {f : α → ε'} (hs : MeasurableSet s) :
+  Integrable (s.indicator f) μ ↔ IntegrableOn f s μ
+MeasureTheory.integrableOn_iff_integrable_of_support_subset.{u_1, u_6} {α : Type u_1} {mα : MeasurableSpace α}
+  {s : Set α} {μ : Measure α} {ε' : Type u_6} [TopologicalSpace ε'] [ENormedAddMonoid ε']
+  [TopologicalSpace.PseudoMetrizableSpace ε'] {f : α → ε'} (h1s : Function.support f ⊆ s) :
+  IntegrableOn f s μ ↔ Integrable f μ
+dev/Ind2.lean:5:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.IntegrableOn.integrable_of_support_subset`
+dev/Ind2.lean:6:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.IntegrableOn.integrable_of_ae`
+dev/Ind2.lean:7:7: error(lean.unknownIdentifier): Unknown constant `MeasureTheory.IntegrableOn.integrable_of_support_subset`
+dev/Ind2.lean:8:7: error(lean.unknownIdentifier): Unknown identifier `MeasureTheory.integral_vadd`
+vadd_eq_add.{u_9} {α : Type u_9} [Add α] (a b : α) : a +ᵥ b = a + b
+Set.indicator_comp_of_zero.{u_1, u_3, u_4} {α : Type u_1} {M : Type u_3} {N : Type u_4} [Zero M] [Zero N] {s : Set α}
+  {f : α → M} {g : M → N} (hg : g 0 = 0) : s.indicator (g ∘ f) = g ∘ s.indicator f
+Set.indicator_comp_right.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {M : Type u_3} [Zero M] {s : Set α} (f : β → α)
+  {g : α → M} {x : β} : (f ⁻¹' s).indicator (g ∘ f) x = s.indicator g (f x)

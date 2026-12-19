@@ -1,0 +1,47 @@
+command: MATHLIB_NO_CACHE_ON_UPDATE=1 HTTPS_PROXY=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 ALL_PROXY=http://127.0.0.1:9 lake --old build PalomarEinstein
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_HEAD: 56a005855ea17e0b0958f73ec801ae140b0a1679
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+40427af4e6d6066f76f546dea9a78123b27e5214e35a7eafa30ee2b38776c3b9  lakefile.toml
+46326d8f2ecb97014f5813b52cc2bf18dcaf1bcfca4a0e50fc04d8cfe7218daa  lake-manifest.json
+51f0fafb49065869b2fcad1c08968fd1ac8edd944d43e90653fed2246e1c808d  PalomarEinstein.lean
+b5db2f94b6547042ca45ed74c6d5e14baf7a02b95ad7c389b5676b2c4a9532fd  PalomarEinstein/HistoricalSeed.lean
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  Historical/Seed/Electrodynamics.lean
+✖ [488/756] Replaying proofwidgets/widgetPackageLock
+trace: /Users/wjn/ProofWidgets4/widget> npm install
+trace: stdout:
+added 6 packages, and audited 364 packages in 5s
+
+67 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (4 moderate, 6 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+trace: stderr:
+npm warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn allow-scripts   fsevents@2.3.3 (install: (install scripts present))
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+error: read-only file system (error code: 30)
+  file: /opt/mathlib.4.35.0-56a005855ea1/.lake/packages/proofwidgets/widget/package-lock.json.hash
+✖ [1072/1518] Replaying Mathlib.Data.List.Find
+error: read-only file system (error code: 30)
+  file: /opt/mathlib.4.35.0-56a005855ea1/.lake/build/lib/lean/Mathlib/Data/List/Find.olean.private.hash
+Some required targets logged failures:
+- proofwidgets/widgetPackageLock
+- Mathlib.Data.List.Find
+error: build failed
+Command exited with non-zero status 1
+elapsed=0.64 maxrss_kb=838920 exit=1
+exit_status=1

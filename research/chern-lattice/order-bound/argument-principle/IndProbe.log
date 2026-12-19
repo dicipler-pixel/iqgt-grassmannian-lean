@@ -1,0 +1,40 @@
+MeasureTheory.Integrable.indicator.{u_1, u_4} {α : Type u_1} {ε' : Type u_4} {mα : MeasurableSpace α} {s : Set α}
+  {μ : Measure α} [TopologicalSpace ε'] [ESeminormedAddMonoid ε'] {f : α → ε'} (h : Integrable f μ)
+  (hs : MeasurableSet s) : Integrable (s.indicator f) μ
+MeasureTheory.IntegrableOn.indicator.{u_1, u_4} {α : Type u_1} {ε' : Type u_4} {mα : MeasurableSpace α} {s t : Set α}
+  {μ : Measure α} [TopologicalSpace ε'] [ESeminormedAddMonoid ε'] {f : α → ε'} (h : IntegrableOn f s μ)
+  (ht : MeasurableSet t) : IntegrableOn (t.indicator f) s μ
+MeasureTheory.Integrable.integrableOn.{u_1, u_3} {α : Type u_1} {ε : Type u_3} {mα : MeasurableSpace α} {f : α → ε}
+  {s : Set α} {μ : Measure α} [TopologicalSpace ε] [ContinuousENorm ε] (h : Integrable f μ) : IntegrableOn f s μ
+dev/IndProbe.lean:6:7: error: Invalid field notation: Function `Function.const_mul` does not have a usable parameter of type `Function` for which to substitute
+  @IntegrableOn ?m.1 ?m.2 ?m.3 ?m.4 ?m.5
+
+Note: Such a parameter must be explicit, or implicit with a unique name, to be used by field notation
+MeasureTheory.integral_const_mul.{u_1, u_6} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α} {L : Type u_6}
+  [RCLike L] (r : L) (f : α → L) : ∫ (a : α), r * f a ∂μ = r * ∫ (a : α), f a ∂μ
+Metric.finite_isBounded_inter_isClosed.{u} {α : Type u} [PseudoMetricSpace α] [ProperSpace α] {K s : Set α}
+  (hsd : IsDiscrete s) (hK : Bornology.IsBounded K) (hs : IsClosed s) : (K ∩ s).Finite
+Set.Finite.of_finite_image.{u, v} {α : Type u} {β : Type v} {s : Set α} {f : α → β} (h : (f '' s).Finite)
+  (hi : InjOn f s) : s.Finite
+Set.Finite.image.{u, v} {α : Type u} {β : Type v} {s : Set α} (f : α → β) (hs : s.Finite) : (f '' s).Finite
+Set.mem_sub.{u_2} {α : Type u_2} [Sub α] {s t : Set α} {a : α} : a ∈ s - t ↔ ∃ x ∈ s, ∃ y ∈ t, x - y = a
+Set.mem_add.{u_2} {α : Type u_2} [Add α] {s t : Set α} {a : α} : a ∈ s + t ↔ ∃ x ∈ s, ∃ y ∈ t, x + y = a
+dist_eq_norm.{u_4} {E : Type u_4} [SeminormedAddCommGroup E] (a b : E) : dist a b = ‖a - b‖
+dist_add_right.{u} {M : Type u} [Add M] [PseudoMetricSpace M] [IsIsometricVAdd Mᵃᵒᵖ M] (a b c : M) :
+  dist (a + c) (b + c) = dist a b
+dist_add_left.{u} {M : Type u} [PseudoMetricSpace M] [Add M] [IsIsometricVAdd M M] (a b c : M) :
+  dist (a + b) (a + c) = dist b c
+dist_sub_left.{v} {G : Type v} [AddGroup G] [PseudoMetricSpace G] [IsIsometricVAdd G G] [IsIsometricVAdd Gᵃᵒᵖ G]
+  (a b c : G) : dist (a - b) (a - c) = dist b c
+dist_sub_right.{u} {M : Type u} [SubNegMonoid M] [PseudoMetricSpace M] [IsIsometricVAdd Mᵃᵒᵖ M] (a b c : M) :
+  dist (a - c) (b - c) = dist a b
+dist_eq_norm_sub.{u_4} {E : Type u_4} [SeminormedAddCommGroup E] (a b : E) : dist a b = ‖a - b‖
+norm_sub_rev.{u_4} {E : Type u_4} [SeminormedAddGroup E] (a b : E) : ‖a - b‖ = ‖b - a‖
+ENNReal.toReal_ofReal {r : ℝ} (h : 0 ≤ r) : (ENNReal.ofReal r).toReal = r
+MeasureTheory.Measure.real.{u_5} {α : Type u_5} {m : MeasurableSpace α} (μ : Measure α) (s : Set α) : ℝ
+Complex.volume_closedBall (a : ℂ) (r : ℝ) : volume (closedBall a r) = ENNReal.ofReal r ^ 2 * ↑NNReal.pi
+MeasureTheory.integral_indicator_one.{u_1} {X : Type u_1} {mX : MeasurableSpace X} {μ : Measure X} ⦃s : Set X⦄
+  (hs : MeasurableSet s) : ∫ (x : X), s.indicator 1 x ∂μ = μ.real s
+MeasureTheory.integral_indicator_const.{u_1, u_3} {X : Type u_1} {E : Type u_3} {mX : MeasurableSpace X}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {μ : Measure X} [CompleteSpace E] (e : E) ⦃s : Set X⦄
+  (s_meas : MeasurableSet s) : ∫ (x : X), s.indicator (fun x => e) x ∂μ = μ.real s • e

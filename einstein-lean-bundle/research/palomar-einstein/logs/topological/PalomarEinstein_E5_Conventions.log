@@ -1,0 +1,28 @@
+module=PalomarEinstein.E5.Conventions
+source=e4-e5-historical/PalomarEinstein/E5/Conventions.lean
+source_sha256=19261456e90e78ae44cb2835e77fd92f6e2d5bf635842a5216e3d8bdc1a6d7ec
+command=lake build +PalomarEinstein.E5.Conventions
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E5.Conventions
+ℹ [2/3] Replayed PalomarEinstein.E5.Lorentz
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:199:0: 'PalomarEinstein.E5Lawson.appendixI_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:200:0: 'PalomarEinstein.E5Lawson.sourceBoost_eq_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:201:0: 'PalomarEinstein.E5Lawson.boost_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Lorentz.lean:202:0: 'PalomarEinstein.E5Lawson.positive_light_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/3] Replayed PalomarEinstein.E5.Conventions
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:80:0: 'PalomarEinstein.E5Lawson.gravitational_inertial_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:81:0: 'PalomarEinstein.E5Lawson.imaginary_time_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:82:0: 'PalomarEinstein.E5Lawson.real_minkowski_not_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:83:0: 'PalomarEinstein.E5Lawson.gaussian_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e4-e5-historical/PalomarEinstein/E5/Conventions.lean:84:0: 'PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.13 maxrss_kb=113912 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E5/Conventions.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

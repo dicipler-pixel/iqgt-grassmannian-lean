@@ -1,0 +1,9 @@
+Command: lean research/einstein-steps/Lean/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Started (UTC): 2026-12-17T23:22:28Z
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  research/einstein-steps/Lean/Electrodynamics.lean
+'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0
+Finished (UTC): 2026-12-17T23:23:36Z

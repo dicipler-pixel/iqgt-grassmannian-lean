@@ -1,0 +1,15 @@
+independent E15 command: lean -j 1 retained/E6/Cosmology.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+b97c25119e8e33eec9b7ed1f7cc2ed112ba386ff2baa46b8e8dd09b4d77d9e72  retained/E6/Cosmology.lean
+'EinsteinSteps.E6.Cosmology1917.standardRicciZero_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Cosmology1917.einsteinScalar_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Cosmology1917.fieldResiduals_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Cosmology1917.zero_lambda_incompatible_with_positive_dust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EinsteinSteps.E6.Cosmology1917.mass_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Waves1918.planeWave_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Waves1918.ttAmplitude_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.E6.Waves1918.ttAmplitude_spatial_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=2.09 maxrss_kb=2755652 exit=0
+exit_status=0

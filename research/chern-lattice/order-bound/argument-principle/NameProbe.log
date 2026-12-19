@@ -1,0 +1,16 @@
+dev/NameProbe.lean:2:7: error(lean.unknownIdentifier): Unknown constant `Complex.circleIntegral_congr_codiscreteWithin`
+dev/NameProbe.lean:3:7: error(lean.unknownIdentifier): Unknown identifier `circleIntegral_congr_codiscreteWithin`
+dev/NameProbe.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Complex.circleIntegral.integral_sub_inv_of_mem_ball`
+circleIntegral.integral_sub_inv_of_mem_ball {c w : ℂ} {R : ℝ} (hw : w ∈ Metric.ball c R) :
+  ∮ (z : ℂ) in C(c, R), (z - w)⁻¹ = 2 * ↑Real.pi * Complex.I
+dev/NameProbe.lean:6:7: error(lean.unknownIdentifier): Unknown constant `AnalyticAt.meromorphicOrderAt_eq_zero`
+AnalyticAt.analyticOrderAt_eq_zero.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {f : 𝕜 → E} {z₀ : 𝕜} (hf : AnalyticAt 𝕜 f z₀) :
+  analyticOrderAt f z₀ = 0 ↔ f z₀ ≠ 0
+MeromorphicOn.divisor_def.{u_1, u_2} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {z : 𝕜} {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] (f : 𝕜 → E) (U : Set 𝕜) :
+  (MeromorphicOn.divisor f U) z = if MeromorphicOn f U ∧ z ∈ U then (meromorphicOrderAt f z).untop₀ else 0
+dev/NameProbe.lean:9:7: error(lean.unknownIdentifier): Unknown identifier `Metric.mem_closedBall_eq_union_sphere`
+dev/NameProbe.lean:10:7: error(lean.unknownIdentifier): Unknown identifier `Metric.closedBall_eq_union_sphere`
+Metric.mem_closedBall.{u} {α : Type u} [PseudoMetricSpace α] {x y : α} {ε : ℝ} :
+  y ∈ Metric.closedBall x ε ↔ dist y x ≤ ε

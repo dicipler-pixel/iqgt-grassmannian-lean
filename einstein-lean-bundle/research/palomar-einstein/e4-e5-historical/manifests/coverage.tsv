@@ -1,0 +1,38 @@
+declaration	module_file	anchor	layer	hypotheses	status
+PalomarEinstein.E4.contract_of_inverse	PalomarEinstein/E4/Contraction.lean	modern finite algebra	generic matrix contraction	Fintype and DecidableEq index; h*g=1	proved
+PalomarEinstein.E4.contract_eq_componentContraction_of_symm	PalomarEinstein/E4/Contraction.lean	25 Nov scalar component-order bridge	finite index-order audit	h i j=h j i for every i j	proved
+PalomarEinstein.E4.contract_traceAdjustedSource_dim	PalomarEinstein/E4/TraceReversal.lean	modern dimensional diagnostic	finite coefficient algebra	Fintype and DecidableEq index; h*g=1	proved
+PalomarEinstein.E4.november25_iff_modernTraceReversed	PalomarEinstein/E4/TraceReversal.lean	25 Nov 1915 p845 (2a)/(6); compare 1916 (53)	finite 4D trace reversal	Fin4 matrices; h*g=1; no trace-free matter	proved
+PalomarEinstein.E4.trace_reversal_dimensionTwo_counterexample	PalomarEinstein/E4/DimensionControls.lean	negative dimensional control	concrete Fin2 matrix fixture	h=g=T=1; B=0; kappa=1	proved counterexample
+PalomarEinstein.E4.contraction_order_needs_inverse_symmetry_control	PalomarEinstein/E4/DimensionControls.lean	negative scalar-order control	concrete nonsymmetric Fin2 fixture	only h01 and A10 are one	proved counterexample
+PalomarEinstein.E4.restored_prefactor_first_order	PalomarEinstein/E4/Perihelion.lean	18 Nov 1915 p838 between (11) and (12)	exact coefficient algebra	real pi alpha rootSum; explicit quadratic remainder	proved
+PalomarEinstein.E4.literal_prefactor_first_order	PalomarEinstein/E4/Perihelion.lean	18 Nov 1915 literal intermediate p838	exact coefficient algebra	real pi alpha rootSum; literal factor retained	proved
+PalomarEinstein.E4.perihelion_first_order_coefficients_distinct	PalomarEinstein/E4/Perihelion.lean	false-factor control	rational inequality	fixed pi=alpha=rootSum=1	proved counterexample
+PalomarEinstein.E4.perihelion_turning_point_sum	PalomarEinstein/E4/Perihelion.lean	18 Nov 1915 p838 turning points to (13)	rational turning-point algebra	a; 1+e; 1-e; 1-e^2 all nonzero	proved
+PalomarEinstein.E4.perihelion_eq13_of_rootSum	PalomarEinstein/E4/Perihelion.lean	18 Nov 1915 (12) to (13)	truncated coefficient algebra	rootSum equals turning-point sum; a and 1-e^2 nonzero	proved
+PalomarEinstein.E4.perihelion_eq13_eq14_of_kepler	PalomarEinstein/E4/Perihelion.lean	18 Nov 1915 (13)/(14)	conditional rational identity	Kepler relation; a T c and 1-e^2 nonzero	proved
+PalomarEinstein.E4.nonzeroSymmetricRankFive_symmetric	PalomarEinstein/E4/FoundationCorrections.lean	1916 section 6 printed p784	finite component counterexample	constant real array in rank five dimension four	proved counterexample
+PalomarEinstein.E4.symmetric_and_alternating_rankFive_eq_zero	PalomarEinstein/E4/FoundationCorrections.lean	modern distinction for 1916 section 6	finite component algebra	real array both symmetric and alternating at positions zero and one	proved
+PalomarEinstein.E4.nonzeroSymmetricRankFive_not_alternating	PalomarEinstein/E4/FoundationCorrections.lean	1916 section 6 symmetric-versus-alternating control	finite component counterexample	exhibited constant array	proved counterexample
+PalomarEinstein.E4.alternating_rankFive_dimensionFour	PalomarEinstein/E4/FoundationCorrections.lean	corrected 1916 section 6 dimension assertion	finite pigeonhole and swap algebra	Alternating A on Fin5 to Fin4	proved
+PalomarEinstein.E5Lawson.appendixI_coefficients	PalomarEinstein/E5/Lorentz.lean	Lawson Appendix I (6)/(7b)/(8)	finite real coefficient algebra	c>0; |v|<c; a>0; origin relation; reciprocal unit-rod h7b	proved
+PalomarEinstein.E5Lawson.sourceBoost_eq_boost	PalomarEinstein/E5/Lorentz.lean	Lawson Appendix I (5) to (8)	finite coordinate identity	c nonzero; a and b explicitly evaluated	proved
+PalomarEinstein.E5Lawson.boost_interval	PalomarEinstein/E5/Lorentz.lean	Lawson Appendix I (8a)/(9)/(11a)	real (+++-) interval	c>0; |v|<c	proved
+PalomarEinstein.E5Lawson.positive_light_ray	PalomarEinstein/E5/Lorentz.lean	Lawson section XI direct ray check	real coordinate identity	c nonzero; no sublight hypothesis needed by cancellation	proved
+PalomarEinstein.E5Lawson.relativity_of_simultaneity	PalomarEinstein/E5/Measurements.lean	Lawson section IX through Appendix I (8)	real coordinate inequality	c>0; |v|<c; v nonzero; x1 differs x2	proved
+PalomarEinstein.E5Lawson.moving_rod_length_contraction	PalomarEinstein/E5/Measurements.lean	Lawson section XII rod calculation	real coordinate algebra	c>0; |v|<c; simultaneous K endpoints	proved
+PalomarEinstein.E5Lawson.coordinate_time_of_proper_time	PalomarEinstein/E5/Measurements.lean	Lawson section XII unit tick	real coordinate normalization	c>0; |v|<c; boosted origin	proved
+PalomarEinstein.E5Lawson.addVelocity_unique	PalomarEinstein/E5/Fizeau.lean	Lawson section XIII equation (B)	conditional rational algebra	1+v*w/c^2 nonzero	proved
+PalomarEinstein.E5Lawson.boost_worldline_velocity_addition	PalomarEinstein/E5/Fizeau.lean	Lawson section XIII worldline	finite coordinate algebra	1+v*w/c^2 nonzero	proved
+PalomarEinstein.E5Lawson.fizeau_first_order_remainder	PalomarEinstein/E5/Fizeau.lean	Lawson section XIII Fizeau truncation	exact coefficient remainder	real c v w; v^2*w/c^2 remainder explicit	proved
+PalomarEinstein.E5Lawson.fizeau_refractive_index	PalomarEinstein/E5/Fizeau.lean	Lawson section XIII n=c/w	conditional rational identity	c and w nonzero; n=c/w	proved
+PalomarEinstein.E5Lawson.fizeau_first_order_not_exact	PalomarEinstein/E5/Fizeau.lean	false exact-truncation control	rational inequality	c=2; v=w=1	proved counterexample
+PalomarEinstein.E5Lawson.gravitational_inertial_ratio	PalomarEinstein/E5/Conventions.lean	Lawson section XIX	conditional scalar algebra	m_i and g nonzero; stated force balance	proved
+PalomarEinstein.E5Lawson.imaginary_time_identity	PalomarEinstein/E5/Conventions.lean	Lawson Appendix II (12)	complex coefficient identity	real event embedded in complex; x4=i*c*t	proved
+PalomarEinstein.E5Lawson.real_minkowski_not_euclidean	PalomarEinstein/E5/Conventions.lean	Lawson sections XVII/XXVI signature control	real versus complex distinction	real unit temporal event c=1	proved counterexample
+PalomarEinstein.E5Lawson.gaussian_cartesian	PalomarEinstein/E5/Conventions.lean	Lawson section XXV	covariant quadratic coefficient normalization	g11=g22=1; g12=0	proved
+PalomarEinstein.E5Lawson.gaussian_offDiagonal_factor_two_control	PalomarEinstein/E5/Conventions.lean	Lawson section XXV factor-two guard	quadratic-form counterexample	g11=g22=0; g12=du=dv=1	proved counterexample
+PalomarEinstein.E5Lawson.lightCoefficient_sq_sub	PalomarEinstein/E5/AppendixControls.lean	Lawson Appendix I definitions before (5)	scalar coefficient algebra	real lambda and mu; intended b coefficient	proved
+PalomarEinstein.E5Lawson.omitted_mu_forces_zero_velocity	PalomarEinstein/E5/AppendixControls.lean	PG30155 Appendix I (4) defect	electronic-transcription consistency	mu=1; lambda*mu=1; origin relation	proved
+PalomarEinstein.E5Lawson.doubleScaling_nullCone_not_interval	PalomarEinstein/E5/AppendixControls.lean	Lawson Appendix I normalization boundary	null-cone non-uniqueness	control uses scale factor two and c=1	proved counterexample
+PalomarEinstein.E5Lawson.reverseTime_interval	PalomarEinstein/E5/AppendixControls.lean	Lawson Appendix I uniqueness boundary	improper interval symmetry	all real c and events	proved

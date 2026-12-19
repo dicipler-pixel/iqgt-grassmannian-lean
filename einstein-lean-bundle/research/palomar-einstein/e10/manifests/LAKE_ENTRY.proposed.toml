@@ -1,0 +1,8 @@
+# Coordinator recovery proposal for P1; root files are owned by P1, not this lane.
+[[lean_lib]]
+name = "E10Conservation"
+srcDir = "e10"
+allowNonModules = true
+roots = ["PalomarEinstein.E10", "PalomarEinstein.E10.Historical.Conservation",
+         "PalomarEinstein.E10.Conservation", "PalomarEinstein.E10.Controls",
+         "PalomarEinstein.E10.Audit"]

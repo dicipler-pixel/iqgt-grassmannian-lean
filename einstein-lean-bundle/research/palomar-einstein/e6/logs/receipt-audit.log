@@ -1,0 +1,6 @@
+COMMAND python3 scripts/check_receipt.py
+PASS: source SHA-256 b4f16f327db7d166565754ac12f86d837546aed8fa0432e462d6171cb551d58e
+PASS: Lean 4.35.0, exact focused command, exit 0, no warnings/errors
+PASS: exact 24-declaration receipt and permitted axioms only
+PASS: curvature factor/sign, positive-dust, speed, longitudinal, gauge-sign, and trace controls present
+EXIT 0

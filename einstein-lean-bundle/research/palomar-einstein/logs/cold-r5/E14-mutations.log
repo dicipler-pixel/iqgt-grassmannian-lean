@@ -1,0 +1,14 @@
+command: python3 tools/negative_controls.py --lane-root . --repo-root /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e14-corpus
+4Nov_promoted_to_complete: EXPECTED REJECTION: E14 gate: FAIL: 14+1+1 access partition failed: {'originalFacsimileComplete': 15, 'authorizedTranslationRevision': 1}
+waves_changed_to_Schilpp_113: EXPECTED REJECTION: E14 gate: FAIL: canonical 1918 Schilpp/CPAE map failed
+foundations_changed_to_CPAE_7_1: EXPECTED REJECTION: E14 gate: FAIL: CPAE identifiers are not 15 unique present values
+foundations_changed_to_CPAE_7_2: EXPECTED REJECTION: E14 gate: FAIL: canonical 1918 Schilpp/CPAE map failed
+Lawson_promoted_to_complete: EXPECTED REJECTION: E14 gate: FAIL: 14+1+1 access partition failed: {'originalFacsimileComplete': 15, 'originalFacsimilePaginationConflict': 1}
+Lawson_first1920_gap_closed: EXPECTED REJECTION: E14 gate: FAIL: first-1920 Lawson electronic access/facsimile gap was conflated
+November_source_hash_corrupted: EXPECTED REJECTION: E14 gate: FAIL: source SHA-256 mismatch for .ultramath/smxs5s3ep/m14/sources/primary/1915SPAW-778-786-zur-allgemeinen.pdf: d7322a4a2f870741c7883bb21877159a2076752eafa53290bc274a20516eaf0a != 0000000000000000000000000000000000000000000000000000000000000000
+Lean_row_left_stale: EXPECTED REJECTION: E14 gate: FAIL: generated Lean differs byte-for-byte from INVENTORY.tsv
+axiom_print_removed: EXPECTED REJECTION: E14 gate: FAIL: each of exactly 20 public theorems must have #print axioms
+whole_corpus_bound_removed: EXPECTED REJECTION: E14 gate: FAIL: gap register must contain its five explicit bounds
+manifest_negative_controls=10: PASS
+exit_status=0

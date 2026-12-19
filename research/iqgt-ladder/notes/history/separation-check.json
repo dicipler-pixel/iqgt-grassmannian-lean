@@ -1,0 +1,49 @@
+{
+  "QGT_independent_of_c": true,
+  "Q_VV_at_q_1": "Rational(1, 16)",
+  "S_minus_3": {
+    "ratio_S_c_over_S_1_at_k_minus_3": "c**(-2)",
+    "relation": "S(-3)=2 pairSum(-2)",
+    "value": "Mul(Rational(326, 81), Pow(Symbol('c', positive=True, real=True), Integer(-2)))"
+  },
+  "V_at_q_1": "ImmutableDenseMatrix([[Mul(Rational(1, 8), Pow(Integer(2), Rational(1, 2))), Mul(Integer(-1), Rational(1, 8), Pow(Integer(2), Rational(1, 2)))], [Mul(Integer(-1), Rational(1, 8), Pow(Integer(2), Rational(1, 2))), Mul(Integer(-1), Rational(1, 8), Pow(Integer(2), Rational(1, 2)))]])",
+  "definitions": {
+    "H_c(q)": "MutableDenseMatrix([[Mul(Rational(1, 2), Symbol('c', positive=True, real=True)), Mul(Rational(1, 2), Symbol('c', positive=True, real=True), Symbol('q', positive=True, real=True))], [Mul(Rational(1, 2), Symbol('c', positive=True, real=True), Symbol('q', positive=True, real=True)), Mul(Integer(-1), Rational(1, 2), Symbol('c', positive=True, real=True))]])",
+    "Pi_lower(q)": "MutableDenseMatrix([[Add(Rational(1, 2), Mul(Integer(-1), Rational(1, 2), Pow(Add(Pow(Symbol('q', positive=True, real=True), Integer(2)), Integer(1)), Rational(-1, 2)))), Mul(Integer(-1), Rational(1, 2), Symbol('q', positive=True, real=True), Pow(Add(Pow(Symbol('q', positive=True, real=True), Integer(2)), Integer(1)), Rational(-1, 2)))], [Mul(Integer(-1), Rational(1, 2), Symbol('q', positive=True, real=True), Pow(Add(Pow(Symbol('q', positive=True, real=True), Integer(2)), Integer(1)), Rational(-1, 2))), Add(Rational(1, 2), Mul(Rational(1, 2), Pow(Add(Pow(Symbol('q', positive=True, real=True), Integer(2)), Integer(1)), Rational(-1, 2))))]])",
+    "gap_c(q)": "c*sqrt(q**2+1)"
+  },
+  "g_VV_at_q_1": "1/16",
+  "gap_at_q_1": "c*sqrt(2)",
+  "moment_scaling": [
+    {
+      "p": -3,
+      "ratio_pairSum_c_over_pairSum_1": "c**(-3)"
+    },
+    {
+      "p": -2,
+      "ratio_pairSum_c_over_pairSum_1": "c**(-2)"
+    },
+    {
+      "p": -1,
+      "ratio_pairSum_c_over_pairSum_1": "1/c"
+    },
+    {
+      "p": 0,
+      "ratio_pairSum_c_over_pairSum_1": "1"
+    },
+    {
+      "p": 1,
+      "ratio_pairSum_c_over_pairSum_1": "c"
+    },
+    {
+      "p": 2,
+      "ratio_pairSum_c_over_pairSum_1": "c**2"
+    }
+  ],
+  "projector_path_independent_of_c": true,
+  "status": "PASS exact symbolic checks; falsification support only",
+  "time_reparametrization_q_equals_lambda_t": {
+    "g_tt_at_q_1": "Mul(Rational(1, 16), Pow(Symbol('lambda', positive=True, real=True), Integer(2)))",
+    "target_QGT_changed": false
+  }
+}

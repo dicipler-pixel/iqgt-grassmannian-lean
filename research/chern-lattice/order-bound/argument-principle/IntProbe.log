@@ -1,0 +1,18 @@
+CircleIntegrable.add.{u_1} {E : Type u_1} [NormedAddCommGroup E] {f g : ℂ → E} {c : ℂ} {R : ℝ}
+  (hf : CircleIntegrable f c R) (hg : CircleIntegrable g c R) : CircleIntegrable (f + g) c R
+CircleIntegrable.sum.{u_1, u_3} {E : Type u_1} [NormedAddCommGroup E] {c : ℂ} {R : ℝ} {ι : Type u_3} (s : Finset ι)
+  {f : ι → ℂ → E} (h : ∀ i ∈ s, CircleIntegrable (f i) c R) : CircleIntegrable (∑ i ∈ s, f i) c R
+dev/IntProbe.lean:5:7: error(lean.unknownIdentifier): Unknown constant `CircleIntegrable.finset_sum`
+circleIntegral.integral_add.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E] {f g : ℂ → E} {c : ℂ} {R : ℝ}
+  (hf : CircleIntegrable f c R) (hg : CircleIntegrable g c R) :
+  ∮ (z : ℂ) in C(c, R), f z + g z = (∮ (z : ℂ) in C(c, R), f z) + ∮ (z : ℂ) in C(c, R), g z
+circleIntegral.integral_fun_sum.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℂ E] {ι : Type u_2}
+  {s : Finset ι} {f : ι → ℂ → E} {c : ℂ} {R : ℝ} (h : ∀ i ∈ s, CircleIntegrable (f i) c R) :
+  ∮ (z : ℂ) in C(c, R), ∑ i ∈ s, f i z = ∑ i ∈ s, ∮ (z : ℂ) in C(c, R), f i z
+dev/IntProbe.lean:8:7: error: Invalid field notation: Function `Function.const_mul` does not have a usable parameter of type `Function` for which to substitute `CircleIntegrable`
+
+Note: Such a parameter must be explicit, or implicit with a unique name, to be used by field notation
+Finset.sum_mul.{u_1, u_4} {ι : Type u_1} {R : Type u_4} [NonUnitalNonAssocSemiring R] (s : Finset ι) (f : ι → R)
+  (a : R) : (∑ i ∈ s, f i) * a = ∑ i ∈ s, f i * a
+Finset.mul_sum.{u_1, u_4} {ι : Type u_1} {R : Type u_4} [NonUnitalNonAssocSemiring R] (s : Finset ι) (f : ι → R)
+  (a : R) : a * ∑ i ∈ s, f i = ∑ i ∈ s, a * f i

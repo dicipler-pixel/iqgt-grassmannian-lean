@@ -1,0 +1,24 @@
+'ChernLattice.OrderBound.weierstrassCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.derivWeierstrassP_sq_eq_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.derivWeierstrassP_ne_zero_of_cubic_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.meromorphicOrderAt_weierstrassP_sub_eq_one_of_cubic_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.weierstrassCubic_eq_zero_of_derivWeierstrassP_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.two_le_meromorphicOrderAt_weierstrassP_sub_of_deriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.halfPeriod_cubic_eq_zero_and_two_le_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.eval_weierstrassCubicPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.OrderBound.weierstrassCubicPolynomial_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.exists_finset_criticalValues_card_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

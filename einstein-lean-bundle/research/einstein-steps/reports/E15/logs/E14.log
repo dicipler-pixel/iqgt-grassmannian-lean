@@ -1,0 +1,13 @@
+independent E15 command: lean -j 1 retained/E14/CorpusInventory.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+4716319af688df02c9b70f71698d77ff8d6803fd0eca58fb818ed4c0c8a15729  retained/E14/CorpusInventory.lean
+'EinsteinSteps.CorpusCoverage.cpae_ids_nodup' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.document_count' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.access_partition' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.distinct_schilpp_count' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.november_document_count' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.november_schilpp_count' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.schilpp_83_document_keys' does not depend on any axioms
+'EinsteinSteps.CorpusCoverage.core_access_is_not_full_corpus_coverage' does not depend on any axioms
+elapsed=0.93 maxrss_kb=471496 exit=0
+exit_status=0

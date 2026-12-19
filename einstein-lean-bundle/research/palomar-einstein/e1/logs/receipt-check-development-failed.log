@@ -1,0 +1,9 @@
+PASS: all baseline/source input hashes
+PASS: 36 corrected-E1 declaration names covered
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e1/scripts/check_receipts.py", line 76, in <module>
+    qualified = {'PalomarEinstein.E1.' + name for name, _ in main_decls.values()}
+                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "PosixPath") to str
+
+exit_status: 1

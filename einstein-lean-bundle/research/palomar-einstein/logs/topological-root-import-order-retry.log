@@ -1,0 +1,54 @@
+PalomarEinstein: FAIL exit=1 elapsed=1.440s preexisting=false log=logs/topological/PalomarEinstein.log
+PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:260:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:261:0: 'PalomarEinstein.E12.OffDiagonal.origin_secondKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:262:0: 'PalomarEinstein.E12.OffDiagonal.metricResidual_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:263:0: 'PalomarEinstein.E12.OffDiagonal.positive_definite_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [71/74] Replayed PalomarEinstein.E12.RegressionControls
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:126:0: 'PalomarEinstein.E12.Controls.sqrt_mul_seedGamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:127:0: 'PalomarEinstein.E12.Controls.false_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:128:0: 'PalomarEinstein.E12.Controls.false_gamma_identity_at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:129:0: 'PalomarEinstein.E12.Controls.slender_oneSided_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:130:0: 'PalomarEinstein.E12.Controls.slender_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:131:0: 'PalomarEinstein.E12.Controls.rectangular_frame_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:132:0: 'PalomarEinstein.E12.Controls.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:133:0: 'PalomarEinstein.E12.Controls.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/RegressionControls.lean:134:0: 'PalomarEinstein.E12.Controls.unrestricted_rms_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [72/74] Replayed PalomarEinstein.E12.ConventionControls
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:104:0: 'PalomarEinstein.E12.Conventions.sourceRicci_eq_neg_contractedRicci' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:105:0: 'PalomarEinstein.E12.Conventions.contractedRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:106:0: 'PalomarEinstein.E12.Conventions.sourceRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/ConventionControls.lean:107:0: 'PalomarEinstein.E12.Conventions.ricci_conventions_not_unconditionally_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✖ [74/74] Building PalomarEinstein (1.4s)
+trace: .> LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean /opt/lean.4.35.0-56a005855ea1/bin/lean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/PalomarEinstein.lean -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein.olean -i /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein.ilean -c /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/ir/PalomarEinstein.c --setup /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/ir/PalomarEinstein.setup.json --json
+error: PalomarEinstein.lean:36:0: invalid 'import' command, it must be used in the beginning of the file
+Some required targets logged failures:
+- PalomarEinstein
+error: build failed
+Command exited with non-zero status 1
+elapsed=1.43 maxrss_kb=3416344 exit=1
+
+elapsed_seconds=1.440
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein.olean
+artifact_ok=false
+exit_status=1
+linter_triage=PASS accepted_blocks=10 compiler_blocks=10
+module_result=FAIL
+
+TOPOLOGICAL RESULT: 1/1 modules passed

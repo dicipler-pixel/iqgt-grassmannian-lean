@@ -1,0 +1,29 @@
+module	declaration	layer	scope_limit
+Historical.E13.PriorArt	EinsteinSteps.E13.interval_boost	finite_algebra	normalized four-coordinate (+---) boost only
+Historical.E13.PriorArt	EinsteinSteps.E13.boost_normalization_exists	finite_real_algebra	requires signed sublight |beta|<1
+Historical.E13.PriorArt	EinsteinSteps.E13.curvatureComponents_formula	rational_arithmetic	not the curvature-symmetry/independence theorem
+Historical.E13.PriorArt	EinsteinSteps.E13.minkowskiMatrix_mul_self	finite_matrix	explicit 4x4 indefinite metric only
+Historical.E13.PriorArt	EinsteinSteps.E13.minkowskiMatrix_det	finite_matrix	explicit determinant -1 only
+Historical.E13.ParallelTransport	EinsteinSteps.E13.innerDerivative2_eq_zero	finite_coefficient	exactly two dimensions; no derivative or ODE existence
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.interval_boost	finite_algebra	alias of retained normalized boost
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.boost_normalization_exists	finite_real_algebra	alias with |beta|<1
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.curvatureComponents_formula	rational_arithmetic	alias of rational formula
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.minkowskiMatrix_mul_self	finite_matrix	alias of explicit inverse
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.minkowskiMatrix_det	finite_matrix	alias of determinant -1
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.ricci_component_count_at_one	rational_arithmetic	count only; source glyph audited separately
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.ricci_component_count_at_two	rational_arithmetic	count only; required surface dimension
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.ricci_component_count_at_three	rational_arithmetic	count only
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.ricci_component_count_at_four	rational_arithmetic	count only
+PalomarEinstein.E13.PriorArt	PalomarEinstein.E13.ricci_surface_case_count_correction	rational_arithmetic	zero at printed n=1 and one at required n=2; no typography proof
+PalomarEinstein.E13.Transport	PalomarEinstein.E13.hasDerivAt_inner2_zero	local_calculus	pointwise component HasDerivAt and explicit metricity/transport; Fin 2 only
+PalomarEinstein.E13.Transport	PalomarEinstein.E13.inner2_constant_of_parallelTransport	global_calculus	everywhere differentiable on R; no ODE existence/uniqueness
+PalomarEinstein.E13.Transport	PalomarEinstein.E13.inner2_self_constant_of_parallelTransport	global_calculus	special norm case; no positivity/nondegeneracy assertion
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.wrongMetric_compatible_with_transposed_indices	negative_control	exact integer transposed-index fixture
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.wrongMetric_not_compatible_with_correct_indices	negative_control	same fixture fails correct metric compatibility
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.wrongXi_parallel	negative_control	exact first parallel equation
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.wrongEta_parallel	negative_control	exact second parallel equation
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.wrongMetric_innerDerivative_eq_neg_one	negative_control	inner derivative -1 disproves transposed cancellation
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.fixtureMetric_hasDerivAt	analytic_fixture	nonconstant diagonal exp metric and explicit connection
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.fixtureVector_hasDerivAt	analytic_fixture	exp(-s) transported component
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.fixture_inner_constant	analytic_fixture	application of global conservation; not ODE existence
+PalomarEinstein.E13.Controls	PalomarEinstein.E13.fixture_inner_value	analytic_fixture	direct value 1+c*d

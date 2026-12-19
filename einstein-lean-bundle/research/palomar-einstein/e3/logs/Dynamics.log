@@ -1,0 +1,42 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PalomarEinstein/E3/Historical/Dynamics.lean:39:70: error: unsolved goals
+m c q : ℝ
+hq : 0 < c ^ 2 - q ^ 2
+hpow : HasDerivAt (fun x => x ^ 2) (2 * q) q
+⊢ HasDerivAt (fun x => c ^ 2 - x ^ 2) (-(q * 2)) q ↔
+    HasFDerivAtFilter (fun x => c ^ 2 - x ^ 2) (-ContinuousLinearMap.toSpanSingleton ℝ (q * 2)) (nhds q ×ˢ pure q)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PalomarEinstein/E3/Historical/Dynamics.lean:56:69: error: unsolved goals
+m c q : ℝ
+hq : 0 < c ^ 2 - q ^ 2
+hpow : HasDerivAt (fun x => x ^ 2) (2 * c) c
+⊢ HasDerivAt (fun x => x ^ 2 - q ^ 2) (c * 2) c ↔
+    HasFDerivAtFilter (fun x => -q ^ 2 + x ^ 2) (ContinuousLinearMap.toSpanSingleton ℝ (c * 2)) (nhds c ×ˢ pure c)
+PalomarEinstein/E3/Historical/Dynamics.lean:87:51: error: unsolved goals
+m c cGradient : ℝ
+hc : c < 0
+hsqrt : √(c ^ 2 - 0 ^ 2) = -c
+⊢ m * c * cGradient / c = m * cGradient
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PalomarEinstein/E3/Historical/Dynamics.lean:106:37: error: unsolved goals
+m c q : ℝ
+hq : 0 < c ^ 2 - q ^ 2
+hs : √(c ^ 2 - q ^ 2) ≠ 0
+hsquare : √(c ^ 2 - q ^ 2) ^ 2 = c ^ 2 - q ^ 2
+⊢ q ^ 2 * m * (√(-q ^ 2 + c ^ 2))⁻¹ + m * √(-q ^ 2 + c ^ 2) =
+    q ^ 2 * m * (√(-q ^ 2 + c ^ 2))⁻¹ + m * √(-q ^ 2 + c ^ 2) ^ 2 * (√(-q ^ 2 + c ^ 2))⁻¹

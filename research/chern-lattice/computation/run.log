@@ -1,0 +1,5 @@
+PASS: 85 exact assertions
+PASS: 19 high-precision point/period/pole residuals
+ numerical unfolded grid integral: 6.28318530717958647692528676656
+ numerical folded grid integral:   6.28318534197018148177687121854
+wrote /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxt45yqa/m6/computation/check-output.json

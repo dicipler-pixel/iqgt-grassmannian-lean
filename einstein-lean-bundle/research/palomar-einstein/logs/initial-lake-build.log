@@ -1,0 +1,61 @@
+command: lake build PalomarEinstein --no-cache
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+mathlib_HEAD: 56a005855ea17e0b0958f73ec801ae140b0a1679
+ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  lean-toolchain
+38c0365ec94269eb1b8b771c955e67de87c03b074c4848bfbc72dd4d3d355812  lakefile.toml
+51f0fafb49065869b2fcad1c08968fd1ac8edd944d43e90653fed2246e1c808d  PalomarEinstein.lean
+b5db2f94b6547042ca45ed74c6d5e14baf7a02b95ad7c389b5676b2c4a9532fd  PalomarEinstein/HistoricalSeed.lean
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  Historical/Seed/Electrodynamics.lean
+info: palomar-einstein: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '4a174c490d8707121c4a9290800489f105d85e07' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '4a174c490d8707121c4a9290800489f105d85e07'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '66e469188fe07963e5cf666c7d4433f45b8131c5' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '66e469188fe07963e5cf666c7d4433f45b8131c5'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8'
+info: mathlib: running post-update hooks
+✔ [13/41] Built Batteries.Tactic.OpenPrivate (526ms)
+✔ [40/41] Built Batteries.Tactic.OpenPrivate:c.o (626ms)
+Warning: failed to run Git to determine Mathlib's repository from origin remote
+Ensure Git is installed and the 'origin' remote points to its GitHub repository.
+Continuing to fetch the cache from leanprover-community/mathlib4.
+Using cache from leanprover-community/mathlib4.
+Attempting to download 9031 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 39 file(s) [attempted 39/9031 = 0%, 933 KB/s]Downloaded: 218 file(s) [attempted 218/9031 = 2%, 1740 KB/s]Downloaded: 362 file(s) [attempted 362/9031 = 4%, 1592 KB/s]Downloaded: 551 file(s) [attempted 551/9031 = 6%, 7897 KB/s]Downloaded: 776 file(s) [attempted 776/9031 = 8%, 415 KB/s]Downloaded: 965 file(s) [attempted 965/9031 = 10%, 547 KB/s]Downloaded: 1183 file(s) [attempted 1183/9031 = 13%, 366 KB/s]Downloaded: 1371 file(s) [attempted 1371/9031 = 15%, 154 KB/s]Downloaded: 1525 file(s) [attempted 1525/9031 = 16%, 87 KB/s]Downloaded: 1724 file(s) [attempted 1724/9031 = 19%, 3940 KB/s]Downloaded: 1901 file(s) [attempted 1901/9031 = 21%, 1844 KB/s]Downloaded: 2059 file(s) [attempted 2059/9031 = 22%, 697 KB/s]Downloaded: 2250 file(s) [attempted 2250/9031 = 24%, 2015 KB/s]Downloaded: 2445 file(s) [attempted 2445/9031 = 27%, 823 KB/s]Downloaded: 2638 file(s) [attempted 2638/9031 = 29%, 4113 KB/s]Downloaded: 2746 file(s) [attempted 2746/9031 = 30%, 3347 KB/s]Downloaded: 2951 file(s) [attempted 2951/9031 = 32%, 2340 KB/s]Downloaded: 3137 file(s) [attempted 3137/9031 = 34%, 3240 KB/s]Downloaded: 3312 file(s) [attempted 3312/9031 = 36%, 8414 KB/s]Downloaded: 3531 file(s) [attempted 3531/9031 = 39%, 671 KB/s]Downloaded: 3721 file(s) [attempted 3721/9031 = 41%, 1235 KB/s]Downloaded: 3914 file(s) [attempted 3914/9031 = 43%, 1910 KB/s]Downloaded: 4101 file(s) [attempted 4101/9031 = 45%, 430 KB/s]Downloaded: 4283 file(s) [attempted 4283/9031 = 47%, 1573 KB/s]Downloaded: 4467 file(s) [attempted 4467/9031 = 49%, 251 KB/s]Downloaded: 4647 file(s) [attempted 4647/9031 = 51%, 1158 KB/s]Downloaded: 4857 file(s) [attempted 4857/9031 = 53%, 244 KB/s]Downloaded: 5055 file(s) [attempted 5055/9031 = 55%, 3541 KB/s]Downloaded: 5183 file(s) [attempted 5183/9031 = 57%, 212 KB/s]Downloaded: 5379 file(s) [attempted 5379/9031 = 59%, 3462 KB/s]Downloaded: 5581 file(s) [attempted 5581/9031 = 61%, 911 KB/s]Downloaded: 5794 file(s) [attempted 5794/9031 = 64%, 1409 KB/s]Downloaded: 5994 file(s) [attempted 5994/9031 = 66%, 1523 KB/s]Downloaded: 6187 file(s) [attempted 6187/9031 = 68%, 1516 KB/s]Downloaded: 6381 file(s) [attempted 6381/9031 = 70%, 315 KB/s]Downloaded: 6518 file(s) [attempted 6518/9031 = 72%, 851 KB/s]Downloaded: 6695 file(s) [attempted 6695/9031 = 74%, 627 KB/s]Downloaded: 6886 file(s) [attempted 6886/9031 = 76%, 8423 KB/s]Downloaded: 7054 file(s) [attempted 7054/9031 = 78%, 1370 KB/s]Downloaded: 7117 file(s) [attempted 7117/9031 = 78%, 7273 KB/s]Downloaded: 7342 file(s) [attempted 7342/9031 = 81%, 3727 KB/s]Downloaded: 7537 file(s) [attempted 7537/9031 = 83%, 427 KB/s]Downloaded: 7659 file(s) [attempted 7659/9031 = 84%, 298 KB/s]Downloaded: 7879 file(s) [attempted 7879/9031 = 87%, 2134 KB/s]Downloaded: 8038 file(s) [attempted 8038/9031 = 89%, 1536 KB/s]Downloaded: 8238 file(s) [attempted 8238/9031 = 91%, 1277 KB/s]Downloaded: 8431 file(s) [attempted 8431/9031 = 93%, 1736 KB/s]Downloaded: 8580 file(s) [attempted 8580/9031 = 95%, 1052 KB/s]Downloaded: 8741 file(s) [attempted 8741/9031 = 96%, 216 KB/s]Downloaded: 8831 file(s) [attempted 8831/9031 = 97%, 2331 KB/s]Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 2331 KB/s]
+Still decompressing downloaded files...
+Decompressed 9031 file(s)
+Already decompressed 9031 file(s)
+✖ [1075/1098] Replaying Mathlib.Data.List.Find
+error: read-only file system (error code: 30)
+  file: /opt/mathlib.4.35.0-56a005855ea1/.lake/build/lib/lean/Mathlib/Data/List/Find.olean.private.hash
+⚠ [1546/1550] Ran Historical.Seed.Electrodynamics
+warning: Historical/Seed/Electrodynamics.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Historical/Seed/Electrodynamics.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Historical/Seed/Electrodynamics.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Historical/Seed/Electrodynamics.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Some required targets logged failures:
+- Mathlib.Data.List.Find
+error: build failed
+Command exited with non-zero status 1
+elapsed=25.90 maxrss_kb=864488 exit=1
+exit_status=1

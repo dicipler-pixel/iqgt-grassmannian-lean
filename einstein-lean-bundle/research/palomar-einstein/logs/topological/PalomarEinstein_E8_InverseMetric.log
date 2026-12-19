@@ -1,0 +1,34 @@
+module=PalomarEinstein.E8.InverseMetric
+source=PalomarEinstein/E8/InverseMetric.lean
+source_sha256=62c9a3f95b33d4ec0c18cda0fca0c82f5235abdae1b0694d03bd0b42d043beed
+command=lake build +PalomarEinstein.E8.InverseMetric
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E8.InverseMetric
+ℹ [2/3] Replayed PalomarEinstein.E8.Historical.TensorCore
+info: PalomarEinstein/E8/Historical/TensorCore.lean:366:0: 'EinsteinSteps.E8.christoffel_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:367:0: 'EinsteinSteps.E8.christoffelFirst_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:368:0: 'EinsteinSteps.E8.christoffel_lower_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:369:0: 'EinsteinSteps.E8.christoffel_mul_metric_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:370:0: 'EinsteinSteps.E8.covariant_metric_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:371:0: 'EinsteinSteps.E8.covariant_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:372:0: 'EinsteinSteps.E8.christoffel_covector_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:373:0: 'EinsteinSteps.E8.christoffelFirst_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:374:0: 'EinsteinSteps.E8.metric_compatible_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:375:0: 'EinsteinSteps.E8.lowered_eq_christoffelFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:376:0: 'EinsteinSteps.E8.raise_lowered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:377:0: 'EinsteinSteps.E8.eq_christoffel_of_torsionFree_metricCompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:378:0: 'EinsteinSteps.E8.einsteinMinkowski_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:379:0: 'EinsteinSteps.E8.christoffelFirst_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:380:0: 'EinsteinSteps.E8.christoffel_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PalomarEinstein/E8/Historical/TensorCore.lean:381:0: 'EinsteinSteps.E8.einsteinMinkowski_christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).
+elapsed=0.12 maxrss_kb=113924 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E8/InverseMetric.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

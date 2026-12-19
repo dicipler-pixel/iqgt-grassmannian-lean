@@ -1,0 +1,12 @@
+command=PYTHONDONTWRITEBYTECODE=1 python3 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e2/scripts/numeric_checks.py
+source_sha256=ed20c9b0e760f337b5ae16cd5e251d651ce8fc57554f086fec831f15aac152cf
+light §2 printed: N=6.17048625006e+22, 1/N=1.62061782406e-23 g
+light §2 exponent-repaired: N=6.17048625006e+23, 1/N=1.62061782406e-24 g
+light §8: Pi=433849518.75, Pi*1e-8=4.3384951875 V
+light §8: printed Pi*1e7=4.3384951875e+15 (not 4.3 V)
+Brownian §5: radius=5e-05 cm, lambda(1 s)=0.794783283342 micron
+Brownian §5: lambda(60 s)=6.15636484045 micron
+light §9: R*beta*nu=6.38470421053e+12 erg/gram-equivalent; Stark bound=9.6e12
+mass-energy beta=1/2: gamma-1=0.154700538379, truncated=0.125
+mass-energy residual=0.0297005383793, beta^4 formula=0.0297005383793
+numeric_exit_status=0 program=numeric_checks.py

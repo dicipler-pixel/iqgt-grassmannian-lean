@@ -1,0 +1,6 @@
+d85d2626391f7f3a380fb411f47bee9d27705f7c7da3ad359c89a68b28378aa3  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticGlobal.lean
+c9b8557646b8696ba7cbbe5441a1bbc4b72875200a8bc052559a6d425477da4f  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticTopology.lean
+7d89a4d3f59d36df9566d8e2f81a2753e9bcc7189b4605c5b98bdf82bf012cea  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/RiemannSphere.lean
+883d4f7c3074bec815f69900935ede34eb34892b4d60d37844f6314e1fdb001f  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticOpen.lean
+6a14fcc2c0e6ba3fdf02744eb655c21fcd7000ff659199f053c05d7752a122b8  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/chern-lattice/global-lean/elliptic/EllipticFibers.lean
+9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff  /opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean

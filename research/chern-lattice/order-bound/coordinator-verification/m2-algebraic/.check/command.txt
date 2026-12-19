@@ -1,0 +1,1 @@
+/opt/lean/bin/lean -j1 AlgebraicValency.lean

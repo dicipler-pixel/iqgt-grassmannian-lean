@@ -1,0 +1,10 @@
+ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero : ∀ (L : PeriodPair) {z : ℂ},
+  z ∉ L.lattice → L.derivWeierstrassP z = 0 → 2 * z ∈ L.lattice
+ChernLattice.OrderBound.sum_zeroMultiplicity_le_two : ∀ (L : PeriodPair) (a : ℂ) (s : Finset ℂ),
+  (∀ z ∈ s, z ∉ L.lattice) →
+    (∀ z ∈ s, L.weierstrassP z = a) →
+      (∀ z ∈ s, ∀ w ∈ s, ↑z = ↑w → z = w) → ∑ z ∈ s, ChernLattice.OrderBound.zeroMultiplicity L a z ≤ 2
+'ChernLattice.OrderBound.two_mul_mem_of_derivWeierstrassP_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.sum_zeroMultiplicity_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]

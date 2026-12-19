@@ -1,0 +1,69 @@
+{
+  "schema": "palomar-einstein-linter-baseline-v1",
+  "module": "PalomarEinstein.E11.Historical.Geodesics",
+  "sourceSha256": "c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f",
+  "review": "P1 matched all ten blocks against the accepted E11 final receipt and its explicit linter section; exact block bytes, including location, are pinned.",
+  "warnings": [
+    {
+      "blockSha256": "d454f73348511dcd4e3b5c5214338826a729eb14405ac9d00a8328a75a821bda",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:180:0: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.sum_three_rotate`:",
+      "category": "unused-section-instance",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "cc3a362b4f195c780aa7a8a93ca2f7ace9d8873484a0e03b8b8da6d96ef1f99a",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:211:0: automatically included section variable(s) unused in theorem `EinsteinSteps.Geodesics.metric_compatibility`:",
+      "category": "unused-section-instance",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "15faee85476ec9c7b4fe499d640c7bf61638342373b527185fc55b66f5c968c9",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:318:36: This simp argument is unused:",
+      "category": "unused-simp-argument",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "56282cc4e465f3313c98e99e993becffbd7e6cf2121625643b2d21e9c9db09c3",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:333:53: Unused tactic linter: `<;>` should be replaced with `;` or be removed.",
+      "category": "unused-tactic-combinator",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "00b968686953ac66a6ce95905ab0e86a164d8279fb07bd3b10628dc5994ce3d2",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:334:31: Unused tactic linter: `<;>` should be replaced with `;` or be removed.",
+      "category": "unused-tactic-combinator",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "d196a7d788df2d1b178da63e1107dce59e71b7685fb7038d2d6435702fb3cc8f",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:333:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+      "category": "unnecessary-seq-focus",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "f54ae9492811d8bae25cd3ca847ab57d45400cd272031fe9c7d0b87465df128b",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:334:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+      "category": "unnecessary-seq-focus",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "5f167ef83e5fbae314fc09076276654a80244f338cfc53ad3574667c7bc72d57",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:425:15: This simp argument is unused:",
+      "category": "unused-simp-argument",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "cccd8399bcbecd00efda6ad2a6af5c8718f2bb63a72d123cc448fa4e6c30cc6f",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:444:55: This simp argument is unused:",
+      "category": "unused-simp-argument",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    },
+    {
+      "blockSha256": "e73519e61ff305697b3804f7e41fb7b0ad5a9ae3fb9538d903197239eaf1e692",
+      "location": "PalomarEinstein/E11/Historical/Geodesics.lean:528:24: This simp argument is unused:",
+      "category": "unused-simp-argument",
+      "rationale": "Accepted byte-preserved E11 baseline warning; reviewed with identical lane final receipt; no statement or axiom change. New wrappers are warning-free."
+    }
+  ],
+  "source": "PalomarEinstein/E11/Historical/Geodesics.lean"
+}

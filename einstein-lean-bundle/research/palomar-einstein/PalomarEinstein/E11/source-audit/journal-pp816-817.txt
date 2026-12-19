@@ -1,0 +1,89 @@
+HI G                      A . Eiiasteiii .
+
+          E. 8 21. N e w t o n s Theorie als emte Naherung.
+      Wie schon inehrfach erwHhnt, ist die spezielle Relativitgts-
+theorie als Spezialfall der allgemeinen dadurch charakterisieit,
+daB die ,g, die konstanten Werte (4) haben. Dies bedeut'et
+nach dem Vorherigen eine vollige Vernslchliissigung der Gravi-
+tationswirkungen. Eine der Wirklichkeit niiher liegende Ap-
+proximatioil erhalten wir, indem wir den Fall betrachten, daB
+die g,,, von den Werten (4) nur um (gegen 1) kleine Gro13en
+abweichen, wobei wir kleine GroBen zweiten und hoheitm
+ Grades vernachlassigen.          (Erster Gesichtspunkt der Ap-
+proximation .)
+      Ferner sol1 angenommen werden, daB in dem betrach-
+titen zeitrliumlichen Gebiete die 9,. im r&umlich Unendlichen
+bei passender Wahl der Koordinaten den Werten (4) zustreben ;
+d. h. wir betrachten Gravitationsfelder, welche als ausschlieB-
+lich durch im Endlichen befindliche Materie erzeugt betrachtct
+ werden konnen .
+      Man konnte annehmen, daB diese Vernachliissigungen auf
+ N e w t o n s Theorie hinfiihren miifiten. Indessen bedarf es
+ hierfiir noch der approximativen Behandlung der Grund-
+ gleiohungen nach einem zweiten Gesichtspunkte. Wir fassen
+ die Bewegung eines Massenpunktes gemBB den Gleichungen (46)
+ ins Auge. Im Falle der speziellen Relativit,iitstheorie konnen
+ die Komponenten
+                         d
+                         - x,   d_x_s   dx,
+                                        .-
+                         ds'     ds'    ds
+beliebige Werte annehmen ; dies bedeutet, daB beliebige Ge-
+schwindipkeiten
+
+
+auftreten konnen, ciie kleiner sind als die Vakuumlichtgeschwin-
+digkeit (v < 1). Will man sjch auf den fast ausschliefllicb
+der Erfahrung sich darbietenden Fall beschrhken, dafl fl
+gegen die Lichtgeschwindigkeit klein ist, so bedeutet dies,
+dafi die Komponenten
+                        dx
+                        -  ,    dx, -
+                                    dx,           ~
+                         (2s'   ds' (2s
+sls kleine G r o h n ' z u behandeln sind, wiihrend ax4/& bis
+auf GroBen zweiter Ordnung gleich 1 ist (zweiter Gesichts-
+punkt, der ;4pproximat,ion).
+      S u n beachten n-ir, tlaB nach tlem ersten Gesicht,spunkte
+cler Approiiniat,iondie GroBen      alle kleine G r o k n niindestens
+rrster Ordnung sind. Ein Blick auf (46) lehrt also, dab in diesel
+(;leichung nach den1 zweiten Gesichtspunkt der dpproxiimtion
+11nr Glietler zu berucksichtigen sind, fiir welche p = Y = 4
+ist. Bei Beschrinkung auf Glieder niedrigster Ordnung erliilt,
+iiian an Qt.elle von (46) zuniachst (lie Gleichungen
+                               $2 2,
+                               __ =
+                               11   ta
+                                          r,; ,
+\\-oIiej (1s = dx4 == d t gesetzt i d , ode1 unter Beschra,nliung
+a.uf (+lieder, die nach clein erst'en Gesichtspunkte drr Ay-
+pi~xiniat,ioner&r Orcinung sintl :
+
+
+                       ,LPx4   =-             .
+                        d ts
+
+bcJtzt iiiaii auBeideni voraus, claB clas Gravitationsfcltl ein
+cluasi statisches sei, intlem man sich auf den Fall beschrhnkt,
+daR die das Gravitationsfeld erzeugende Materie nur lanpani
+(in1 Vergleich init der Fortpflanzungsgeschwindigkeit cles
+Lichtes) bewegt ist, so kann man auf der rechten Seite Ab-
+lritungen nach der Zeit neben solchen nach den ortlichen
+Koortlinaten vemachlassigen, JO tlaR inan erhalt
+(67)
+lhrs 1st die Bewegungsgleichung des niateriellen Punktes nach
+N e w t o n s Theorie, wobei g,/2 die Rolle des Gravitations-
+potentiales spielt. Das Merkwiirdige an diesem Resultat' ist,
+tlaB nur die Komponente gU des Fundamentaltensors allein
+111 erster Nahernng die Bewegung des materiellen Punktes
+hes timmt .
+      Wir wenden uns nun zu den Feldgleichungen (53). Dabei
+1st) zu berucksichtigen, daS der Energietensor der ,,Materie"
+fast ausschlieBlich durch die Dichte e cler Materie im engeren
+Sinnr bestimmt wird, d. h. durch das zweite Glied der rechten
+ Srite von (58) [bzw. (58a) oder (58b)l. Bildet man die uns
+interessiereiide Niiherung, so vrrrchwintlen alle Komponentm
+ hi.: mxf die Komponente
+                               T,, =     <)   = 1'.
+   Annalen der PhpiL. IV.Folge. 40.                   53
+

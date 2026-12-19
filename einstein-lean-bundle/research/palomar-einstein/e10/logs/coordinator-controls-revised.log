@@ -1,0 +1,19 @@
+'PalomarEinstein.E10.Controls.curvatureDerivative_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.curvatureDerivative_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.wrongInverseMetric_reduced_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.inverse_metric_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metricity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.fullLeibniz_needs_inverse_metric_inverse_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.source_trace_reversal_dimensionTwo_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E10.Controls.zero_coupling_matter_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

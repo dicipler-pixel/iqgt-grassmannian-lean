@@ -1,0 +1,11 @@
+name = "palomar-einstein-e13-clean"
+version = "0.1.0"
+defaultTargets = ["E13PriorArt"]
+
+[[lean_lib]]
+name = "E13PriorArt"
+srcDir = "e13"
+allowNonModules = true
+roots = ["PalomarEinstein.E13", "PalomarEinstein.E13.PriorArt",
+         "PalomarEinstein.E13.Transport", "PalomarEinstein.E13.Controls",
+         "Historical.E13.PriorArt", "Historical.E13.ParallelTransport"]

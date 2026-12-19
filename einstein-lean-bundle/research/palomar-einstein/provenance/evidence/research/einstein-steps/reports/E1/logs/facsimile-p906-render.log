@@ -1,0 +1,4 @@
+command: pdftoppm -f 16 -l 16 -r 200 -png -singlefile sources/einstein-1905-electrodynamics-zenodo.pdf sources/facsimile-p906
+exit_status: 0
+pdf_page=16 printed_page=906
+adversarial_visual_check: outer denominator is cos alpha; Wikisource raw text sin alpha is a transcription defect, not a publication error

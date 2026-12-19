@@ -1,0 +1,15 @@
+module=PalomarEinstein.E3.Historical.Clock
+source=e3/PalomarEinstein/E3/Historical/Clock.lean
+source_sha256=3f68cf313b7acbf0620dd85c0ed0bb6d75ea24715b514797fa2afce8b55300ea
+command=lake build +PalomarEinstein.E3.Historical.Clock
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E3.Historical.Clock
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=111916 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E3/Historical/Clock.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

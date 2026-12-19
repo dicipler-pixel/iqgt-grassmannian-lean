@@ -1,0 +1,6 @@
+'ChernLattice.OrderBound.Library.divisor_weierstrassP_sub_support_finite_translatedPeriodCell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Library.positive_divisor_sum_eq_two_on_translatedPeriodCell_of_divisor_sum_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

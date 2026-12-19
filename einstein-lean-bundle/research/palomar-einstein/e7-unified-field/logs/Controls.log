@@ -1,0 +1,35 @@
+command: LEAN_PATH="<configured>:/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e7-unified-field/.scratch/olean" /usr/bin/time -f "elapsed=%e maxrss_kb=%M exit=%x" lean -j1 -R . -o .scratch/olean/PalomarEinstein/E7/Controls.olean PalomarEinstein/E7/Controls.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_HEAD=56a005855ea17e0b0958f73ec801ae140b0a1679
+92b007c6937b74f8e9779dab0f6827948e6dd84d940fc34784d0a50041cad085  PalomarEinstein/E7/Controls.lean
+f179b55c0c50747ddd1a5273601c1fe77b82032369acb4166dee972bb41dd89b  PalomarEinstein/E7/LaterUnified.lean
+'PalomarEinstein.E7.Controls.wideJ_wideH_left_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.wideH_wideJ_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.left_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.tallFrame_right_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.tallFrame_metric_product_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.tallFrame_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.right_dual_identity_not_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.nonorthogonal_rotation_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.characteristic_two_obstructs_elimination' depends on axioms: [propext, Quot.sound]
+'PalomarEinstein.E7.Controls.fixture_linearized_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E7.Controls.fixture_linearized_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.fixture_linearized_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.fixture_linearized_missing_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E7.Controls.decomposition_half_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=2.31 maxrss_kb=2069960 exit=0
+exit_status=0
+b164fb74e916ce71fcc5bf16862b91a73f9e42fc927db35365e5ccfc00fe4e1b  .scratch/olean/PalomarEinstein/E7/Controls.olean

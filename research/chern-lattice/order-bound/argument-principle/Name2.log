@@ -1,0 +1,16 @@
+MeasureTheory.integrable_finsetSum.{u_1, u_7, u_8} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α}
+  {ε' : Type u_7} [TopologicalSpace ε'] [ESeminormedAddCommMonoid ε'] [ContinuousAdd ε'] {ι : Type u_8} (s : Finset ι)
+  {f : ι → α → ε'} (hf : ∀ i ∈ s, Integrable (f i) μ) : Integrable (fun a => ∑ i ∈ s, f i a) μ
+MeasureTheory.integrable_finsetSum'.{u_1, u_7, u_8} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α}
+  {ε' : Type u_7} [TopologicalSpace ε'] [ESeminormedAddCommMonoid ε'] [ContinuousAdd ε'] {ι : Type u_8} (s : Finset ι)
+  {f : ι → α → ε'} (hf : ∀ i ∈ s, Integrable (f i) μ) : Integrable (∑ i ∈ s, f i) μ
+dev/Name2.lean:5:7: error(lean.unknownIdentifier): Unknown identifier `integrable_sum`
+MeasureTheory.Integrable.const_mul.{u_1, u_7} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α} {𝕜 : Type u_7}
+  [NormedRing 𝕜] {f : α → 𝕜} (h : Integrable f μ) (c : 𝕜) : Integrable (fun x => c * f x) μ
+dev/Name2.lean:7:7: error: Invalid field notation: Function `Function.const_mul` does not have a usable parameter of type `Function` for which to substitute
+  @IntegrableOn ?m.1 ?m.2 ?m.3 ?m.4 ?m.5
+
+Note: Such a parameter must be explicit, or implicit with a unique name, to be used by field notation
+MeasureTheory.AEStronglyMeasurable.inv.{u_1, u_2} {α : Type u_1} {β : Type u_2} [TopologicalSpace β]
+  {m m₀ : MeasurableSpace α} {μ : Measure α} {f : α → β} [Inv β] [ContinuousInv β] (hf : AEStronglyMeasurable f μ) :
+  AEStronglyMeasurable f⁻¹ μ

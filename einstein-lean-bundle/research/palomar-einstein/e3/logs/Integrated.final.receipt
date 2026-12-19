@@ -1,0 +1,7 @@
+COMMAND=LEAN_PATH="$PWD/build-focused:$LEAN_PATH" lean -j 1 -o build-focused/PalomarEinstein/E3/Integrated.olean PalomarEinstein/E3/Integrated.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SOURCE_SHA256=09cdd56909ce071bf00eaca4ea54ff67124bd9c473fbbcdeab87d9a121ce1c65
+EXIT_STATUS=0
+ELAPSED=1.35
+MAXRSS_KB=2740364
+

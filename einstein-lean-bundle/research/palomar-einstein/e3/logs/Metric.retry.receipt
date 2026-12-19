@@ -1,0 +1,6 @@
+COMMAND=lean -j 1 -o build-focused/PalomarEinstein/E3/Historical/Metric.olean PalomarEinstein/E3/Historical/Metric.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+EXIT_STATUS=0
+ELAPSED=1.30
+MAXRSS_KB=2242536
+

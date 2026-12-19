@@ -1,0 +1,44 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+lean/ParallelTransport.lean:45:43: error: unsolved goals
+g dg : Metric2
+Γ : Connection2
+u ξ dξ η dη : Vector2
+hg : ∀ (i j : Fin 2), dg i j = ∑ k, (∑ m, g m j * Γ m i k + ∑ m, g i m * Γ m j k) * u k
+hξ : ∀ (i : Fin 2), dξ i = -∑ j, ∑ l, Γ i j l * u j * ξ l
+hη : ∀ (i : Fin 2), dη i = -∑ j, ∑ l, Γ i j l * u j * η l
+⊢ -(g 0 0 * u 0 * Γ 0 0 1 * ξ 0 * η 1) - g 0 0 * u 0 * Γ 0 0 1 * η 0 * ξ 1 + g 0 0 * u 0 * ξ 0 * Γ 0 1 0 * η 1 +
+                                                      g 0 0 * u 0 * η 0 * ξ 1 * Γ 0 1 0 +
+                                                    g 0 0 * Γ 0 0 1 * u 1 * ξ 0 * η 0 * 2 -
+                                                  g 0 0 * u 1 * ξ 0 * η 0 * Γ 0 1 0 * 2 -
+                                                g 1 0 * u 0 * Γ 0 0 1 * ξ 1 * η 1 -
+                                              g 1 0 * u 0 * Γ 1 0 1 * η 0 * ξ 1 +
+                                            g 1 0 * u 0 * η 0 * ξ 1 * Γ 1 1 0 +
+                                          g 1 0 * u 0 * ξ 1 * Γ 0 1 0 * η 1 +
+                                        g 1 0 * Γ 0 0 1 * u 1 * η 0 * ξ 1 +
+                                      g 1 0 * Γ 1 0 1 * u 1 * ξ 0 * η 0 -
+                                    g 1 0 * u 1 * ξ 0 * η 0 * Γ 1 1 0 -
+                                  g 1 0 * u 1 * η 0 * ξ 1 * Γ 0 1 0 -
+                                g 0 1 * u 0 * Γ 0 0 1 * ξ 1 * η 1 -
+                              g 0 1 * u 0 * Γ 1 0 1 * ξ 0 * η 1 +
+                            g 0 1 * u 0 * ξ 0 * η 1 * Γ 1 1 0 +
+                          g 0 1 * u 0 * ξ 1 * Γ 0 1 0 * η 1 +
+                        g 0 1 * Γ 0 0 1 * u 1 * ξ 0 * η 1 +
+                      g 0 1 * Γ 1 0 1 * u 1 * ξ 0 * η 0 -
+                    g 0 1 * u 1 * ξ 0 * η 0 * Γ 1 1 0 -
+                  g 0 1 * u 1 * ξ 0 * Γ 0 1 0 * η 1 -
+                u 0 * Γ 1 0 1 * ξ 1 * η 1 * g 1 1 * 2 +
+              u 0 * ξ 1 * η 1 * g 1 1 * Γ 1 1 0 * 2 +
+            Γ 1 0 1 * u 1 * ξ 0 * η 1 * g 1 1 +
+          Γ 1 0 1 * u 1 * η 0 * ξ 1 * g 1 1 -
+        u 1 * ξ 0 * η 1 * g 1 1 * Γ 1 1 0 -
+      u 1 * η 0 * ξ 1 * g 1 1 * Γ 1 1 0 =
+    0
+'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+real 7.50
+user 1.02
+sys 0.94

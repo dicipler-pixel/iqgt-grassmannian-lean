@@ -1,0 +1,7 @@
+COMMAND=LEAN_PATH="$PWD/build-focused:$LEAN_PATH" lean -j 1 -o build-focused/PalomarEinstein/E3/Historical/Clock.olean PalomarEinstein/E3/Historical/Clock.lean
+LEAN_VERSION=Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SOURCE_SHA256=3f68cf313b7acbf0620dd85c0ed0bb6d75ea24715b514797fa2afce8b55300ea
+EXIT_STATUS=0
+ELAPSED=104.41
+MAXRSS_KB=1333004
+

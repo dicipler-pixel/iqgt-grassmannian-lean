@@ -1,0 +1,15 @@
+id=E8-polar
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/PalomarEinstein/E8
+command=python3 checks/polar_metric.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=1664d01ad112fe1dcaee985aa02679a84d46f57894774a5e8a4d4909e7d09034  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/PalomarEinstein/E8/checks/polar_metric.py
+inverse: g*h = I
+[01,1] = r ; {01,1} = 1/r ; [11,0] = -r ; {11,0} = -r
+all 8 covariant metric components: zero; lower symmetry: passed
+wrong raising at r=2: g gives 8, inverse h gives 1/2
+dropped-half, wrong-sign, and singular-r=0 guards: passed
+ALL EXACT POLAR CROSS-CHECKS PASSED
+
+elapsed_seconds=0.256
+exit_status=0
+control_result=PASS

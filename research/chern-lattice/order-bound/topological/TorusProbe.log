@@ -1,0 +1,53 @@
+AddSubgroup.isAddQuotientCoveringMap_of_comm.{u_4} {G : Type u_4} [AddCommGroup G] [TopologicalSpace G]
+  [IsTopologicalAddGroup G] (S : AddSubgroup G) (hS : IsDiscrete ↑S) : IsAddQuotientCoveringMap QuotientAddGroup.mk ↥S
+IsAddQuotientCoveringMap.isLocalHomeomorph.{u_1, u_2, u_3} {E : Type u_1} {X : Type u_2} [TopologicalSpace E]
+  [TopologicalSpace X] (f : E → X) (G : Type u_3) [AddGroup G] [AddAction G E] (h : IsAddQuotientCoveringMap f G) :
+  IsLocalHomeomorph f
+IsAddQuotientCoveringMap.isCoveringMap.{u_1, u_2, u_3} {E : Type u_1} {X : Type u_2} [TopologicalSpace E]
+  [TopologicalSpace X] (f : E → X) (G : Type u_3) [AddGroup G] [AddAction G E] (h : IsAddQuotientCoveringMap f G) :
+  IsCoveringMap f
+isDiscrete_iff_discreteTopology.{u_2} {X : Type u_2} [TopologicalSpace X] {s : Set X} :
+  IsDiscrete s ↔ DiscreteTopology ↑s
+IsLocalHomeomorphOn.comp.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X]
+  [TopologicalSpace Y] [TopologicalSpace Z] {g : Y → Z} {f : X → Y} {s : Set X} {t : Set Y}
+  (hg : IsLocalHomeomorphOn g t) (hf : IsLocalHomeomorphOn f s) (h : MapsTo f s t) : IsLocalHomeomorphOn (g ∘ f) s
+IsLocalHomeomorphOn.mk.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)
+  (s : Set X) (h : ∀ x ∈ s, ∃ e, x ∈ e.source ∧ EqOn f (↑e) e.source) : IsLocalHomeomorphOn f s
+IsLocalHomeomorphOn.of_comp_left.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X]
+  [TopologicalSpace Y] [TopologicalSpace Z] {g : Y → Z} {f : X → Y} {s : Set X} (hgf : IsLocalHomeomorphOn (g ∘ f) s)
+  (hg : IsLocalHomeomorphOn g (f '' s)) (cont : ∀ x ∈ s, ContinuousAt f x) : IsLocalHomeomorphOn f s
+IsLocalHomeomorphOn.of_comp_right.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X]
+  [TopologicalSpace Y] [TopologicalSpace Z] {g : Y → Z} {f : X → Y} {s : Set X} (hgf : IsLocalHomeomorphOn (g ∘ f) s)
+  (hf : IsLocalHomeomorphOn f s) : IsLocalHomeomorphOn g (f '' s)
+AnalyticAt.hasStrictDerivAt.{v, u_1} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F]
+  [NormedSpace 𝕜 F] {f : 𝕜 → F} {x : 𝕜} (hf : AnalyticAt 𝕜 f x) : HasStrictDerivAt f (deriv f x) x
+HasStrictDerivAt.hasStrictFDerivAt_equiv.{u} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {f : 𝕜 → 𝕜} {f' x : 𝕜}
+  (hf : HasStrictDerivAt f f' x) (hf' : f' ≠ 0) :
+  HasStrictFDerivAt f (↑((ContinuousLinearEquiv.unitsEquivAut 𝕜) (Units.mk0 f' hf'))) x
+HasStrictFDerivAt.toOpenPartialHomeomorph.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F)
+  {f' : E ≃L[𝕜] F} {a : E} [CompleteSpace E] (hf : HasStrictFDerivAt f (↑f') a) : OpenPartialHomeomorph E F
+Nat.card_congr.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α ≃ β) : Nat.card α = Nat.card β
+IsLocallyConstant.apply_eq_of_isPreconnected.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] {f : X → Y}
+  (hf : IsLocallyConstant f) {s : Set X} (hs : IsPreconnected s) {x y : X} (hx : x ∈ s) (hy : y ∈ s) : f x = f y
+Bundle.Trivialization.preimageSingletonHomeomorph.{u_1, u_2, u_4} {B : Type u_1} {F : Type u_2} {Z : Type u_4}
+  [TopologicalSpace B] [TopologicalSpace F] {proj : Z → B} [TopologicalSpace Z] (e : Bundle.Trivialization F proj)
+  {b : B} (hb : b ∈ e.baseSet) : ↑(proj ⁻¹' {b}) ≃ₜ F
+PeriodPair.derivWeierstrassP_sq (L : PeriodPair) (z : ℂ) (hz : z ∉ L.lattice) :
+  L.derivWeierstrassP z ^ 2 = 4 * L.weierstrassP z ^ 3 - L.g₂ * L.weierstrassP z - L.g₃
+ChernLattice.Global.exists_analytic_local_inverse (L : PeriodPair) {z : ℂ} (hz : z ∉ L.lattice)
+  (hd : L.derivWeierstrassP z ≠ 0) :
+  ∃ g,
+    AnalyticAt ℂ g (L.weierstrassP z) ∧
+      g (L.weierstrassP z) = z ∧
+        (∀ᶠ (w : ℂ) in 𝓝 z, g (L.weierstrassP w) = w) ∧ ∀ᶠ (a : ℂ) in 𝓝 (L.weierstrassP z), L.weierstrassP (g a) = a
+order-bound/topological/TorusProbe.lean:24:7: error(lean.unknownIdentifier): Unknown identifier `ChernLattice.Global.torusEllipticMap_eq_infty_iff`
+ChernLattice.Global.invWeierstrassP_order (L : PeriodPair) {z : ℂ} (hz : z ∈ L.lattice) :
+  meromorphicOrderAt (fun w => (L.weierstrassP w)⁻¹) z = 2
+ChernLattice.Global.invWeierstrassP_analyticAt (L : PeriodPair) {z : ℂ} (hz : z ∈ L.lattice) :
+  AnalyticAt ℂ (fun w => (L.weierstrassP w)⁻¹) z
+OnePoint.isOpenEmbedding_coe.{u_1} {X : Type u_1} [TopologicalSpace X] : IsOpenEmbedding OnePoint.some
+order-bound/topological/TorusProbe.lean:28:7: error(lean.unknownIdentifier): Unknown constant `OnePoint.isOpen_coe`
+OnePoint.nhds_coe_eq.{u_1} {X : Type u_1} [TopologicalSpace X] (x : X) : 𝓝 ↑x = map OnePoint.some (𝓝 x)
+OnePoint.continuous_coe.{u_1} {X : Type u_1} [TopologicalSpace X] : Continuous OnePoint.some
+order-bound/topological/TorusProbe.lean:31:7: error(lean.unknownIdentifier): Unknown constant `OnePoint.t2Space`

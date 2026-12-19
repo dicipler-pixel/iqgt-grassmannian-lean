@@ -1,0 +1,10 @@
+import PalomarEinstein.E10.Controls
+
+#print axioms EinsteinSteps.Conservation.second_bianchi_at_connection_zero
+#print axioms EinsteinSteps.Conservation.twice_contracted_second_bianchi
+#print axioms EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative
+#print axioms EinsteinSteps.Conservation.einsteinLambda_divergence_zero
+#print axioms EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero
+#print axioms EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation
+#print axioms EinsteinSteps.Conservation.reduce_52_to_52a
+#print axioms EinsteinSteps.Conservation.conservation_56_of_55_and_52a

@@ -1,0 +1,33 @@
+module=PalomarEinstein.E10
+source=e10/PalomarEinstein/E10.lean
+source_sha256=843d5d297a8b8a9b3ed9f38a458db6d1bf561a8832ee8894436efc2e23f5f886
+command=lake build +PalomarEinstein.E10
+preexisting_olean=false
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E10
+ℹ [2/4] Replayed PalomarEinstein.E10.Historical.Conservation
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:502:0: 'EinsteinSteps.Conservation.second_bianchi_at_connection_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:503:0: 'EinsteinSteps.Conservation.twice_contracted_second_bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:504:0: 'EinsteinSteps.Conservation.ricci_divergence_eq_half_scalarDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:505:0: 'EinsteinSteps.Conservation.einsteinLambda_divergence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:506:0: 'EinsteinSteps.Conservation.full_einsteinLambda_divergence_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:507:0: 'EinsteinSteps.Conservation.matter_divergence_zero_of_field_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:508:0: 'EinsteinSteps.Conservation.reduce_52_to_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e10/PalomarEinstein/E10/Historical/Conservation.lean:509:0: 'EinsteinSteps.Conservation.conservation_56_of_55_and_52a' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4/4] Built PalomarEinstein.E10 (829ms)
+Build completed successfully (4 jobs).
+elapsed=0.95 maxrss_kb=1840616 exit=0
+
+elapsed_seconds=0.959
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E10.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

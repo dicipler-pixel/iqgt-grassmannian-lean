@@ -1,0 +1,64 @@
+E1 primary-source downloads and evidence notes
+
+Original article bibliographic record
+  Albert Einstein, Zur Elektrodynamik bewegter Koerper,
+  Annalen der Physik 322(10), 891-921 (series 4, vol. 17), 1905.
+  DOI: https://doi.org/10.1002/andp.19053221004
+
+1. Zenodo API record: https://zenodo.org/api/records/7113360
+   Record: https://zenodo.org/records/7113360
+   Content URL:
+   https://zenodo.org/api/records/7113360/files/J%201905%20Einstein%20Zur%20Elektrodynamik%20bewegter%20Koerper%201905_17_891-921.pdf/content
+   Local: einstein-1905-electrodynamics-zenodo.pdf
+   SHA256: 5b368b416cd283e0995e6385fba3dbc45494585143ffd4a361f05b3e3a06d4ad
+   MD5 (matches record): c6a0c6d5d645aea28aa402074f044d09
+   31 pages. Scanned image PDF, no useful text layer.
+
+2. Wikimedia Commons record:
+   https://commons.wikimedia.org/wiki/File:Einstein-Elektrodynamik.djvu
+   Content URL:
+   https://upload.wikimedia.org/wikipedia/commons/e/eb/Einstein-Elektrodynamik.djvu
+   Local: einstein-1905-electrodynamics.djvu
+   SHA256: 0f3b2f23e2cbae625a68a6181af7bc739efee669fb9afe6a8a3fa059cffc575f
+   SHA1 (matches Commons structured data): f2669479f51e02f26483ebdd98db83198bf214ff
+   31 pages.
+
+3. German full proofread transcription, revision 5052298:
+   https://de.wikisource.org/w/index.php?title=Zur_Elektrodynamik_bewegter_K%C3%B6rper&oldid=5052298
+   Ordinary fetched page URL:
+   https://de.wikisource.org/wiki/Zur_Elektrodynamik_bewegter_K%C3%B6rper
+   Local HTML: wikisource-de.html
+   SHA256: 1c0a1683cfc3dd8ca991fbfdf6ecb997cd321f22a73a330f18556ec5a89d0098
+   Derived text with page markers and original TeX: wikisource-de-pages.txt
+   Fidelity check for printed page 906:
+     Zenodo PDF page 16 was rendered as facsimile-p906.png (SHA256
+     880f766d23ae239dbb85d5cc8472631bd055759b50c83d92e9fdd0aef71f6ea8).
+     Its outer velocity denominator uses cos(alpha), matching direct derivation.
+     The Wikisource page-16 transcription uses sin(alpha), a transcription defect,
+     NOT an error in Einstein's 1905 published formula. See ../PRIMARY-AUDIT.md.
+   Raw quality-4 page sources fetched with action=raw:
+   https://de.wikisource.org/w/index.php?title=Seite:Einstein-Elektrodynamik.djvu/12&action=raw  (journal p. 902)
+   https://de.wikisource.org/w/index.php?title=Seite:Einstein-Elektrodynamik.djvu/15&action=raw  (journal p. 905)
+   https://de.wikisource.org/w/index.php?title=Seite:Einstein-Elektrodynamik.djvu/16&action=raw  (journal p. 906)
+
+4. English comparison only (1923 Perrett-Jeffery translation, edited 1999):
+   https://www.fourmilab.ch/etexts/einstein/specrel/www/
+   Local: fourmilab-en.html
+   SHA256: 3ff9759092803a6d8375e037122b458ff944776fdc6a5994369bb045b5893ebb
+   Not the original 1905 notation or an uncorrected 1923 facsimile.
+
+Access holes actually encountered
+  Wiley DOI landing page: Cloudflare human check; not retried/circumvented.
+  https://einsteinpapers.press.princeton.edu/vol2-trans/154 redirected to
+  the new Einstein Database landing page, with no article text exposed.
+  The Internet Archive copy was not independently fetched.
+
+Representative download command (downloads were written only in this directory):
+  curl -fL '<content URL above>' -o '<local filename above>'
+Integrity commands:
+  sha256sum *
+  md5sum einstein-1905-electrodynamics-zenodo.pdf
+  sha1sum einstein-1905-electrodynamics.djvu
+Derivation command:
+  pdftotext -layout einstein-1905-electrodynamics-zenodo.pdf \
+    einstein-1905-electrodynamics-zenodo.txt

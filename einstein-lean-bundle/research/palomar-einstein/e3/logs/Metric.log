@@ -1,0 +1,309 @@
+PalomarEinstein/E3/Historical/Metric.lean:20:20: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:21: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:25: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:29: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Zero ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:20:32: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:20: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:21: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:25: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:29: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:32: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Inv ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Zero ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:24:33: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:29:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul ℝ ℝ ?m.22
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:29:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommMonoid ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:29:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  AddCommMonoid ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:31:65: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:31:66: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:31:2: error: Cannot add `simp` attribute to `entwurfMetric_00`: It is not a proposition nor a definition (to unfold)
+
+Note: The `[simp]` attribute can be added to lemmas that should be automatically used by the simplifier and to definitions that the simplifier should automatically unfold
+PalomarEinstein/E3/Historical/Metric.lean:31:71: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry ()
+PalomarEinstein/E3/Historical/Metric.lean:32:12: warning: declaration uses `sorry`
+PalomarEinstein/E3/Historical/Metric.lean:34:65: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:34:74: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry () 3 3 = c ^ 2
+PalomarEinstein/E3/Historical/Metric.lean:35:12: warning: declaration uses `sorry`
+PalomarEinstein/E3/Historical/Metric.lean:37:65: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:37:70: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry () 0 3 = 0
+PalomarEinstein/E3/Historical/Metric.lean:41:27: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Inv ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:41:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:41:40: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry () 3 3 = sorry ()
+PalomarEinstein/E3/Historical/Metric.lean:42:12: warning: declaration uses `sorry`
+PalomarEinstein/E3/Historical/Metric.lean:46:8: error: typeclass instance problem is stuck
+  Zero ?m.10
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Zero` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+PalomarEinstein/E3/Historical/Metric.lean:49:36: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  CommRing ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:49:60: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:49:61: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:49:70: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry () = -c ^ 2
+PalomarEinstein/E3/Historical/Metric.lean:50:8: warning: This simp argument is unused:
+  entwurfMetric
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.det_diagonal, Fin.prod_univ_four]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E3/Historical/Metric.lean:50:23: warning: This simp argument is unused:
+  Matrix.det_diagonal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [entwurfMetric, Fin.prod_univ_four]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E3/Historical/Metric.lean:50:44: warning: This simp argument is unused:
+  Fin.prod_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [entwurfMetric, Matrix.det_diagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E3/Historical/Metric.lean:54:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  CommRing ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:54:36: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:55:6: error(lean.unknownIdentifier): Unknown identifier `entwurfMetric_det`
+PalomarEinstein/E3/Historical/Metric.lean:54:41: error: unsolved goals
+ℝ : Type u_1
+c : ℝ
+⊢ sorry ≠ 0 ↔ c ≠ 0
+PalomarEinstein/E3/Historical/Metric.lean:65:52: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:66:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.11
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:67:13: warning: declaration uses `sorry`
+PalomarEinstein/E3/Historical/Metric.lean:73:52: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:74:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.11
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:81:53: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:82:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.14
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:86:13: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.35
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:86:4: error: invalid 'calc' step, left-hand side is
+  true : Bool
+but previous right-hand side is
+  B * 1 : Matrix (Fin 4) (Fin 4) ℝ
+PalomarEinstein/E3/Historical/Metric.lean:93:54: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  OfNat ℝ 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  ℝ
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:94:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.14
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:98:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul (Matrix (Fin 4) (Fin 4) ℝ) (Matrix (Fin 4) (Fin 4) ℝ) ?m.35
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:98:4: error: invalid 'calc' step, left-hand side is
+  true : Bool
+but previous right-hand side is
+  1 * B : Matrix (Fin 4) (Fin 4) ℝ
+PalomarEinstein/E3/Historical/Metric.lean:107:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HSub ℝ ℝ ?m.35
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:107:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Neg ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:107:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:107:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℝ ℕ ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PalomarEinstein/E3/Historical/Metric.lean:109:2: error: `ring_nf` made no progress on the goal
+PalomarEinstein/E3/Historical/Metric.lean:108:8: warning: declaration uses `sorry`
+PalomarEinstein/E3/Historical/Metric.lean:108:8: warning: This simp argument is unused:
+  metricQuadratic
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [entwurfMetric, Fin.sum_univ_four]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E3/Historical/Metric.lean:108:25: warning: This simp argument is unused:
+  entwurfMetric
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [metricQuadratic, Fin.sum_univ_four]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PalomarEinstein/E3/Historical/Metric.lean:108:40: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [metricQuadratic, entwurfMetric]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

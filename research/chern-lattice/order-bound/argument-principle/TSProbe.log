@@ -1,0 +1,22 @@
+Summable.tsum_finsetSum.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommMonoid α]
+  [TopologicalSpace α] {L : SummationFilter β} [T2Space α] [ContinuousAdd α] [L.NeBot] {f : γ → β → α} {s : Finset γ}
+  (hf : ∀ i ∈ s, Summable (f i) L) : ∑'[L] (b : β), ∑ i ∈ s, f i b = ∑ i ∈ s, ∑'[L] (b : β), f i b
+Summable.tsum_prod.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommGroup α] [UniformSpace α]
+  [IsUniformAddGroup α] [CompleteSpace α] [T0Space α] {f : β × γ → α} (h : Summable f) :
+  ∑' (p : β × γ), f p = ∑' (b : β) (c : γ), f (b, c)
+Summable.tsum_prod'.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommMonoid α] [TopologicalSpace α]
+  [ContinuousAdd α] [T3Space α] {f : β × γ → α} (h : Summable f) (h₁ : ∀ (b : β), Summable fun c => f (b, c)) :
+  ∑' (p : β × γ), f p = ∑' (b : β) (c : γ), f (b, c)
+Summable.tsum_prod_uncurry.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [AddCommMonoid α]
+  [TopologicalSpace α] [ContinuousAdd α] [T3Space α] {f : β → γ → α} (h : Summable (Function.uncurry f))
+  (h₁ : ∀ (b : β), Summable fun c => f b c) : ∑' (p : β × γ), Function.uncurry f p = ∑' (b : β) (c : γ), f b c
+dev/TSProbe.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Summable.of_finite_support`
+summable_of_ne_finset_zero.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α]
+  {L : SummationFilter β} {f : β → α} {s : Finset β} (hf : ∀ b ∉ s, f b = 0) [L.HasSupport] : Summable f L
+dev/TSProbe.lean:8:7: error(lean.unknownIdentifier): Unknown identifier `summable_of_finite`
+tsum_fintype.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] {L : SummationFilter β}
+  [L.LeAtTop] [Fintype β] (f : β → α) : ∑'[L] (b : β), f b = ∑ b, f b
+tsum_subtype.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (s : Set β) (f : β → α) :
+  ∑' (x : ↑s), f ↑x = ∑' (x : β), s.indicator f x
+Finset.tsum_subtype.{u_1, u_2} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (s : Finset β)
+  (f : β → α) : ∑' (x : ↥s), f ↑x = ∑ x ∈ s, f x

@@ -1,0 +1,18 @@
+id=E1-legacy
+cwd=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1
+command=python3 scripts/verify_legacy_algebra.py
+LEAN_PATH_preserved=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+script_sha256=ce9146d6b03a9b3675489a84de13189a52ca7467adbb54200af080322d33901b  /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m1/.scratch/cold-repo-r5/research/palomar-einstein/e1/scripts/verify_legacy_algebra.py
+boost residual = (g^2*(1-v^2)-1)*(t*T-x*X): OK
+seed identity at v=1/2: left=1, right=3/4, discrepancy=1/4
+correct gamma identity at v=1/2: gamma^2*(1-v^2)=1
+clock derivation: gamma*(1-v^2)*t = sqrt(1-v^2)*t
+D^2*(Ux^2+Uy^2) = N with D=1+v*w*cos(alpha): OK
+p906 facsimile/correct formula: U^2=7/16, U=sqrt(7)/4
+p906 transcription-only counterexample: U=sqrt(7)/5, U^2=7/25
+velocity closure factors and addVelocity(1,w)=1: OK
+ALL INDEPENDENT SYMBOLIC CHECKS PASSED
+
+elapsed_seconds=0.562
+exit_status=0
+control_result=PASS

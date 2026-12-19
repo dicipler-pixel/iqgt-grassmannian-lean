@@ -1,0 +1,6 @@
+E8 LOCAL AUDIT PASSED
+  12 current source hashes; 29 declaration/source links
+  43 permitted axiom reports; 8 successful receipts
+  7 nonempty olean artifacts; no warnings/forbidden constructs
+
+EXIT_STATUS=0

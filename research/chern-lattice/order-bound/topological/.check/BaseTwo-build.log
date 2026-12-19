@@ -1,0 +1,5 @@
+'ChernLattice.Global.eventually_inv_mem_goodComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.analyticOrderAt_invWeierstrassP_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.exists_goodComplex_natCard_torus_fiber_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

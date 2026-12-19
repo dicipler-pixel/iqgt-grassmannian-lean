@@ -1,0 +1,20 @@
+anchor	declaration	module	layer	status	scope
+1916_(21)	lower	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	definition	D is supplied as D_rho_g_mu_nu; no derivative existence is asserted
+1916_(23)	upper	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	definition	h raises the third bracket index by finite summation
+1916_(20d)	sourceCovariantResidual	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	definition	literal sum_alpha g_alpha_sigma a_alpha orientation
+1916_(20d)_to_(22)	sourceResidual_zero_iff_affineResidual_zero	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	proved	requires g*h=1 and h*g=1 and metric symmetry
+metric_speed_coefficients	speedDerivative_zero_of_affineResidual	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	proved	requires both inverses and symmetry of g and its supplied derivative array
+local_speed_derivative	hasDerivAt_squaredSpeed_zero_of_affineResidual	PalomarEinstein/E11/Historical/Geodesics.lean	local_calculus	proved	component HasDerivAt and explicit path chain-rule hypotheses at the parameter
+global_speed_conservation	squaredSpeed_constant_of_affineResidual	PalomarEinstein/E11/ConservedSpeed.lean	local_calculus	proved	modern strengthening; inverse jet and geodesic hypotheses at every real parameter
+constant_metric_action_derivative	hasDerivAt_flatAction	PalomarEinstein/E11/Historical/Geodesics.lean	local_calculus	proved	exact integrated quadratic polynomial; three interval-integrability hypotheses
+constant_metric_fixed_endpoints	hasDerivAt_flatAction_zero_of_fixedEndpoints	PalomarEinstein/E11/Historical/Geodesics.lean	local_calculus	proved	componentwise differentiable variations and both zero-endpoint hypotheses
+1916_(45)	einsteinConnection	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	definition	capital Gamma equals negative Christoffel upper bracket
+1916_(46)	affineResidual_zero_iff_einstein_motion	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	proved	algebraic sign conversion only; free-particle physics remains a source assumption
+1916_(67)	newtonian_truncated_motion	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	proved	already-truncated quasistatic diagonal spatial layer with h_tau_tau=-1
+1916_(67)_fixture	newtonian_four_dimensional_example	PalomarEinstein/E11/Historical/Geodesics.lean	finite_coefficient	proved	Fin4 zero-based time 3 and signature minus minus minus plus; supplied jet fixture
+negative_invertibility	degenerate_affine_residual_nonzero	PalomarEinstein/E11/Controls.lean	finite_countermodel	proved	zero one-dimensional inverse data prevent residual equivalence
+negative_literal_symmetry	asymmetric_literal_residual_nonzero	PalomarEinstein/E11/Controls.lean	finite_countermodel	proved	the corresponding matrix-form covariant residual is zero in a separate theorem
+negative_speed_symmetry	asymmetric_speedDerivative_nonzero	PalomarEinstein/E11/Controls.lean	finite_countermodel	proved	asymmetric fixture has zero matrix-form covariant residual but nonzero speed derivative
+negative_67_sign	wrong_sign_truncation_rejected	PalomarEinstein/E11/Controls.lean	finite_countermodel	proved	opposite sign gives plus one-half instead of the correct minus one-half
+negative_67_factor	wrong_factor_truncation_rejected	PalomarEinstein/E11/Controls.lean	finite_countermodel	proved	unit coefficient gives minus one instead of the correct minus one-half
+negative_fixed_endpoints	non_fixed_endpoint_actionCross_nonzero	PalomarEinstein/E11/Controls.lean	local_calculus_countermodel	proved	constant nonzero integrated cross term on interval zero to one

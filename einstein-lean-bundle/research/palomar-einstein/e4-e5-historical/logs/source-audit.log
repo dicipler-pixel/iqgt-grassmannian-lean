@@ -1,0 +1,30 @@
+b8818733737799f97cf9d691598fd1ea254de11dc976f6f7b4b8e1ffe5490d76  checks/audit_sources.py
+COMMAND=python3 checks/audit_sources.py
+HASH PASS .ultramath/smxs5s3ep/m4/sources/einstein-1915-spaw-831-erklaerung-perihelbewegung-merkur.pdf 63195c91fb4ef949b9684c88f8110b006447cb163dc6028b290046a67b77bd0e
+HASH PASS .ultramath/smxs5s3ep/m4/sources/einstein-1915-spaw-844-feldgleichungen-bbaw.pdf 6869b93aa40d096c20db9e6aea3c16865b8df3c0ddb0b74fdf77965dcc2a78b9
+HASH PASS .ultramath/smxs5s3ep/m4/sources/einstein-1916-annalen-769-822.pdf a5e4c818602cfb73414abf33b1d6ce8dc77147202854f6be2c3ce587e65fe58d
+HASH PASS .ultramath/smxs5s3ep/m5/sources/ia-cu31924011804774.pdf 39e74de07afc3eb9d98605957e0fa486896d9fe0851b18a12ddbf5580910538a
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-eqn-a4.svg 42785323fd2aa6d274b63df4af048f6114c26b43498b1b9a876cd69137b9387b
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-f137.svg 612659bf501f22fafac2fee4838a4b75d980cf06880789224f42fc1b2a7db8a3
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-f315.svg 860ff76daed3206c3261495d39ac14cbcd0fa796d61cedc83ac71c2234d263cb
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-f428.svg 7ec641d425262ed6116fada4215d4e68f4e23d799f691e19fc5ca6cf2d098251
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-f518.svg 0f71e166598267651bd55e5dbbda0372bccc11e4515629ebd24c3eb6bf1c9c9c
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-display-f546.svg 00a64665adcce2d2a0acc15b41d8f3a0ffba2184fd2b99a9de2f109eeb44831f
+GLYPH PASS PG5001 Appendix I (4) retains mu (MJMATHI-3BC)
+GLYPH PASS PG5001 coefficient defect is literal a, not b
+GLYPH PASS PG5001 unit-clock display puts t-prime on left
+GLYPH PASS PG5001 Gaussian display has second equals, not plus
+GLYPH PASS PG5001 perihelion denominator literally has e-squared, no c glyph
+GLYPH PASS PG5001 rate display uses v throughout, not Greek nu
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg30155-catalog.html 91cb7f01b1f19091a5c29a5ead423d97ece84b9e9ff2e517bb751c54dc2663c1
+EDITION PASS pg30155-catalog.html: Methuen &amp; Co Ltd, 1924
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg5001-catalog.html 0531e14ff4d1e009fc76cab2d204a869a3faaf942814119c37d03e24c4c8fad1
+EDITION PASS pg5001-catalog.html: Methuen &amp; Co Ltd, 1920
+HASH PASS .ultramath/smxs5s3ep/m5/sources/pg30155-h.html 18597624dcce41dd6e120492fba1c74da4b7e505764ad86d730b624bbfb25738
+EDITION PASS pg30155-h.html: this revised edition: 1924
+TRANSCRIPTION PASS PG30155 Appendix-I (4) omits mu, next paragraph introduces it
+CROSSREF PASS XXVII cites XXI; the nonconstancy statement is in XXII
+NAVIGATION PASS 1916 PDF page 16 / printed p784 contains symmetric-rank wording
+EVIDENCE BOUNDARY scanned mathematics was not recertified from OCR; raw SVGs above are direct glyph checks
+AUDIT_RESULT=PASS
+EXIT_STATUS=0

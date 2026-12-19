@@ -1,0 +1,2037 @@
+711 368( Rav.)
+Rar 5612
+ETH- Bibliothek
+EM000005344565
+
+UOA
+A. Einstein
+Die Grundlage der
+allgemeinen
+Relativitätstheorie
+30000000000000000-0000-00000000000000
+TECHN
+HOCHSCHULE
+9019
+0
+ZURICH
+BIBLIOTHER
+B0100100-00-00-00-00-00Leipzig Verlag von Johann Ambrosius Barth:: 1916
+0000-0000-0000-00-00
+
+711268 Rar 5612
+* 50, Müller
+
+Die Grundlage der allgemeinen Relativitätstheorie
+von
+A. Einstein
+BIBLIE
+EX- UMB
+HOCHS
+TUMCH
+UN- SOLEM
+اعمال
+Leipzig Verlag von Johann Ambrosius Barth:: 1916
+
+Sonderdruck aus den
+,, Annalen der Physik"
+Band 49, 1916
+711-368
+4. EID
+BLIOTHER
+TECHN
++
+HOCHSCHULE
+ZORICH
+Kat
+Sto.
+Druck von Metzger& Wittig in Leipzig. 314
+
+-
+3
+Inhalt.
+Einleitung
+A. Prinzipielle Erwägungen zum Postulat der Relativität.
+§ 1. Bemerkungen zu der speziellen Relativitätstheorie. § 2. Über die Gründe, welche eine Erweiterung des Relativitätspostulates nahelegen
+3. Das Raum- Zeit- Kontinuum. Forderung der allgemeinen Kovarianz für die die allgemeinen Naturgesetze ausdrückenden Gleichungen
+§ 4. Beziehung der vier Koordinaten zu räumlichen und zeitlichen Meßergebnissen. Analytischer Ausdruck für das Gravitationsfeld.
+B. Mathematische Hilfsmittel für die Aufstellung allgemein kovarianter Gleichungen.
+Seite
+5
+7
+7
+8
+11
+14
+18
+§ 5.
+§ 6.
+§ 7.
+Kontravarianter und kovarianter Vierervektor Tensoren zweiten und höheren Ranges.. Multiplikation der Tensoren.
+19
+·
+20
+23
+§ 8.
+Einiges über den Fundamentaltensor der gμv
+25
+§ 9.
+Gleichung der geodätischen Linie( bzw. der Punktbewegung)
+29
+§ 10. Die Bildung von Tensoren durch Differentiation
+§ 11. Einige Spezialfälle von besonderer Bedeutung § 12. Der Riemann- Christoffelsche Tensor.
+C. Theorie des Gravitationsfeldes.
+§ 13. Bewegungsgleichung des materiellen Punktes im Gravitationsfeld. Ausdruck für die Feldkomponenten der Gravitation
+30
+34
+•
+°
+38
+41
+41
+§ 14. Die Feldgleichungen der Gravitation bei Abwesenheit von Materie.
+42
+§ 15. Hamiltonsche Funktion für das Gravitationsfeld,
+Impulsenergiesatz.
+43
+
+4.
+-
+Seite
+§ 16.
+§ 17.
+Allgemeine Fassung der Feldgleichungen der Gravitation 46 Die Erhaltungssätze im allgemeinen Falle.
+48
+§ 18. Der Impulsenergiesatz für die Materie als Folge der Feldgleichungen
+49
+51
+°
+51
+B
+D. Die ,, materiellen" Vorgänge
+§ 19. Eulersche Gleichungen für reibungslose adiabatische Flüssigkeiten
+•
+§ 20. Maxwellsche elektromagnetische Feldgleichungen für das Vakuum
+E.
+§ 21.
+Newtons Theorie als erste Näherung.
+§ 22. Verhalten von Maßstäben und Uhren im statischen Gravitationsfelde. Krümmung der Lichtstrahlen. Perihelbewegung der Planetenbahnen.
+53
+57
+60
+
+5-
+44
+Einleitung.
+Die im nachfolgenden dargelegte Theorie bildet die denkbar weitgehendste Verallgemeinerung der heute allgemein als ,, Relativitätstheorie" bezeichneten Theorie; die letztere nenne ich im folgenden zur Unterscheidung von der ersteren ,, spezielle Relativitätstheorie" und setze sie als bekannt voraus. Die Verallgemeinerung der Relativitätstheorie wurde sehr erleichtert durch die Gestalt, welche der speziellen Relativitätstheorie durch Minkowski gegeben wurde, welcher Mathematiker zuerst die formale Gleichwertigkeit der räumlichen Koordinaten und der Zeit koordinate klar erkannte und für den Aufbau der Theorie nutzbar machte. Die für die allgemeine Relativitätstheorie nötigen mathematischen Hilfsmittel lagen fertig bereit in dem ,, absoluten Differentialkalkül", welcher auf den Forschungen von Gauss, Riemann und Christoffel über nichteuklidische Mannigfaltigkeiten ruht und von Ricci und Levi- Civita in ein System gebracht und bereits auf Probleme der theoretischen Physik angewendet wurde. Ich habe im Abschnitt B der vorliegenden Abhandlung alle für uns nötigen, bei dem Physiker nicht als bekannt vorauszusetzenden mathematischen Hilfsmittel in möglichst einfacher und durchsichtiger Weise entwickelt, so daß ein
+
+-
+- 6
+-
+Studium mathematischer Literatur für das Verständnis der vorliegenden Abhandlung nicht erforderlich ist. Endlich sei an dieser Stelle dankbar meines Freundes, des Mathematikers Grossmann, gedacht, der mir durch seine Hilfe nicht nur das Studium der einschlägigen mathematischen Literatur ersparte, sondern mich auch beim Suchen nach den Feldgleichungen der Gravitation unterstützte.
+
+-7A. Prinzipielle Erwägungen zum Postulat der Relativität.
+§ 1. Bemerkungen zu der speziellen Relativitätstheorie.
+Der speziellen Relativitätstheorie liegt folgendes Postulat zugrunde, welchem auch durch die Galilei- Newtonsche Mechanik Genüge geleistet wird: Wird ein Koordinatensystem K so gewählt, daß in bezug auf dasselbe die physikalischen Gesetze in ihrer einfachsten Form gelten, so gelten dieselben Gesetze auch in bezug auf jedes andere Koordinatensystem K', das relativ zu K in gleichförmiger Translations bewegung begriffen ist. Dieses Postulat nennen wir ,, spezielles Relativitätsprinzip". Durch das Wort ,, speziell" soll angedeutet werden, daß das Prinzip auf den Fall beschränkt ist, daß K' eine gleichförmige Translationsbewegung gegen K ausführt, daß sich aber die Gleichwertigkeit von K' und K nicht auf den Fall ungleichförmiger Bewegung von K' gegen K erstreckt.
+Die spezielle Relativitätstheorie weicht also von der klassischen Mechanik nicht durch das Relativitätspostulat ab, sondern allein durch das Postulat von der Konstanz der Vakuum- Lichtgeschwindigkeit, aus welchem im Verein mit dem speziellen Relativitätsprinzip die Relativität der Gleichzeitigkeit sowie die Lorentztransformation und die mit dieser verknüpften Gesetze über das Verhalten bewegter starrer Körper und Uhren in bekannter Weise folgen.
+Die Modifikation, welche die Theorie von Raum und Zeit durch die spezielle Relativitätstheorie erfahren hat, ist zwar eine tiefgehende; aber ein wichtiger Punkt blieb unangetastet. Auch gemäß der speziellen Relativitätstheorie sind nämlich die Sätze der Geometrie unmittelbar als die Gesetze über die möglichen relativen Lagen( ruhender) fester Körper zu deuten, allgemeiner die Sätze der Kinematik als Sätze, welche das Verhalten von Meẞkörpern und Uhren beschreiben. Zwei
+
+1
+- 8-
+-
+hervorgehobenen materiellen Punkten eines ruhenden( starren) Körpers entspricht hierbei stets eine Strecke von ganz bestimmter Länge, unabhängig von Ort und Orientierung des Körpers sowie von der Zeit; zwei hervorgehobenen Zeigerstellungen einer relativ zum( berechtigten) Bezugssystem ruhenden Uhr entspricht stets eine Zeitstrecke von bestimmter Länge, unabhängig von Ort und Zeit. Es wird sich bald zeigen, daß die allgemeine Relativitätstheorie an dieser einfachen physikalischen Deutung von Raum und Zeit nicht festhalten kann.
+§ 2. Über die Gründe, welche eine Erweiterung des Relativitätspostulates nahelegen.
+Der klassischen Mechanik und nicht minder der speziellen Relativitätstheorie haftet ein erkenntnistheoretischer Mangel an, der vielleicht zum ersten Male von E. Mach klar hervorgehoben wurde. Wir erläutern ihn am folgenden Beispiel.. Zwei flüssige Körper von gleicher Größe und Art schweben frei im Raume in so großer Entfernung voneinander( und von allen übrigen Massen), daß nur diejenigen Gravitationskräfte berücksichtigt werden müssen, welche die Teile eines dieser Körper aufeinander ausüben. Die Entfernung der Körper voneinander sei unveränderlich. Relative Bewegungen der Teile eines der Körper gegeneinander sollen nicht auftreten. Aber jede Masse soll von einem relativ zu der anderen Masse ruhenden Beobachter aus beurteilt um die Verbindungslinie der Massen mit konstanter Winkelgeschwindigkeit rotieren( es ist dies eine konstatierbare Relativbewegung beider Massen). Nun denken wir uns die Oberflächen beider Körper( S₁ und S2) mit Hilfe( relativ ruhender) Maßstäbe ausgemessen; es ergebe sich, daß die Oberfläche von S₁ eine Kugel, die von S₂ ein Rotationsellipsoid sei.
+-
+Wir fragen nun: Aus welchem Grunde verhalten sich die Körper S₁ und S2 verschieden? Eine Antwort auf diese Frage kann nur dann als erkenntnistheoretisch befriedigend ¹) anerkannt werden, wenn die als Grund angegebene Sache eine beobachtbare Erfahrungstatsache ist; denn das Kausalitäts1) Eine derartige erkenntnistheoretisch befriedigende Antwort kann natürlich immer noch physikalisch unzutreffend sein, falls sie mit anderen Erfahrungen im Widerspruch ist.
+
+-
+9
+-
+gesetz hat nur dann den Sinn einer Aussage über die Erfahrungswelt, wenn als Ursachen und Wirkungen letzten Endes nur beobachtbare Tatsachen auftreten.
+Die Newtonsche Mechanik gibt auf diese Frage keine befriedigende Antwort. Sie sagt nämlich folgendes. Die Gesetze der Mechanik gelten wohl für einen Raum R₁, gegen welchen der Körper S₁ in Ruhe ist, nicht aber gegenüber einem Raume Ra, gegen welchen S, in Ruhe ist. Der berechtigte Galileische Raum R₁, der hierbei eingeführt wird( bzw. die fugieren Relativbewegung zu ihm), ist aber eine bloß fingierte Ursache, keine beobachtbare Sache. Es ist also klar, daß die Newtonsche Mechanik der Forderung der Kausalität in dem betrachteten Falle nicht wirklich, sondern nur scheinbar Genüge leistet, indem sie die bloß fingierte Ursache R₁ für das beobachtbare verschiedene Verhalten der Körper S₁ und S₂ verantwortlich macht.
+Eine befriedigende Antwort auf die oben aufgeworfene Frage kann nur so lauten: Das aus S₁ und S, bestehende physikalische System zeigt für sich allein keine denkbare Ursache, auf welche das verschiedene Verhalten von S₁ und S₂ zurückgeführt werden könnte. Die Ursache muß also außerhalb dieses Systems liegen. Man gelangt zu der Auffassung, daß die allgemeinen Bewegungsgesetze, welche im speziellen die Gestalten von S₁ und S, bestimmen, derart sein müssen, daß das mechanische Verhalten von S₁ und S₂ ganz wesentlich durch ferne Massen mit bedingt werden muß, welche wir nicht zu dem betrachteten System gerechnet hatten. Diese fernen Massen ( und ihre Relativ bewegungen gegen die betrachteten Körper) sind dann als Träger prinzipiell beobachtbarer Ursachen für das verschiedene Verhalten unserer betrachteten Körper anzusehen; sie übernehmen die Rolle der fingierten Ursache R₁. Von allen denkbaren, relativ zueinander beliebig bewegten Räumen R₁, R, usw. darf a priori keiner als bevorzugt angesehen werden, wenn nicht der dargelegte erkenntnistheoretische Einwand wieder aufleben soll. Die Gesetze der Physik müssen so beschaffen sein, daß sie in bezug auf beliebig bewegte Bezugssysteme gelten. Wir gelangen also auf diesem Wege zu einer Erweiterung des Relativitätspostulates.
+Außer diesem schwerwiegenden erkenntnistheoretischen Argument spricht aber auch eine wohlbekannte physikalische
+kindre
+
+-
+- 10
+-
+Tatsache für eine Erweiterung der Relativitätstheorie. Es sei K ein Galileisches Bezugssystem, d. h. ein solches, relativ zu welchem( mindestens in dem betrachteten vierdimensionalen Gebiete) eine von anderen hinlänglich entfernte Masse sich geradlinig und gleichförmig bewegt. Es sei K' ein zweites Koordinatensystem, welches relativ zu K in gleichförmig beschleunigter Translations bewegung sei. Relativ zu K' führte dann eine von anderen hinreichend getrennte Masse eine beschleunigte Bewegung aus, derart, daß deren Beschleunigung und Beschleunigungsrichtung von ihrer stofflichen Zusammensetzung und ihrem physikalischen Zustande unabhängig ist.
+Kann ein relativ zu K' ruhender Beobachter hieraus den Schluß ziehen, daß er sich auf einem ,, wirklich" beschleunigten Bezugssystem befindet? Diese Frage ist zu verneinen; denn das vorhin genannte Verhalten frei beweglicher Massen relativ zu K' kann ebensogut auf folgende Weise gedeutet werden. Das Bezugssystem K' ist unbeschleunigt; in dem betrachteten zeiträumlichen Gebiete herrscht aber ein Gravitationsfeld, welches die beschleunigte Bewegung der Körper relativ zu K' erzeugt.
+Diese Auffassung wird dadurch ermöglicht, daß uns die Erfahrung die Existenz eines Kraftfeldes( nämlich des Gravitationsfeldes) gelehrt hat, welches die merkwürdige Eigenschaft hat, allen Körpern dieselbe Beschleunigung zu erteilen.¹) Das mechanische Verhalten der Körper relativ zu K' ist das-. selbe, wie es gegenüber Systemen sich der Erfahrung darbietet, die wir als, ruhende" bzw. als ,, berechtigte" Systeme anzusehen gewohnt sind; deshalb liegt es auch vom physikalischen Standpunkt nahe, anzunehmen, daß die Systeme K und K' beide mit demselben Recht als ,, ruhend" angesehen werden können, bzw. daß sie als Bezugssysteme für die physikalische Beschreibung der Vorgänge gleichberechtigt seien.
+Aus diesen Erwägungen sieht man, daß die Durchführung der allgemeinen Relativitätstheorie zugleich zu einer Theorie der Gravitation führen muß; denn man kann ein Gravitationsfeld durch bloẞe Änderung des Koordinatensystems ,, erzeugen Ebenso sieht man unmittelbar, daß das Prinzip von der Kon1) Daß das Gravitationsfeld diese Eigenschaft mit großer Genauigkeit besitzt, hat Eötvös experimentell bewiesen.
+
+11
+-
+stanz der Vakuum- Lichtgeschwindigkeit eine Modifikation erfahren muß. Denn man erkennt leicht, daß die Bahn eines Lichtstrahles in bezug auf K' im allgemeinen eine krumme sein muß, wenn sich das Licht in bezug auf K geradlinig und mit bestimmter, konstanter Geschwindigkeit fortpflanzt.
+§ 3. Das Raum- Zeit- Kontinuum. Forderung der allgemeinen Kovarianz für die die allgemeinen Naturgesetze ausdrückenden Gleichungen.
+In der klassischen Mechanik sowie in der speziellen Relativitätstheorie haben die Koordinaten des Raumes und der Zeit eine unmittelbare physikalische Bedeutung. Ein Punktereignis hat die X₁- Koordinate x₁, bedeutet: Die nach den Regeln der Euklidischen Geometrie mittels starrer Stäbe ermittelte Projektion des Punktereignisses auf die X₁- Achse wird erhalten, indem man einen bestimmten Stab, den Einheitsmaßstab, x₁mal vom Anfangspunkt des Koordinatenkörpers auf der( positiven) X- Achse abträgt. Ein Punkt hat die X- Koordinate x4= t, bedeutet: Eine relativ zum Koordinatensystem ruhend angeordnete, mit dem Punktereignis räumlich( praktisch) zusammenfallende Einheitsuhr, welche nach bestimmten Vorschriften gerichtet ist, hat x₁= t Perioden zurückgelegt beim Eintreten des Punktereignisses.¹)
+-
+Diese Auffassung von Raum und Zeit schwebte den Physikern stets, wenn auch meist unbewußt, vor, wie aus der Rolle klar erkennbar ist, welche diese Begriffe in der messenden Physik spielen; diese Auffassung mußte der Leser auch der zweiten Betrachtung des letzten Paragraphen zugrunde legen, um mit diesen Ausführungen einen Sinn verbinden zu können. Aber wir wollen nun zeigen, daß man sie fallen lassen und durch eine allgemeinere ersetzen muß, um das Postulat der allgemeinen Relativität durchführen zu können, falls die spezielle Relativitätstheorie für den Grenzfall des Fehlens eines Gravitationsfeldes zutrifft.
+-
+1) Die Konstatierbarkeit der„ Gleichzeitigkeit" für räumlich unmittelbar benachbarte Ereignisse, oder präziser gesagt für das raumzeitliche unmittelbare Benachbartsein( Koinzidenz) nehmen wir an, ohne für diesen fundamentalen Begriff eine Definition zu geben.
+
+-
+12
+-
+Wir führen in einem Raume, der frei sei von Gravitationsfeldern, ein Galileisches Bezugssystem K( x, y, z, t) ein, und außerdem ein relativ zu K gleichförmig rotierendes Koordinatensystem K'( x', y', z' t'). Die Anfangspunkte beider Systeme sowie deren Z- Achsen mögen dauernd zusammenfallen. Wir wollen zeigen, daß für eine Raum- Zeitmessung im System K' die obige Festsetzung für die physikalische Bedeutung von Längen und Zeiten nicht aufrecht erhalten werden kann. Aus Symmetriegründen ist klar, daß ein Kreis um den Anfangspunkt in der X- Y- Ebene von K zugleich als Kreis in der X'- Y'- Ebene von K' aufgefaßt werden kann. Wir denken uns nun Umfang und Durchmesser dieses Kreises mit einem( relativ zum Radius unendlich kleinen) Einheitsmaßstabe ausgemessen und den Quotienten beider Meßresultate gebildet. Würde man dieses Experiment mit einem relativ zum Galileischen System K ruhenden Maßstabe ausführen, so würde man als Quotienten die Zahl л erhalten. Das Resultat der mit einem relativ zu K' ruhenden Maßstabe ausgeführten Bestimmung würde eine Zahl sein, die größer ist als л. Man erkennt dies leicht, wenn man den ganzen Meßprozeß vom ,, ruhenden" System K aus beurteilt und berücksichtigt, daß der peripherisch angelegte Maßstab eine Lorentzverkürzung erleidet, der radial angelegte Maßstab aber nicht. Es gilt daher in bezug auf K' nicht die Euklidische Geometrie; der oben festgelegte Koordinatenbegriff, welcher die Gültigkeit der Euklidischen Geometrie voraussetzt, versagt also mit Bezug auf das System K'. Ebensowenig kann man in K' eine den physikalischen Bedürfnissen entsprechende Zeit einführen, welche durch relativ zu K' ruhende, gleich beschaffene Uhren angezeigt wird. Um dies einzusehen, denke man sich im Koordinatenursprung und an der Peripherie des Kreises je eine von zwei gleich beschaffenen Uhren angeordnet und vom ,, ruhenden" System K aus betrachtet. Nach einem bekannten Resultat der speziellen Relativitätstheorie geht von K aus beurteilt die auf der Kreisperipherie angeordnete Uhr langsamer als die im Anfangspunkt angeordnete Uhr, weil erstere Uhr bewegt ist, letztere aber nicht. Ein im gemeinsamen Koordinatenursprung befindlicher Beobachter, welcher auch die an der Peripherie befindliche Uhr mittels des Lichtes zu beobachten fähig wäre, würde also die an der Peripherie angeordnete Uhr langsamer
+-
+
+-
+13
+-
+gehen sehen als die neben ihm angeordnete Uhr. Da er sich nicht dazu entschließen wird, die Lichtgeschwindigkeit auf dem in Betracht kommenden Wege explizite von der Zeit abhängen zu lassen, wird er seine Beobachtung dahin interpretieren, daß die Uhr an der Peripherie ,, wirklich" langsamer gehe als die im Ursprung angeordnete. Er wird also nicht umhin können, die Zeit so zu definieren, daß die Ganggeschwindigkeit einer Uhr vom Orte abhängt.
+Wir gelangen also zu dem Ergebnis: In der allgemeinen Relativitätstheorie können Raum- und Zeitgrößen nicht so definiert werden, daß räumliche Koordinatendifferenzen unmittelbar mit dem Einheitsmaßstab, zeitliche mit einer Normaluhr gemessen werden könnten.
+Das bisherige Mittel, in das zeiträumliche Kontinuum in bestimmter Weise Koordinaten zu legen, versagt also, und es scheint sich auch kein anderer Weg darzubieten, der gestatten würde, der vierdimensionalen Welt Koordinatensysteme so anzupassen, daß bei ihrer Verwendung eine besonders einfache Formulierung der Naturgesetze zu erwarten wäre. Es bleibt daher nichts anderes übrig, als alle denkbaren ¹) Koordinatensysteme als für die Naturbeschreibung prinzipiell gleichberechtigt anzusehen. Dies kommt auf die Forderung hinaus:
+Die allgemeinen Naturgesetze sind durch Gleichungen auszudrücken, die für alle Koordinatensysteme gelten, d. h. die beliebigen Substitutionen gegenüber kovariant( allgemein kovariant) sind.
+Es ist klar, daß eine Physik, welche diesem Postulat genügt, dem allgemeinen Relativitätspostulat gerecht wird. Denn in allen Substitutionen sind jedenfalls auch diejenigen enthalten, welche allen Relativbewegungen der( dreidimensionalen) Koordinatensysteme entsprechen. Daß diese Forderung der allgemeinen Kovarianz, welche dem Raum und der Zeit den letzten Rest physikalischer Gegenständlichkeit nehmen, eine natürliche Forderung ist, geht aus folgender Überlegung
+1) Von gewissen Beschränkungen, welche der Forderung der eindeutigen Zuordnung und derjenigen der Stetigkeit entsprechen, wollen wir hier nicht sprechen.
+
+-
+14
+-
+hervor. Alle unsere zeiträumlichen Konstatierungen laufen stets auf die Bestimmung zeiträumlicher Koinzidenzen hinaus. Bestände beispielsweise das Geschehen nur in der Bewegung materieller Punkte, so wäre letzten Endes nichts beobachtbar als die Begegnungen zweier oder mehrerer dieser Punkte. Auch die Ergebnisse unserer Messungen sind nichts anderes als die Konstatierung derartiger Begegnungen materieller Punkte unserer Maßstäbe mit anderen materiellen Punkten bzw. Koinzidenzen zwischen Uhrzeigern, Zifferblattpunkten und ins Auge gefaßten, am gleichen Orte und zur gleichen Zeit stattfindenden Punktereignissen.
+x4
+Die Einführung eines Bezugssystems dient zu nichts anderem als zur leichteren Beschreibung der Gesamtheit solcher Koinzidenzen. Man ordnet der Welt vier zeiträumliche Variable x1, x2, x3, x4 zu, derart, daß jedem Punktereignis ein Wertesystem der Variablen x₁.... x entspricht. Zwei koinzidierenden Punktereignissen entspricht dasselbe Wertesystem der Variablen x₁.... x; d. h. die Koinzidenz ist durch die Übereinstimmung der Koordinaten charakterisiert. Führt man statt der Variablen x₁.... x₁ beliebige Funktionen derselben, x1, x2, x3', x' als neues Koordinatensystem ein, so daß die Wertesysteme einander eindeutig zugeordnet sind, so ist die Gleichheit aller vier Koordinaten auch im neuen System der Ausdruck für die raumzeitliche Koinzidenz zweier Punktereignisse. Da sich alle unsere physikalischen Erfahrungen letzten Endes auf solche Koinzidenzen zurückführen lassen, ist zunächst kein Grund vorhanden, gewisse Koordinatensysteme vor anderen zu bevorzugen, d. h. wir gelangen zu der Forderung der allgemeinen Kovarianz.
+§ 4. Beziehung der vier Koordinaten zu räumlichen und zeitlichen Meßergebnissen.
+Analytischer Ausdruck für das Gravitationsfeld.
+Es kommt mir in dieser Abhandlung nicht darauf an, die allgemeine Relativitätstheorie als ein möglichst einfaches logisches System mit einem Minimum von Axiomen darzustellen. Sondern es ist mein Hauptziel, diese Theorie so zu entwickeln, daß der Leser die psychologische Natürlichkeit des eingeschlagenen Weges empfindet und daß die zugrunde
+
+-
+15-
+gelegten Voraussetzungen durch die Erfahrung möglichst gesichert erscheinen. In diesem Sinne sei nun die Voraussetzung eingeführt:
+Für unendlich kleine vierdimensionale Gebiete ist die Relativitätstheorie im engeren Sinne bei passender Koordinatenwahl zutreffend.
+Der Beschleunigungszustand des unendlich kleinen( ,, örtlichen") Koordinatensystems ist hierbei so zu wählen, daß ein Gravitationsfeld nicht auftritt; dies ist für ein unendlich kleines Gebiet möglich. X1, X2, X3 seien die räumlichen Koordinaten; X₁ die zugehörige, in geeignetem Maßstabe gemessene 1) Zeit koordinate. Diese Koordinaten haben, wenn ein starres Stäbchen als Einheitsmaßstab gegeben gedacht wird, bei gegebener Orientierung des Koordinatensystems eine unmittelbare physikalische Bedeutung im Sinne der speziellen Relativitätstheorie. Der Ausdruck
+( 1)
+d s²= d X₁2- d X22- d X22+ dX2
+hat dann nach der speziellen Relativitätstheorie einen von der Orientierung des lokalen Koordinatensystems unabhängigen, durch Raum- Zeitmessung ermittelbaren Wert. Wir nennen ds die Größe des zu den unendlich benachbarten Punkten des vierdimensionalen Raumes gehörigen Linienelementes. Ist das zu dem Element( d X₁.... d X4) gehörige ds² positiv, so nennen wir mit Minkowski ersteres zeitartig, im entgegengesetzten Falle raumartig.
+Zu dem betrachteten ,, Linienelement" bzw. zu den beiden unendlich benachbarten Punktereignissen gehören auch bestimmte Differentiale d x₁.... d x, der vierdimensionalen Koordinaten des gewählten Bezugssystems. Ist dieses sowie ein ,, lokales" System obiger Art für die betrachtete Stelle gegeben, so werden sich hier die d X, durch bestimmte lineare homogene Ausdrücke der dx, darstellen lassen:
+( 2)
+dx= Σa, dx..
+σ
+Setzt man diese Ausdrücke in( 1) ein, so erhält man
+( 3)
+ds²
+στ
+= Σ9, dxdx,
+σ
+στ
+keit
+1) Die Zeiteinheit ist so zu wählen, daß die Vakuum- Lichtgeschwindigin dem ,, lokalen" Koordinatensystem gemessen
+-
+gleich 1 wird.
+
+-
+16
+-
+wobei die 9. Funktionen der x sein werden, die nicht mehr von der Orientierung und dem Bewegungszustand des ,, lokalen" Koordinatensystems abhängen können; denn ds2 ist eine durch Maßstab- Uhrenmessung ermittelbare, zu den betrachteten, zeiträumlich unendlich benachbarten Punktereignissen gehörige, unabhängig von jeder besonderen Koordinatenwahl definierte Größe. Die g., sind hierbei so zu wählen, daß Ωστ 9. ist; die Summation ist über alle Werte von σ und zu erstrecken, so daß die Summe aus 4 x 4 Summanden besteht, von denen 12 paarweise gleich sind.
+-
+Der Fall der gewöhnlichen Relativitätstheorie geht aus dem hier Betrachteten hervor, falls es, vermöge des besonderen Verhaltens der g., in einem endlichen Gebiete, möglich ist, in diesem das Bezugssystem so zu wählen, daß die gar die konstanten Werte
+-
+1
+0 0
+0
+( 4)
+0
+0
+0
+-
+1 0 0
+0-1
+0
+0 0+ 1
+annehmen. Wir werden später sehen, daß die Wahl solcher Koordinaten für endliche Gebiete im allgemeinen nicht möglich ist.
+Aus den Betrachtungen der§§ 2 und 3 geht hervor, daß die Größen 9. vom physikalischen Standpunkte aus als diejenigen Größen anzusehen sind, welche das Gravitationsfeld in bezug auf das gewählte Bezugssystem beschreiben. Nehmen wir nämlich zunächst an, es sei für ein gewisses betrachtetes vierdimensionales Gebiet bei geeigneter Wahl der Koordinaten die spezielle Relativitätstheorie gültig. Die g.. haben dann die in( 4) angegebenen Werte. Ein freier materieller Punkt bewegt sich dann bezüglich dieses Systems geradlinig gleichförmig. Führt man nun durch eine beliebige Substitution neue Raum- Zeit koordinaten x₁.... x4 ein, so werden in diesem neuen System die gu, nicht mehr Konstante, sondern Raum- Zeitfunktionen sein. Gleichzeitig wird sich die Bewegung des freien Massenpunktes in den neuen Koordinaten als eine krummlinige, nicht gleichförmige, darstellen, wobei dies Bewegungsgesetz unabhängig sein wird von der Natur des bewegten Massenpunktes. Wir werden also diese Be
+
+- 17
+-
+wegung als eine solche unter dem Einfluß eines Gravitationsfeldes deuten. Wir sehen das Auftreten eines Gravitationsfeldes geknüpft an eine raumzeitliche Veränderlichkeit der gor Auch in dem allgemeinen Falle, daß wir nicht in einem endlichen Gebiete bei passender Koordinatenwahl die Gültigkeit der speziellen Relativitätstheorie herbeiführen können, werden wir an der Auffassung festzuhalten haben, daß die gor das Gravitationsfeld beschreiben.
+Die Gravitation spielt also gemäß der allgemeinen Relativitätstheorie eine Ausnahmerolle gegenüber den übrigen, insbesondere den elektromagnetischen Kräften, indem die das Gravitationsfeld darstellenden 10 Funktionen gaz zugleich die metrischen Eigenschaften des vierdimensionalen Meßraumes bestimmen.
+Einstein.
+
+-
+18B. Mathematische Hilfsmittel für die Aufstellung allgemein kovarianter Gleichungen.
+Nachdem wir im vorigen gesehen haben, daß das allgemeine Relativitätspostulat zu der Forderung führt, daß die Gleichungssysteme der Physik beliebigen Substitutionen der Koordinaten 1.... x gegenüber kovariant sein müssen, haben wir zu überlegen, wie derartige allgemein kovariante Gleichungen gewonnen werden können. Dieser rein mathematischen Aufgabe wenden wir uns jetzt zu; es wird sich dabei zeigen, daß bei deren Lösung die in Gleichung( 3) angegebene Invariante ds eine fundamentale Rolle spielt, welche wir in Anlehnung an die Gausssche Flächentheorie als ,, Linienelement" bezeichnet haben.
+Der Grundgedanke dieser allgemeinen Kovariantentheorie ist folgender. Es seien gewisse Dinge( ,, Tensoren") mit Bezug auf jedes Koordinatensystem definiert durch eine Anzahl Raumfunktionen, welche die„ Komponenten" des Tensors genannt werden. Es gibt dann gewisse Regeln, nach welchen diese Komponenten für ein neues Koordinatensystem berechnet werden, wenn sie für das ursprüngliche System bekannt sind, und wenn die beide Systeme verknüpfende Transformation bekannt ist. Die nachher als Tensoren bezeichneten Dinge sind ferner dadurch gekennzeichnet, daß die Transformationsgleichungen für ihre Komponenten linear und homogen sind. Demnach verschwinden sämtliche Komponenten im neuen System, wenn sie im ursprünglichen System sämtlich verschwinden. Wird also ein Naturgesetz durch das Nullsetzen aller Komponenten eines Tensors formuliert, so ist es allgemein kovariant; indem wir die Bildungsgesetze der Tensoren untersuchen, erlangen wir die Mittel zur Aufstellung allgemein kovarianter Gesetze.
+
+-
+19
+-
+§ 5. Kontravarianter und kovarianter Vierervektor.
+Kontravarianter Vierervektor. Das Linienelement ist definiert durch die vier ,, Komponenten" dx ,, deren Transformationsgesetz durch die Gleichung
+( 5)
+dxj
+= 0
+Σ
+8x dx xx
+ausgedrückt wird. Die d x' drücken sich linear und homogen durch die d x, aus; wir können diese Koordinatendifferentiale dx, daher als die Komponenten eines ,, Tensors" ansehen, den wir speziell als kontravarianten Vierervektor bezeichnen. Jedes Ding, was bezüglich des Koordinatensystems durch vier Größen A' definiert ist, die sich nach demselben Gesetz
+( 5a)
+A°'=
+Σ
+ax Av д ху
+transformieren, bezeichnen wir ebenfalls als kontra varianten Vierervektor. Aus( 5a) folgt sogleich, daß die Summen( 4° ± B°) ebenfalls Komponenten eines Vierervektors sind, wenn A° und Bo es sind. Entsprechendes gilt für alle später als ,, Tensoren" einzuführenden Systeme( Regel von der Addition und Subtraktion der Tensoren).
+v
+Kovarianter Vierervektor. Vier Größen A, nennen wir die Komponenten eines kovarianten Vierervektors, wenn für jede beliebige Wahl des kontravarianten Vierervektors B
+( 6)
+4, B= Invariante.
+Aus dieser Definition folgt das Transformationsgesetz des kovarianten Vierervektors. Ersetzt man nämlich auf der rechten Seite der Gleichung
+σ
+Σ 4 Β= Σ Α, Β
+σ
+B' durch den aus der Umkehrung der Gleichung( 5a) folgenden Ausdruck
+so erhält man
+xv, Bo',
+a xo
+ΣBo
+W
+ax,
+2.
+Bo'Σ A= ΣBo' A'.
+2*
+
+-
+20
+-
+Hieraus folgt aber, weil in dieser Gleichung die Bo' unabhängig voneinander frei wählbar sind, das Transformationsgesetz
+( 7)
+A= Σ
+д ху
+8 x
+0
+A ,,.
+Bemerkung zur Vereinfachung der Schreibweise der Ausdrücke.
+Ein Blick auf die Gleichungen dieses Paragraphen zeigt, daß über Indizes, die zweimal unter einem Summenzeichen auftreten[ z. B. der Index v in( 5)], stets summiert wird, und zwar nur über zweimal auftretende Indizes. Es ist deshalb möglich, ohne die Klarheit zu beeinträchtigen, die Summenzeichen wegzulassen. Dafür führen wir die Vorschrift ein: Tritt ein Index in einem Term eines Ausdruckes zweimal auf, so ist über ihn stets zu summieren, wenn nicht ausdrücklich das Gegenteil bemerkt ist.
+Der Unterschied zwischen dem kovarianten und kontravarianten Vierervektor liegt in dem Transformationsgesetz [( 7) bzw.( 5)]. Beide Gebilde sind Tensoren im Sinne der obigen allgemeinen Bemerkung; hierin liegt ihre Bedeutung. Im Anschluß an Ricci und Levi- Civita wird der kontravariante Charakter durch oberen, der kovariante durch unteren Index bezeichnet.
+§ 6. Tensoren zweiten und höheren Ranges. Kontravarianter Tensor. Bilden wir sämtliche 16 Produkte A der Komponenten A" und B' zweier kontravarianten Vierervektoren
+( 8)
+Auv
+1
+AM B,
+so erfüllt 4" gemäß( 8) und( 5a) das Transformationsgesetz
+( 9)
+Αστ'
+=
+d x d x i Auv θαμ θαν дх
+Wir nennen ein Ding, das bezüglich eines jeden Bezugssystems durch 16 Größen( Funktionen) beschrieben wird, die das Transformationsgesetz( 9) erfüllen, einen kontravarianten Tensor zweiten Ranges. Nicht jeder solcher Tensor läßt sich gemäß( 8) aus zwei Vierervektoren bilden. Aber es ist leicht zu beweisen, daß sich 16 beliebig gegebene 4"" darstellen lassen als die Summe der A" B" von vier geeignet gewählten
+
+21
+-
+Paaren von Vierervektoren. Deshalb kann man beinahe alle Sätze, die für den durch( 9) definierten Tensor zweiten Ranges gelten, am einfachsten dadurch beweisen, daß man sie für spezielle Tensoren vom Typus( 8) dartut.
+Kontravarianter Tensor beliebigen Ranges. Es ist klar, daß man entsprechend( 8) und( 9) auch kontra variante Tensoren dritten und höheren Ranges definieren kann mit 43 usw. Komponenten. Ebenso erhellt aus( 8) und( 9), daß man in diesem Sinne den kontravarianten Vierervektor als kontravarianten Tensor ersten Ranges auffassen kann.
+Kovarianter Tensor. Bildet man andererseits die 16 Produkte A, der Komponenten zweier kovarianter Vierervektoren A und B
+μ
+( 10)
+μν
+A= 4B ,,
+so gilt für diese das Transformationsgesetz
+( 11)
+=
+στ
+'
+дхи аху, Анго
+xo
+Durch dieses Transformationsgesetz wird der kovariante Tensor zweiten Ranges definiert. Alle Bemerkungen, welche vorher über die kontravarianten Tensoren gemacht wurden, gelten auch für die kovarianten Tensoren.
+Bemerkung. Es ist bequem, den Skalar( Invariante) sowohl als kontravarianten wie als kovarianten Tensor vom Range Null zu behandeln.
+Gemischter Tensor. Man kann auch einen Tensor zweiten Ranges vom Typus
+( 12)
+A₁= Aμ Bv
+definieren, der bezüglich des Index u kovariant, bezüglich des Index v kontra variant ist. Sein Transformationsgesetz ist
+( 13)
+A:
+=
+дхо
+ахв
+Natürlich gibt es gemischte Tensoren mit beliebig vielen Indizes kovarianten und beliebig vielen Indizes kontra varianten Charakters. Der kovariante und der kontra variante Tensor können als spezielle Fälle des gemischten angesehen werden.
+
+-
+22
+-
+Symmetrische Tensoren. Ein kontravarianter bzw. kovarianter Tensor zweiten oder höheren Ranges heißt symmetrisch, wenn zwei Komponenten, die durch Vertauschung irgend zweier Indizes auseinander hervorgehen, gleich sind. Der Tensor A" bzw. A, ist also symmetrisch, wenn für jede Kombination der Indizes
+( 14)
+bzw.
+( 14a)
+ist.
+Auv= Avμ,
+A= Avu
+μν
+Es muß bewiesen werden, daß die so definierte Symmetrie eine vom Bezugssystem unabhängige Eigenschaft ist.( Aus( 9) folgt in der Tat mit Rücksicht auf( 14)
+Αστ
+-
+xxx 8x dxy
+Αμν
+CO
+მ ∞,' მ' dx dx
+d x d x
+Ανμ.
+=
+Αμν= Ατσ Охид ху
+Die vorletzte Gleichsetzung beruht auf der Vertauschung der Summationsindizes u und v( d. h. auf bloßer Änderung der Bezeichnungsweise).
+Antisymmetrische Tensoren. Ein kontravarianter bzw. kovarianter Tensor zweiten, dritten oder vierten Ranges heißt antisymmetrisch, wenn zwei Komponenten, die durch Vertauschung irgend zweier Indizes auseinander hervorgehen, ist also entgegengesetzt gleich sind. Der Tensor A"" bzw. A, antisymmetrisch, wenn stets
+( 15)
+Αμν-
+--
+- AM,
+με
+bzw.
+( 15a)
+ist.
+--
+Av=- Avp
+Von den 16 Komponenten A" verschwinden die vier Komponenten A""; die übrigen sind paarweise entgegengesetzt gleich, so daß nur 6 numerisch verschiedene Komponenten vorhanden sind( Sechservektor). Ebenso sieht man, daß der antisymmetrische Tensor A"( dritten Ranges) nur vier numerisch verschiedene Komponenten hat, der antisymmetrische Tensor A nur eine einzige. Symmetrische Tensoren höheren als vierten Ranges gibt es in einem Kontinuum von vier Dimensionen nicht.
+
+-
+23
+-
+§ 7. Multiplikation der Tensoren.
+Äußere Multiplikation der Tensoren. Man erhält aus den Komponenten eines Tensors vom Range z und eines solchen vom Range 2' die Komponenten eines Tensors vom Range 2+ 2', indem man alle Komponenten des ersten mit allen Komponenten des zweiten paarweise multipliziert. So entstehen beispielsweise die Tensoren T aus den Tensoren A und B verschiedener Art
+T
+μνο
+= A, B,
+με
+Tafyd Aab Brd,
+Τνδ αβ
+=
+A Βγδ. αβ
+Der Beweis des Tensor charakters der T ergibt sich unmittelbar aus den Darstellungen( 8),( 10),( 12) oder aus den Transformationsregeln( 9),( 11),( 13). Die Gleichungen( 8), ( 10),( 12) sind selbst Beispiele äußerer Multiplikation( von Tensoren ersten Ranges).
+,, Verjüngung eines gemischten Tensors. Aus jedem gemischten Tensor kann ein Tensor von einem um zwei kleineren Range gebildet werden, indem man einen Index kovarianten und einen Index kontravarianten Charakters gleichsetzt und nach diesem Index summiert( ,, Verjüngung“). Man gewinnt so z. B. aus dem gemischten Tensor vierten Ranges Ar den gemischten Tensor zweiten Ranges
+A= Aa(= 48)
+αβ
+a
+αβ
+und aus diesem, abermals durch Verjüngung, den Tensor nullten Ranges A= A= 40%.
+Αβ aß
+Der Beweis dafür, daß das Ergebnis der Verjüngung wirklich Tensorcharakter besitzt, ergibt sich entweder aus der Tensordarstellung gemäß der Verallgemeinerung von( 12) in Verbindung mit( 6) oder aus der Verallgemeinerung von( 13).
+Innere und gemischte Multiplikation der Tensoren. Diese bestehen in der Kombination der äußeren Multiplikation mit der Verjüngung.
+-
+Beispiele. Aus dem kovarianten Tensor zweiten Ranges A, und dem kontra varianten Tensor ersten Ranges B° bilden wir durch äußere Multiplikation den gemischten Tensor
+μν
+D= A, Bo.
+μν
+μν
+
+-
+24
+-
+Durch Verjüngung nach den Indizes v, o entsteht der kovariante Vierervektor
+Aμ
+D= D= A B.
+μν
+μν
+μν
+μν
+Diesen bezeichnen wir auch als inneres Produkt der Tensoren und B. Analog bildet man aus den Tensoren A ,,, und Bor durch äußere Multiplikation und zweimalige Verjüngung das innere Produkt A, B. Durch äußere Produktbildung und einmalige Verjüngung erhält man aus A, und Bot den gemischten Tensor zweiten Ranges D= A, B. Man kann diese Operation passend als eine gemischte bezeichnen; denn sie ist eine äußere bezüglich der Indizes μ und T, eine innere bezüglich der Indizes und σ.
+μν
+M
+μν
+μν
+Bu für
+μν
+Tensorμν
+Wir beweisen nun einen Satz, der zum Nachweis des Tensorcharakters oft verwendbar ist. Nach dem soeben Dargelegten ist A, B ein Skalar, wenn 4, und B Tensoren sind. Wir behaupten aber auch folgendes. Wenn A jede Wahl des Tensors B eine Invariante ist, so hat A, charakter. Beweis. Substitution
+Es ist nach Voraussetzung für eine beliebige
+στ
+A B A B
+Βμν.
+μν
+Nach der Umkehrung von( 9) ist aber
+Bur=
+дхидх
+Bar'.
+ax dx
+Dies, eingesetzt in obige Gleichung, liefert:
+A
+-
+στ
+дхидх
+A
+6 x 84) Box= 0.
+bx dx
+Dies kann bei beliebiger Wahl von Bo' nur dann erfüllt sein, wenn die Klammer verschwindet, woraus mit Rücksicht auf( 11) die Behauptung folgt.
+Dieser Satz gilt entsprechend für Tensoren beliebigen Ranges und Charakters; der Beweis ist stets analog zu führen. Der Satz läßt sich ebenso beweisen in der Form: Sind B und C beliebige Vektoren, und ist bei jeder Wahl derselben das innere Produkt
+Au Bu Cr
+μν
+ein Skalar, so ist A, ein kovarianter Tensor. Dieser letztere Satz gilt auch dann noch, wenn nur die speziellere Aussage
+
+--
+25
+-
+zutrifft, daß bei beliebiger Wahl des Vierervektors B" das skalare Produkt
+μν
+=
+A B BY
+μν
+μν
+ein Skalar ist, falls man außerdem weiß, daß 4, der Symmetrie bedingung 4A, genügt. Denn auf dem vorhin angegebenen Wege beweist man den Tensorcharakter von ( AA), woraus dann wegen der Symmetrieeigenschaft der Tensorcharakter von A, selbst folgt. Auch dieser Satz läßt sich leicht verallgemeinern auf den Fall kovarianter und kontravarianter Tensoren beliebigen Ranges.
+μν
+μν
+Endlich folgt aus dem Bewiesenen der ebenfalls auf be-> liebige Tensoren zu verallgemeinernde Satz: Wenn die Größen A B bei beliebiger Wahl des Vierervektors B einen Tensor ersten Ranges bilden, so ist A, ein Tensor zweiten Ranges. Ist nämlich C" ein beliebiger Vierervektor, so ist wegen des Tensorcharakters A, B das innere Produkt A, C B bei beliebiger Wahl der beiden Vierervektoren C und B ein Skalar, woraus die Behauptung folgt.
+μν
+μν
+§ 8. Einiges über den Fundamentaltensor der guv
+Der kovariante Fundamentaltensor. In dem invarianten Ausdruck des Quadrates des. Linienelementes
+μν
+ds²
+=
+dx, dx,
+м
+spielt d x die Rolle eines beliebig wählbaren kontra varianten Vektors. Da ferner g= g, so folgt nach den Betrachtungen. des letzten Paragraphen hieraus, daß g, ein kovarianter Tensor zweiten Ranges ist. Wir nennen ihn ,, Fundamentaltensor". Im folgenden leiten wir einige Eigenschaften dieses Tensors ab, die zwar jedem Tensor zweiten Ranges eigen sind; aber die besondere Rolle des Fundamentaltensors in unserer Theorie, welche in der Besonderheit der Gravitationswirkungen ihren physikalischen Grund hat, bringt es mit sich, daß die zu entwickelnden Relationen nur bei dem Fundamentaltensor für uns von Bedeutung sind.
+Der kontravariante Fundamentaltensor. Bildet man in dem Determinantenschema der g, zu jedem g, die Unterdeterminante und dividiert diese durch die Determinante g= g, der 9 so erhält man gewisse Größen g"(= g""), von denen wir beweisen wollen, daß sie einen kontravarianten Tensor bilden.
+με
+
+-
+26
+--
+( 16)
+Nach einem bekannten Determinantensatze ist
+8,
+u
+б,
+Iμo 9= 8,
+μα
+wobei das Zeichen 8 1 oder 0 bedeutet, je nachdem u= v oder uv ist. Statt des obigen Ausdruckes für d s² können wir auch
+oder nach( 16) auch
+9. dxdx ,,
+μα
+Juo 9v 9 dxdx,
+schreiben. Nun bilden aber nach den Multiplikationsregeln des vorigen Paragraphen die Größen
+d₁= 9μodxμ
+einen kovarianten Vierervektor, und zwar( wegen der willkürlichen Wählbarkeit der dx) einen beliebig wählbaren Vierervektor. Indem wir ihn in unseren Ausdruck einführen, erhalten wir
+ds²= got d§ d§.
+σ
+Da dies bei beliebiger Wahl des Vektors d§ ein Skalar ist und got nach seiner Definition in den Indizes σ und symmetrisch ist, folgt aus den Ergebnissen des vorigen Paragraphen, daß go ein kontravarianter Tensor ist. Aus( 16) folgt noch, daß auch ein Tensor ist, den wir den gemischten Fundamentaltensor nennen können.
+u
+Determinante des Fundamentaltensors. Nach dem Multiplikationssatz der Determinanten ist
+μα
+| gμa gav
+=
+9a9.
+Andererseits ist
+Jua gav
+=
+| 8|= 1.
+Also folgt
+( 17)
+-
+μν
+| 9v| gu|= 1.
+Invariante des Volumens. Wir suchen zuerst das Transformationsgesetz der Determinante g= 9. Gemäß( 11) ist
+g'=
+8 x 8xx
+дхо дхі 9 με
+Hieraus folgt durch zweimalige Anwendung des Multiplikationssatzes der Determinanten
+
+-
+8 xx
+27
+-
+9'
+=
+d x d x i
+9uv
+μν
+=
+oder
+√g'=
+2 xμ дх
+√g.
+Ахм
+2
+9,
+Andererseits ist das Gesetz der Transformation des Volumelementes
+dr'
+= f d x d x d x d x
+nach dem bekannten Jako bischen Satze
+dz'=
+дхо θαμ
+dr.
+Durch Multiplikation der beiden letzten Gleichungen erhält
+man
+( 18)
+Vgdr= Vgdr.
+Statt Vg wird im folgenden die Größe V- g eingeführt, welche wegen des hyperbolischen Charakters des zeiträumlichen Kontinuums stets einen reellen Wert hat. Die Invariante- gdz ist gleich der Größe des im ,, örtlichen Bezugssystem" mit. starren Maßstäben und Uhren im Sinne der speziellen Relativitätstheorie gemessenen vierdimensionalen Volumelementes.
+Bemerkung über den Charakter des raumzeitlichen Kontinuums. Unsere Voraussetzung, daß im unendlich Kleinen stets die spezielle Relativitätstheorie gelte, bringt es mit sich, daß sich ds2 immer gemäß( 1) durch die reellen Größen d X₁.... d X₁ ausdrücken läßt. Nennen wir dτ, das ,, natürliche" Volumelement dX, dX, dX, dX4, so ist also
+( 18a)
+dr= √- gdr.
+Soll an einer Stelle des vierdimensionalen Kontinuums V- g verschwinden, so bedeutet dies, daß hier einem endlichen Koordinaten volumen ein unendlich kleines ,, natürliches" Volumen entspreche. Dies möge nirgends der Fall sein. Dann kann g sein Vorzeichen nicht ändern; wir werden im Sinne der speziellen Relativitätstheorie annehmen, daß g stets einen endlichen negativen Wert habe. Es ist dies eine Hypothese über die physikalische Natur des betrachteten Kontinuums und gleichzeitig eine Festsetzung über die Koordinatenwahl.
+
+-
+28
+-
+Ist aber-g stets positiv und endlich, so liegt es nahe, die Koordinatenwahl a posteriori so zu treffen, daß diese Größe gleich 1 wird. Wir werden später sehen, daß durch eine solche Beschränkung der Koordinatenwahl eine bedeutende Vereinfachung der Naturgesetze erzielt werden kann. An Stelle von( 18) tritt dann einfach
+dt'= dt,
+woraus mit Rücksicht auf Jakobis Satz folgt
+( 19)
+ax x
+1.
+Bei dieser Koordinatenwahl sind also nur Substitutionen der Koordinaten von der Determinante 1 zulässig.
+Es wäre aber irrtümlich, zu glauben, daß dieser Schritt einen partiellen Verzicht auf das allgemeine Relativitätspostulat bedeute. Wir fragen nicht: ,, Wie heißen die Naturgesetze, welche gegenüber allen Transformationen von der Determinante 1 kovariant sind?" Sondern wir fragen: ,, Wie heißen die allgemein kovarianten Naturgesetze?" Erst nachdem wir diese aufgestellt haben, vereinfachen wir ihren Ausdruck durch eine besondere Wahl des Bezugssystems.
+Bildung neuer Tensoren vermittelst des Fundamentaltensors. Durch innere, äußere und gemischte Multiplikation eines Tensors mit dem Fundamentaltensor entstehen Tensoren anderen Charakters und Ranges.
+Beispiele:
+AM= gua A,
+-
+σ
+A= 9 A".
+μν
+Besonders sei auf folgende Bildungen hingewiesen:
+Αμν=
+A,
+gua gß Aaß
+Auv= 9μa Ivs Aaß
+μν
+на 9ув
+( ,, Ergänzung" des kovarianten bzw. kontra varianten Tensors)
+und
+B=
+μν
+αβ
+Wir nennen B, den zu 4, gehörigen reduzierten Tensor.
+Analog
+μν
+B= g 94° ß. Λαβ.
+
+-
+29
+-
+Es sei bemerkt, daß g"" nichts anderes ist als die Ergänzung von 9. Denn man hat
+дна дов 9aß= 9" a 8= gμv.
+( jus)
+§ 9. Gleichung der geodätischen Linie( bzw. der Punktbewegung).
+Da das ,, Linienelement" ds eine unabhängig vom Koordinatensystem definierte Größe ist, hat auch die zwischen zwei Punkten P₁ und P2 des vierdimensionalen Kontinuums gezogene Linie, für welche fds ein Extremum ist( geodätische Linie), eine von der Koordinatenwahl unabhängige Bedeutung. Ihre Gleichung ist
+( 20)
+P2
+8{ Sds}= 0.
+P₁
+Aus dieser Gleichung findet man in bekannter Weise durch Ausführung der Variation vier totale Differentialgleichungen, welche diese geodätische Linie bestimmen; diese Ableitung soll der Vollständigkeit halber hier Platz finden. Es sei 2 eine Funktion der Koordinaten x ,; diese definiert eine Schar von Flächen, welche die gesuchte geodätische Linie sowie alle ihr unendlich benachbarten, durch die Punkte P₁ und P₂ gezogenen Linien schneiden. Jede solche Kurve kann dann dadurch gegeben gedacht werden, daß ihre Koordinaten x, in Funktion von ausgedrückt werden. Das Zeichen 8 entspreche dem Übergang von einem Punkte der gesuchten geodätischen Linie zu demjenigen Punkte einer benachbarten Kurve, welcher zu dem nämlichen λ gehört. Dann läßt sich( 20) durch
+( 20a)
+2.2
+S ε w d h= 0
+21
+w2
+dxμ iv dh
+d xy dλ
+= Juv
+ersetzen. Da aber
+δω
+==1
+W
+{
+αχμ
+s( da)}.
+1 8 g p r d xp d x x 8 x+ I μ v u h 2 dx dh dh
+so erhält man nach Einsetzen von dw in( 20a) mit Rücksicht
+darauf, daß
+δ
+8( 22)= 181
+абх
+di
+9
+
+-
+30
+-
+nach partieller Integration
+22
+S dh x 8 x= 0
+( 20b)
+21
+d guv dxul
+=
+0
+di w
+22 J
+-
+1
+gur du dx,
+2 w 8 x
+dλ
+d 2
+das VerHieraus folgt wegen der freien Wählbarkeit der 8 x schwinden der x. Also sind
+( 20 c)
+0
+-
+die Gleichungen der geodätischen Linie. Ist auf der betrachteten geodätischen Linie nicht ds= 0, so können wir als Parameter 2 die auf der geodätischen Linie gemessene ,,. ,, Bogenlänge" s wählen. Dann wird w= 1, und man erhält an Stelle von( 20c)
+1 8 9 ur d x d xv= 0,
+d² xp agur dx dxμ Juv + uv ds2 дхо ds ds
+2
+a:
+ds
+xo
+ds
+oder durch bloße Änderung der Bezeichnungsweise
+( 20d)
+xa
+Jao ds²
+[ FF F a+["}]
+dxμ dxv
+ds
+0
+wobei nach Christoffel gesetzt ist
+( 21)
+aguo
+2
+8 Xv
++
+ds
+=
+0,
+8 9 10
+@gur)
+θαμ
+Multipliziert man endlich( 20d) mit g
+дхо
+( äußere Multiplikation
+bezüglich T, innere bezüglich o), so erhält man schließlich als endgültige Form der Gleichung der geodätischen Linie
+( 22)
+d² xt Ju v d x μ d xv + ds² τ ds ds
+= 0.
+Hierbei ist nach Christoffel gesetzt
+( 23)
+μν
+=
+= gra
+τα
+a
+§ 10. Die Bildung von Tensoren durch Differentiation.
+Gestützt auf die Gleichung der geodätischen Linie können wir nun leicht die Gesetze ableiten, nach welchen durch Differentiation aus Tensoren neue Tensoren gebildet werden können. Dadurch werden wir erst in den Stand gesetzt, allgemein kovariante Differentialgleichungen aufzustellen. Wir erreichen
+
+16
+31
+-
+dies Ziel durch wiederholte Anwendung des folgenden einfachen Satzes.
+Ist in unserem Kontinuum eine Kurve gegeben, deren Punkte durch die Bogendistanz s von einem Fixpunkt auf der Kurve charakterisiert sind, ist ferner op eine invariante Raumfunktion, so ist auch dq/ ds eine Invariante. Der Beweis liegt darin, daß sowohl do als auch ds Invariante sind.
+Da
+so ist auch
+dop
+ds
+=
+dxμ
+д ф дхи d s
+,
+dp d x p
+4=
+δαμ
+ds
+eine Invariante, und zwar für alle Kurven, die von einem Punkte des Kontinuums ausgehen, d. h. für beliebige Wahl des Vektors der d x. Daraus folgt unmittelbar, daß
+( 24)
+Aμ
+др 8 xu
+ein kovarianter Vierervektor ist( Gradient von q).
+Nach unserem Satze ist ebenso der auf einer Kurve genommene Differential quotient
+dw
+x= ds
+eine Invariante. Durch Einsetzen von y erhalten wir zunächst
+x=
+д х д ху xμ
+dxp dxy ds ds
+do
++
+8 xμ
+d²xp d s²
+Hieraus läßt sich zunächst die Existenz eines Tensors nicht ableiten. Setzen wir nun aber fest, daß die Kurve, auf welcher wir differenziiert haben, eine geodätische Kurve sei, so erhalten wir nach( 22) durch Ersetzen von d2x,/ ds²:
+p d x μ dx, d d ds
+z={ 01, 0x,-( 1) 8x) as
+83 дхидх
+Ντ
+Aus der Vertauschbarkeit der Differentiationen nach u und und daraus, daß gemäß( 23) und( 21) die Klammer{""} bezüglich μ und v symmetrisch ist, folgt, daß der Klammerausdruck in μ und v symmetrisch ist. Da man von einem Punkt des Kontinuums aus in beliebiger Richtung eine geodätische Linie ziehen kann, dx/ ds also ein Vierervektor mit
+
+-
+32
+-
+frei wählbarem Verhältnis der Komponenten ist, folgt nach den Ergebnissen des§ 7, daß
+( 25)
+A
+=
+μν θαμ θαν
+624 x
+-
+{ 1}}]
+μν θα I a д х
+ein kovarianter Tensor zweiten Ranges ist. Wir haben also das Ergebnis gewonnen: Aus dem kovarianten Tensor ersten Ranges
+Aμ
+=
+a q д хи
+können wir durch Differentiation einen kovarianten Tensor zweiten Ranges
+( 26)
+με
+=
+д Ам
+-
+Auv μν θαν
+μν
+bilden. Wir nennen den Tensor A, die ,, Erweiterung" des Tensors A. Zunächst können wir leicht zeigen, daß diese Bildung auch dann auf einen Tensor führt, wenn der Vektor Aμ nicht als ein Gradient darstellbar ist. Um dies einzusehen, bemerken wir zunächst, daß
+მ დ 4. дхи
+ein kovarianter Vierervektor ist, wenn w und Skalare sind. Dies ist auch der Fall für eine aus vier solchen Gliedern bestehende Summe
+falls
+S
+( 1)
+=
+( 1).
+д хи
++++ 4( 4).
+8( 4) дхи
+9
+μ
+( 4)
+Skalare sind. Nun ist aber klar, daß
+μ
+sich jeder kovariante Vierervektor in der Form S, darstellen läßt. Ist nämlich A, ein Vierervektor, dessen Komponenten beliebig gegebene Funktionen der x, sind, so hat man nur ( bezüglich des gewählten Koordinatensystems) zu setzen
+Y( 1)
+=
+A₁,
+q( 1)= x 19
+1( 2)
+= A₁₂,
+4
+( 2)=
+X,
+413,
+ф
+( 3)=
+X3 7
+( 4)
+= X
+4( 4)= 44,
+um zu erreichen, daß S, gleich A ,, wird.
+μν
+x4
+Um daher zu beweisen, daß A, ein Tensor ist, wenn auf der rechten Seite für A, ein beliebiger kovarianter Vierervektor eingesetzt wird, brauchen wir nur zu zeigen, daß dies
+
+-
+33
+-
+für den Vierervektor S ,, zutrifft. Für letzteres ist es aber, wie ein Blick auf die rechte Seite von( 26) lehrt, hinreichend, den Nachweis für den Fall
+მ დ
+A,
+= 4 д хи
+zu führen. Es hat nun die mit y multiplizierte rechte Seite von( 25)
+22 o
+μν
+მ ო
+-
+4.
+дх
+xμ
+д ху
+8 Xxx
+Tensorcharakter, Ebenso ist
+аф
+84 მთ, მე ,,
+μ
+ein Tensor( äußeres Produkt zweier Vierervektoren). Durch Addition folgt der Tensorcharakter von
+მ
+d
+-
+( 432) –( 47)( 4 37
+axy
+T
+Damit ist, wie ein Blick auf( 26) lehrt, der verlangte Nachweis für den Vierervektor
+4.
+дф δαμ
+und daher nach dem vorhin Bewiesenen für jeden beliebigen Vierervektor A ,, geführt.
+μ
+Mit Hilfe der Erweiterung des Vierervektors kann man leicht die ,, Erweiterung" eines kovarianten Tensors beliebigen Ranges definieren; diese Bildung ist eine Verallgemeinerung der Erweiterung des Vierervektors. Wir beschränken uns auf die Aufstellung der Erweiterung des Tensors zweiten Ranges, da dieser das Bildungsgesetz bereits klar übersehen läßt.
+Wie bereits bemerkt, läßt sich jeder kovariante Tensor zweiten Ranges darstellen ¹) als eine Summe von Tensoren
+1) Durch äußere Multiplikation der Vektoren mit den( beliebig gegebenen) Komponenten A₁₁, A12, A18, A14 bzw. 1, 0, 0, 0 entsteht ein Tensor mit den Komponenten
+A11 412 413 414
+0 0 0 0
+0 0 0 0
+0 0 0 0
+Durch Addition von vier Tensoren von diesem Typus erhält man den Tensor A, mit beliebig vorgeschriebenen Komponenten.
+Au μν
+Einstein.
+3
+
+-
+34
+--
+и
+vom Typus A, B ,. Es wird deshalb genügen, den Ausdruck der Erweiterung für einen solchen speziellen Tensor abzuleiten. Nach( 26) haben die Ausdrücke
+a Au дхо
+a By дхо
+{"} A -{] B.
+Tensorcharakter. Durch äußere Multiplikation des ersten mit B, des zweiten mir A, erhält man je einen Tensor dritten Ranges; deren Addition ergibt den Tensor dritten Ranges
+μ
+( 27)
+Ο Αμν
+Αμνο
+-
+ax
+τν
+Τ
+-{} 4
+μτ
+Aur
+=
+μ
+wobei A, A, B, gesetzt ist. Da die rechte Seite von( 27) linear und homogen ist bezüglich der A, und deren ersten Ableitungen, führt dieses Bildungsgesetz nicht nur bei einem Tensor vom Typus A, B ,, sondern auch bei einer Summe solcher Tensoren, d. h. bei einem beliebigen kovarianten Tensor zweiten Ranges, zu einem Tensor. Wir nennen Aμvo die Erweiterung des Tensors Apr
+μν
+Es ist klar, daß( 26) und( 24) nur spezielle Fälle von Erweiterung betreffen( Erweiterung des Tensors ersten bzw. nullten Ranges). Überhaupt lassen sich alle speziellen Bildungsgesetze von Tensoren auf( 27) in Verbindung mit Tensormultiplikationen auffassen.
+§ 11. Einige Spezialfälle von besonderer Bedeutung. Einige den Fundamentaltensor betreffende Hilfssätze. Wir leiten zunächst einige im folgenden viel gebrauchte Hilfsgleichungen ab. Nach der Regel von der Differentiation der Determinanten ist
+( 28)
+μν
+dg= ggdg=-99 dg.
+με
+μν
+Die letzte Form rechtfertigt sich durch die vorletzte, wenn man bedenkt, daß 9 g= 8"', daß also 9, 9"= 4, folglich
+Aus( 28) folgt
+1 av- g
+ν
+μ
+9dg+ gdg= 0.
+1 lg(-9)
+( 29)
+=
+2
+V- 9
+ax
+дхо
+μν
+μν
+aguv дхо
+=-
+θαμν
+
+Aus
+-
+35
+-
+Juo 90= 8 v
+folgt ferner durch Differentiation
+μ
+μα
+Ipod gro= gro
+--
+grodgμ
+bzw.
+( 30)
+agva
+δημα
+--
+yvo
+д ха
+диодх
+μα
+Durch gemischte Multiplikation mit go bzw. 9, erhält man hieraus( bei geänderter Bezeichnungsweise der Indizes)
+- gua grb d gaß'
+( 31)
+bzw.
+( 32)
+agaß
+a guv дхо
+=
+-gua gvß
+дхо
+dgur
+θαμν дхо
+ν
+=-guard gaß Ivd
+a gaß
+guar x
+Die Beziehung( 31) erlaubt eine Umformung, von der wir ebenfalls öfter Gebrauch zu machen haben. Gemäß( 21) ist
+( 33)
+Gaß дхо
+ασ
+-
++ α
+Setzt man dies in die zweite der Formeln( 31) ein, so erhält man mit Rücksicht auf( 23)
+( 34)
+ддин
+дхо
+--( gur{ 1, 0}+ grr{ 7, 0})
+--
+Durch Substitution der rechten Seite von( 34) in( 29) ergibt sich
+( 29 a)
+1 av- 9 V- y dxo
+Su or
+-
+Divergenz des kontravarianten Vierervektors. Multipliziert. man( 26) mit dem kontra varianten Fundamentaltensor g ( innere Multiplikation), so nimmt die rechte Seite nach Umformung des ersten Gliedes zunächst die Form an
+agua მ( ,, дди
+d
+a
+( gur A)- Au
+-
+guv 1 +9
+ga
+8xx
+(
+axy
+ид ху
+2
++
+θαμ
+gu A
+P
+Das letzte Glied dieses Ausdruckes kann gemäß( 31) und( 29)
+in die Form
+1
+1 8 gt v 28x2
+A₂+ z axμ
+1 agμ A.+ θαμ V- g
+av- 9 gv Az.
+xv
+dxa
+3*
+
+-
+36
+-
+gebracht werden. Da es auf die Benennung der Summationsindizes nicht ankommt, heben sich die beiden ersten Glieder dieses Ausdruckes gegen das zweite des obigen weg; das letzte läßt sich mit dem ersten des obigen Ausdruckes vereinigen. Setzt man noch
+μ
+gμVAμ
+-
+A", = 4",
+wobei A" ebenso wie 4, ein frei wählbarer Vektor ist, so erhält man endlich
+( 35)
+Φ
+=
+V
+-
+მ d xx
+( V- 9 Av).
+Dieser Skalar ist die Divergenz des kontra varianten Vierervektors A".
+99
+Rotation" des( kovarianten) Vierervektors. Das zweite Glied in( 26) ist in den Indizes μ und v symmetrisch. Es ist deshalb AA, ein besonders einfach gebauter( antisymmetrischer) Tensor. Man erhält
+( 36)
+μν
+-
+νμ
+B
+-
+д Ам JA, μν 2 xv дхи
+-
+Antisymmetrische Erweiterung eines Sechservektors. Wendet man( 27) auf einen antisymmetrischen Tensor zweiten Ranges A an, bildet hierzu die beiden durch zyklische Vertauschung der Indizes u, v, σ entstehenden Gleichungen und addiert diese drei Gleichungen, so erhält man den Tensor dritten Ranges
+μν
+( 37) B= A+ Avon+ Aour
+μνσ
+μνσ
+νομ
+=
+σμν
++
+Ασμ
+Ο Αμν д Ара + дхо Jxp 8 xy!
+von welchem leicht zu beweisen ist, daß er antisymmetrisch ist. Divergenz des Sechservektors. Multipliziert man( 27) mit gua g( gemischte Multiplikation), so erhält man ebenfalls einen Tensor. Das erste Glied der rechten Seite von( 27) kann man in der Form
+д
+( guagß A)-gua
+8 gv B Aμv- grb 8x μν
+Адна Auv 8x μν
+дхо
+μνο
+μν
+schreiben. Ersetzt man ga g³ Av. durch Aa, gua gr Au, durch A und ersetzt man in dem umgeformten ersten Gliede
+a gua
+8 gv B θα
+und
+xo
+vermittelst( 34), so entsteht aus der rechten Seite von( 27)
+ein siebengliedriger Ausdruck, von dem sich vier Glieder wegheben. Es bleibt übrig
+
+37
+-
+( 38)
+Aaß
+-
+axa
+Δακ.
++{*} A* B+{*} 4ª
+( X
+Es ist dies der Ausdruck für die Erweiterung eines kontravarianten Tensors zweiten Ranges, der sich entsprechend auch für kontra variante Tensoren höheren und niedrigeren Ranges bilden läßt.
+Wir merken an, daß sich auf analogem Wege auch die Erweiterung eines gemischten Tensors A bilden läßt:
+( 39)
+A
+-
+и
+д да 8x
+Ισμι
+-
+·{"} 4²+{ 7} 4.
+α
+Durch Verjüngung von( 38) bezüglich der Indizes ß und o ( innere Multiplikation mit 8g) erhält man den kontra varianten Vierervektor
+Aa
+-
+d Aaß ax
++
+JB x\ 181
+Aax+{ ³ x}
+1.
+Wegen der Symmetrie von{} bezüglich der Indizes ẞ und x verschwindet das dritte Glied der rechten Seite, falls A° ß ein antisymmetrischer Tensor ist, was wir annehmen wollen; das zweite Glied läßt sich gemäß( 29a) umformen. Man erhält also 1 a( V- g Aas) ( 40) V- 9 ахв
+Aa=
+Dies ist der Ausdruck der Divergenz eines kontra varianten Sechservektors.
+Divergenz des gemischten Tensors zweiten Ranges. Bilden wir die Verjüngung von( 39) bezüglich der Indizes a und σ, so erhalten wir mit Rücksicht auf( 29a)
+( 41)
+√- 94 V g A
+м
+-
+მ
+a( V- A)
+τ
+—{""} √— 9 A².
+8% 0
+Führt man im letzten Gliede den kontra varianten Tensor Age A ein, so nimmt es die Form an
+-[
+-
+g
+Ist ferner der Tensor Ae" ein symmetrischer, so reduziert sich dies auf
+age Aеo.
+- 1 1- 9 2 x p
+Hätte man statt Ae den ebenfalls symmetrischen kovarianten
+
+-
+38
+-
+-
+Ago Tensor 4. 9a 9oß Aaß eingeführt, so würde das letzte Glied vermöge( 31) die Form
+A
+მ ყდ წ 1- 98 x 20
+00
+annehmen. In dem betrachteten Symmetriefalle kann also ( 41) auch durch die beiden Forment
+( 41a) und
+( 41b)
+√- 94=
+и
+√- 94μ=
+a( V- 94) 1 მ.თ
+дхо
+a( V- 94°) дхо
+-
+2 dxμ
+9.
++
+1 age √√g Aeo
+ersetzt werden, von denen wir im folgenden Gebrauch zu machen haben.
+§ 12. Der Riemann- Christoffelsche Tensor.
+Wir fragen nun nach denjenigen Tensoren, welche aus dem Fundamentaltensor der gun allein durch Differentiation gewonnen werden können. Die Antwort scheint zunächst auf der Hand zu liegen. Man setzt in( 27) statt des beliebig gegebenen Tensors A, den Fundamentaltensor der g, ein und Ομν erhält dadurch einen neuen Tensor, nämlich die Erweiterung des Fundamentaltensors. Man überzeugt sich jedoch leicht, daß diese letztere identisch verschwindet. Man gelangt jedoch auf folgendem Wege zum Ziel. Man setze in( 27)
+μν
+A
+μν
+д Ам Su v дх
+d. h. die Erweiterung des Vierervektors A ,, ein. Dann erhält man( bei etwas geänderter Benennung der Indizes) den Tensor dritten Ranges
+A μστ
+м
+=
+a² A д х
++
+μ σὶ θ Αρ Text
+θ μ σ
+-
+μ τὶ ο Δρ l e l d x o
+( στ) θ Αμ
+-
+στη χαμη
+-[- 3%("")+( 1² ²)( a)}+{"}{"^"}] 4.
+д х
+α
+Dieser Ausdruck ladet zur Bildung des Tensors Aust- Aμro ein. Denn dabei heben sich folgende Terme des Ausdruckes für Aμoz gegen solche von Aur weg: das erste Glied, das vierte
+μστ
+μτσ
+
+39
+Glied, sowie das dem letzten Term in der eckigen Klammer entsprechende Glied; denn alle diese sind in σ und symmetrisch. Gleiches gilt von der Summe des zweiten und dritten Gliedes. Wir erhalten also
+μισ
+-
+ματ
+Bar A, θ μ σί θα μει dx\ gl+ ð{"}
+( 42)
+Aμor
+μιστ
+Auto
+Be
+=
+μστ
+( 43)
+μσὶ
+бхо
+[ a
+−{ μ 0}{ at}+{ u 1}{ 20}.
+α
+Wesentlich ist an diesem Resultat, daß auf der rechten Seite von( 42) nur die 4, aber nicht mehr ihre Ableitungen auftreten. Aus dem Tensorcharakter von Aunor- Aure in Verbindung damit, daß 4, ein frei wählbarer Vierervektor ist, folgt, vermöge der Resultate des§ 7, daß Baz ein Tensor Be μστ ist( Riemann- Christoffelscher Tensor).
+μστ
+μν
+Iμv
+Die mathematische Bedeutung dieses Tensors liegt im folgenden. Wenn das Kontinuum so beschaffen ist, daß es ein Koordinatensystem gibt, bezüglich dessen die Konstanten sind, so verschwinden alle R. Wählt man statt des ursprünglichen Koordinatensystems ein beliebiges neues, so werden die auf letzteres bezogenen 9, nicht Konstanten sein. Der Tensorcharakter von R bringt es aber mit sich, daß diese Komponenten auch in dem beliebig gewählten Bezugssystem sämtlich verschwinden. Das Verschwinden des Riemannschen Tensors ist also eine notwendige Bedingung dafür, daß durch geeignete Wahl des Bezugssystems die Konstanz der g herbeigeführt werden kann.¹) In unserem Problem entspricht dies dem Falle, daß bei passender Wahl des Koordinatensystems in endlichen Gebieten die spezielle Relativitätstheorie gilt.
+Durch Verjüngung von( 43) bezüglich der Indizes t und o erhält man den kovarianten Tensor zweiten Ranges
+( 44)
+B= R+ Sur
+μν
+μν
+μν
+μαι βι
+R=-(+)
+μν
+дх xa
+a]
+alg V- 9 Ju v dlg V- g
+8
+=
+-
+μν
+θαμ θαν
+I a S
+8x
+8 xa
+u
+1) Die Mathematiker haben bewiesen, daß diese Bedingung auch eine hinreichende ist.
+
+=
+40
+Bemerkung über die Koordinatenwahl. Es ist schon in§ 8 im Anschluß an Gleichung( 18a) bemerkt worden, daß die Koordinatenwahl mit Vorteil so getroffen werden kann, daß V- g 1 wird. Ein Blick auf die in den beiden letzten Para√- 9= graphen erlangten Gleichungen zeigt, daß durch eine solche Wahl die Bildungsgesetze der Tensoren eine bedeutende Vereinfachung erfahren. Besonders gilt dies für den soeben entwickelten Tensor B, welcher in der darzulegenden Theorie eine fundamentale Rolle spielt. Die ins Auge gefaßte Spezialisierung der Koordinatenwahl bringt nämlich das Verschwinden von S, mit sich, so daß sich der Tensor Bu, auf Ru reduziert.
+με
+Ich will deshalb im folgenden alle Beziehungen in der vereinfachten Form angeben, welche die genannte Spezialisierung der Koordinatenwahl mit sich bringt. Es ist dann ein Leichtes, auf die allgemein kovarianten Gleichungen zurückzugreifen, falls dies in einem speziellen Falle erwünscht erscheint.
+
+-
+- 41
+-
+C. Theorie des Gravitationsfeldes.
+13. Bewegungsgleichung des materiellen Punktes im Gravitationsfeld.
+Ausdruck für die Feldkomponenten der Gravitation.
+Ein frei beweglicher, äußeren Kräften nicht unterworfener Körper bewegt sich nach der speziellen Relativitätstheorie geradlinig und gleichförmig. Dies gilt auch nach der allgemeinen Relativitätstheorie für einen Teil des vierdimensionalen Raumes, in welchem das Koordinatensystem Ko so wählbar und so gewählt ist, daß die 9, die in( 4) gegebenen speziellen konstanten Werte haben.
+Betrachten wir eben diese Bewegung von einem beliebig gewählten Koordinatensystem K, aus, so bewegt er sich von K₁ aus, beurteilt nach den Überlegungen des§ 2 in einem Gravitationsfelde. Das Bewegungsgesetz mit Bezug auf K₁ ergibt sich leicht aus folgender Überlegung. Mit Bezug auf Ko ist das Bewegungsgesetz eine vierdimensionale Gerade, also eine geodätische Linie. Da nun die geodätische Linie unabhängig vom Bezugssystem definiert ist, wird ihre Gleichung auch die Bewegungsgleichung des materiellen Punktes in bezug auf K₁ sein. Setzen wir
+( 45)
+=
+μν
+so lautet also die Gleichung der Punkt bewegung in bezug auf K₁
+( 46)
+d² xx r dx, dx,
+d s²
+=
+Γ
+με ds ds
+Wir machen nun die sehr naheliegende Annahme, daß dieses allgemein kovariante Gleichungssystem die Bewegung des
+
+-
+42
+Punktes im Gravitationsfeld auch in dem Falle bestimmt, daß kein Bezugssystem K, existiert, bezüglich dessen in endlichen Räumen die spezielle Relativitätstheorie gilt. Zu dieser Annahme sind wir um so berechtigter, als( 46) nur erste Ableitungen der g, enthält, zwischen denen auch im Spezialfalle der Existenz von K, keine Beziehungen bestehen.¹)
+μν
+Verschwinden die I, so bewegt sich der Punkt geradlinig und gleichförmig; diese Größen bedingen also die Abweichung der Bewegung von der Gleichförmigkeit. Sie sind die Komponenten des Gravitationsfeldes.
+§ 14. Die Feldgleichungen der Gravitation bei Abwesenheit von Materie.
+Wir unterscheiden im folgenden zwischen ,, Gravitationsfeld" und ,, Materie", in dem Sinne, daß alles außer dem Gravitationsfeld als ,, Materie" bezeichnet wird, also nicht nur die ,, Materie" im üblichen Sinne, sondern auch das elektromagnetische Feld.
+Unsere nächste Aufgabe ist es, die Feldgleichungen der Gravitation bei Abwesenheit von Materie aufzusuchen. Dabei verwenden wir wieder dieselbe Methode wie im vorigen Paragraphen bei der Aufstellung der Bewegungsgleichung des materiellen Punktes. Ein Spezialfall, in welchem die gesuchten Feldgleichungen jedenfalls erfüllt sein müssen, ist der der ursprünglichen Relativitätstheorie, in dem die 9, gewisse konstante Werte haben. Dies sei der Fall in einem gewissen endlichen Gebiete in bezug auf ein bestimmtes Koordinatensystem Ko. In bezug auf dies System verschwinden sämtliche Komponenten Boz des Riemannschen Tensors[ Gleichung( 43)]. Diese verschwinden dann für das betrachtete Gebiet auch bezüglich jedes anderen Koordinatensystems.
+μστ
+Die gesuchten Gleichungen des matériefreien Gravitationsfeldes müssen also jedenfalls erfüllt sein, wenn alle Bez verschwinden. Aber diese Bedingung ist jedenfalls eine zu weitμστ
+1) Erst zwischen den zweiten( und ersten) Ableitungen bestehen gemäß§ 12 die Beziehungen Be= 0. =
+μοτ
+
+-
+43
+-
+gehende. Denn es ist klar, daß z. B. das von einem Massenpunkte in seiner Umgebung erzeugte Gravitationsfeld sicherlich durch keine Wahl des Koordinatensystems ,, wegtransformiert", d. h. auf den Fall konstanter g, transformiert werden kann.
+μν
+μστ
+Deshalb liegt es nahe, für das materiefreie Gravitationsfeld das Verschwinden des aus dem Tensor B. abgeleiteten symmetrischen Tensors B, zu verlangen. Man erhält so 10 Gleichungen für die 10 Größen 9, welche im speziellen erfüllt sind, wenn sämtliche Bot verschwinden. Diese Gleichungen lauten mit Rücksicht auf( 44) bei der von uns getroffenen Wahl für das Koordinatensystem für das materiefreie Feld
+( 47)
+α
+ara
+θα
+μν
++ Γαβ ГВ= 0
+να
+√- g= 1.
+Es muß darauf hingewiesen werden, daß der Wahl dieser Gleichungen ein Minimum von Willkür anhaftet. Denn es gibt außer B keinen Tensor zweiten Ranges, der aus den 9 und deren Ableitungen gebildet ist, keine höheren als zweite Ableitungen enthält und in letzteren linear ist.¹)
+μν
+Daß diese aus der Forderung der allgemeinen Relativität auf rein mathematischem Wege fließenden Gleichungen in Verbindung mit den Bewegungsgleichungen( 46) in erster Näherung das Newtonsche Attraktionsgesetz, in zweiter Näherung die Erklärung der von Leverrier entdeckten( nach Anbringung der Störungskorrektionen übrig bleibenden) Perihelbewegung des Merkur liefern, muß nach meiner Ansicht von der physikalischen Richtigkeit der Theorie überzeugen.
+§ 15. Hamiltonsche Funktion für das Gravitationsfeld, Impulsenergiesatz.
+Um zu zeigen, daß die Feldgleichungen dem Impulsenergiesatz entsprechen, ist es am bequemsten, sie in folgender Hamilton scher Form zu schreiben:
+μν
+μν
+1) Eigentlich läßt sich dies nur von dem Tensor Bur+19 ur( gaẞ Baß) behaupten, wobei eine Konstante ist. Setzt man jedoch diesen 0, so kommt man wieder zu den Gleichungen B
+= 0.
+μν
+=
+
+-
+44
+-
+( 47a)
+{ √ Hdr}= 0
+μν
+H= 9 IT
+√- y= 1.
+να
+Dabei verschwinden die Variationen an den Grenzen des betrachteten begrenzten vierdimensionalen Integrationsraumes.
+Es ist zunächst zu zeigen, daß die Form( 47a) den Gleichungen( 47) äquivalent ist. Zu diesem Zweck betrachten wir H als Funktion der gu" und der
+gor(= 89)
+σ
+Dann ist zunächst
+SH= IT89
++ 2g" FI
+μν
+== Fura 8y+21( 91).
+-
+va.
+μβ
+Nun ist aber
+8( gμv Ira)= −8| gur
+два
+( 892 h+
+дха
+a gal + axy
+a gav
+2 x2
+Die aus den beiden letzten Termen der runden Klammer hervorgehenden Terme sind von verschiedenem Vorzeichen und gehen auseinander( da die Benennung der Summationsindizes belanglos ist) durch Vertauschung der Indizes μ und ẞ hervor. Sie heben einander im Ausdruck für H weg, weil sie mit der bezüglich der Indizes u und ẞ symmetrischen Größe F μβ multipliziert werden. Es bleibt also nur das erste Glied der runden Klammer zu berücksichtigen, so daß man mit Rücksicht auf( 31) erhält
+1
+SH=-189"- Is dg.
+να
+Es ist also
+( 48)
+дн 8 g* v
+дн
+μν
+მ ყ“
+=
+- II
+Γ
+μν
+
+-
+45
+-
+Die Ausführung der Variation in( 47a) ergibt zunächst das Gleichungssystem babo
+( 47b)
+д дн μν xag
+-
+дн
+= 0,
+บ
+welches wegen( 48) mit( 47) übereinstimmt, was zu beweisen war. Multipliziert man( 47b) mit g, so erhält man, weil
+-
+μν
+მ g“
+axa
+-
+μν α
+მ g“ 8x0
+und folglich
+дно
+a
+σ
+die Gleichung
+მ
+μν
+( 9/2
+дн
+μν
+მე“
+-
+a Hagv
+μν
+89a
+8x0
+дн
+μν
+=)=
+axa
+axa\\ ag
+дн
+дн дхо
+=
+37( 98)- 877-0
+dxa
+σ
+oder ¹)
+( 49)
+a ta
+8 xa
+μν
+- 2 x 1=
+=
+0
+дн
+მ ყვ
+-
+- 8 H,
+oder, wegen( 48), der zweiten Gleichung( 47) und( 34)
+( 50)
+-
+uv
+νλ
+α
+-
+Es ist zu beachten, daß ta kein Tensor ist; dagegen gilt ( 49) für alle Koordinatensysteme, für welche Vg= 1 ist. Diese Gleichung drückt den Erhaltungssatz des Impulses und der Energie für das Gravitationsfeld aus. In der Tat liefert die Integration dieser Gleichung über ein dreidimensionales Volumen V die vier Gleichungen
+d
+t4d
+( tα
+( 49) sar- s²+ 1, ²+ 1³ ads,
+dx4
+σ
+wobei a₁, aq, as der Richtungskosinus der nach innen gerichteten Normale eines Flächenelementes der Begrenzung
+1) Der Grund der Einführung des Faktors- 2x wird später deutlich werden.
+
+-
+46
+-
+von der Größe d S( im Sinne der euklidischen Geometrie) bedeuten. Man erkennt hierin den Ausdruck der Erhaltungssätze in üblicher Fassung. Die Größen to bezeichnen wir als die ,, Energiekomponenten" des Gravitationsfeldes.
+Ich will nun die Gleichungen( 47) noch in einer dritten Form angeben, die einer lebendigen Erfassung unseres Gegenstandes besonders dienlich ist. Durch Multiplikation der Feldgleichungen( 47) mit go ergeben sich diese in der ,, gemischten" Form. Beachtet man, daß
+дга μν gva
+=
+a
+8x( 9ºº F)-
+axa
+welche Größe wegen( 34) gleich
+a
+д ха
+σ
+8 g'o Γ axa με
+( 9)-ga- 90BT Ta
+μν
+αβ μν
+дов Га βα μνη
+oder( nach geänderter Benennung der Summationsindizes) gleich
+д
+8x( 9)-gn FF- groFarb
+Ха
+μβ
+σ m
+nu
+να
+ГВ
+μβ να
+Das dritte Glied dieses Ausdrucks hebt sich weg gegen das aus dem zweiten Glied der Feldgleichungen( 47) entstehende; an Stelle des zweiten Gliedes dieses Ausdruckes läßt sich nach Beziehung( 50)
+x( tt)
+setzen( tt). Man erhält also an Stelle der Gleichungen( 47)
+( 51)
+a
+( 9° ß 1)=-x( tt) √- 9= 1.
+§ 16. Allgemeine Fassung der Feldgleichungen der Gravitation.
+Die im vorigen Paragraphen aufgestellten Feldgleichungen für materiefreie Räume sind mit der Feldgleichung
+4 p= 0
+der Newtonschen Theorie zu vergleichen. Wir haben die Gleichungen aufzusuchen, welche der Poissonschen Gleichung
+Δφ= 4πκρ
+entspricht, wobei Q die Dichte der Materie bedeutet.
+
+-
+47
+-
+Die spezielle Relativitätstheorie hat zu dem Ergebnis geführt, daß die träge Masse nichts anderes ist als Energie, welche ihren vollständigen mathematischen Ausdruck in einem symmetrischen Tensor zweiten Ranges, dem Energietensor, findet. Wir werden daher auch in der allgemeinen Relativitätstheorie einen Energietensor der Materie Ta einzuführen haben, der wie die Energiekomponenten ta[ Gleichungen( 49) und( 50)] des Gravitationsfeldes gemischten Charakter haben wird, aber zu einem symmetrischen kovarianten Tensor gehören wird ¹).
+Wie dieser Energietensor( entsprechend der Dichte o in der Poissonschen Gleichung) in die Feldgleichungen der Gravitation einzuführen ist, lehrt das Gleichungssystem( 51). Betrachtet man nämlich ein vollständiges System( z. B. das Sonnensystem), so wird die Gesamtmasse des Systems, also auch seine gesamte gravitierende Wirkung, von der Gesamtenergie des Systems, also von der ponderablen und Gravitationsenergie zusammen, abhängen. Dies wird sich dadurch ausdrücken lassen, daß man in( 51) an Stelle der Energiekomponenten des Gravitationsfeldes allein die Summen t+ T der Energiekomponenten von Materie und Gravitationsfeld einführt. Man erhält so statt( 51) die Tensorgleichung
+( 52)
+მ
+axa
+-( gos I)= x[( t+ T₁)—§°( t+ T)]
+μ
+√- 9= 1,
+wobei TT gesetzt ist( Lauescher Skalar). Dies sind die gesuchten allgemeinen Feldgleichungen der Gravitation in gemischter Form. An Stelle von( 47) ergibt sich daraus rückwärts das System
+( 53)
+{
+дга
+8x
+μν
+axa
+-
++1= x( Tpr 9μr T),
+√- 9= 1.
+Es muß zugegeben werden, daß diese Einführung des Energietensors der Materie durch das Relativitätspostulat allein nicht gerechtfertigt wird; deshalb haben wir sie im
+sein.
+1) got To Tot und gß Ta= Taß sollen symmetrische Tensoren
+=
+στ
+1
+
+--
+48
+vorigen aus der Forderung abgeleitet, daß die Energie des Gravitationsfeldes in gleicher Weise gravitierend wirken soll, wie jegliche Energie anderer Art. Der stärkste Grund für die Wahl der vorstehenden Gleichungen liegt aber darin, daß sie zur Folge haben, daß für die Komponenten der Totalenergie Erhaltungsgleichungen( des Impulses und der Energie) gelten, welche den Gleichungen( 49) und( 49a) genau entsprechen. Dies soll im folgenden dargetan werden.
+§ 17. Die Erhaltungssätze im allgemeinen Falle.
+Die Gleichung( 52) ist leicht so umzuformen, daß auf der rechten Seite das zweite Glied wegfällt. Man verjünge( 52) nach den Indizes u und σ und subtrahiere die so erhaltene, multiplizierte Gleichung von( 52). Es ergibt sich
+mit
+σ
+μ
+a
+( 52 a)
+8xa
+( go Tiếp- đơn gi® Ti)= − n( t
+σ μ
++ Tu).
+An dieser Gleichung bilden wir die Operation/ ax. Es ist
+82 дхадхо
+( goBIB)
+1
+--
+82 2 8xx 8x
+[ goß gaz(
+дхв
+189μ 2+ x μ д два
+-
+მ ზე
+B)].
+u
+Das erste und das dritte Glied der runden Klammer liefern Beiträge, die einander wegheben, wie man erkennt, wenn man im Beitrage des dritten Gliedes die Summationsindizes a und σ einerseits, B und 2 andererseits vertauscht. Das zweite Glied läßt sich nach( 31) umformen, so daß man erhält მ 3 ga B z d x x d x p d x pr д х
+( 54)
+22 xxxx
+1
+=
+a
+Das zweite Glied der linken Seite von( 52a) liefert zunächst
+22
+1
+2 дхадх μ
+oder
+8982
+8988
+д дав
+82
+1
+gåß gas
++
+2 x z
+8x8
+4 дхад хи
+Das vom letzten Glied der runden Klammer herrührende Glied verschwindet wegen( 29) bei der von uns getroffenen
+
+-
+49
+-
+Koordinatenwahl. Die beiden anderen lassen sich zusammenfassen und liefern wegen( 31) zusammen
+1
+-
+ô gặp
+2 d x d d x z d x p
+α
+,
+so daß mit Rücksicht auf( 54) die Identität
+( 55)
+22 дхад хо
+σ
+( 908 I- 89 T³)= 0
+besteht. Aus( 55) und( 52a) folgt
+( 56)
+a( tμo+ Tμo)= 0. 8 x
+Aus unseren Feldgleichungen der Gravitation geht also hervor, daß den Erhaltungssätzen des Impulses und der Energie Genüge geleistet ist. Man sieht dies am einfachsten nach der Betrachtung ein, die zu Gleichung( 49a) führt; nur hat man hier an Stelle der Energiekomponenten tu des Gravitationsfeldes die Gesamtenergiekomponenten von Materie und Gravitationsfeld einzuführen.
+μ
+§ 18. Der Impulsenergiesatz für die Materie als Folge der Feldgleichungen.
+Multipliziert man( 53) mit ag"/ ax, so erhält man auf dem in§ 15 eingeschlagenen Wege mit Rücksicht auf das Verschwinden von
+a guv 9их дхо
+die Gleichung
+a toa
+1 одиг
+T=
+= 0,
++
+dxa
+2 дхо μν
+oder mit Rücksicht auf( 56)
+( 57)
+д та 1 ддиг
++ дха
+T
+= 0.
+2 дхо μν
+Ein Vergleich mit( 41 b) zeigt, daß diese Gleichung bei der getroffenen Wahl für das Koordinatensystem nichts anderes aussagt als das Verschwinden der Divergenz des Tensors der Energiekomponenten der Materie. Physikalisch zeigt das Auftreten des zweiten Gliedes der linken Seite, daß für die Materie allein Erhaltungssätze des Impulses und der Energie im eigentEinstein.
+4
+
+-
+50
+-
+lichen Sinne nicht, bzw. nur dann gelten, wenn die g"" konstant sind, d. h. wenn die Feldstärken der Gravitation verschwinden. Dies zweite Glied ist ein Ausdruck für Impuls bzw. Energie, welche pro Volumen und Zeiteinheit vom Gravitationsfelde auf die Materie übertragen werden. Dies tritt noch klarer hervor, wenn man statt( 57) im Sinne von( 41) schreibt
+( 57a)
+6 Ꭲ- 8xa
+=-
+- IT.
+Die rechte Seite drückt die energetische Einwirkung des Gravitationsfeldes auf die Materie aus.
+Die Feldgleichungen der Gravitation enthalten also gleichzeitig vier Bedingungen, welchen der materielle Vorgang zu genügen hat. Sie liefern die Gleichungen des materiellen Vorganges vollständig, wenn letzterer durch vier voneinander unabhängige Differentialgleichungen charakterisierbar ist.¹)
+1) Vgl. hierüber D. Hilbert, Nachr. d. K. Gesellsch. d. Wiss. zu Göttingen, Math.- phys. Klasse. p. 3. 1915.
+
+-
+51
+-
+D. Die„ materiellen Vorgänge.
+Die unter B entwickelten mathematischen Hilfsmittel setzen uns ohne weiteres in den Stand, die physikalischen Gesetze der Materie( Hydrodynamik, Maxwellsche Elektrodynamik), wie sie in der speziellen Relativitätstheorie formuliert vorliegen, so zu verallgemeinern, daß sie in die allgemeine Relativitätstheorie hineinpassen. Dabei ergibt das allgemeine Relativitätsprinzip zwar keine weitere Einschränkung der Möglichkeiten; aber es lehrt den Einfluß des Gravitationsfeldes auf alle Prozesse exakt kennen, ohne daß irgendwelche neue Hypothese eingeführt werden müßte.
+Diese Sachlage bringt es mit sich, daß über die physikalische Natur der Materie( im engeren Sinne) nicht notwendig bestimmte Voraussetzungen eingeführt werden müssen. Insbesondere kann die Frage offen bleiben, ob die Theorie des elektromagnetischen Feldes und des Gravitationsfeldes zusammen eine hinreichende Basis für die Theorie der Materie liefern oder nicht. Das allgemeine Relativitätspostulat kann uns hierüber im Prinzip nichts lehren. Es muß sich bei dem Ausbau der Theorie zeigen, ob Elektromagnetik und Gravitationslehre zusammen leisten können, was ersterer allein nicht gelingen will.
+§ 19. Eulersche Gleichungen für reibungslose adiabatische Flüssigkeiten.
+Es seien p und g zwei Skalare, von denen wir ersteren als den ,, Druck", letzteren als die ,, Dichte" einer Flüssigkeit bezeichnen; zwischen ihnen bestehe eine Gleichung. Der kontravariante symmetrische Tensor
+4*
+
+-
+52
+-
+( 58)
+dxa dxp
+Taß=-gaß p+ eds ds
+--
+sei der kontravariante Energietensor der Flüssigkeit. Zu ihm gehört der kovariante Tensor
+--
+dxa
+dx8
+Tμv=-9μ P+ 9μa ds Juß ds
+( 58 a)
+sowie der gemischte Tensor 1)
+μα
+( 58b)
+--
+dxp
+dxa
+Tadap+ 9 oß ds ds.
+Setzt man die rechte Seite von( 58b) in( 57a) ein, so erhält man die Eulerschen hydrodynamischen Gleichungen der allgemeinen Relativitätstheorie. Diese lösen das Bewegungsproblem im Prinzip vollständig; denn die vier Gleichungen( 57a) zusammen mit der gegebenen Gleichung zwischen p und o und der Gleichung
+d.xa dxp. Jap ds ds
+= 1
+genügen bei gegebenen gag zur Bestimmung der 6 Unbekannten dxq dx3 dx.
+P, Q,
+d x1 ds
+ds
+9
+ds
+ds
+Sind auch die 9, unbekannt, so kommen hierzu noch die Gleichungen( 53). Dies sind 11 Gleichungen zur Bestimmung der 10 Funktionen 9, so daß diese überbestimmt scheinen. Es ist indessen zu beachten, daß die Gleichungen( 57a) in den Gleichungen( 53) bereits enthalten sind, so daß letztere nur mehr 7 unabhängige Gleichungen repräsentieren. Diese Un bestimmtheit hat ihren guten Grund darin, daß die weitgehende Freiheit in der Wahl der Koordinaten es mit sich bringt, daß das Problem mathematisch in solchem Grade unbestimmt bleibt, daß drei der Raumfunktionen beliebig gewählt werden können. 2)
+1) Für einen mitbewegten Beobachter, der im unendlich Kleinen ein Bezugssystem im Sinne der speziellen Relativitätstheorie benutzt, ist die Energiedichte T₁ gleich- p. Hierin liegt die Definition von g. Es ist also o nicht konstant für eine inkompressible Flüssigkeit.
+2) Bei Verzicht auf die Koordinatenwahl gemäß g=-1 blieben vier Raumfunktionen frei wählbar, entsprechend den vier willkürlichen Funktionen, über die man bei der Koordinatenwahl frei verfügen kann.
+
+-
+53
+§ 20. Maxwellsche elektromagnetische Feldgleichungen für das Vakuum.
+Es seien q, die Komponenten eines kovarianten Vierervektors, des Vierervektors des elektromagnetischen Potentials. Aus ihnen bilden wir gemäß( 36) die Komponenten F, des kovarianten Sechservektors des elektromagnetischen Feldes gemäß dem Gleichungssystem
+εσ
+( 59)
+F
+афе
+дфо
+-
+=
+მ ი
+x
+00 8 x
+Aus( 59) folgt, daß das Gleichungssystem
+( 60)
+F ρσ
+F
+Fre
+-
+0
++
+მ ი
++ e дже
+erfüllt ist, dessen linke Seite gemäß( 37) ein antisymmetrischer Tensor dritten Ranges ist. Das System( 60) enthält also im wesentlichen 4 Gleichungen, die ausgeschrieben wie folgt lauten:
+F2 0 axs მ
+Fia
+Fax.
+0 =
+F34
+a F23 д ха
++
++
+д ха
+F34
++
++
+8x1
+F12
+Fa
++
+( 60 a)
++
+дха
+д х2
+a Fst
+F12
+a F23+
+1 0.
++
+xx
+д хз
+a F4= 0
+x1
+Dieses Gleichungssystem entspricht dem zweiten Gleichungssystem Maxwells. Man erkennt dies sofort, indem man setzt
+( 61)
+=
+F23 F4= ex
+-
+14
+F31= hy F2= ey
+24
+-
+F12= h₂ F34= e.
+Dann kann man statt( 60a) in üblicher Schreibweise der dreidimensionalen Vektoranalyse setzen
+( 60 b)
+ah
++ rote= 0
+at
+div h= 0.
+
+-
+54
+-
+Das erste Maxwellsche System erhalten wir durch Verallgemeinerung der von Minkowski angegebenen Form. Wir führen den zu Fag gehörigen kontra varianten Sechservektor ( 62)
+αβ
+Fur= gua que Fa
+αβ
+ein sowie den kontravarianten Vierervektor J" der elektrischen Vakuumstromdichte; dann kann man das mit Rücksicht auf ( 40) gegenüber beliebigen Substitutionen von der Determinante 1 ( gemäß der von uns getroffenen Koordinatenwahl) invariante Gleichungssystem ansetzen:
+( 63)
+Setzt man nämlich
+( 64)
+Fr
+=
+Ju
+--
+e
+F28= h
+F14
+F731= h₁,
+Hy'
+F2=
+F12= h₂
+F34
+-
+=-
+- e
+welche Größen im Spezialfall der speziellen Relativitätstheorie den Größen h.... e, gleich sind, und außerdem
+-
+J¹= ix, J2= i, J³= i₂, J₁= 0,
+so erhält man an Stelle von( 63)
+( 63a)
+de'
+rot h'i
+at
+dive'= 0.
+Die Gleichungen( 60),( 62) und( 63) bilden also die Verallgemeinerung der Maxwellschen Feldgleichungen des Vakuums bei der von uns bezüglich der Koordinatenwahl getroffenen Festsetzung.
+Die Energiekomponenten des elektromagnetischen Feldes. Wir bilden das innere Produkt
+( 65)
+x= Fon Jr.
+σμ
+Seine Komponenten lauten gemäß( 61) in dreidimensionaler Schreibweise
+( 65 a)
+x= 0+[ i, h]
+x= ―( i, e).
+
+-
+55
+-
+Es ist x ein kovarianter Vierervektor, dessen Komponenten gleich sind dem negativen Impuls bzw. der Energie, welche pro Zeit- und Volumeinheit auf das elektromagnetische Feld von den elektrischen Massen übertragen werden. Sind die elektrischen Massen frei, d. h. unter dem alleinigen Einfluß des elektromagnetischen Feldes, so wird der kovariante Vierervektor x verschwinden.
+Um die Energiekomponenten T des elektromagnetischen Feldes zu erhalten, brauchen wir nur der Gleichung x= 0 die Gestalt der Gleichung( 57) zu geben. Aus( 63) und( 65) ergibt sich zunächst
+Das zweite Glied der rechten Seite gestattet
+д Fou 8xy
+x= F
+a Fμv σμ θαν
+d
+=
+( Fu Fur)- Fur д ху σμ
+vermöge( 60)
+Ο Ισμ
+Fur
+=-
+Fur
+д ху
+Fuv дхо
+1
+=-
+gua grß F
+Ο Εμν
+aß dx
+,
+die Umformung
+welch letzterer Ausdruck aus Symmetriegründen auch in der Form
+-
+Ο Εμν
+gua grß Fa
++ gua gvb
+Fab F
+д ха
+μν
+αβ
+θ ασ
+geschrieben werden kann.
+1
+д
+-
+4 д хо
+Dafür aber läßt sich setzen
+( gua grß Faß Fv)+ FF αβ
+με δυσ
+( gua grß).
+Das erste dieser Glieder lautet in kürzerer Schreibweise
+1 a
+-
+4
+дхо
+( Fur Fμv),
+das zweite ergibt nach Ausführung der Differentiation nach einiger Umformung
+-
+Fur F urge
+8901.
+дхо
+Nimmt man alle drei berechneten Glieder zusammen, so erhält man die Relation
+( 66)
+wobei
+( 66 a)
+200
+=
+1
+-
+дом 2
+agu T
+8x0
+T
+To" axy
+T== F Fra+ F Faß.
+-
+σα
+
+-
+56
+-
+Die Gleichung( 66) ist für verschwindendes x, wegen( 30) mit( 57) bzw.( 57a) gleichwertig. Es sind also die T die Energiekomponenten des elektromagnetischen Feldes. Mit Hilfe von( 61) und( 64) zeigt man leicht, daß diese Energiekomponenten des elektromagnetischen Feldes im Falle der speziellen Relativitätstheorie die wohlbekannten MaxwellPointingschen Ausdrücke ergeben.
+Wir haben nun die allgemeinsten Gesetze abgeleitet, welchen das Gravitationsfeld und die Materie genügen, indem wir uns konsequent eines Koordinatensystems bedienten, für welches-9= 1 wird. Wir erzielten dadurch eine erhebliche Vereinfachung der Formeln und Rechnungen, ohne daß wir auf die Forderung der allgemeinen Kovarianz verzichtet hätten: denn wir fanden unsere Gleichungen durch Spezialisierung des Koordinatensystems aus allgemein kovarianten Gleichungen.
+Immerhin ist die Frage nicht ohne formales Interesse, ob bei entsprechend verallgemeinerter Definition der Energiekomponenten des Gravitationsfeldes und der Materie auch ohne Spezialisierung des Koordinatensystems Erhaltungssätze von der Gestalt der Gleichung( 56) sowie Feldgleichungen der Gravitation von der Art der Gleichungen( 52) bzw.( 52a) gelten, derart, daß links eine Divergenz( im gewöhnlichen Sinne), rechts die Summe der Energiekomponenten der Materie und der Gravitation steht. Ich habe gefunden, daß beides in der Tat der Fall ist. Doch glaube ich, daß sich eine Mitteilung meiner ziemlich umfangreichen Betrachtungen über diesen Gegenstand nicht lohnen würde, da doch etwas sachlich Neues dabei nicht herauskommt.
+
+57
+-
+E.§ 21. Newtons Theorie als erste Näherung.
+Υμν
+Wie schon mehrfach erwähnt, ist die spezielle Relativitätstheorie als Spezialfall der allgemeinen dadurch charakterisiert, daß die gμ, die konstanten Werte( 4) haben. Dies bedeutet nach dem Vorherigen eine völlige Vernachlässigung der Gravitationswirkungen. Eine der Wirklichkeit näher liegende Approximation erhalten wir, indem wir den Fall betrachten, daß die g, von den Werten( 4) nur um( gegen 1) kleine Größen abweichen, wobei wir kleine Größen zweiten und höheren Grades vernachlässigen.( Erster Gesichtspunkt der Approximation.)
+Ferner soll angenommen werden, daß in dem betrachteten zeiträumlichen Gebiete die gu, im räumlich Unendlichen bei passender Wahl der Koordinaten den Werten( 4) zustreben; d. h. wir betrachten Gravitationsfelder, welche als ausschlieẞlich durch im Endlichen befindliche Materie erzeugt betrachtet werden können.
+Man könnte annehmen, daß diese Vernachlässigungen auf Newtons Theorie hinführen müßten. Indessen bedarf es hierfür noch der approximativen Behandlung der Grundgleichungen nach einem zweiten Gesichtspunkte. Wir fassen die Bewegung eines Massenpunktes gemäß den Gleichungen( 46) ins Auge. Im Falle der speziellen Relativitätstheorie können die Komponenten
+dx₁ d x₂ ds
+d x3
+ds
+ds
+beliebige Werte annehmen; dies bedeutet, daß beliebige Geschwindigkeiten
+v=
+V+
+dx₁₂2 dx4
+dx
+dx
++
+dx
+dx
+
+-
+58
+-
+auftreten können, die kleiner sind als die Vakuumlichtgeschwindigkeit(< 1). Will man sich auf den fast ausschließlich der Erfahrung sich darbietenden Fall beschränken, daß v gegen die Lichtgeschwindigkeit klein ist, so bedeutet dies, daß die Komponenten
+dx₁ dx₂ ds
+d x3
+,
+ds ds
+als kleine Größen zu behandeln sind, während da/ ds bis auf Größen zweiter Ordnung gleich 1 ist( zweiter Gesichtspunkt der Approximation).
+μν
+Nun beachten wir, daß nach dem ersten Gesichtspunkte der Approximation die Größen I, alle kleine Größen mindestens erster Ordnung sind. Ein Blick auf( 46) lehrt also, daß in dieser Gleichung nach dem zweiten Gesichtspunkt der Approximation nur Glieder zu berücksichtigen sind, für welche μ= v= 4 ist. Bei Beschränkung auf Glieder niedrigster Ordnung erhält man an Stelle von( 46) zunächst die Gleichungen
+d² x, d t²
+=
+Γ
+44'
+wobei ds= dx₁= dt gesetzt ist, oder unter Beschränkung auf Glieder, die nach dem ersten Gesichtspunkte der Approximation erster Ordnung sind:
+d² xx a t²
+d² x& d t
+=
+[ 44]( t= 1, 2, 3)
+--
+T
+44
+Setzt man außerdem voraus, daß das Gravitationsfeld ein quasi statisches sei, indem man sich auf den Fall beschränkt, daß die das Gravitationsfeld erzeugende Materie nur langsam ( im Vergleich mit der Fortpflanzungsgeschwindigkeit des Lichtes) bewegt ist, so kann man auf der rechten Seite Ableitungen nach der Zeit neben solchen nach den örtlichen Koordinaten vernachlässigen, so daß man erhält
+( 67)
+d² xx d t²
+-
+อ
+1 8941( σ= 1, 2, 3).
+2 8xx дх
+Dies ist die Bewegungsgleichung des materiellen Punktes nach Newtons Theorie, wobei 944/2 die Rolle des Gravitations
+
+-
+59
+-
+potentiales spielt. Das Merkwürdige an diesem Resultat ist, daß nur die Komponente 944 des Fundamentaltensors allein in erster Näherung die Bewegung des materiellen Punktes bestimmt.
+Wir wenden uns nun zu den Feldgleichungen( 53). Dabei ist zu berücksichtigen, daß der Energietensor der ,, Materie" fast ausschließlich durch die Dichte o der Materie im engeren Sinne bestimmt wird, d. h. durch das zweite Glied der rechten Seite von( 58)[ bzw.( 58a) oder( 58 b)]. Bildet man die uns interessierende Näherung, so verschwinden alle Komponenten bis auf die Komponente
+T44= 0= 7.
+Auf der linken Seite von( 53) ist das zweite Glied klein von zweiter Ordnung; das erste liefert in der uns interessierenden Näherung
+a
+მ
+მ
++
++
++
+8 Ха
+д х
+8x2
+x3
+Dies liefert für u== 4 bei Weglassung von nach der Zeit differenzierten Gliedern
+82944
+82 944
++
++
+მ 2,2
+8x22 8244)=- 14944Die letzte der Gleichungen( 53) liefert also
+( 68)
+4944= x0.
+Die Gleichungen( 67) und( 68) zusammen sind äquivalent dem Newtonschen Gravitationsgesetz.
+Für das Gravitationspotential ergibt sich nach( 67) und ( 68) der Ausdruck
+( 68 a)
+-
+8 π
+* Sodi
+,
+während Newtons Theorie bei der von uns gewählten Zeiteinheit
+C.2
+K Sedz
+ergibt, wobei K die gewöhnlich als Gravitationskonstante
+
+-
+60
+-
+bezeichnete Konstante 6,7.10-8 bedeutet. Durch Vergleich ergibt sich
+( 69)
+8 π Κ
+x=
+= 1,87-10-27.
+§ 22. Verhalten von Maßstäben und Uhren im statischen Gravitationsfelde. Krümmung der Lichtstrahlen. Perihelbewegung der Planetenbahnen.
+Um die Newton sche Theorie als erste Näherung zu erhalten, brauchten wir von den 10 Komponenten des Gravitationspotentials g, nur 944 zu berechnen, da nur diese Komponente in die erste Näherung( 67) der Bewegungsgleichung des materiellen Punktes im Gravitationsfelde eingeht. Man sieht indessen schon daraus, daß noch andere Komponenten der g, von den in( 4) angegebenen Werten in erster Näherung Juv abweichen müssen, daß letzteres durch die Bedingung g=-1 verlangt wird.
+Für einen im Anfangspunkt des Koordinatensystems befindlichen felderzeugenden Massenpunkt erhält man in erster Näherung die radialsymmetrische Lösung
+--
+δ
+ρα
+-
+a
+73
+( e und zwischen 1 und 3)
+( 70)
+ρα
+=
+904 9400( o zwischen 1 und 3)
+α
+944= 1-.
+=
+ist dabei 1 bzw. 0, je nachdem oo oder go, r ist die Größe
+2
++ √x₁²+ x²²+ x
+Dabei ist wegen( 68a)
+( 70a)
+x M
+α=
+9 8 π
+wenn mit M die felderzeugende Masse bezeichnet wird. Daß durch diese Lösung die Feldgleichungen( außerhalb der Masse) in erster Näherung erfüllt werden, ist leicht zu verifizieren. Wir untersuchen nun die Beeinflussung, welche die metrischen Eigenschaften des Raumes durch das Feld der Masse M
+
+61
+-
+erfahren. Stets gilt zwischen den ,, lokal"(§ 4) gemessenen Längen und Zeiten ds einerseits und den Koordinatendifferenzen dx, andererseits die Beziehung
+ds²= 9μ, dxdx ,.
+Für einen ,, parallel" der x- Achse gelegten Einheitsmaßstab wäre beispielsweise zu setzen
+also
+ds2=-1; d x₁= d x= d x₁= 0,
+-
+x2=
+- 1= 9₁₁ dx₁2.
+Liegt der Einheitsmaßstab außerdem auf der x- Achse, so ergibt die erste der Gleichungen( 70)
+α
+911( 1+ 2)
+=
+r
+Aus beiden Relationen folgt in erster Näherung genau
+( 71)
+dx 1 =
+α
+2 r
+Der Einheitsmaßstab erscheint also mit Bezug auf das Koordinatensystem in dem gefundenen Betrage durch das Vorhandensein des Gravitationsfeldes verkürzt, wenn er radial angelegt wird.
+Analog erhält man seine Koordinatenlänge in tangentialer Richtung, indem man beispielsweise setzt
+-
+-
+-
+-
+ds2= 1; d x₁= d x= d x₁= 0; x₁= 1, x2= xg= 0!! Es ergibt sich
+( 71a)
+- 1= 922 d x2=-d x22.
+Bei tangentialer Stellung hat also das Gravitationsfeld des Massenpunktes keinen Einfluß auf die Stablänge.
+Es gilt also die Euklidische Geometrie im Gravitationsfelde nicht einmal in erster Näherung, falls man einen und denselben Stab unabhängig von seinem Ort und seiner Orientierung als Realisierung derselben Strecke auffassen will. Allerdings zeigt ein Blick auf( 70a) und( 69), daß die zu erwartenden Abweichungen viel zu gering sind, um sich bei der Vermessung der Erdoberfläche bemerkbar machen zu können.
+
+-
+62
+-
+Es werde ferner die auf die Zeit koordinate untersuchte Ganggeschwindigkeit einer Einheitsuhr untersucht, welche in einem statischen Gravitationsfelde ruhend angeordnet ist. Hier gilt für eine Uhrperiode
+Also ist
+oder ( 72)
+-
+ds= 1; dx₁= d x₂= d x3= 0.
+dr
+==
+=
+V944
+1= 94 dx²;
+1
+= 1-944-1
+-
+2
+√1+( 91)
+dr₁= 1+ 3² fodr.
+8 π
+Die Uhr läuft also langsamer, wenn sie in der Nähe ponderabler Massen aufgestellt ist. Es folgt daraus, daß die Spektrallinien von der Oberfläche großer Sterne zu uns gelangenden Lichtes nach dem roten Spektralende verschoben erscheinen müssen.¹)
+Wir untersuchen ferner den Gang der Lichtstrahlen im statischen Gravitationsfeld. Gemäß der speziellen Relativitätstheorie ist die Lichtgeschwindigkeit durch die Gleichung
+2 - dxdxdx²+ dx2= 0
+gegeben, also gemäß der allgemeinen Relativitätstheorie durch die Gleichung
+( 73)
+ds²= g, dxdx,= 0.
+μν
+Ist die Richtung, d. h. das Verhältnis d x₁: d x2: d x gegeben, so liefert die Gleichung( 73) die Größen
+,
+dx
+dx₁ dx₂ dx₁
+"
+dx3 dx4
+und somit die Geschwindigkeit
+dx1 dx4
+2
+dx 2 Ха + dx
+d x3
++
+dxx
+2
+=
+im Sinne der Euklidischen Geometrie definiert. Man erkennt leicht, daß die Lichtstrahlen gekrümmt verlaufen müssen mit
+1) Für das Bestehen eines derartigen Effektes sprechen nach E. Freundlich spektrale Beobachtungen an Fixsternen bestimmter Typen. Eine endgültige Prüfung dieser Konsequenz steht indes noch aus.
+
+-
+63
+Bezug auf das Koordinatensystem, falls die ga, nicht konstant sind. Ist n eine Richtung senkrecht zur Lichtfortpflanzung, so ergibt das Huggenssche Prinzip, daß der Lichtstrahl[ in der Ebene( y, n) betrachtet] die Krümmung-dy/ an besitzt.
+X2
+Lichtstrahl
+X 1
+Wir untersuchen die Krümmung, welche ein Lichtstrahl erleidet, der im Abstand 4 an einer Masse M vorbeigeht. Wählt man das Koordinatensystem gemäß der vorstehenden Skizze, so ist die gesamte Biegung B des Lichtstrahles( positiv gerechnet, wenn sie nach dem Ursprung hin konkav ist) in genügender Näherung gegeben durch
++8
+B= √
+während( 73) und( 70) ergeben
+a dx д х1
+-
+Die Ausrechnung ergibt
+( 74)
+944
+-
+922
+B= 2 x
+1+
+OX
+2 r
+1+
+=
+* M Απ Δ
+X
+2
+Ein an der Sonne vorbeigehender Lichtstrahl erfährt demnach eine Biegung von 1,7", ein am Planeten Jupiter vorbeigehender eine solche von etwa 0,02".
+Berechnet man das Gravitationsfeld um eine Größenordnung genauer, und ebenso mit entsprechender Genauigkeit die Bahnbewegung eines materiellen Punktes von relativ unendlich kleiner Masse, so erhält man gegenüber den KeplerNewtonschen Gesetzen der Planeten bewegung eine Abweichung von folgender Art. Die Bahnellipse eines Planeten er
+
+313 чи
+-
+64
+fährt in Richtung der Bahnbewegung eine langsame Drehung vom Betrage
+( 75)
+a²
+ε= 24л³
+T2 c2( 1- e)
+pro Umlauf. In dieser Formel bedeutet a die große Halbachse, c die Lichtgeschwindigkeit in üblichem Maße, e die Exzentrizität, T die Umlaufszeit in Sekunden.¹)
+Die Rechnung ergibt für den Planeten Merkur eine Drehung der Bahn um 43" pro Jahrhundert, genau entsprechend der Konstatierung der Astronomen( Leverrier); diese fanden nämlich einen durch Störungen der übrigen Planeten nicht erklärbaren Rest der Perihelbewegung dieses Planeten von der angegebenen Größe.
+1) Bezüglich der Rechnung verweise ich auf die Originalabhandlungen A. Einstein, Sitzungsber. d. Preuß. Akad. d. Wiss. 47. p. 831. 1915. K. Schwarzschild, Sitzungsber. d. Preuß. Akad. d. Wiss. 7.
+-
+p. 189. 1916.
+
+Verlag von Johann Ambrosius Barth in Leipzig.
+WIEN, WILHELM, Über die Gesetze der Wärmestrahlung. Nobel- Vortrag, gehalten am 11. Dez. 1911 in Stockholm. 21 Seiten. 1912. M. 1.-. Neue Wissenschaftliche Rundschau: Wien hat die allgemeine thermodynamische Strahlentheorie vor allem durch das ,, Verschiebungsgesetz" bereichert. Was darunter zu verstehen ist und wie das Gesetz die Berechnung der Sonnentemperatur und der Wellenlänge der Röntgenstrahlen usw. ermöglicht, das alles setzt Wien mit sicherer Gewandtheit auseinander, wie sie eben nur dem Meister eigen ist. Da die Anwendung des Gesetzes für die moderne Beleuchtungstechnik große Bedeutung hat, seien auch diejenigen Kreise auf die interessante Schrift hingewiesen, für die mehr die technische Seite der Physik in Betracht kommt.
+WIEN, WILHELM, Die neuere Entwicklung unserer Universitäten und ihre Stellung im deutschen Geistesleben. Rede für den Festakt in der neuen Universität am 29. Juni 1914 zur Feier der hundertjährigen Zugehörigkeit Würzburgs zu Bayern. 40 Seiten. 1915. M. 1.-. Literarisches Zentralblatt: Die lesenswerte Rede, die Wien bei dem Festakt der Universität Würzburg am 29. Juni 1914 gehalten hat, darf als das Ergebnis sachlicher und umsichtiger Erwägungen angesehen werden.
+PLANCK, MAX, Neue Bahnen der physikalischen Erkenntnis. Rede, gehalten
+beim Antritt des Rektorats der Friedrich- Wilhelm- Universität Berlin am 15. Oktober 1913. 28 Seiten. 1913. M. 1.-.
+Physikalische Zeitschrift: Die Leser dieser Zeitschrift wissen, welch hoher Genuß es ist, Worte von Planck zu hören. Das glückliche akademische Jahr 1913/14, das den Meister der theoretischen Physik an der Spitze der ersten deutschen Universität stehen sieht, hat besonders oft Veranlassung gegeben zu kleineren und größeren Reden Plancks, die freilich nicht immer wie die vorliegende, sein eigenstes Forschungsgebiet betrafen. Aus allen Reden spricht in erhebender Weise die edle sittliche Weltanschauung und das Bestreben, ihr die notwendige Geltung und Wertschätzung zu verschaffen. Hier liegt uns eine jener formvollendeten fesselnden Reden vor, durch welche Planck einem großen Kreis der verschiedensten wissenschaftlichen Fachrichtungen einen Einblick in die Probleme der modernen theoretischen Physik tun ließ( Atomtheorie, Relativität, Quantenhypothese).
+PLANCK, MAX, Dynamische und statistische Gesetzmäßigkeit. Rede, gehalten
+bei der Feier zum Gedächtnis des Stifters der Berliner Friedrich- WilhelmUniversität am 3. August 1914. M. 1.-.
+Zeitschrift des Vereins deutscher Ingenieure: In dem engen Rahmen, der durch die knappe Zeit für eine Festrede bestimmt ist hat der derzeitige Rektor der Berliner Universität in großen Zügen ein scharf umrissenes Bild der zurzeit wichtigsten naturwissenschaftlichen Unterschiede entworfen. Als nächste Aufgabe für die Zukunft hat er dabei eindringlich auf die Notwendigkeit hingewiesen, jene Fragen auf ein allgemeines Gesetz zurückzuführen.
+WIENER, OTTO, Vogelflug, Luftfahrt und Zukunft. Mit einem Anhang über Krieg
+Völkerfriede. 59 S. 1911.
+M. 1.50.
+In einer Arbeit von Langley wird der Nachweis erbracht, daß die Vögel beim Segelflug keine eigene Arbeit aufzubringen brauchen. Der Verfasser kam durch seine Beziehungen zu dem Verein für Luftschiffahrt in engere Berührung mit diesem wichtigen Anwendungsgebiete der Physik und hat daher versucht, die aufgestellten Behauptungen eingehender zu begründen. Er spricht in seiner Schrift vom Segelflug der Vögel und von ihren Flugleistungen, von den bisherigen und noch zu erwartenden Leistungen der Flugzeuge, von ihrer Bedeutung für Krieg und Frieden, von der Theorie und Praxis im Flugwesen und in der Meteorologie kurz von vielen Dingen die jetzt Fachgelehrte und Publikum interessieren dürften.
+1909.
+WIENER, OTTO, Über Farbenphotographie und verwandte naturwissenschaftliche Fragen. Vortrag, gehalten auf der 80. Naturforscherversammlung zu Köln a. Rh. in der Gesamtsitzung beider Hauptgruppen am 24. September 1908. 8°. 88 Seiten mit Zusätzen, Literaturnachweis und 3 farM. 2.40. bigen Tafeln. Zeitschrift für angewandte Chemie: Die Farbenphotographie wird in dem vorliegenden Vortrage von einem Forscher behandelt, der mit den wissenschaftlichen Grundlagen dieses Themas durch eigene Arbeiten aufs innigste verknüpft ist. Dabei ist die Darstellung so klar, daß jeder Laie die in präzisen, kurzen Sätzen niedergeschriebene Abhandlung verstehen muß. Von besonderem allgemeinen Interesse sind die Kapitel über die Theorien der Farbenwahrnehmung und über die Farbenanpassungen in der Natur. Ganz hervorragend schöne, von der Firma Dr. Trenkler& Co. in Leipzig hergestellte farbige Tafeln zieren das ausgezeichnete Buch.
+ZIEH IEHEN, THEODOR, Die Psychologie großer Heerführer. Der Krieg und die Gedanken der Philosophen und Dichter vom ewigen Frieden. Zwei Vorträge M. 2.50. aus der Kriegszeit. 94 Seiten.
+1916.
+Metzger& Wittig, Leipzig.
+
+EMIL STAMM ZURICH 6 CLAUSIUSSTR 4

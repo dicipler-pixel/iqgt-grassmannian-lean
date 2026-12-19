@@ -1,0 +1,20 @@
+<noinclude><pagequality level="4" user="Ath" />{{Seitenstatus2|[[Albert Einstein]]|[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921|Einstein-Elektrodynamik.djvu|}}</noinclude><math>\alpha </math> ist dann als der Winkel zwischen den Geschwindigkeiten <math>v</math>  und <math>w</math> anzusehen. Nach einfacher Rechnung ergibt sich:
+
+<center><math>U=\frac{\sqrt{(v^{2}+w^{2}+2v\ w\ \cos\alpha)-\left(\frac{v\ w\ \sin\alpha}{V}\right){}^{2}}}{1+\frac{v\ w\ \sin\alpha}{V^{2}}}.</math></center>
+
+Es ist bemerkenswert, daß <math>v</math> und <math>w</math> in symmetrischer Weise in den Ausdruck für die resultierende Geschwindigkeit eingehen. Hat auch <math>w</math> die Richtung der <math>X</math>-Achse (<math>\Xi </math>-Achse), so erhalten wir:
+
+<center><math>U=\frac{v+w}{1+\frac{vw}{V^{2}}}.</math></center>
+
+Aus dieser Gleichung folgt, daß aus der Zusammensetzung zweier Geschwindigkeiten, welche kleiner sind als <math>V</math>, stets eine Geschwindigkeit kleiner als <math>V</math> resultiert. Setzt man nämlich <math>v=V-\varkappa </math>, <math>w=V-\lambda </math>, wobei <math>\varkappa </math> und <math>\lambda </math> positiv und kleiner als <math>V</math> seien, so ist:
+
+<center><math>U=V\frac{2V-\varkappa-\lambda}{2V-\varkappa-\lambda+\frac{\varkappa\lambda}{V}}<V.</math></center>
+
+Es folgt ferner, daß die Lichtgeschwindigkeit <math>V</math> durch Zusammensetzung mit einer „Unterlichtgeschwindigkeit“ nicht geändert werden kann. Man erhält für diesen Fall:
+
+<div style="text-align: center;"><math>U=\frac{V+w}{1+\frac{w}{v}}=V.</math></div>
+
+Wir hätten die Formel für <math>U</math> für den Fall, daß <math>v</math>  und w gleiche Richtung besitzen, auch durch Zusammensetzen zweier Transformationen gemäß § 3 erhalten können. Führen wir neben den in § 3 figurierenden Systemen <math>K</math> und <math>k</math>  noch ein drittes, zu <math>k</math> in Parallelbewegung begriffenes Koordinatensystem <math>k'</math> ein, dessen Anfangspunkt sich auf der <math>\Xi </math>-Achse mit der Geschwindigkeit <math>w</math> bewegt, so erhalten wir zwischen den Größen <math>x,y,z,t</math> und den entsprechenden Größen von <math>k'</math> Gleichungen, welche sich von den in § 3 gefundenen nur dadurch unterscheiden, daß an Stelle von „<math>v</math>“ die Größe
+
+<div style="text-align: center;"><math>\frac{v+w}{1+\frac{vw}{V^{2}}}</math></div><noinclude>
+{{Zitierempfehlung|Projekt=[[Albert Einstein]]: ''[[Zur Elektrodynamik bewegter Körper]], Annalen der Physik (ser. 4), 17, S. 891–921''. Johann Ambrosius Barth, Leipzig 1905|Seite=906}}</noinclude>

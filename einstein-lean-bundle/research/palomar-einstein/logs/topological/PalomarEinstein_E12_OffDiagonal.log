@@ -1,0 +1,40 @@
+module=PalomarEinstein.E12.OffDiagonal
+source=e12-normalization/PalomarEinstein/E12/OffDiagonal.lean
+source_sha256=7330ab3ed1453088ea4a6e569d6f52cffa270bc05b8e367a5c7e35f613b98852
+command=lake build +PalomarEinstein.E12.OffDiagonal
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E12.OffDiagonal
+ℹ [2/2] Replayed PalomarEinstein.E12.OffDiagonal
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:242:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:243:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:244:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:245:0: 'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:246:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:247:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:248:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:249:0: 'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:250:0: 'PalomarEinstein.E12.OffDiagonal.metricDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:251:0: 'PalomarEinstein.E12.OffDiagonal.firstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:252:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedFirstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:253:0: 'PalomarEinstein.E12.OffDiagonal.firstKind_001_eq_half_unhalved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:254:0: 'PalomarEinstein.E12.OffDiagonal.inverse_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:255:0: 'PalomarEinstein.E12.OffDiagonal.metric_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:256:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:257:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:258:0: 'PalomarEinstein.E12.OffDiagonal.secondKind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:259:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:260:0: 'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:261:0: 'PalomarEinstein.E12.OffDiagonal.origin_secondKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:262:0: 'PalomarEinstein.E12.OffDiagonal.metricResidual_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: e12-normalization/PalomarEinstein/E12/OffDiagonal.lean:263:0: 'PalomarEinstein.E12.OffDiagonal.positive_definite_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2 jobs).
+elapsed=0.13 maxrss_kb=114028 exit=0
+
+elapsed_seconds=0.131
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E12/OffDiagonal.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

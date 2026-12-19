@@ -1,0 +1,2 @@
+command=LEAN_PATH=$PWD/.check:$LEAN_PATH lean -j1 -o .check/SquareLattice.olean SquareLattice.lean
+exit_status=0

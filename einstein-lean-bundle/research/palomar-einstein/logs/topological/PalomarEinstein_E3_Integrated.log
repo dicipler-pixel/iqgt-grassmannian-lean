@@ -1,0 +1,15 @@
+module=PalomarEinstein.E3.Integrated
+source=e3/PalomarEinstein/E3/Integrated.lean
+source_sha256=09cdd56909ce071bf00eaca4ea54ff67124bd9c473fbbcdeab87d9a121ce1c65
+command=lake build +PalomarEinstein.E3.Integrated
+preexisting_olean=true
+timed_lake=/usr/bin/time -f elapsed=maxrss_kb=exit lake build +PalomarEinstein.E3.Integrated
+Build completed successfully (5 jobs).
+elapsed=0.12 maxrss_kb=113924 exit=0
+
+elapsed_seconds=0.130
+artifact=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/.lake/build/lib/lean/PalomarEinstein/E3/Integrated.olean
+artifact_ok=true
+exit_status=0
+linter_triage=PASS accepted_blocks=0 compiler_blocks=0
+module_result=PASS

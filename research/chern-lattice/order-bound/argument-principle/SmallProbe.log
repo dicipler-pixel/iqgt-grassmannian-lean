@@ -1,0 +1,28 @@
+finprod_eq_prod.{u_1, u_5} {α : Type u_1} {M : Type u_5} [CommMonoid M] (f : α → M) (hf : HasFiniteMulSupport f) :
+  ∏ᶠ (i : α), f i = ∏ i ∈ Set.Finite.toFinset hf, f i
+finprod_eq_prod_of_mulSupport_subset.{u_1, u_5} {α : Type u_1} {M : Type u_5} [CommMonoid M] (f : α → M) {s : Finset α}
+  (h : mulSupport f ⊆ ↑s) : ∏ᶠ (i : α), f i = ∏ i ∈ s, f i
+dev/SmallProbe.lean:5:7: error(lean.unknownIdentifier): Unknown identifier `finprod_eq_prod_of_support_subset`
+dev/SmallProbe.lean:6:7: error(lean.unknownIdentifier): Unknown identifier `finprod_eq_prod_of_support_subset`
+dev/SmallProbe.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Function.HasFiniteSupport.toFinset`
+Set.Finite.toFinset.{u} {α : Type u} {s : Set α} (h : s.Finite) : Finset α
+finsum_eq_sum_of_support_subset.{u_1, u_5} {α : Type u_1} {M : Type u_5} [AddCommMonoid M] (f : α → M) {s : Finset α}
+  (h : support f ⊆ ↑s) : ∑ᶠ (i : α), f i = ∑ i ∈ s, f i
+logDeriv_prod.{u_1, u_2, u_3} {𝕜 : Type u_1} {𝕜' : Type u_2} [NontriviallyNormedField 𝕜] [NontriviallyNormedField 𝕜']
+  [NormedAlgebra 𝕜 𝕜'] {ι : Type u_3} {s : Finset ι} {f : ι → 𝕜 → 𝕜'} {x : 𝕜} (hf : ∀ i ∈ s, f i x ≠ 0)
+  (hd : ∀ i ∈ s, DifferentiableAt 𝕜 (f i) x) : logDeriv (∏ i ∈ s, f i) x = ∑ i ∈ s, logDeriv (f i) x
+dev/SmallProbe.lean:11:7: error(lean.unknownIdentifier): Unknown constant `Equiv.finsum_comp`
+dev/SmallProbe.lean:12:7: error(lean.unknownIdentifier): Unknown constant `Equiv.finsum_eq`
+finsum_comp_equiv.{u_1, u_2, u_5} {α : Type u_1} {β : Type u_2} {M : Type u_5} [AddCommMonoid M] (e : α ≃ β)
+  {f : β → M} : ∑ᶠ (i : α), f (e i) = ∑ᶠ (i' : β), f i'
+MeasureTheory.integral_tsum_of_summable_integral_norm.{u_1, u_2, u_4} {α : Type u_1} {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {m : MeasurableSpace α} {μ : MeasureTheory.Measure α} {ι : Type u_4}
+  [Countable ι] {F : ι → α → E} (hF_int : ∀ (i : ι), MeasureTheory.Integrable (F i) μ)
+  (hF_sum : Summable fun i => ∫ (a : α), ‖F i a‖ ∂μ) : ∑' (i : ι), ∫ (a : α), F i a ∂μ = ∫ (a : α), ∑' (i : ι), F i a ∂μ
+MeasureTheory.integral_tsum.{u_1, u_3, u_4} {α : Type u_1} {G : Type u_3} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : MeasureTheory.Measure α} {ι : Type u_4} [Countable ι] {f : ι → α → G}
+  (hf : ∀ (i : ι), MeasureTheory.AEStronglyMeasurable (f i) μ) (hf' : ∑' (i : ι), ∫⁻ (a : α), ‖f i a‖ₑ ∂μ ≠ ⊤) :
+  ∫ (a : α), ∑' (i : ι), f i a ∂μ = ∑' (i : ι), ∫ (a : α), f i a ∂μ
+intervalIntegral.integral_deriv_eq_sub.{u_3} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] {a b : ℝ}
+  [CompleteSpace E] {f : ℝ → E} (hderiv : ∀ x ∈ Set.uIcc a b, DifferentiableAt ℝ f x)
+  (hint : IntervalIntegrable (deriv f) MeasureTheory.volume a b) : ∫ (y : ℝ) in a..b, deriv f y = f b - f a

@@ -1,0 +1,255 @@
+D4 global alternative certificate: clean sequential rebuild
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+mathlib_path=/opt/mathlib.4.35.0-56a005855ea1
+mathlib_revision=56a005855ea17e0b0958f73ec801ae140b0a1679
+mathlib_expected=56a005855ea17e0b0958f73ec801ae140b0a1679
+GlobalAlternative.lean:107:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:107:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:108:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:111:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:111:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:112:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:115:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:115:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:116:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:107:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:107:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:108:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:111:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:111:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:112:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:115:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:115:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:116:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:141:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:141:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:142:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:145:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:145:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:146:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:149:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:149:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:150:29: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:141:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:141:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:142:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:145:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:145:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:146:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:149:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:149:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:150:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:153:28: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stereo, chartDenom]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GlobalAlternative.lean:161:47: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stereo, stereoU, stereoV, cross_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GlobalAlternative.lean:197:36: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:197:40: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:197:40: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GlobalAlternative.lean:218:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:218:35: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GlobalAlternative.lean:218:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:218:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GlobalAlternative.lean:267:8: warning: This simp argument is unused:
+  Real.volume_Ioo
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ChernLattice.GlobalAlternative.chartDenom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.chartDenom_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.hasDerivAt_chartDenom_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.hasDerivAt_chartDenom_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.hasDerivAt_stereo_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.hasDerivAt_stereo_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_zero_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_dot_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_oriented_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_oriented_area_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_oriented_area_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.stereo_inverse_north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.hasDerivAt_radialPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.radialDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.tendsto_radialPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.integral_radialDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.integral_stereo_area_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+global_alternative_status=PASS
+'ChernLattice.Global.radiusSq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.normalized_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.hasFDerivAt_raw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.hasFDerivAt_normalized_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.fderiv_normalized_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.finrank_range_fderiv_normalized_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.eq_northTangent_of_third_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.northTangent_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.northCoordinates_northTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.contDiff_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.Global.analyticOnNhd_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+global_differential_dependency_status=PASS
+QWZSolidAngle.lean:79:38: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawU, rawV, cross_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:113:21: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawU]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:138:21: warning: This simp argument is unused:
+  vec3_dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [raw, rawV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QWZSolidAngle.lean:151:30: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:151:34: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:151:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QWZSolidAngle.lean:161:30: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:161:34: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QWZSolidAngle.lean:161:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_raw_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_raw_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalizedTripleProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.raw_oriented_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radiusSq_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radiusSq_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radius_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_radius_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_normalized_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.hasDerivAt_normalized_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.normalized_oriented_area_eq_mass_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_eq_mass_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_pi_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.GlobalAlternative.QWZ.orientedArea_sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+qwz_solid_angle_status=PASS
+prohibited_hole_or_custom_axiom_scan=PASS
+axiom_report_sorry_scan=PASS
+77235a6402798bd76af224b8ddd7fe4032d52cddc9625291be566409f5a8db8e  GlobalAlternative.lean
+90d474103092980e124da3b6ceefe9fb3e05246ae9a2fff9cf33627bcb2eb263  QWZSolidAngle.lean
+9a34a588f5d9914028d506ae2e0702bdcbb45e01b0b95465bbc78dd146f27e1d  verify.sh
+e9306930e8782212e9931c17aa47c3b02af96a224793ba2053db6f1e2783f25b  ../differential/GlobalDifferential.lean
+D4 certificate scope: target chart integral + QWZ local solid angle; no degree theorem

@@ -1,0 +1,3 @@
+# Problem: the gapped non-immersive Chern lattice
+
+Establish, or record a precise obstruction to, an explicitly two-periodic smooth finite-rank orthogonal projector model whose selected spectral cross-gap is everywhere positive, whose closed-oriented-base Chern number is nonzero, and whose actual pulled-back QGT metric is singular at an explicit point or locus. Show regularity through all periodic edge and target-pole charts, a nonzero retained tangent wherever that stronger version is used, the sign and orientation of the Chern computation, and exact reproducible algebraic checks. Distinguish ordinary proofs from Lean and finite-grid computations; do not infer a spectral wall or Chern jump from metric degeneracy.

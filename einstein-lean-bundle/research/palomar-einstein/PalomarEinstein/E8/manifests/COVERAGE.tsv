@@ -1,0 +1,30 @@
+anchor	layer	declaration	module	scope
+1916-(16)	finite-inverse	christoffel_mul_metric	PalomarEinstein/E8/Historical/TensorCore.lean	Explicit h-g=delta contraction
+1916-(21)	genuine-fderiv	christoffelFirst	PalomarEinstein/E8/Historical/TensorCore.lean	One-half and derivative/index order
+1916-(23)	finite-contraction	christoffel	PalomarEinstein/E8/Historical/TensorCore.lean	Raise third index with h
+1916-(26)	genuine-fderiv	covariantCovector	PalomarEinstein/E8/Historical/TensorCore.lean	Covector extension order
+1916-(27)	genuine-fderiv	covariant02	PalomarEinstein/E8/Historical/TensorCore.lean	Covariant rank-two extension
+1916-(33)	finite-identity	christoffelFirst_pair	PalomarEinstein/E8/Historical/TensorCore.lean	Bracket pair recovers metric derivative
+1916-(36)	finite-identity	covariant_covector_antisymm	PalomarEinstein/E8/Historical/TensorCore.lean	Torsion-free curl cancellation
+1916-sec12	metricity	covariant_metric_eq_zero	PalomarEinstein/E8/Historical/TensorCore.lean	Global inverse and symmetric metric
+Lean-strengthening	finite-uniqueness	leviCivita_component_uniqueness	PalomarEinstein/E8.lean	Alias of Koszul elimination uniqueness
+1916-(4)	flat-fixture	minkowski_signature	PalomarEinstein/E8.lean	Zero-based time 3 signature (-,-,-,+)
+flat-control	genuine-fderiv	christoffelFirst_flat	PalomarEinstein/E8.lean	Constant first brackets zero
+local-refinement	finite-inverse	christoffel_mul_metric_at	PalomarEinstein/E8/TensorCore.lean	Inverse required only at x
+local-refinement	finite-inverse	christoffel_mul_metric_right_at	PalomarEinstein/E8/TensorCore.lean	Transposed metric factor at x
+local-refinement	metricity	covariant_metric_eq_zero_at	PalomarEinstein/E8/TensorCore.lean	Global metric symmetry plus local inverse
+inverse-jet	genuine-fderiv	coordDeriv_inverse_contract	PalomarEinstein/E8/InverseMetric.lean	Product and finite-sum derivative rules
+contravariant-extension	genuine-fderiv	covariant20	PalomarEinstein/E8/InverseMetric.lean	Explicit plus-sign and Gamma index order
+Lean-strengthening	metricity	covariant_inverse_eq_zero	PalomarEinstein/E8/InverseMetric.lean	Differentiable component inverse jet
+Lean-strengthening	metricity	christoffel_covariant_inverse_eq_zero	PalomarEinstein/E8/InverseMetric.lean	Christoffel specialization
+polar-fixture	finite-inverse	polar_inverse	PalomarEinstein/E8/Polar.lean	diag(1,r^-2) inverse requires r nonzero
+polar-fixture	genuine-fderiv	polar_first_011	PalomarEinstein/E8/Polar.lean	Lower bracket equals r
+polar-fixture	genuine-fderiv	polar_first_110	PalomarEinstein/E8/Polar.lean	Lower bracket equals -r
+polar-fixture	finite-contraction	polar_second_011	PalomarEinstein/E8/Polar.lean	Raised bracket equals r^-1
+polar-fixture	finite-contraction	polar_second_110	PalomarEinstein/E8/Polar.lean	Raised bracket equals -r
+polar-fixture	metricity	polar_covariant_metric_eq_zero	PalomarEinstein/E8/Polar.lean	All indices on r nonzero
+negative-control	degeneracy	polar_zero_admits_no_inverse	PalomarEinstein/E8/Controls.lean	No inverse can exist at zero radius
+negative-control	nonflat	polar_first_nonzero	PalomarEinstein/E8/Controls.lean	Polar bracket is nonzero at unit radius
+negative-control	factor	dropping_half_rejected	PalomarEinstein/E8/Controls.lean	Removing one-half doubles fixture
+negative-control	index-raising	wrong_raising_rejected	PalomarEinstein/E8/Controls.lean	g and h give distinct raising
+negative-control	sign	wrong_sign_rejected	PalomarEinstein/E8/Controls.lean	Reversing bracket sign rejected

@@ -1,0 +1,373 @@
+UTC: 2026-12-18T13:14:03Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12/NormalizationCore.olean PalomarEinstein/E12/NormalizationCore.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+11f236c27febd5b40a17f60e285f713bec9b82123dc47cc03838e1dc1e9d2a64  PalomarEinstein/E12/NormalizationCore.lean
+'PalomarEinstein.E12.upperFirst_reindex_leftInverse' does not depend on any axioms
+'PalomarEinstein.E12.lowerLowerUpper_reindex_leftInverse' does not depend on any axioms
+'PalomarEinstein.E12.torsionFree_reindex_iff' depends on axioms: [propext]
+'PalomarEinstein.E12.metricResidual_reindex' does not depend on any axioms
+'PalomarEinstein.E12.torsionFreeNonmetric_torsionFree' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionFreeNonmetric_residual' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionFreeNonmetric_residual_100' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionFreeNonmetric_not_metricCompatible' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionedButMetric_torsion' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionedButMetric_not_torsionFree' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionedButMetric_metricCompatible' depends on axioms: [propext]
+'PalomarEinstein.E12.torsionFree_does_not_imply_metricCompatible' depends on axioms: [propext]
+'PalomarEinstein.E12.metricCompatible_does_not_imply_torsionFree' depends on axioms: [propext]
+'PalomarEinstein.E12.offDiagonal_twice_first_kind' does not depend on any axioms
+'PalomarEinstein.E12.offDiagonal_missing_half' does not depend on any axioms
+'PalomarEinstein.E12.offDiagonal_values_distinct' does not depend on any axioms
+'PalomarEinstein.E12.spatial_delta_trace' does not depend on any axioms
+'PalomarEinstein.E12.spacetime_delta_trace' does not depend on any axioms
+'PalomarEinstein.E12.interval1916_spatial' does not depend on any axioms
+'PalomarEinstein.E12.interval1916_time' does not depend on any axioms
+'PalomarEinstein.E12.intervalPlusMinus_spatial' does not depend on any axioms
+'PalomarEinstein.E12.intervalPlusMinus_time' does not depend on any axioms
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12/NormalizationCore.olean PalomarEinstein/E12/NormalizationCore.lean"
+	User time (seconds): 0.23
+	System time (seconds): 0.15
+	Percent of CPU this job got: 89%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 458548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 34
+	Minor (reclaiming a frame) page faults: 24191
+	Voluntary context switches: 4348
+	Involuntary context switches: 3250
+	Swaps: 0
+	File system inputs: 24848
+	File system outputs: 448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:03Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12/OffDiagonal.olean PalomarEinstein/E12/OffDiagonal.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+7330ab3ed1453088ea4a6e569d6f52cffa270bc05b8e367a5c7e35f613b98852  PalomarEinstein/E12/OffDiagonal.lean
+'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.hasFDerivAt_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.coordDeriv_metric_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.metricDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.firstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.unhalvedFirstKind_001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.firstKind_001_eq_half_unhalved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.inverse_mul_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.metric_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.secondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.secondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.secondKind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.unhalvedSecondKind_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.origin_secondKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.metricResidual_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.OffDiagonal.positive_definite_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12/OffDiagonal.olean PalomarEinstein/E12/OffDiagonal.lean"
+	User time (seconds): 3.06
+	System time (seconds): 0.51
+	Percent of CPU this job got: 93%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2590576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 40
+	Minor (reclaiming a frame) page faults: 118924
+	Voluntary context switches: 4168
+	Involuntary context switches: 2428
+	Swaps: 0
+	File system inputs: 33000
+	File system outputs: 2672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:07Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12/ConventionControls.olean PalomarEinstein/E12/ConventionControls.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+9d8a532c883145a8fcee6243d39936c405579e6f93a8b4fce1a228d4f50d6f92  PalomarEinstein/E12/ConventionControls.lean
+'PalomarEinstein.E12.Conventions.sourceRicci_eq_neg_contractedRicci' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Conventions.contractedRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Conventions.sourceRicci_constantCurvature2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Conventions.ricci_conventions_not_unconditionally_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12/ConventionControls.olean PalomarEinstein/E12/ConventionControls.lean"
+	User time (seconds): 1.06
+	System time (seconds): 0.44
+	Percent of CPU this job got: 91%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1768536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 368
+	Minor (reclaiming a frame) page faults: 75270
+	Voluntary context switches: 1798
+	Involuntary context switches: 1392
+	Swaps: 0
+	File system inputs: 187104
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:09Z
+command: cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein && LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/Historical/Seed/Electrodynamics.olean Historical/Seed/Electrodynamics.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f8fb352df63a884e6072e5e011dfda9b3f6602b0283aee858054bc8bb1dd5946  Historical/Seed/Electrodynamics.lean
+'EinsteinSteps.gamma_sq_mul_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EinsteinSteps.boostX_minkowski_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/Historical/Seed/Electrodynamics.olean Historical/Seed/Electrodynamics.lean"
+	User time (seconds): 0.89
+	System time (seconds): 0.54
+	Percent of CPU this job got: 59%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2067232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1929
+	Minor (reclaiming a frame) page faults: 85017
+	Voluntary context switches: 4085
+	Involuntary context switches: 1290
+	Swaps: 0
+	File system inputs: 861328
+	File system outputs: 456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:11Z
+command: cd /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein && LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/PalomarEinstein/HistoricalSeed.olean PalomarEinstein/HistoricalSeed.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+b5db2f94b6547042ca45ed74c6d5e14baf7a02b95ad7c389b5676b2c4a9532fd  PalomarEinstein/HistoricalSeed.lean
+'PalomarEinstein.HistoricalSeed.gamma_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.HistoricalSeed.boost_bilinear_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build/PalomarEinstein/HistoricalSeed.olean PalomarEinstein/HistoricalSeed.lean"
+	User time (seconds): 0.65
+	System time (seconds): 0.37
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2054572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 174
+	Minor (reclaiming a frame) page faults: 83309
+	Voluntary context switches: 531
+	Involuntary context switches: 423
+	Swaps: 0
+	File system inputs: 61344
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:12Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12/RegressionControls.olean PalomarEinstein/E12/RegressionControls.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+4509572d6845849bc430fee624285c1f4c52b3bda73be0755b710619f5d4ba62  PalomarEinstein/E12/RegressionControls.lean
+PalomarEinstein/E12/RegressionControls.lean:69:14: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E12/RegressionControls.lean:69:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PalomarEinstein/E12/RegressionControls.lean:118:21: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PalomarEinstein/E12/RegressionControls.lean:118:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PalomarEinstein.E12.Controls.sqrt_mul_seedGamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.Controls.false_gamma_identity_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.Controls.false_gamma_identity_at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.Controls.slender_oneSided_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.Controls.slender_metric_product_not_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Controls.rectangular_frame_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Controls.badRmsD_matches_diffusion_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PalomarEinstein.E12.Controls.badRmsD_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarEinstein.E12.Controls.unrestricted_rms_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12/RegressionControls.olean PalomarEinstein/E12/RegressionControls.lean"
+	User time (seconds): 1.02
+	System time (seconds): 0.37
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2086956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 165
+	Minor (reclaiming a frame) page faults: 86038
+	Voluntary context switches: 1904
+	Involuntary context switches: 1521
+	Swaps: 0
+	File system inputs: 48512
+	File system outputs: 576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:14Z
+command: LEAN_PATH=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/build:<configured LEAN_PATH> /usr/bin/time -v lean -j1 -o build/PalomarEinstein/E12.olean PalomarEinstein/E12.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+5dce17fb7f7036f7f5d22f4f950b4a053079d75b69cb74f4324c1788d575ef49  PalomarEinstein/E12.lean
+	Command being timed: "lean -j1 -o build/PalomarEinstein/E12.olean PalomarEinstein/E12.lean"
+	User time (seconds): 0.78
+	System time (seconds): 0.53
+	Percent of CPU this job got: 62%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2528416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2160
+	Minor (reclaiming a frame) page faults: 106783
+	Voluntary context switches: 3819
+	Involuntary context switches: 803
+	Swaps: 0
+	File system inputs: 644752
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+UTC: 2026-12-18T13:14:16Z
+command: /usr/bin/time -v python3 scripts/normalization_checks.py
+Python 3.12.14
+951b31f8fd3322a867bb038385b53fab1943293db4734791203a71c250378c86  scripts/normalization_checks.py
+PASS independence: symmetric nonmetric residual[001]=-1 and [100]=-2
+PASS independence: torsioned metric-compatible residual all zero; torsion[001]=1
+PASS upper-first/lower-lower-upper reindex round trip
+PASS off-diagonal inverse: both matrix products are identity
+  Gamma^0_00 = 4*x/(4*x**2 - 1)
+  Gamma^0_01 = 0
+  Gamma^0_10 = 0
+  Gamma^0_11 = 0
+  Gamma^1_00 = -2/(4*x**2 - 1)
+  Gamma^1_01 = 0
+  Gamma^1_10 = 0
+  Gamma^1_11 = 0
+PASS all 8 covariant metric residuals = 0 for the halved formula
+PASS factor-two: [00,1]=2, not 4; at x=0, Gamma^1_00=2, not 4
+PASS false gamma identity: left side is 1, false right side is 3/4
+PASS rectangular control: J^T H = I_1 but (HH^T)(JJ^T) = diag(1,0)
+PASS unrestricted RMS control: t=-1 makes right side zero while left radicand=1/3
+PASS curvature interface: sourceRicci=-contractedRicci; values at (0,0) are -1,+1
+ALL ASSERTIONS PASSED
+	Command being timed: "python3 scripts/normalization_checks.py"
+	User time (seconds): 0.26
+	System time (seconds): 0.04
+	Percent of CPU this job got: 60%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 12228
+	Voluntary context switches: 806
+	Involuntary context switches: 250
+	Swaps: 0
+	File system inputs: 58344
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_status=0
+PASS environment: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS mathlib: /opt/mathlib.4.35.0-56a005855ea1 HEAD 56a005855ea17e0b0958f73ec801ae140b0a1679
+PASS retained input hashes: 14
+PASS normalization-core-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS off-diagonal-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS convention-controls-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS historical-seed-dependency-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+PASS historical-seed-wrapper-final: exit 0, source hash, olean, no errors/warnings, permitted axioms
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/scripts/audit_receipts.py", line 68, in <module>
+    fail(f"untriaged warning in final receipt: {name}")
+  File "/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m12/scripts/audit_receipts.py", line 29, in fail
+    raise RuntimeError(message)
+RuntimeError: untriaged warning in final receipt: regression-controls-final
+Command exited with non-zero status 1
+	Command being timed: "scripts/build_focused.sh"
+	User time (seconds): 8.16
+	System time (seconds): 3.13
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2590576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4904
+	Minor (reclaiming a frame) page faults: 646832
+	Voluntary context switches: 21761
+	Involuntary context switches: 11675
+	Swaps: 0
+	File system inputs: 1968488
+	File system outputs: 4872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

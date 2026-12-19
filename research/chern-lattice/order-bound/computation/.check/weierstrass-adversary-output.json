@@ -1,0 +1,465 @@
+{
+  "exact": {
+    "square_rotation_rows_mn_a_b_negpair_fourfold": [
+      [
+        -2,
+        -2,
+        2,
+        -2,
+        2,
+        2,
+        -2,
+        2,
+        -2,
+        -2
+      ],
+      [
+        -2,
+        -1,
+        1,
+        -2,
+        2,
+        1,
+        -1,
+        2,
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0,
+        0,
+        -2,
+        2,
+        0,
+        0,
+        2,
+        -2,
+        0
+      ],
+      [
+        -2,
+        1,
+        -1,
+        -2,
+        2,
+        -1,
+        1,
+        2,
+        -2,
+        1
+      ],
+      [
+        -2,
+        2,
+        -2,
+        -2,
+        2,
+        -2,
+        2,
+        2,
+        -2,
+        2
+      ],
+      [
+        -1,
+        -2,
+        2,
+        -1,
+        1,
+        2,
+        -2,
+        1,
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2,
+        -2,
+        -1,
+        1,
+        -2,
+        2,
+        1,
+        -1,
+        2
+      ],
+      [
+        0,
+        -2,
+        2,
+        0,
+        0,
+        2,
+        -2,
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        -2,
+        0,
+        0,
+        -2,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        -2,
+        2,
+        1,
+        -1,
+        2,
+        -2,
+        -1,
+        1,
+        -2
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        -2,
+        1,
+        -1,
+        -2,
+        2,
+        -1,
+        1,
+        2
+      ],
+      [
+        2,
+        -2,
+        2,
+        2,
+        -2,
+        2,
+        -2,
+        -2,
+        2,
+        -2
+      ],
+      [
+        2,
+        -1,
+        1,
+        2,
+        -2,
+        1,
+        -1,
+        -2,
+        2,
+        -1
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        -2,
+        0,
+        0,
+        -2,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        -1,
+        2,
+        -2,
+        -1,
+        1,
+        -2,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        -2,
+        2,
+        -2,
+        -2,
+        2,
+        -2,
+        2,
+        2
+      ]
+    ],
+    "summand_rotation": "F(Iz,I ell)=-F(z,ell)",
+    "translated_closed_cell_pole_avoidance": [
+      {
+        "alpha": "1/3",
+        "beta": "1/5",
+        "fixed_edge_coordinates": [
+          "1/3",
+          "4/3",
+          "1/5",
+          "6/5"
+        ],
+        "zero_boundary_certificate": false
+      },
+      {
+        "alpha": "2/7",
+        "beta": "3/11",
+        "fixed_edge_coordinates": [
+          "2/7",
+          "9/7",
+          "3/11",
+          "14/11"
+        ],
+        "zero_boundary_certificate": false
+      },
+      {
+        "alpha": "-1/4",
+        "beta": "5/13",
+        "fixed_edge_coordinates": [
+          "-1/4",
+          "3/4",
+          "5/13",
+          "18/13"
+        ],
+        "zero_boundary_certificate": false
+      }
+    ],
+    "warning": "No zero-boundary avoidance or zero count is supplied."
+  },
+  "exact_assertions_and_numerical_diagnostics_passed": 41,
+  "labels": [
+    "exact summand rotation F(Iz,I ell)+F(z,ell)=0",
+    "square rotation inverse/fourfold at (-2,-2)",
+    "square rotation inverse/fourfold at (-2,-1)",
+    "square rotation inverse/fourfold at (-2,0)",
+    "square rotation inverse/fourfold at (-2,1)",
+    "square rotation inverse/fourfold at (-2,2)",
+    "square rotation inverse/fourfold at (-1,-2)",
+    "square rotation inverse/fourfold at (-1,-1)",
+    "square rotation inverse/fourfold at (-1,0)",
+    "square rotation inverse/fourfold at (-1,1)",
+    "square rotation inverse/fourfold at (-1,2)",
+    "square rotation inverse/fourfold at (0,-2)",
+    "square rotation inverse/fourfold at (0,-1)",
+    "square rotation inverse/fourfold at (0,0)",
+    "square rotation inverse/fourfold at (0,1)",
+    "square rotation inverse/fourfold at (0,2)",
+    "square rotation inverse/fourfold at (1,-2)",
+    "square rotation inverse/fourfold at (1,-1)",
+    "square rotation inverse/fourfold at (1,0)",
+    "square rotation inverse/fourfold at (1,1)",
+    "square rotation inverse/fourfold at (1,2)",
+    "square rotation inverse/fourfold at (2,-2)",
+    "square rotation inverse/fourfold at (2,-1)",
+    "square rotation inverse/fourfold at (2,0)",
+    "square rotation inverse/fourfold at (2,1)",
+    "square rotation inverse/fourfold at (2,2)",
+    "diagonal half period satisfies I*p=p-1",
+    "translated square-cell edges avoid lattice poles at (1/3,1/5)",
+    "translated square-cell edges avoid lattice poles at (2/7,3/11)",
+    "translated square-cell edges avoid lattice poles at (-1/4,5/13)",
+    "square period-one diagnostic",
+    "square period-two diagnostic",
+    "square differential-relation diagnostic",
+    "square radius-40/80 truncation difference diagnostic",
+    "skew period-one diagnostic",
+    "skew period-two diagnostic",
+    "skew differential-relation diagnostic",
+    "skew radius-40/80 truncation difference diagnostic",
+    "square axial half values are paired in the finite symmetric truncation",
+    "square diagonal half value is near zero at radius 80",
+    "square g3 vanishes in the finite symmetric truncation"
+  ],
+  "mathlib_definition_checked": "sum over l of (1/(z-l)^2 - 1/l^2), with l=0 giving 1/z^2",
+  "mathlib_source": "/opt/mathlib/Mathlib/Analysis/SpecialFunctions/Elliptic/Weierstrass.lean",
+  "mathlib_source_sha256": "9c4d9e0afc86a5d8f750aa8fd9b7b578897a1f7126b1f4de34faa504aad95dff",
+  "mp_dps": 50,
+  "mpmath": "1.3.0",
+  "not_proved": [
+    "no argument-principle or quadrature computation was performed",
+    "no finite truncation error is a formal bound",
+    "no upper or exact valency statement, no cell zero-order sum, no degree theorem",
+    "numeric nonvanishing is never used to discharge a Lean hypothesis"
+  ],
+  "numeric": {
+    "abs_axial_pair_sum": "3.84878118266e-49",
+    "abs_diagonal_value": "7.71575170711e-5",
+    "abs_square_g3": "0.0",
+    "skew_generic": {
+      "abs_differential_relation_residual": "0.00115395432339",
+      "abs_period_one_residual": "0.000133052071523",
+      "abs_period_two_residual": "0.000207085721235",
+      "abs_radius_40_minus_80": "2.14238809274e-5",
+      "formal_scope": "finite truncations only; no tail bound or global theorem",
+      "periods": [
+        "(1.0 + 0.0j)",
+        "(0.31 + 1.27j)"
+      ],
+      "radius_40_wp": "(3.64070284903729271513296555667 - 11.1392460455665603076131473568j)",
+      "radius_80_g2": "(125.924876948592986494136327085 + 9.89875794480651251093042606381j)",
+      "radius_80_g3": "(303.35360193314636000072988178 - 45.3195196003996406380281064638j)",
+      "radius_80_wp": "(3.64069634038264165266198612018 - 11.1392256342929933389750207919j)",
+      "test_tolerances": {
+        "periodic": "0.03",
+        "relation": "0.12",
+        "truncation_difference": "0.01"
+      },
+      "z": "(0.23 + 0.17j)"
+    },
+    "square_generic": {
+      "abs_differential_relation_residual": "0.00289626051258",
+      "abs_period_one_residual": "0.000231328477967",
+      "abs_period_two_residual": "0.000218626882503",
+      "abs_radius_40_minus_80": "3.72474764139e-5",
+      "formal_scope": "finite truncations only; no tail bound or global theorem",
+      "periods": [
+        "(1.0 + 0.0j)",
+        "(0.0 + 1.0j)"
+      ],
+      "radius_40_wp": "(3.80110382034816165789776976466 - 10.9579022089775080700041672584j)",
+      "radius_80_g2": "(189.069633828552539401936174033 + 0.0j)",
+      "radius_80_g3": "(0.0 + 0.0j)",
+      "radius_80_wp": "(3.80111474870310518644201193564 - 10.9578666007543365144063641484j)",
+      "test_tolerances": {
+        "periodic": "0.03",
+        "relation": "0.12",
+        "truncation_difference": "0.01"
+      },
+      "z": "(0.23 + 0.17j)"
+    },
+    "square_half_periods": {
+      "diagonal_half": {
+        "abs_value": "7.71575170711e-5",
+        "wp_radius_80": "(-3.11079871303011691230875417511e-51 - 0.0000771575170711006519810192508005j)",
+        "z": "(0.5 + 0.5j)"
+      },
+      "omega1_half": {
+        "abs_value": "6.87514723926",
+        "wp_radius_80": "(6.87514723926186120114775646464 - 1.19086806540973072612462867494e-53j)",
+        "z": "0.5"
+      },
+      "omega2_half": {
+        "abs_value": "6.87514723926",
+        "wp_radius_80": "(-6.87514723926186120114775646464 + 1.50897665822465879680175551277e-53j)",
+        "z": "(0.0 + 0.5j)"
+      }
+    }
+  },
+  "python": "3.12.14",
+  "status": "CHECKS_PASSED_NON_THEOREM",
+  "sympy": "1.14.0"
+}

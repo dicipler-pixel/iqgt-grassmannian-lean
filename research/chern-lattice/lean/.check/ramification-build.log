@@ -1,0 +1,7 @@
+'ChernLattice.hasDerivAt_realH_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineH_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineProj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_affineComplProj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.hasDerivAt_proj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.deriv_proj_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChernLattice.ramification_metric_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

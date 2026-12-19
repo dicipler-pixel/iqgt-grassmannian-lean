@@ -1,0 +1,93 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+research/chern-lattice/global-lean/differential/GlobalDifferential.lean: OK
+research/chern-lattice/global-lean/differential/ProjectorBridge.lean: OK
+research/chern-lattice/global-lean/differential/REPORT.md: OK
+research/chern-lattice/global-lean/differential/verify-output.log: OK
+research/chern-lattice/global-lean/differential/verify.sh: OK
+research/chern-lattice/global-lean/alternative/GlobalAlternative.lean: OK
+research/chern-lattice/global-lean/alternative/QWZSolidAngle.lean: OK
+research/chern-lattice/global-lean/alternative/REPORT.md: OK
+research/chern-lattice/global-lean/alternative/verify-output.log: OK
+research/chern-lattice/global-lean/alternative/verify.sh: OK
+research/chern-lattice/global-lean/elliptic/DegreeLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticCertificate.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticFibers.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticGlobal.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticOpen.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticTopology.lean: OK
+research/chern-lattice/global-lean/elliptic/LIBRARY_REPORT.md: OK
+research/chern-lattice/global-lean/elliptic/OnePointEllipticProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/ProjectorGlobal.lean: OK
+research/chern-lattice/global-lean/elliptic/REPORT.md: OK
+research/chern-lattice/global-lean/elliptic/REPRODUCIBILITY.md: OK
+research/chern-lattice/global-lean/elliptic/RiemannSphere.lean: OK
+research/chern-lattice/global-lean/elliptic/integrated-verify-output.log: OK
+research/chern-lattice/global-lean/elliptic/verify.sh: OK
+research/chern-lattice/global-lean/elliptic/verify_library.sh: OK
+research/chern-lattice/global-lean/periodic-model/PeriodicModel.lean: OK
+research/chern-lattice/global-lean/periodic-model/REPORT.md: OK
+research/chern-lattice/global-lean/periodic-model/verify.sh: OK
+research/chern-lattice/global-lean/differential/GlobalDifferential.lean: OK
+research/chern-lattice/global-lean/differential/ProjectorBridge.lean: OK
+research/chern-lattice/global-lean/differential/REPORT.md: OK
+research/chern-lattice/global-lean/elliptic/DegreeLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/EllipticLibraryProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/LIBRARY_REPORT.md: OK
+research/chern-lattice/global-lean/elliptic/OnePointEllipticProbe.lean: OK
+research/chern-lattice/global-lean/elliptic/verify_library.sh: OK
+research/chern-lattice/global-lean/computation/REPORT.md: OK
+research/chern-lattice/global-lean/computation/exact_global_adversary-output.json: OK
+research/chern-lattice/global-lean/computation/exact_global_adversary.py: OK
+research/chern-lattice/global-lean/computation/verify.sh: OK
+first_stage_differential_verify.sh: original hash differs; current bytes separately matched differential-final.sha256 (documented replay-path correction)
+prohibited_source_scan=PASS
+'ChernLattice.OrderBound.Computation.analyticOrderAt_weierstrassP_sub_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.meromorphicOrderAt_weierstrassP_sub_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_analyticOrderAt_weierstrassP_sub_of_deriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_meromorphicOrderAt_weierstrassP_sub_of_deriv_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.derivWeierstrassP_eq_zero_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.halfPeriod_value_isCubicRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.two_le_meromorphicOrderAt_weierstrassP_sub_of_two_mul_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.derivWeierstrassP_ne_zero_of_not_isCubicRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.meromorphicOrderAt_weierstrassP_sub_const_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.squarePeriodPair_isZLattice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_weierstrassP_mul_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_weierstrassP_I_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_weierstrassP_diagonal_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChernLattice.OrderBound.Computation.square_g₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+python_output_byte_replay=PASS
+axiom_policy=PASS (14 reports)
+numeric_scope=NON_THEOREM
+ada1d3b3b3ee4a0cc0343f8b8d60fe63369197aa7bb675eb91bf57691dd6d39f  OrderGuards.lean
+b13e9223c2a85cc7854e4515629ae25c806c4d20cb2dab25d9ddc6cec69893a9  SquareLattice.lean
+801e8e696c0773620f8a149196dfb8ce55047413ff643e21b4b00530bd5c27ce  weierstrass_adversary.py
+8e703dd3eca44ad504cb2c4258b882859f5b7b8565c338b5ce3b62444096b9ef  verify.sh
+OrderBounds computation: PASS_FOR_LOCAL_GUARDS_AND_SQUARE_SPECIAL_CASE_ONLY
+Global upper valency/order sum: NOT_PROVED

@@ -1,0 +1,89 @@
+command=/usr/bin/time -f elapsed_s=%e,maxrss_kb=%M python3 tools/clean_copy_check.py --lane-root . --repo-root /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo
+cold_copy=lane without logs/scratch/oleans + 41 listed source payloads only
+cold_command=/opt/math/bin/python3 tools/check_inventory.py --lane-root . --repo-root /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo
+validated_rows=16
+access_partition=14+1+1: PASS
+cpae_identified=15 distinct_schilpp=15 november=4/3: PASS
+canonical_1918=Schilpp 119/112; CPAE 7.1/7.4: PASS
+source_files=41 hashes_verified=41
+Lean row/key/identifier/status bytes and 20-declaration ledger: PASS
+Princeton CPAE 6.21/7.1/7.4 anchors: PASS
+4 Nov: metadata 778–786/9 pages; PDF 8 pages, terminal printed 785: PASS
+PG #30155 revised-1924 and omitted-Appendix-V anchors: PASS
+PG #5001 Methuen-1920 catalogue + edited 36-division HTML (not facsimile): PASS
+Schilpp OCR 112/113/119/120 bibliographic anchors: PASS (OCR not equation evidence)
+E14 bounded access gate: PASS (not whole-corpus or mathematical completion)
+cold_exit_status=0
+cold_command=/opt/math/bin/python3 tools/negative_controls.py --lane-root . --repo-root /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo
+4Nov_promoted_to_complete: EXPECTED REJECTION: E14 gate: FAIL: 14+1+1 access partition failed: {'originalFacsimileComplete': 15, 'authorizedTranslationRevision': 1}
+waves_changed_to_Schilpp_113: EXPECTED REJECTION: E14 gate: FAIL: canonical 1918 Schilpp/CPAE map failed
+foundations_changed_to_CPAE_7_1: EXPECTED REJECTION: E14 gate: FAIL: CPAE identifiers are not 15 unique present values
+foundations_changed_to_CPAE_7_2: EXPECTED REJECTION: E14 gate: FAIL: canonical 1918 Schilpp/CPAE map failed
+Lawson_promoted_to_complete: EXPECTED REJECTION: E14 gate: FAIL: 14+1+1 access partition failed: {'originalFacsimileComplete': 15, 'originalFacsimilePaginationConflict': 1}
+Lawson_first1920_gap_closed: EXPECTED REJECTION: E14 gate: FAIL: first-1920 Lawson electronic access/facsimile gap was conflated
+November_source_hash_corrupted: EXPECTED REJECTION: E14 gate: FAIL: source SHA-256 mismatch for .ultramath/smxs5s3ep/m14/sources/primary/1915SPAW-778-786-zur-allgemeinen.pdf: d7322a4a2f870741c7883bb21877159a2076752eafa53290bc274a20516eaf0a != 0000000000000000000000000000000000000000000000000000000000000000
+Lean_row_left_stale: EXPECTED REJECTION: E14 gate: FAIL: generated Lean differs byte-for-byte from INVENTORY.tsv
+axiom_print_removed: EXPECTED REJECTION: E14 gate: FAIL: each of exactly 20 public theorems must have #print axioms
+whole_corpus_bound_removed: EXPECTED REJECTION: E14 gate: FAIL: gap register must contain its five explicit bounds
+manifest_negative_controls=10: PASS
+cold_exit_status=0
+cold_command=/opt/math/bin/python3 tools/lean_controls.py --lane-root .
+source_sha256=8e1f3ba8b321b7681d6545fd91585e92767778ce7fa02d6187e8e93d09d318c3
+command=lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+command=lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/lean/PalomarEinstein/E14/CorpusInventory.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/PalomarEinstein/E14/CorpusInventory.lean
+'PalomarEinstein.E14.CorpusCoverage.document_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.complete_facsimile_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.pagination_conflict_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.translation_revision_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.access_partition' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.cpae_ids_nodup' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.cpae_identified_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.distinct_schilpp_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november_document_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november_schilpp_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.schilpp_83_document_keys' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.waves_bibliographic_identity' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.foundations_bibliographic_identity' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.canonical_1918_not_adjacent_swaps' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_expected_page_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_retrieved_page_count' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.november4_exact_missing_terminal_page' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.lawson_core_row_is_revised_translation' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.lawson_first_1920_access_partition' does not depend on any axioms
+'PalomarEinstein.E14.CorpusCoverage.core_access_is_not_full_corpus_coverage' does not depend on any axioms
+positive_exit_status=0
+positive_axioms=20/20 with no axioms: PASS
+command=lean -j1 -o /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/lean/PalomarEinstein/E14.olean /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/PalomarEinstein/E14.lean
+umbrella_exit_status=0
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/all_16_called_complete.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/all_16_called_complete.lean:3:47: error: Tactic `decide` proved that the proposition
+  completeFacsimiles.length = 16
+is false
+all_16_called_complete: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/waves_called_Schilpp_112.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/waves_called_Schilpp_112.lean:3:50: error: Tactic `decide` proved that the proposition
+  schilppOf "1918-waves" = some 112
+is false
+waves_called_Schilpp_112: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/foundations_called_CPAE_7_1.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/foundations_called_CPAE_7_1.lean:3:56: error: Tactic `decide` proved that the proposition
+  cpaeOf "1918-foundations" = some (7, 1)
+is false
+foundations_called_CPAE_7_1: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/terminal_785_called_786.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/terminal_785_called_786.lean:3:57: error: Tactic `decide` proved that the proposition
+  november4TerminalGap.retrievedLast = 786
+is false
+terminal_785_called_786: EXPECTED REJECTION with nonzero status 1: PASS
+command=lean -j1 /workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/Lawson_called_original_complete.lean
+/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/research/palomar-einstein/e14-corpus/.scratch/e14-cold-7ox_m7yw/repo/research/palomar-einstein/e14-corpus/.scratch/e14-lean-controls-fqzup0rn/Lawson_called_original_complete.lean:3:80: error: Tactic `decide` proved that the proposition
+  accessOf "1920-lawson-target" = some Evidence.originalFacsimileComplete
+is false
+Lawson_called_original_complete: EXPECTED REJECTION with nonzero status 1: PASS
+lean_negative_controls=5: PASS
+cold_exit_status=0
+cold_copy_full_gate: PASS
+cold_copy_removed=True
+elapsed_s=3.41,maxrss_kb=495292
+exit_status=0

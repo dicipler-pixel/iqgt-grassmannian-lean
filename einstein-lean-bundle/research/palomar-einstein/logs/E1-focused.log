@@ -1,0 +1,3 @@
+command: bash -c bash\ scripts/build_focused.sh\ \>\ logs/focused-build.log\ 2\>\&1\;\ status=\$\?\;\ printf\ \"\\nexit_status:\ %s\\n\"\ \"\$status\"\ \>\>\ logs/focused-build.log\;\ exit\ \"\$status\"
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein/e1
+exit_status=0

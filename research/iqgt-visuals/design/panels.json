@@ -1,0 +1,159 @@
+{
+  "schema": "iqgt-panel-contracts-1",
+  "source_root": "research/iqgt-ladder/",
+  "panels": [
+    {
+      "id": "p01-carriers",
+      "title": "Separate the carrier from the chart",
+      "status": [
+        "reused"
+      ],
+      "visual": "x → H(x) → Π(x), labelled spectral projector selection; coordinate/frame and physical evolution occupy separate, nonidentified slots.",
+      "equations": [
+        "QΠ(A,B) = Tr(Π A† B) = ⟨R A Π, R B Π⟩HS,  R = I−Π",
+        "V = V†,  QΠ(V,W) = gΠ(V,W) − (i/2) ΩΠ(V,W)",
+        "JΠV = i[Π,V],  ΩΠ(V,W) = i Tr(Π[V,W])"
+      ],
+      "caption": "REUSED KNOWN — Orthogonal projectors and off-diagonal real tangents define the geometry before a chart or evolution law. The sign convention is fixed as Q = g − iΩ/2; literal iV is not generally a real tangent.",
+      "alternative": "Parameter x feeds Hamiltonian H of x and a selected orthogonal projector Pi of x. Coordinates and physical evolution are separate. Q is trace of Pi A-dagger B and equals g minus i Omega over two on self-adjoint tangents.",
+      "source": "paper/iqgt-renewed.md §1–1.1, equations (1)–(5)"
+    },
+    {
+      "id": "p02-residual",
+      "title": "Saturation has an exact oriented residual",
+      "status": [
+        "proved",
+        "reused"
+      ],
+      "formal_scope": "ABSTRACT LEAN SUBSET ONLY",
+      "visual": "V and perpendicular X=JΠV axes, W decomposition and residual normal to their span; boundary case chip V=0,W≠0.",
+      "equations": [
+        "X = JΠV, r = g(V,V), y = g(V,W), x = g(X,W) = Ω/2, D = r‖W‖²−y²",
+        "Z0 = rW − yV − xX;  ‖Z0‖² = r(r‖W‖² − y² − x²)",
+        "D − Ω²/4 = r‖W − aV − bJΠV‖² ≥ 0,  a=y/r, b=Ω/(2r)"
+      ],
+      "caption": "PROVED HERE — The residual is the squared distance to a self-adjoint partner and b records orientation. REUSED KNOWN — The sharp determinant bound is established. Lean checks the abstract real-inner-product identity only, not the matrix/Frobenius/JPi bridge. If V=0 and W≠0, the inequality is 0=0 but the partner formula is not necessary.",
+      "alternative": "Two perpendicular tangent directions V and X. The residual Z zero measures W outside their coefficient-adjusted span. D is r times the squared norm of W minus y squared. D minus Omega squared over four is r times squared residual norm. A separate zero case warns V zero and W nonzero.",
+      "source": "paper/iqgt-renewed.md §1.2, equations (6)–(8); core/Residual.lean"
+    },
+    {
+      "id": "p03-momentum",
+      "title": "Reweight one spectrum; never invoke a clock",
+      "status": [
+        "proved",
+        "counterexample",
+        "conditional",
+        "reused"
+      ],
+      "visual": "Staircase computed from the existing exact checked fixture w=|a|²=(1,1), Δ=(1,2), f=2Δw=(2,4); two compact counterexample callouts.",
+      "equations": [
+        "S(k)=Σ f_m Δ_m^k = 2M(k+1), f_m=2Δ_m w_m, ν_k(m)=f_mΔ_m^k/S(k)",
+        "exact fixture w=(1,1), Δ=(1,2): S(k)=2+2^(k+2), ρk=(1+2^(k+2))/(1+2^(k+1))",
+        "ρk = S(k+1)/S(k) = Eνk[Δ]",
+        "ρk+1−ρk = Varνk(Δ)/ρk ≥ 0; ρ−∞=Δmin, ρ+∞=Δmax",
+        "c>0; Hc=c(qσx+σz)/2: same Π,Q; Δ=c√(q²+1), fixed amplitudes: M(p)↦c^pM(p)",
+        "gDD=M(−2)=S(−3)/2=β0 (declared response and polarization)",
+        "qutrit pair: S_A(k)=S_B(k)=4(c²+s²) for every real k; Ωxy^A=−4, Ωxy^B=0"
+      ],
+      "caption": "PROVED HERE — k changes weights on a fixed positive-gap spectrum and rho increases by normalized variance. COUNTEREXAMPLE — for c>0, energy scaling preserves QGT while changing gaps; the exact qutrit pair shares every scalar moment but has curvature −4 versus 0. CONDITIONAL — the polarizability terminology needs the stated response convention and fixed polarization. The two-gap staircase is the existing exact checked fixture with w=|a|²=(1,1), not measured data.",
+      "alternative": "An increasing effective-gap curve tends from the minimum to maximum gap of one fixed spectrum. A second witness preserves the projector but rescales gaps. Two qutrits share all scalar moments yet one has nonzero curvature and one zero.",
+      "source": "paper/iqgt-renewed.md §2 and §6.1, equations (9)–(20); moments/checks.py check_defects_and_staircase"
+    },
+    {
+      "id": "p04-layers",
+      "title": "Moving layers: metric cost, curvature cancellation",
+      "status": [
+        "proved",
+        "reused",
+        "counterexample"
+      ],
+      "visual": "P_alpha ranges feed external arrows to R and internal arrows to sibling layers; total projector is visually distinct from actual layer paths.",
+      "equations": [
+        "Eα=Lα(V), Iα=Vα−Eα; ΣEα=V, ΣIα=0",
+        "QΠ(V,W) = Σα QPα(Vα,Wα) − I(V,W)",
+        "I(V,W)=Σα<β 2 Re Tr(Aαβ†Bαβ), Im I=0",
+        "gΠ=Σg_own−I; ΩΠ=ΣΩ_own",
+        "exact controls: 0=BΠ<Bown=1 (pure internal); 0=Bown<BΠ=4 (separately crossing paths)"
+      ],
+      "caption": "PROVED HERE — Actual layer jets split into orthogonal external and internal parts. Internal metric cost subtracts from total, while signed internal Berry-curvature contributions cancel in the sum. REUSED KNOWN — fixed-induced rows are a separate Parseval decomposition. COUNTEREXAMPLE — no universal ordering relates Bown and BPi.",
+      "alternative": "Each layer derivative divides into an external component toward the complement and an internal component toward other layers. Internal components sum to zero. Total Q equals sum of own layer Q minus a real internal form.",
+      "source": "paper/iqgt-renewed.md §3.1–3.2, equations (21)–(25); layers/REPORT.md §1–4"
+    },
+    {
+      "id": "p05-topology",
+      "title": "A Gram-null circle is not a continuation wall",
+      "status": [
+        "proved",
+        "counterexample",
+        "reused"
+      ],
+      "visual": "Two explicitly different models: smooth radial S2 construction on left; translated-monopole three-chamber continuation-wall sketch on right.",
+      "equations": [
+        "f(r)=r^5−10r^3/3+5r; f′(r)=5(r²−1)²",
+        "grr=f′²/(1+f²)²; gφφ=f²/(1+f²)²",
+        "at r=1: g=diag(0,576/5329), Ωrφ^s=0, gap=2",
+        "(1/2π)∫Ω^s = s[1/(1+f²)]₀^∞ = −s = Cs",
+        "different model: Hμ(q)=(q−μez)·σ; gap closes at μ=±1; (C+,C−):(0,0)→(−1,+1)→(0,0)"
+      ],
+      "caption": "PROVED HERE / COUNTEREXAMPLE — The smooth degree-one sphere map loses a radial metric row on a full interior circle while gap and bundle remain smooth and nonzero global Chern charge survives. REUSED KNOWN — In the separate translated-monopole model, actual gap closings bound charge chambers. No QGT is assigned at the singular wall. Neither model is a torus or lattice.",
+      "alternative": "Left: radial profile has zero derivative at r equals one, but angular metric is 576 over 5329, gap is two and Chern charge is minus s. Right: a different translated monopole has true gap closings at mu plus or minus one and layer charge exchange.",
+      "source": "paper/iqgt-renewed.md §3.3, equations (26)–(28); layers/REPORT.md §5–6"
+    },
+    {
+      "id": "p06-higher-information",
+      "title": "Third order needs a connection; trace loses frames",
+      "status": [
+        "reused",
+        "proved",
+        "counterexample",
+        "open",
+        "conditional"
+      ],
+      "visual": "Raw third array through a curved-coordinate Hessian gate to connection-corrected array; below, matrix/frame data pass through a one-way trace filter.",
+      "equations": [
+        "Q^(y)a;bc = J^α_a J^β_b J^γ_c Q^(x)α;βγ + J^α_a H^δ_bc Q^(x)αδ",
+        "Q^∇α;βγ = Tr[P Dα(Dβγ−Γ^δβγ Dδ)]",
+        "Re Q^LC=0; Q^LC=−(i/2)E",
+        "Stiefel R,S: scalar QGT=diag(2,1), scalar Ω=0; F^R≠0, F^S=0; Q^R_yy=diag(0,1), Q^S_yy=I/2"
+      ],
+      "caption": "REUSED KNOWN — raw projector hierarchy and derivative identities are cited literature. PROVED HERE / CONDITIONAL — the Hessian term is removed only with affine coordinates or a declared base connection. COUNTEREXAMPLE — the R/S Stiefel patches share scalar QGT but differ in matrix curvature and symmetric frame data. OPEN — two globally complete maps with identical g,Omega everywhere but different E are not supplied; the qutrit is only a local nonzero witness.",
+      "alternative": "Ordinary third derivatives acquire a Hessian correction under general base coordinates. A base connection repairs covariance. A trace filter discards frame matrices; two Stiefel patches have identical scalar metric and curvature but different matrix data. Global remainder independence remains open.",
+      "source": "paper/iqgt-renewed.md §4.1–4.3, equations (29)–(36)"
+    },
+    {
+      "id": "p07-method",
+      "title": "Shared method is not physical identification",
+      "status": [
+        "reused",
+        "counterexample"
+      ],
+      "visual": "Source-bounded timeline above five methodological steps; no causal arrow from historical sources into IQGT equations.",
+      "equations": [
+        "object before chart → hypotheses/inverse/frame → signed witness → local/global split → declared model",
+        "local Bianchi/tensor divergence identity ≠ integral Chern class c1 ∈ Z"
+      ],
+      "caption": "REUSED KNOWN — source-bounded historical comparison: Einstein 1905 operational transformations; Minkowski 1909 explicit indefinite geometry; 1913–1916 revisions. The shared discipline is carrier, inverse/frame, sign, continuation and falsification. COUNTEREXAMPLE — analogy cannot derive QGT from spacetime geometry, Chern charge from Bianchi, or an entropy/bath law from curvature. Finite/local Palomar work remains source-reported, not a whole-GR certificate.",
+      "alternative": "A restrained timeline is separated from a chain of five methodological checks: define the object, state hypotheses, test signs, distinguish local from global, and require a declared model. No physical identification is made.",
+      "source": "paper/iqgt-renewed.md §5; notes/FRAMING.md Part V; paper/SOURCES.md §1"
+    },
+    {
+      "id": "p08-boundary",
+      "title": "Open ledger: each gap needs a new certificate",
+      "status": [
+        "open",
+        "pending"
+      ],
+      "visual": "Five-row open ledger with precise next tests; dashed pending lattice box, never a completed node.",
+      "equations": [
+        "matrix bridge: instantiate Frobenius/JΠ bridge; retain V=0,W≠0",
+        "lattice: located det g=0 + independent gap/rank + degree/Chern certificates — PENDING REVIEW",
+        "higher order: two complete maps, same g,Ω everywhere, different E",
+        "layers/frames: prove tail convergence; report Q,F,G,A separately",
+        "mixed support: formulate rank-boundary SLD rules without assigning 0−1"
+      ],
+      "caption": "OPEN — the manuscript does not close the full matrix Lean bridge, global extrinsic-remainder independence, infinite/non-Abelian layer lifts, or mixed rank boundaries. PENDING REVIEW — research/chern-lattice is under independent eight-member mathematical swarm smxt45yqa; this atlas imports no candidate result and shows no completed lattice. Spectral, chemical/time, entropy and physical claims remain outside this synthesis.",
+      "alternative": "An open-ledger table lists missing matrix bridge, lattice, global remainder, layer frame and mixed support certificates. The lattice item alone is labelled pending mathematical review and has no claimed values or result.",
+      "source": "paper/iqgt-renewed.md §6.4; README.md Deliberate non-closures; audit/CLAIM_LEDGER.md Exact decisive next tests"
+    }
+  ]
+}

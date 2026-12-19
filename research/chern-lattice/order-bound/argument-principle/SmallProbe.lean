@@ -1,0 +1,16 @@
+import Mathlib
+open Function
+#check finprod_eq_prod
+#check finprod_eq_prod_of_mulSupport_subset
+#check finprod_eq_prod_of_support_subset
+#check finprod_eq_prod_of_support_subset
+#check Function.HasFiniteSupport.toFinset
+#check Set.Finite.toFinset
+#check finsum_eq_sum_of_support_subset
+#check logDeriv_prod
+#check Equiv.finsum_comp
+#check Equiv.finsum_eq
+#check finsum_comp_equiv
+#check MeasureTheory.integral_tsum_of_summable_integral_norm
+#check MeasureTheory.integral_tsum
+#check intervalIntegral.integral_deriv_eq_sub

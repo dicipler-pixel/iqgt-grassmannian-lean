@@ -1,0 +1,4 @@
+COMMAND=E3_MAX_WAIT_SECONDS=600 ./scripts/build_focused.sh
+WORKDIR=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.ultramath/smxszekzx/m4/.scratch/e3-clean
+INPUTS=no build-focused, no inherited logs or oleans
+EXIT_STATUS=0

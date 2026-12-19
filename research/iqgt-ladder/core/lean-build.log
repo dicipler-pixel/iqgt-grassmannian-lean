@@ -1,0 +1,7 @@
+COMMAND: env LEAN_PATH=/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean lean -j1 Residual.lean
+'IQGT.inner_residual_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IQGT.curvature_sq_le_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IQGT.curvature_sq_eq_gram_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IQGT.curvature_sq_le_gram_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IQGT.curvature_sq_eq_gram_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT_STATUS: 0

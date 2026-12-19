@@ -1,0 +1,174 @@
+IQGT RENEWAL — VISUAL EVIDENCE ATLAS: TEXT-ONLY EDITION
+========================================================
+
+Visual synthesis only; not a new proof, novelty/fidelity certificate or completed-lattice claim.
+Source snapshot: 2026-12-18T15:00:25+00:00
+Accepted manuscript SHA-256: 4773d49923b17cbd1ee2dc41865d40b530ebda2e293c4aaa074f62fb01112862
+
+STATUS VOCABULARY
+● PROVED HERE: Ordinary exact proof organized in this synthesis; no worldwide-priority claim.
+■ REUSED KNOWN: Established or source-reported mathematics, deliberately not renamed as a new result.
+× COUNTEREXAMPLE: An exact mathematical witness against an inference, not an experimental claim.
+○ OPEN: Not established by the accepted manuscript.
+◇ CONDITIONAL: Valid only with the stated carrier, convention, support or connection hypotheses.
+⋯ PENDING REVIEW: Under separate mathematical review; no conclusion or candidate result is imported.
+▣ ABSTRACT LEAN SUBSET ONLY: only the five abstract residual declarations; matrix/Frobenius/JΠ/trace scope remains open.
+
+ONE-PAGE OVERVIEW
+-----------------
+Files: figures/overview.svg, figures/overview.png and figures/overview.pdf.
+Sequence: object → identity → weighting → motion → topology → extra information → method → boundary.
+
+[p01-carriers]
+01. SEPARATE CARRIERS, ONE FIXED CONVENTION
+===========================================
+Status: REUSED KNOWN
+Visual: Flow from base parameters to Hamiltonian to selected orthogonal projector, with frame, coordinates and evolution kept in separate labelled slots.
+The orthogonal spectral projector is the geometric carrier. Coordinates, eigenframes and any evolution law are separate inputs; the diagram does not infer one from another.
+Equations:
+  • x ⟶ H(x) ⟶ Π(x),    Π = Π† = Π²
+  • QΠ(A,B) = Tr(Π A†B) = ⟨RAΠ,RBΠ⟩HS,    R = I−Π
+  • Real self-adjoint V,W:  QΠ(V,W) = gΠ(V,W) − (i/2)ΩΠ(V,W)
+  • gΠ(V,W) = ½Tr(VW);  ΩΠ(V,W) = i Tr(Π[V,W]);  JΠV = i[Π,V]
+Scope boundary: The sign convention is fixed throughout the atlas. The real-tangent curvature formula is not exported to arbitrary complexified or oblique tangents. This projector geometry is reused known mathematics, not a new-priority claim.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§1–1.1, Eqs. (1)–(5): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Framing, Part I: ../iqgt-ladder/notes/FRAMING.md
+Artifacts: figures/panel-01-carriers.svg and figures/panel-01-carriers.png
+
+[p02-residual]
+02. THE RESIDUAL MAKES SATURATION EXACT
+=======================================
+Status: PROVED HERE; REUSED KNOWN; OPEN; ABSTRACT LEAN SUBSET ONLY
+Visual: Exact residual decomposition against V and J-projector V, with oriented saturation, the V equals zero boundary and a separate abstract Lean scope badge.
+The unscaled residual turns the determinant deficit into a squared distance. Saturation becomes an explicit self-adjoint partner condition, including its orientation and zero cases.
+Equations:
+  • X = JΠV;  r = g(V,V), y = g(V,W), x = g(X,W) = Ω(V,W)/2
+  • Z₀ = rW − yV − xX;  ‖Z₀‖² = r(rg(W,W) − y² − x²)
+  • D = g(V,V)g(W,W) − g(V,W)² = r g(W,W) − y²
+  • D − Ω²/4 = r‖W − aV − bJΠV‖² ≥ 0,  a = y/r, b = Ω/(2r)
+  • Unscaled saturation ⇔ Z₀ = 0;  sign(b) records orientation
+  • V = 0: the inequality is 0 = 0 for every W; W need not vanish, and the normalized partner formula is not necessary
+Scope boundary: ABSTRACT LEAN SUBSET ONLY: five declarations check the identity and residual criterion in an abstract real inner-product space. The matrix/Frobenius/JΠ/trace instantiation remains OPEN. The determinant bound itself is REUSED KNOWN; the exact residual organization is PROVED HERE without a novelty-priority claim.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §1.2, Eqs. (6)–(8): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D1 residual scope: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-02-residual.svg and figures/panel-02-residual.png
+
+[p03-momentum]
+03. ONE SPECTRUM, REWEIGHTED—NOT A NEW SPECTRUM
+===============================================
+Status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL
+Visual: Effective-gap staircase for one fixed two-gap spectrum, beside fixed-projector energy scaling and two scalar-indistinguishable couplings with different signed curvature.
+Changing k tilts weights on one fixed positive-gap spectrum. Two distinct separations follow: equal QGT does not fix the gap, and complete scalar ladder data do not fix signed curvature.
+Equations:
+  • fₘ = 2Δₘ|aₘ|²;  S(k) = Σₘ fₘΔₘᵏ;  νₖ(m) = fₘΔₘᵏ/S(k)
+  • ρₖ = S(k+1)/S(k) = Eνₖ[Δ];  ρₖ₊₁ − ρₖ = Varνₖ(Δ)/ρₖ ≥ 0
+  • ρₖ → Δmin as k → −∞;  ρₖ → Δmax as k → +∞
+  • For c>0: Hc(q) = c(qσx+σz)/2 ⇒ same projector and QGT, Δc = c√(q²+1); fixed amplitudes give Mc(p) = c^pM(p)
+  • Qutrit pair: identical scalar metric g and every real-direction oscillator rung, but Qxyᴬ = 2i, Qxyᴮ = 0 and Ωxyᴬ = −4, Ωxyᴮ = 0
+  • CONDITIONAL: gDD = M(−2) = S(−3)/2 = β₀ for H₀+λD, fixed selected state and matching positive-gap conventions
+Details:
+  • The plotted fixture has equal dipole weights w₀=w₁=1 and gaps Δ=(1,2), hence oscillator strengths f=(2,4), S(k)=2+2^(k+2), and ρₖ=(1+2^(k+2))/(1+2^(k+1)). It is an exact algebraic example, not measured data.
+Scope boundary: The staircase is monotone because the increment is normalized variance. Neither reweighting nor energy scaling supplies an evolution interpretation. The polarizability identity is conditional cross-terminology; a single rung cannot reconstruct the spectral measure.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§2.1–2.4, Eqs. (9)–(20): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D3, D6 and rung nonuniqueness: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-03-momentum.svg and figures/panel-03-momentum.png
+
+[p04-layers]
+04. MOVING LAYERS: WHICH JET IS MOVING?
+=======================================
+Status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN
+Visual: Total, external induced and internal layer jets feed an exact QGT defect formula, with internal metric cost and cancelling signed internal curvature labelled separately.
+Actual own-layer derivatives differ from external induced tangents. Their exact decomposition makes the internal QGT sum real: metric costs subtract, while signed internal curvature cancels in the total.
+Equations:
+  • Eα = Lα(V),  Iα = Vα−Eα;  Σα Eα = ∂xΠ,  Σα Iα = 0
+  • Qtotal(V,W) = Σα Qown,α(V,W) − 𝓘(V,W),    Im 𝓘 = 0
+  • 𝓘(V,W) = Σα<β 2 Re Tr(Aαβ†Bαβ)
+  • Own signed curvatures add; internal metric Gram costs subtract from the total
+Details:
+  • Aligned saturation can still fail in total: (D₁,Ω₁)=(1,2), (D₂,Ω₂)=(4,4), B_ind=6, but det G=10 and BΠ=2√10>6.
+Scope boundary: Induced tangents and actual layer paths must not be interchanged. There is no universal ordering of total and own-layer scalar bounds. The induced fixed-total decomposition is REUSED KNOWN; the actual moving-jet derivation and countercontrols are PROVED HERE.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§3.1–3.2, Eqs. (21)–(25): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D2 and aligned-saturation counterexample: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-04-layers.svg and figures/panel-04-layers.png
+
+[p05-topology]
+05. A GRAM-NULL CIRCLE IS NOT A BUNDLE WALL
+===========================================
+Status: PROVED HERE; COUNTEREXAMPLE; REUSED KNOWN
+Visual: Smooth radial sphere profile with an interior metric-null circle contrasted against a genuinely singular translated-monopole continuation wall.
+On a smooth degree-one S² construction, nonzero Chern charge survives an entire interior circle with a zero radial metric row. A separate translated-monopole model supplies the genuinely singular continuation contrast.
+Equations:
+  • γ(z) = z(5 − (10/3)|z|² + |z|⁴);  f(r) = r⁵ − (10/3)r³ + 5r;  f′(r) = 5(r²−1)²
+  • grr = f′²/(1+f²)²;  gφφ = f²/(1+f²)²;  Ωˢrφ = −2sff′/(1+f²)²
+  • At r=1: f=8/3, grr=0, gφφ=576/5329, Ωˢrφ=0;  spectral gap = 2
+  • Cs = (1/2π)∫Ωˢ = s[1/(1+f²)]₀^∞ = −s,  s=±1
+Scope boundary: This is a smooth S² map, not a torus or lattice. Rank, bundle and gap remain smooth at the interior r=1 circle, although the pullback metric degenerates. At the translated-monopole gap closings μ=±1, selected projectors cannot be continued and no wall QGT is assigned. That wall-exchange result is REUSED KNOWN; the radial construction does not make singular continuations harmless.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §3.3, Eqs. (26)–(28): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Layers report §§5–6, only for the sphere/wall contrast: ../iqgt-ladder/layers/REPORT.md
+Artifacts: figures/panel-05-topology.svg and figures/panel-05-topology.png
+
+[p06-information]
+06. HIGHER ORDER NEEDS A CONNECTION; TRACE LOSES DATA
+=====================================================
+Status: PROVED HERE; REUSED KNOWN; COUNTEREXAMPLE; CONDITIONAL; OPEN
+Visual: Raw rank-three coordinate Hessian corrected by a declared base connection, followed by a filter from full frame data to scalar metric and curvature with an exact Stiefel counterexample.
+Two independent information repairs are needed: a declared base connection for rank-three covariance, and full frame data where scalar traces discard matrix and connection content.
+Equations:
+  • Qα;βγ = Tr(P DαDβγ);  the raw coordinate change has an extra term J^α_a H^δ_bc Q^(x)_αδ
+  • Q∇α;βγ = Tr[P Dα(Dβγ − Γᵟβγ Dδ)]
+  • Re Qᴸᶜ = 0;  Qᴸᶜα;βγ = −(i/2)Eα;βγ
+  • Local qutrit at (1,0): Eₓ;ₓᵧ = Eₓ;ᵧₓ = 1/9 and Eᵧ;ᵧᵧ = 2/9
+  • Stiefel patches R,S share scalar g=diag(2,1) and Ω=0, but Fᴿ≠0, Fˢ=0 and the symmetric matrix G differs
+Scope boundary: The raw hierarchy and derivative identities are REUSED KNOWN. Gauge invariance is not base-coordinate covariance, and the connection must be declared. Scalar Q=tr 𝓠 does not recover all 𝓠,F,G,A data. A local nonzero E witness does not close the OPEN request for two complete maps with identical g,Ω everywhere but different E.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§4.1–4.3, Eqs. (29)–(36): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Source register §§2 and 4: ../iqgt-ladder/paper/SOURCES.md
+Artifacts: figures/panel-06-higher-information.svg and figures/panel-06-higher-information.png
+
+[p07-method]
+07. HISTORICAL METHOD, NOT IDENTIFICATION
+=========================================
+Status: REUSED KNOWN
+Visual: Five-step chain of carrier, inverse hypotheses, continuation class, signed normalization and explicit countertests, separated from a source-bounded historical strip.
+The historical comparison is a checklist for mathematical discipline, not a derivation of one geometry from another. Source-bounded episodes stay distinct from the IQGT carrier.
+Details:
+  • CARRIER — define the intrinsic object before choosing a chart
+  • INVERSE — state metric, rank and invertibility hypotheses
+  • CONTINUATION — separate local identities from global bundle regularity
+  • SIGN — calibrate conventions with normalized, signed witnesses
+  • FALSIFY — retain exact counterexamples and source-access boundaries
+Scope boundary: The 1905 operational transformations, Minkowski’s separate 1909 indefinite geometry and the 1913–1916 revisions do not supply an IQGT derivation. No Chern-from-Bianchi, QGT-to-gravity, curvature-to-entropy or intrinsic-bath implication is drawn. Finite/local historical integrations remain source-bounded REUSED KNOWN work, not whole-theory validation.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §§5.1–5.3: ../iqgt-ladder/paper/iqgt-renewed.md
+  • Framing, Part V: ../iqgt-ladder/notes/FRAMING.md
+  • Source register §§1 and 5: ../iqgt-ladder/paper/SOURCES.md
+Artifacts: figures/panel-07-method.svg and figures/panel-07-method.png
+
+[p08-boundary]
+08. THE BOUNDARY IS A TEST PROGRAMME
+====================================
+Status: OPEN; PENDING REVIEW
+Visual: Concise open ledger pairing each unresolved mathematical bridge with a decisive next test, plus a dashed pending-review lattice box with no result claimed.
+Every open item is paired with a falsifiable next certificate. The lattice entry is a review marker only: it contributes no proved value, geometry or success badge to this atlas.
+Details:
+  • ○ MATRIX BRIDGE — instantiate the residual on Frobenius space with JΠ; retain V=0,W≠0 and check the exact source hash and axiom scope
+  • ○ LAYERS / FRAME — evaluate both sides in a three-layer exact example; formulate infinite-layer topology; name the retained 𝓠,F,G,A target
+  • ○ GLOBAL REMAINDER — construct and independently verify two complete maps with identical g,Ω everywhere but different E; otherwise locate the obstruction
+  • ○ MIXED BOUNDARY — test support-compatible SLD identities through rank change without assigning 0⁻¹ terms
+  • ○ SPECTRAL DATA — provide complete positive-gap weighted data including any continuum and run both scalar-blind countertests
+  • ⋯ LATTICE — PENDING MATHEMATICAL REVIEW by independent swarm smxt45yqa. Acceptance would require a gapped nonzero-Chern lattice with located det g=0 and independent gap/rank plus degree/Chern certificates; research/chern-lattice is not accepted evidence here
+Scope boundary: This panel is a work list, not a result summary. The smooth S² example is not a lattice substitute. No candidate file, verdict or anticipated outcome from the independent lattice review is imported or visually promoted.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §6.4, Open programme: ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, exact decisive next tests: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+  • Renewal README, deliberate non-closures: ../iqgt-ladder/README.md
+Artifacts: figures/panel-08-open-work.svg and figures/panel-08-open-work.png
+
+COMPOSITION LIMITS
+------------------
+SVG and HTML use native text alternatives without network fonts, scripts or TeX rendering. PNG files are previews. Caption composition does not verify mathematical proofs; consult the accepted reports and independent visual audit.

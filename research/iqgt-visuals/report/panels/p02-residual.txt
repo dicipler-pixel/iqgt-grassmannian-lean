@@ -1,0 +1,18 @@
+[p02-residual]
+02. THE RESIDUAL MAKES SATURATION EXACT
+=======================================
+Status: PROVED HERE; REUSED KNOWN; OPEN; ABSTRACT LEAN SUBSET ONLY
+Visual: Exact residual decomposition against V and J-projector V, with oriented saturation, the V equals zero boundary and a separate abstract Lean scope badge.
+The unscaled residual turns the determinant deficit into a squared distance. Saturation becomes an explicit self-adjoint partner condition, including its orientation and zero cases.
+Equations:
+  • X = JΠV;  r = g(V,V), y = g(V,W), x = g(X,W) = Ω(V,W)/2
+  • Z₀ = rW − yV − xX;  ‖Z₀‖² = r(rg(W,W) − y² − x²)
+  • D = g(V,V)g(W,W) − g(V,W)² = r g(W,W) − y²
+  • D − Ω²/4 = r‖W − aV − bJΠV‖² ≥ 0,  a = y/r, b = Ω/(2r)
+  • Unscaled saturation ⇔ Z₀ = 0;  sign(b) records orientation
+  • V = 0: the inequality is 0 = 0 for every W; W need not vanish, and the normalized partner formula is not necessary
+Scope boundary: ABSTRACT LEAN SUBSET ONLY: five declarations check the identity and residual criterion in an abstract real inner-product space. The matrix/Frobenius/JΠ/trace instantiation remains OPEN. The determinant bound itself is REUSED KNOWN; the exact residual organization is PROVED HERE without a novelty-priority claim.
+Accepted sources (paths relative to research/iqgt-visuals/):
+  • Manuscript §1.2, Eqs. (6)–(8): ../iqgt-ladder/paper/iqgt-renewed.md
+  • Claim ledger, D1 residual scope: ../iqgt-ladder/audit/CLAIM_LEDGER.md
+Artifacts: figures/panel-02-residual.svg and figures/panel-02-residual.png

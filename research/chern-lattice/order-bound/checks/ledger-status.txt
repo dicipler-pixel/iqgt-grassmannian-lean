@@ -1,0 +1,2 @@
+goal: #3 PROVED: The exact requested formal finite-target upper bound and stronger exhaustive exact-two count are proved for every period pair, and the unchanged corrected normalized tangency helper is independently certified  [checks: lean, model]
+open #2 OPEN: Formally identify the actual elliptic normalized projector bundle with oriented mapping degree two and C_s=-2s, including finite/infinite charts and orientation signs, without treating the raw fiber count as this theorem

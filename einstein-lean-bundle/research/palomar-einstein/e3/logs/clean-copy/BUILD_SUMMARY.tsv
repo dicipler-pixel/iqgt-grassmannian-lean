@@ -1,0 +1,7 @@
+Clock.final	0	2.01	2677908	PalomarEinstein/E3/Historical/Clock.lean
+Metric.final	0	1.30	2250684	PalomarEinstein/E3/Historical/Metric.lean
+Dynamics.retry4	0	1.81	2678520	PalomarEinstein/E3/Historical/Dynamics.lean
+Integrated.final	0	1.33	2731008	PalomarEinstein/E3/Integrated.lean
+E3.umbrella.retry2	0	1.25	2713216	PalomarEinstein/E3.lean
+Controls	0	1.35	2729644	PalomarEinstein/E3/Controls.lean
+Axioms	0	1.23	2714112	checks/Axioms.lean

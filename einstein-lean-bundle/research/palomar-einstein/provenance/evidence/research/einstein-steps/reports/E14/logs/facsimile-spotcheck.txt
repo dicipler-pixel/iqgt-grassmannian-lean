@@ -1,0 +1,657 @@
+
+===== sources/primary/1905_17_132-148.pdf | printed-page check: PDF page 1 =====
+.132
+
+| 6. Uber einen
+die Erzeugung und Verwandlung des Lichtes
+betreffenden heuristischen Gesichtspunkt;
+von A. Einstein. —
+
+Zwischen den theoretischen Vorstellungen, welche sich die
+Physiker über die Gase und andere ponderable Korper ge-
+bildet haben, und der’Maxwellschen Theorie der elektro-
+magnetischen Prozesse .im:Sogenannten leeren. Raume besteht
+ein tiefgreifender formaler Unterschied. Während wir uns
+"nämlich den Zustand eines Körpers durch die Lagen und Ge-
+schwindigkeiten einer zwar sehr großen, jedoch endlichen An-
+zahl von Atomen und Elektronen für vollkommen bestimmt
+ansehen, bedienen wir uns zur Bestimmung des elektromagne-
+tischen Zustandes eines Raumes kontinuierlicher räumlicher
+Funktionen, so daß also eine endliche Anzahl von Größen
+--- tail ---
+eines ponderabeln Körpers nach der gegenwärtigen Auffassung -
+der Physiker als eine über die Atome und Elektronen er-
+streckte Summe darzustellen ist. Die Energie eines ponderabeln
+Körpers kann nicht in beliebig viele, beliebig kleine Teile zer-
+fallen, während sich die Energie eines von einer punktförmigen
+"Lichtquelle ausgesandten Lichtstrahles nach der Maxwell-
+schen Theorie (oder allgemeiner nach jeder Undulationstheorie)
+des Lichtes auf ein stets wachsendes Volumen sich kontinuier-
+lich verteilt.
+
+Die mit kontinuierlichen Raumfunktionen operierende Un-
+dulationstheorie des Lichtes hat sich zur Darstellung der rein
+optischen Phänomene vortrefflich bewährt und wird wohl nie
+durch eine andere Theorie ersetzt werden. Es ist jedoch im
+Auge zu behalten, daß sich die optischen Beobachtungen auf
+zeitliche Mittelwerte, nicht aber auf Momentanwerte beziehen,
+und es ist trotz der vollständigen Bestätigung der Theorie der
+Beugung, Reflexion, Brechung, Dispersion etc. durch das
+
+===== sources/primary/1905_17_132-148.pdf | printed-page check: PDF page 17 =====
+148 4. Einstein. Erzeugung und Verwandlung des Lichtes.
+
+energiequant zur Jonisierung je eines Gasmoleküles verwendet
+wird. Hieraus folgt zunächst, daß die Ionisierungsarbeit (d. h.
+die zur Ionisierung theoretisch nötige Arbeit) eines Moleküles
+nicht größer sein kann als die Energie eines absorbierten
+wirksamen Lichtenergiequantes. Bezeichnet man mit J die
+(theoretische) lonisierungsarbeit pro Grammäquivalent, so muß
+
+also sein:
+RpvzJ.
+
+Nach Messungen Lenards ist aber die größte wirksame
+Wellenlänge für Luft ca. 1,9.10-5cm, also
+
+Rßv = 6,4.10% Erg =.
+
+Eine obere Grenze für die Ionisierungsarbeit gewinnt
+--- tail ---
+von großer Wichtigkeit zu sein scheint. Wenn jedes absor-
+bierte Lichtenergiequant ein Molekül ionisiert, so muß zwischen
+der absorbierten Lichtmenge Z und der Anzahl j der durch
+dieselbe ionisierten Grammoleküle die Beziehung bestehen:
+
+I BBY
+Diese Beziehung muß, wenn unsere Auffassung der Wirklich-
+keit entspricht, für jedes Gas gelten, welches (bei der betreffen-
+den Frequenz) keine merkliche nicht von Ionisation begleitete
+Absorption aufweist.
+
+Bern, den 17. März 1905.
+
+1) J. Stark, Die Elektrizität in Gasen p. 57. Leipzig 1902.
+2) Im Gasinnern ist die Iönisierungsspannung für negative Ionen
+allerdings fünfmal größer.
+
+(Eingegangen 18. März 1905.)
+
+===== sources/primary/1905_17_549-560.pdf | printed-page check: PDF page 1 =====
+549
+
+5.. Über die von der molekularkinetischen Theorie
+der Wärme geforderte Bewegung von in ruhenden
+Flüssigkeiten suspendierten Teilchen;
+von A. Einstein.
+
+In dieser Arbeit soll gezeigt werden, daß nach der molekular-
+kinetischen Theorie der Wärme in Flüssigkeiten suspendierte
+Körper von mikroskopisch sichtbarer Größe infolge der Mole-
+kularbewegung der Wärme Bewegungen von solcher Größe
+ausführen müssen, daß diese Bewegungen leicht mit dem
+Mikroskop nachgewiesen werden können. Es ist möglich, daß
+die hier zu behandelnden Bewegungen mit der sogenannten
+„Brownschen Molekularbewegung“ identisch sind; die mir
+erreichbaren Angaben über letztere sind jedoch so ungenau,
+daß ich mir hierüber kein Urteil bilden konnte.
+
+--- tail ---
+
+Wenn sich die hier zu behandelnde Bewegung samt den
+für sie zu erwartenden Gesetzmäßigkeiten wirklich beobachten
+läßt, so ist die klassische Thermodynamik schon für mikro-
+skopisch unterscheidbare Räume nicht mehr als genau gültig
+anzusehen und es ist dann eine exakte Bestimmung der wahren
+Atomgröße möglich. Erwiese sich umgekehrt die Voraussage
+dieser Bewegung als unzutreffend, so wäre damit ein schwer-
+wiegendes Argument gegen die molekularkinetische Auffassung
+der Wärme gegeben. |
+
+8 1. Über den suspendierten Teilchen zuzuschreibenden
+osmotischen Druck.
+
+Im Teilvolumen /* einer Flüssigkeit vom Gesamtvolumen 7
+seien z-Gramm-Moleküle eines Nichtelektrolyten gelöst. Ist
+das Volumen 7* durch eine für das Lösungsmittel, nicht aber
+für die gelöste Substanz durchlässige Wand vom reinen Lösungs-
+
+===== sources/primary/1905_17_549-560.pdf | printed-page check: PDF page 12 =====
+560 A. Einstein. Bewegung etc.
+
+Umgekehrt läßt sich die gefundene Beziehung zur Be-
+stimmung von N benutzen. Man erhält:
+
+N t RT
+
+78 BakP
+
+Möge es bald einem Forscher gelingen, die hier auf-
+geworfene, für die Theorie der Wärme wichtige Frage zu ent-
+scheiden ! :
+
+Bern, Mai 1905.
+(Eingegangen 11. Mai 1905.)
+--- tail ---
+560 A. Einstein. Bewegung etc.
+
+Umgekehrt läßt sich die gefundene Beziehung zur Be-
+stimmung von N benutzen. Man erhält:
+
+N t RT
+
+78 BakP
+
+Möge es bald einem Forscher gelingen, die hier auf-
+geworfene, für die Theorie der Wärme wichtige Frage zu ent-
+scheiden ! :
+
+Bern, Mai 1905.
+(Eingegangen 11. Mai 1905.)
+
+===== sources/primary/1905_17_891-921.pdf | printed-page check: PDF page 1 =====
+891
+
+3. Zur Elektrodynamik bewegter Kö örper;
+von A. Einstein.
+
+Daß die Elektrodynamik Maxwells — wie dieselbe gegen-
+wärtig aufgefaßt zu werden pflegt — in ihrer Anwendung auf
+bewegte Körper zu Asymmetrien führt, welche den Phänomenen
+nicht anzuhaften scheinen, ist bekannt. Man denke z. B. an
+die elektrodynamische Wechselwirkung zwischen einem Mag-
+neten und einem Leiter. ‘Das beobachtbare Phänomen hängt
+hier nur ab von der Relativbewegung von Leiter und Magnet,
+während nach der üblichen Auffassung die beiden Fälle, daß
+der eine oder der andere dieser Körper der bewegte sei, streng
+voneinander zu trennen sind. Bewegt sich nämlich der Magnet
+und ruht der Leiter, so entsteht in der Umgebung des Magneten
+ein elektrisches Feld von gewissem Energiewerte, welches an
+den Orten, wo sich Teile des Leiters befinden, einen Strom
+--- tail ---
+an sich keine Energie entspricht, die aber — Gleichheit der
+Relativbewegung bei den beiden ins Auge gefaßten Fällen
+vorausgesetzt — zu elektrischen Strömen von derselben Größe
+und demselben Verlaufe Veranlassung gibt, wie im ersten Falle
+die elektrischen Kräfte.
+
+Beispiele ähnlicher Art, sowie die mißlangenen Versuche,
+eine Bewegung der Erde relativ zum ,,Lichtmedium“ zu kon-
+-statieren, führen zu der Vermutung, daß dem Begriffe der
+absoluten Ruhe nicht nur in der Mechanik, sondern auch in
+der Elektrodynamik keine Eigenschaften der Erscheinungen ent-
+sprechen, sondern daß vielmehr für alle Koordinatensysteme,
+für welche die mechanischen Gleichungen gelten, auch die
+gleichen. elektrodynamischen und optischen Gesetze gelten, wie
+dies für die Größen erster Ordnung bereits erwiesen ist. Wir
+wollen diese Vermutung (deren Inhalt im folgenden „Prinzip
+der Relativität“ genannt werden wird) zur ‘Voraussetzung er-
+heben und außerdem die mit ihm nur scheinbar unverträgliche
+
+===== sources/primary/1905_17_891-921.pdf | printed-page check: PDF page 31 =====
+Zur Elektrodynamik bewegter Körper. 921
+
+differenz und der erlangten Geschwindigkeit v des Elektrons
+die Beziehung gelten muß:
+
+er}
+
+3. Wir berechnen den Krümmungsradius R der Bahn,
+wenn eine senkrecht zur Geschwindigkeit des Elektrons wirkende
+magnetische Kraft N (als einzige ablenkende Kraft) vorhanden
+ist. Aus der zweiten der Gleichungen (A) erhalten wir:
+
+- 21-8222. yı-(5)
+u: .
+
+oder
+
+Diese drei Beziehungen sind ein vollständiger Ausdruck
+--- tail ---
+ist. Aus der zweiten der Gleichungen (A) erhalten wir:
+
+- 21-8222. yı-(5)
+u: .
+
+oder
+
+Diese drei Beziehungen sind ein vollständiger Ausdruck
+für die Gesetze, nach denen sich gemäß vorliegender Theorie
+das Elektron bewegen muß.
+
+Zum Schlusse bemerke ich, daß mir beim Arbeiten an
+dem hier behandelten Probleme mein Freund und Kollege -
+M. Besso treu zur Seite stand und daß ich demselben manche
+‚wertvolle Anregung verdanke.
+
+Bern, Juni 1905. © 7
+(Eingegangen 30. Juni 1905.)
+
+===== sources/primary/1905_18_639-641.pdf | printed-page check: PDF page 1 =====
+639
+
+13. Ist die Trägheit eines. Körpers von seinem
+Energieinhalt abhängig?
+von A. Einstein.
+
+Die Resultate einer jüngst in diesen Annalen von mir
+publizierten elektrodynamischen Untersuchung 1) führen zu einer
+sehr interessanten Folgerung, die hier abgeleitet werden soll.
+
+Ich legte dort die Maxwell-Hertzschen Gleichungen für
+den leeren Raum nebst dem Maxwellschen Ausdruck für die
+elektromagnetische Energie des Raumes zugrunde und außer-
+dem das Prinzip: 7
+
+Die Gesetze, nach denen sich die Zustände der physi-
+kalischen Systeme ändern, sind unabhängig davon, auf welches
+von zwei relativ zueinander in gleichförmiger Parallel-Trans-
+--- tail ---
+system (É, 1, &) ein, dessen Ursprung sich mit der Geschwindig-
+keit v längs der z-Achse bewegt, so besitzt die genannte Licht-
+menge — im System (£,1,3) gemessen — die Energie:
+
+Lv
+1 77689
+
+Pa
+| (7) |
+wobei 7 die Lichtgeschwindigkeit bedeutet. Von diesem Re-
+sultat machen wir im folgenden Gebrauch.
+
+* = 1
+
+1) A. Einstein, Ann. d. Phys. 17. p. 891. 1905.
+2) Das dort benutzte Prinzip der Konstanz der Lichtgeschwindig-
+keit ist natürlich in den Maxwellschen Gleichungen enthalten.
+42*
+
+===== sources/primary/1905_18_639-641.pdf | printed-page check: PDF page 3 =====
+Trägheit eines Körpers von seinem Energieinhalt abhängig? 641 |
+
+tiven Konstanten der Energien H und # abhängt. Wir können
+also setzen:
+
+H,—#,=K, +0,
+
+H,—-#,=K,+0¢,
+
+da C sich während der Lichtaussendung nicht ändert. Wir
+erhalten also:
+
+Die kinetische Energie des Körpers in bezug auf (€, 7, & nimmt
+infolge der Lichtaussendung ab, und zwar um einen von den
+Qualitäten des Körpers unabhängigen Betrag. Die Differenz
+K, — K, hängt ferner von der Geschwindigkeit ebenso ab wie
+die kinetische Energie des Elektrons (1. c. § 10).
+
+--- tail ---
+allgemeineren Folgerung geführt werden:
+
+Die Masse eines Körpers ist ein Maß für dessen Energie-
+inhalt; ändert sich die Energie um Z, so ändert sich die Masse
+in demselben Sinne um .2/9.102°, wenn die Energie in Erg
+und die Masse in Grammen gemessen wird.
+
+Es ist nicht ausgeschlossen, daß bei Körpern, deren
+Energieinhalt in hohem Maße veränderlich ist (z. B. bei den
+Radiumsalzen), eine Prüfung der Theorie gelingen wird.
+
+Wenn die Theorie den Tatsachen entspricht, so überträgt
+die Strahlung Trägheit zwischen den emittierenden und abser-
+bierenden Körpern.
+
+Bern, September 1905.
+(Eingegangen 27. September 1905.)
+
+
+===== sources/primary/E-1907.pdf | printed-page check: PDF page 1 =====
+Einstein, Relativitätsprinzip u. die aus demselben gezog. Folgerungen. 411
+
+Durch Siedepunktserhöhungsbestimmungen an den wäßrigen Lösungen
+kommt Benrath zu dem Schluß, daß nur diejenigen Substanzen, z. B.
+CdC, welche die Blaufärbung verhindern, Komplexe bilden, während
+diejenigen, z. B. Ca0l,, welche die Blaufärbung bewirken, keine Kom-
+plexe bilden. Und wenn dies auch aus seinen Resultaten hervor-
+zugehen scheint, so ist immer nicht zu leugnen, daß die Überführungs-
+versuche die Existenz von Komplexen im letzteren Fall unzweideutig
+beweisen. Benrath gibt ja zu, daß solche Komplexe bei höheren
+Konzentrationen existieren, aber wenn bei höheren Konzentrationen,
+warum nicht auch bei etwas niedrigeren Konzentrationen? Es handelt
+sich nur um die relativen Mengen, und wenn Benrath noch behauptet,
+daß die Bildung solcher Komplexe sich „thermodynamisch wohl kaum
+begründen läßt“, so kann man hierzu nur bemerken, daß die Thermo-
+dynamik wohl kaum etwas damit zu tun hat.
+
+Aus diesen neueren Arbeiten geht deutlich hervor, daß die Frage
+--- tail ---
+Zu dem Kapitel über den Einfluß des Aggregatzustandes. K. Arndt
+hat auf die Einwendungen von Lorenz kurz geantwortet (Ber. d. d.
+chem. Ges. 40, 3612—8614, 1907) und beabsichtigt in der Zeitschrift
+für Elektrochemie ausführlich dieselben zu widerlegen.
+
+(Eingegangen 1. Oktober 1907.)
+
+Über das Relativitätsprinzip und die aus
+demselben gezogenen Folgerungen.
+
+Von A. Einstein.
+
+Die Newtonschen Bewegungsgleichungen behalten ihre Form,
+wenn man auf ein neues, relativ zu dem ursprünglich benutzten in
+gleichförmiger Translationsbewegung begriffenes Koordinatensystem
+
+transformiert nach den Gleichungen
+28
+
+===== sources/primary/E-1907.pdf | printed-page check: PDF page 54 =====
+Berichtigungen. 99
+
+Auf 5. 461 sollte es heißen:
+d yE\ d
+te (1448) 55
+und
+Wg == (1 + 22) us.
+Auf S. 462 sind ferner bei den Größen «: und uz die Indizes zu er-
+‚gänzen. Außerdem ist etwa in der Mitte dieser Seite ein Zeichenfehler zu
+berichtigen; es sollte heißen:
+
+NN (1 — us)
+
+Eine briefliche Mitteilung von Herrn Planck veranlaßt mich dazu,
+
+zur Vermeidung eines naheliegenden Mißverständnisses eine ergänzende
+Bemerkung beizufügen.
+
+--- tail ---
+nigungsfreien) Bezugssystems unabhängige Größe, so daß man, wenn die
+Bewegung in einem bestimmten Zeitteilchen gegeben ist, ohne weiteres
+von der (momentanen) Beschleunigung reden kann. Gemäß der von uns
+
+angewendeten Kinematik hängt a. vom Bewegungszustande des (beschleu-
+
+nigungsfreien) Bezugssystems ab. Unter allen Beschleunigungswerten, die
+man so für eine bestimmte Bewegungsepoche erhalten kann, ist aber. der-
+jenige ausgezeichnet, welcher einem Bezugssystem entspricht, demgegen-
+über der betrachtete Körper die Geschwindigkeit v0 besitzt, Dieser
+Beschleunigungswert ist es, der bei unserem „gleichförmig beschleunigten“
+System konstant bleiben soll. Die auf 8.457 gebrauchte Beziehung »—yt
+gilt also nur in erster Annäherung; dies genügt aber, weil in der Be-
+trachtung nur bezüglich ? bezw. z lineare Glieder zu berücksichtigen sind.
+
+(Eingegangen 3. März 1908.)
+
+Zr
+
+===== sources/primary/1916_49_769-822.pdf | printed-page check: PDF page 1 =====
+1916. AM. 7,
+
+ANNALEN DER PHYSIK. |
+
+VIERTE FOLGE. BAND 49.
+
+1, Die Grundlage
+. der allgemeinen Relativitätstheorie;
+von A. Einstein.
+
+Die im nachfolgenden dargelegte Theorie bildet die denk-
+bar weitgehendste Verallgemeinerung der heute allgemein als
+ „Relativitätstheorie‘‘ bezeichneten Theorie; die letztere nenne
+
+ich im folgenden zur Unterscheidung von der ersteren „spezielle
+Relativitätstheorie“ und setze sie als bekannt voraus. Die
+Verällgemeinerung der 'Relativitätstheorie wurde sehr er-
+leichtert durch die Gestalt, welche der speziellen Relativitäts-
+--- tail ---
+mittel lagen fertig bereit in dem „absoluten Differentialkalkül‘“,
+welcher auf den Forschungen von. Gauss, Riemann und
+Christoffel über niehteuklidische Mannigfaltigkeiten ruht und
+von Ricci und Levi-Civita in ein System gebracht und
+bereits auf Probleme der theoretischen Physik angewendet
+wurde. Ich häbe im Abschnitt B der vorliegenden Abhand-
+lung alle für uns nötigen, bei dem Physiker nicht als bekannt
+vorauszusetzenden mathematischen Hilfsmittel in möglichst
+einfacher und durchsichtiger Weise entwickelt, so daß ein
+Studium mathematischer Literatur für das Verständnis der
+vorliegenden Abhandlung nicht erforderlich ist. Endlich sei
+an dieser Stelle dankbar meines Freundes, des Mathematikers
+Grossmann, gedacht, der mir durch seine Hilfe nicht nur
+das Studium der einschlägigen mathematischen Literatur er-
+aparte, sondern mich auch beim Suchen nach den Feldgleichun-
+gen der Gravitation unterstützte.
+
+Annalen der Physik. IV. Folge. 49. 50
+
+===== sources/primary/1916_49_769-822.pdf | printed-page check: PDF page 54 =====
+399 A. Einstein. Grundlage der allgemeinen Relativitätstheorie.
+während (78) und (70) ergeben
+
+VI ir 2),
+y= fu 1+ oe (1+)
+
+Die Ausrechnung ergibt
+
+no - 20 x M
+(74) PT is
+Ein an der Sonne. vorbeigehender Lichtstrahl erfährt dem-
+nach eine Biegung von 1,7”, ein am Planeten Jupiter vorbei-
+gehender eine solche von etwa 0,02”.
+
+Berechnet man das Gravitationsfeld um eine Größen-
+ordnung genauer, und ebenso mit entsprechender Genauig-
+keit die Bahnbewegung eines materiellen Punktes von relativ
+unendlich kleiner Masse, so erhält man gegenüber den Kepler-
+--- tail ---
+c die Lichtgeschwindigkeit in üblichem Maße, e die Exzentrizität,
+T die Umlaufszeit in Sekunden.!)
+
+Die Rechnung ergibt für den Planeten Merkur eine Drehung
+. der Bahn um 48” pro Jahrhundert, genau entsprechend der
+Konstatierung der Astronomen (Leverrier); diese fanden
+nämlich einen durch. Störungen der übrigen Planeten nicht
+erklärbaren Rest der Perihelbewegung dieses Planeten von
+der angegebenen Größe.
+
+2
+
+1) Bezüglich der Rechnung verweise ich auf die Originalabhand-
+lungen A. Einstein, Sitzungsber. d. Preuß. Akad. d. Wiss. 47. p. 831.
+1915. — K. Schwarzschild, Sitzungsber. d. Preuß. Akad. d. Wiss. 7.
+p. 189. 1916. .
+
+(Eingegangen 20. März 1916.)
+
+===== sources/primary/1918SPAW-154-167-gravitationswellen.pdf | printed-page check: PDF page 1 =====
+154  Gesamtsitzung vom 14. Februar 1918. — Mitteilung vom 31. Januar
+
+Über Gravitationswellen.
+
+Von A. EINSTEIN.
+
+(Vorgelegt am 31. Januar 1918 [s. oben S. 79].)
+
+Die wichtige Frage, wie die Ausbreitung der Gravitationsfelder er-
+folgt, ist schon vor anderthalb Jahren in einer Akademiearbeit von
+nir behandelt worden’. Da aber meine damalige Darstellung des Gegen-
+standes nicht genügend durchsichtig und außerdem durch einen be-
+dauerlichen Reehenfehler verunstaltet ist, muß ich hier nochmals auf
+die Angelegenheit zurückkommen.
+
+Wie damals beschränke ich mich auch hier auf den Fall, daß
+‚las betrachtete zeitriumliche Kontinuum sich von einem »galileischen«
+nur sehr wenig unterscheidet. Um für alle Indizes
+--- tail ---
+je nachdem u =» oder u-tvist. Die y,, sind gegen 1 kleine Größen,
+welche die Abweichung des Kontinuums vom feldfreien darstellen:
+
+sie bilden einen Tensor vom zweiten Range gegenüber Lorentz- [rans-
+formationen.
+
+$i. Lösung der Näherungsgleichungen des Gravitations-
+feldes durch retardierte Potentiale.
+
+Wir gehen aus von den für ein beliebiges Koordinatensystem
+gültigen“ Feldgleichungen
+
+' Diese Sitzungsber. 1916, S. 688 ff.
+
+* Von der Einführung des «?-Gliedes« (vgl. diese Sitzungsber. 1917, >- 142) Ist
+dabei Abstand genommen.
+
+e
+
+===== sources/primary/1918SPAW-154-167-gravitationswellen.pdf | printed-page check: PDF page 14 =====
+EmNSTEIN : Über Gravitationswellen 167
+
+Gravitations-Energieflusses zu bezeichnen. Aber man kann folgendes
+behaupten: Wenn das Raumintegral von t! klein ist gegenüber dem-
+jenigen von der »materiellen« Energiedichte T*. stellt die rechte Seite
+sicherlich den Verlust an materieller Energie des Systems dar. Dies
+allein ist es, was in der vorstehenden und in meiner früheren Ab-
+handlung über Gravitationswellen benutzt ist,
+
+Hr. Levi-Crvrra (und vor ihm mit weniger Nachdruck sehon H.
+A. Lorentz) hat eine von (35) abweichende Formulierung der Erhal-
+tungssätze vorgeschlagen. Er (und mit ihm auch andere Fachgenossen)
+ist gegen eine Betonung der Gleichungen (35) und gegen die obige
+Interpretation, weil die ti keinen Tensor bilden. Letzteres ist zuzu-
+geben; aber ich sehe nieht ein, warum nur solehen Größen eine physi-
+kalische Bedeutung zugeschrieben werden soll, welche die Transfor-
+mationseigenschaften von Vensorkomponenten haben. Nötig ist nur,
+daß die Gleichungssysteme für jede Wahl des Bezugssystems gelten,
+--- tail ---
+chungen der Gravitation in der Form
+
+wobei T. der Energietensor der Materie und A,, ein kovarianter Tensor
+ist, der von den g,, und ihren beiden ersten Ableitungen nach den
+Koordinaten abhängt. Die A,, werden als die Energiekomponenten des
+Gravitationsfeldes bezeichnet.
+
+Ein logischer Einwand gegen eine derartige Benennung kann
+natürlich nicht erhoben werden. Aber ich finde, daß aus Gleichung
+(37) nicht. derartige Folgerungen gezogen werden können, wie wir sie
+aus den Erhaltungssätzen zu ziehen gewohnt sind. Es hängt dies da-
+mit zusammen, daß nach ( 37) die Gesamtenergiekomponenten über-
+all verschwinden. Die Gleichungen (37) schließen es beispielsweise (im
+Gegensatz zu den (Gleichungen (35)) nicht aus, daß ein materielles
+System sich vollständig in das Nichts auflöse, ohne eine Spur zu hinter-
+lassen. Denn seine Gesamtenergie ist nach (37) (nieht aber nach (35))
+von Anfang an gleich null; die Erhaltung dieses Energiewertes ver-
+langt nicht die Fortexistenz des Systems in irgendeiner Form.
+
+===== sources/primary/1918_55_241-244.pdf | printed-page check: PDF page 1 =====
+1918. | | N 4.
+
+ANNALEN DER PHYSIK.
+
+VIERTE FOLGE. BAND 59.
+
+1. Prinzipielles zur allgemeinen Relativitdtstheorie;
+von A. Einstein,
+
+Eine Reihe von Publikationen der letzten Zeit, insbesondere
+die neulich in diesen Annalen 53. Heft 16 erschienene scharf-
+sinnige Arbeit von Kretschmann, veranlassen mich, noch-
+mals auf die Grundlagen der allgemeinen Relativitätstheorie
+zurückzukommen, Dabei ist es mein Ziel, lediglich die Grund-
+gedanken herauszuheben, wobei ich die Theorie als bekannt
+voraussetze. ©
+
+Die Theorie, wie sie mir heute vorschwebt, beruht auf drei
+--- tail ---
+b) Äquivalenzprinzip: Trägheit und Schwere sind wesens-
+gleich. Hieraus und aus den Ergebnissen der speziellen Re-
+lativitätstheorie folgt notwendig, daß der symmetrische „Fun-
+damentaltensor“ (g,,,) die metrischen Eigenschaften des Raumes, *
+das Trägheitsverhalten der Körper in ihm, sowie die Gravitations-
+wirkungen bestimmt. Den durch den Fundamentaltensor be-
+schriebenen Raumzustand wollen wir als „G-Feld“ bezeichnen.
+
+c) Machsches Prinzip‘): Das G-Feld ist restlos durch die
+Massen der Körper bestimmt. Da Masse und Energie nach
+
+1) Bisher habe ich die Prinzipe a) und c) nicht auseinandergehalten,
+was aber verwirrend wirkte. Den Namen „Machsches Prinzip“ habe
+ich deshalb gewählt, weil dies Prinzip eine Verallgemeiherung der Mach-
+schen Forderung bedeutet, daß die Trägheit auf eine Wechselwirkung
+der Körper zurückgeführt werden müsse.
+
+Annalen der Physik. IV. Folge. 55. 16
+
+===== sources/primary/1918_55_241-244.pdf | printed-page check: PDF page 4 =====
+244 A. Einstein. Prinzipielles zur allgemeinen Relativitätstheorie.
+
+genommen für Räume, die sehr viele Fixsterne umspannen,
+eine nahezu konstante Größe in der Welt ist. In diesem Falle
+müssen die Gleichungen (1) durch ein Zusatzglied vom Charakter
+des A-Gliedes ergänzt werden; es muß dann die Welt in sich
+geschlossen sein, und ihre Geometrie weicht von der eines
+sphärischen bzw. elliptischen Raumes nur wenig und nur lokal
+ab, wie etwa die Gestalt der Erdoberfläche von der eines
+Ellipsoides abweicht.
+
+“Eingegangen 6. März. 1918.)
+--- tail ---
+244 A. Einstein. Prinzipielles zur allgemeinen Relativitätstheorie.
+
+genommen für Räume, die sehr viele Fixsterne umspannen,
+eine nahezu konstante Größe in der Welt ist. In diesem Falle
+müssen die Gleichungen (1) durch ein Zusatzglied vom Charakter
+des A-Gliedes ergänzt werden; es muß dann die Welt in sich
+geschlossen sein, und ihre Geometrie weicht von der eines
+sphärischen bzw. elliptischen Raumes nur wenig und nur lokal
+ab, wie etwa die Gestalt der Erdoberfläche von der eines
+Ellipsoides abweicht.
+
+“Eingegangen 6. März. 1918.)
+
+===== sources/primary/e-rara-155030-foundation-offprint.pdf | printed-page check: PDF page 1 =====
+e | rara
+
+www.e-rara.ch
+
+Die Grundlage der allgemeinen Relativitatstheorie
+
+Einstein, Albert
+
+Leipzig, 1916
+
+ETH-Bibliothek Zurich
+
+Persistent Link: https://doi.org/10.3931/e-rara-155030
+
+www.e-rara.ch
+Die Plattform e-rara.ch macht die in Schweizer Bibliotheken vorhandenen Drucke online verfügbar. Das Spektrum reicht
+von Büchern über Karten bis zu illustrierten Materialien - von den Anfängen des Buchdrucks bis ins 20. Jahrhundert.
+
+--- tail ---
+e-rara.ch mette a disposizione in rete le edizioni antiche conservate nelle biblioteche svizzere. La collezione comprende
+libri, carte geografiche e materiale illustrato che risalgono agli inizi della tipografia fino ad arrivare al XX secolo.
+
+Nutzungsbedingungen Dieses Digitalisat kann kostenfrei heruntergeladen werden. Die Lizenzierungsart und die
+Nutzungsbedingungen sind individuell zu jedem Dokument in den Titelinformationen angegeben. Für weitere
+Informationen siehe auch [Link]
+
+Terms of Use This digital copy can be downloaded free of charge. The type of licensing and the terms of use are
+indicated in the title information for each document individually. For further information please refer to the terms of use
+on [Link]
+
+Conditions d'utilisation Ce document numérique peut être téléchargé gratuitement. Son statut juridique et ses
+conditions d'utilisation sont précisés dans sa notice détaillée. Pour de plus amples informations, voir [Link]
+
+Condizioni di utilizzo Questo documento può essere scaricato gratuitamente. || tipo di licenza e le condizioni di utilizzo
+sono indicate nella notizia bibliografica del singolo documento. Per ulteriori informazioni vedi anche [Link]
+
+Visual \\ Library
+
+===== sources/primary/e-rara-155030-foundation-offprint.pdf | printed-page check: PDF page 77 =====
+--- tail ---
+
+===== sources/primary/zenodo-7092832-entwurf.pdf | printed-page check: PDF page 1 =====
+--- tail ---
+
+===== sources/primary/zenodo-7092832-entwurf.pdf | printed-page check: PDF page 45 =====
+--- tail ---
+
+===== sources/primary/zenodo-7092832-entwurf.pdf | printed-page check: PDF page 46 =====
+--- tail ---

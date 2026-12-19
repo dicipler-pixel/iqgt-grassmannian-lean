@@ -1,0 +1,20 @@
+command: python3 scripts/run_controls.py
+working_directory=/workspace/nucleus/work/projects/p-e83e9260e97547f7bd74006cb6b6328f/repo/.scratch/iqgt-order-bound-integration/einstein-lean-bundle/research/palomar-einstein
+E1-legacy: PASS status=0 elapsed=0.370s log=logs/controls/E1-legacy.log
+E1-extended: PASS status=0 elapsed=0.491s log=logs/controls/E1-extended.log
+E2-baseline-numeric: PASS status=0 elapsed=0.008s log=logs/controls/E2-baseline-numeric.log
+E2-integrated-numeric: PASS status=0 elapsed=0.008s log=logs/controls/E2-integrated-numeric.log
+E3-symbolic: PASS status=0 elapsed=0.288s log=logs/controls/E3-symbolic.log
+E4-foundation: PASS status=0 elapsed=0.294s log=logs/controls/E4-foundation.log
+E4-perihelion: PASS status=0 elapsed=0.080s log=logs/controls/E4-perihelion.log
+E4E5-source-glyphs: PASS status=0 elapsed=0.045s log=logs/controls/E4E5-source-glyphs.log
+E6-metric-jet: PASS status=0 elapsed=0.441s log=logs/controls/E6-metric-jet.log
+E6-de-sitter: PASS status=0 elapsed=1.371s log=logs/controls/E6-de-sitter.log
+E8-polar: PASS status=0 elapsed=0.256s log=logs/controls/E8-polar.log
+E10-linearized-symbolic: PASS status=0 elapsed=0.383s log=logs/controls/E10-linearized-symbolic.log
+E11-geodesics: PASS status=0 elapsed=0.242s log=logs/controls/E11-geodesics.log
+E12-normalization: PASS status=0 elapsed=0.258s log=logs/controls/E12-normalization.log
+E13-historical: PASS status=0 elapsed=0.441s log=logs/controls/E13-historical.log
+E13-controls: PASS status=0 elapsed=0.207s log=logs/controls/E13-controls.log
+CONTROL TOTAL: 16; failures=0
+exit_status=0

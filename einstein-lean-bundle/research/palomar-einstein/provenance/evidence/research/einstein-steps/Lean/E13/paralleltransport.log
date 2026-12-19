@@ -1,0 +1,4 @@
+'EinsteinSteps.E13.innerDerivative2_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 1.40
+user 0.72
+sys 0.36

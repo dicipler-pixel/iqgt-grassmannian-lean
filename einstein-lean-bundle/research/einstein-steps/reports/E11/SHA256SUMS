@@ -1,0 +1,6 @@
+b33c614601b4780b966580c5f7acd6488ff6a717e095e3250d7647a389853cc2  REPORT.md
+c983293fc688ba5f854bf6749b8139595066aa0efaf6d7d76397ad06eb201f1f  ../../Lean/E11/Geodesics.lean
+eab359bf8eebddbfabe841bb9685d7a67a94028729a8c0ee238eb85dac84d19d  logs/final-lean.log
+a1300b5efee8c85b46a94bc4320b9c548a0dccebf42623787706ff59621e120a  logs/mirror-lean.log
+bf2951289ec7963592a86a767977838a7962c5e01f3f29b4264436eaa2b475db  checks/geodesic_examples.py
+82fab6286ad121fd7b9f4c3f5ccb3fbc1801ecd507ea5e952e9e13958210d29c  checks/geodesic_examples.log
